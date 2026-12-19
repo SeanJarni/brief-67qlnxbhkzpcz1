@@ -356,6 +356,18 @@ nav button{position:relative}
 .hsl .lv{font-size:11px;font-weight:700;margin-left:6px;text-transform:uppercase;letter-spacing:.04em}
 .mcap{font-size:11.5px;line-height:1.45;color:var(--mute);padding:10px 16px 0}
 .mcap a{color:inherit}
+.appfoot{margin:28px 0 8px}
+.appfoot .fin{position:relative;overflow:hidden;background:light-dark(#FFFFFF,var(--card));color:var(--ink2);border:1px solid var(--line);border-radius:var(--r-card);box-shadow:var(--shadow);padding:22px 20px 16px;display:grid;gap:14px}
+.appfoot .fin::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,var(--p),var(--s))}
+.fbrand{display:flex;align-items:center;gap:10px}
+.fbrand img{width:26px;height:26px;border-radius:7px}
+.fbrand b{font-size:18px;color:var(--ink);letter-spacing:-.02em}
+.ftag{margin:4px 0 0;font-size:13.5px;color:var(--mute)}
+.fnav{display:flex;flex-wrap:wrap;gap:8px}
+.fnav button{border:0;background:var(--soft);color:var(--ink2);font:600 13px -apple-system,BlinkMacSystemFont,sans-serif;padding:7px 12px;border-radius:999px;cursor:pointer}
+.fnav button:active{background:var(--badge-bg);color:var(--badge-ink)}
+.fmeta{font-size:12.5px;color:var(--label)}
+.fsmall{font-size:12px;color:var(--mute);border-top:1px solid var(--line);padding-top:12px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
 </style>
 </head>
 <body data-topic="top">
@@ -365,6 +377,12 @@ nav button{position:relative}
 </div></header>
 <div class="tabsbar"><div class="wrap"><nav id="tabs" role="tablist" aria-label="Topics"></nav></div></div>
 <main><div class="wrap" id="view"></div></main>
+<footer class="appfoot"><div class="wrap"><div class="fin">
+ <div><div class="fbrand"><img src="icons/apple-touch-icon.png" alt=""><b>The Daily Brief</b></div><p class="ftag">Signal, not noise.</p></div>
+ <div class="fnav" id="fnav"><button data-go="front">Front page</button><button data-go="top">Top 10</button><button data-go="markets">Markets</button><button data-go="ukraine">Ukraine-Russia</button><button data-go="dv">Death Valley</button></div>
+ <div class="fmeta" id="fstatus"></div>
+ <div class="fsmall"><span>&copy; 2026 Sean Jarnagin</span><span>Version 2.0 &middot; Atlanta, GA</span></div>
+</div></div></footer>
 
 <script>
 {
@@ -574,11 +592,13 @@ view.addEventListener("click",e=>{const fg=e.target.closest("[data-go]");if(fg){
  const hb=e.target.closest("[data-hs]");if(hb&&!e.target.closest("[data-fn]")){const n=+hb.dataset.hs;hsSel=hsSel===n&&hb.tagName==="LI"?-1:n;const y=window.scrollY;render();window.scrollTo(0,y);if(hb.tagName!=="LI"){const li=document.getElementById("hs-"+n);if(li)li.scrollIntoView({behavior:"smooth",block:"nearest"})}return}});
 view.addEventListener("click",e=>{const b=e.target.closest("[data-fn]");if(!b)return;const li=document.getElementById("fn-"+b.dataset.fn);if(li){document.querySelectorAll(".hl").forEach(x=>x.classList.remove("hl"));li.classList.add("hl");li.scrollIntoView({behavior:"smooth",block:"center"})}});
 function go(id){if(!TABS.some(t=>t[0]===id))id="front";cur=id;if(location.hash!=="#"+id)history.replaceState(null,"","#"+id);render();window.scrollTo(0,0);try{localStorage.setItem("brief-tab",id)}catch(e){}}
+document.getElementById("fnav").addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(b)go(b.dataset.go)});
 window.addEventListener("hashchange",()=>go(location.hash.slice(1)));
 function stamp(){
  if(!data||!data.updated){meta.textContent="Awaiting first brief";return}
  const d=new Date(data.updated),hrs=(Date.now()-d)/36e5;
  const ts=d.toLocaleDateString([],{weekday:"short",month:"short",day:"numeric"})+" at "+d.toLocaleTimeString([],{hour:"numeric",minute:"2-digit"});
+ {const fs=document.getElementById("fstatus");if(fs)fs.textContent=(data.run||"Latest")+" edition, "+ts+(navigator.serviceWorker&&navigator.serviceWorker.controller?" · saved for offline reading":"")}
  meta.innerHTML=`<span class="badge">${esc(data.run||"Update")}</span><span>${esc(ts)}</span>${hrs>8?'<span class="stale">· over 8 hours old</span>':""}`;
 }
 async function load(){

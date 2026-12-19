@@ -584,12 +584,13 @@ function stamp(){
 async function load(){
  const get=(u,nc)=>fetch(u+(nc?"?t="+Date.now():""),nc?{cache:"no-store"}:{}).then(r=>r.ok?r.json():null).catch(()=>null);
  const [d,b,f,v]=await Promise.all([get("data.json",1),BASE?Promise.resolve(BASE):get("map/base.json",0),get("map/front.json",1),DVB?Promise.resolve(DVB):get("map/dv.json",0)]);
- data=d;BASE=b||BASE;FRONT=f||FRONT;DVB=v||DVB;
+ data=d||data;BASE=b||BASE;FRONT=f||FRONT;DVB=v||DVB;
  stamp();render();
 }
 let start=location.hash.slice(1);
 cur=TABS.some(t=>t[0]===start)?start:"front";
 render();load();
+if("serviceWorker" in navigator){navigator.serviceWorker.register("sw.js").catch(()=>{})}
 document.addEventListener("visibilitychange",()=>{if(!document.hidden)load()});
 }
 </script>

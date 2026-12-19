@@ -40,8 +40,10 @@ self.addEventListener("fetch", e => {
         fetch(req, { cache: "no-store" }),
         new Promise((_, no) => setTimeout(() => no(new Error("timeout")), TIMEOUT_MS))
       ]);
-      if (res && res.ok) cache.put(key, res.clone());
-      return res;
+      if (res && res.ok) { cache.put(key, res.clone()); return res; }
+      // Site removed or broken (404, 500...): prefer the last good copy.
+      const saved = await cache.match(key);
+      return saved || res;
     } catch (err) {
       const saved = await cache.match(key);
       if (saved) return saved;

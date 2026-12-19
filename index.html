@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icons/favicon.png">
+<meta name="apple-mobile-web-app-title" content="Daily Brief">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>The Daily Brief</title>
+<meta name="claude:search" content="A personal news brief with tabs for the top ten world and market stories, a markets desk, the Ukraine-Russia war, and three sports teams. Each tab has a hero summary card, a two-column grid of key figures, what changed since the last update, a short narrative brief with numbered footnotes, a player guide for the sports teams, and sources labeled by how far to trust each one. Styled as clean iOS floating cards with per-topic color themes.">
+<style>
+:root{color-scheme:light dark;
+ --canvas:light-dark(#F3F4F6,#0E1013);--card:light-dark(#FFFFFF,#181B20);
+ --ink:light-dark(#111827,#F3F4F6);--ink2:light-dark(#374151,#D1D5DB);--label:light-dark(#4B5563,#A3AAB5);--mute:light-dark(#6B7280,#9CA3AF);
+ --line:light-dark(rgba(0,0,0,.07),rgba(255,255,255,.09));--soft:light-dark(rgba(0,0,0,.05),rgba(255,255,255,.08));
+ --shadow:0 2px 10px light-dark(rgba(0,0,0,.035),rgba(0,0,0,.35));--r-card:16px;--r-hero:20px;
+ --up:light-dark(#059669,#34D399);--down:light-dark(#DC2626,#F87171);--warn:light-dark(#B45309,#FBBF24);--bad:light-dark(#B91C1C,#F87171);
+ --p:#059669;--s:#0284C7;--p-text:light-dark(#047857,#34D399);--s-text:light-dark(#0369A1,#38BDF8);--alert:var(--down);
+ --wash:linear-gradient(135deg,rgba(5,150,105,.08) 0%,rgba(2,132,199,.06) 100%);
+ --pill:linear-gradient(135deg,rgba(5,150,105,.14) 0%,rgba(2,132,199,.10) 100%);--pill-ink:var(--p-text);
+ --border:rgba(5,150,105,.32);--glow:radial-gradient(circle at 80% 0%,rgba(5,150,105,.08),transparent 60%);
+ --badge-bg:rgba(5,150,105,.12);--badge-ink:light-dark(#059669,#34D399);--bar:linear-gradient(180deg,#059669 0%,#0284C7 100%);
+ --hero-ink:var(--ink);--read-bg:var(--soft);--read-ink:var(--label);--dot:transparent;--deep:#064E3B;--deep-acc:#6EE7B7}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+body[data-topic=top]{--deep:#1E1B4B;--deep-acc:#A5B4FC;--p:#4338CA;--s:#0EA5E9;--p-text:light-dark(#4338CA,#A5B4FC);--s-text:light-dark(#0369A1,#7DD3FC);
+ --wash:linear-gradient(135deg,rgba(67,56,202,.08) 0%,rgba(14,165,233,.07) 100%);--pill:linear-gradient(135deg,rgba(67,56,202,.13) 0%,rgba(14,165,233,.10) 100%);--pill-ink:var(--p-text);
+ --border:rgba(67,56,202,.3);--glow:radial-gradient(circle at 80% 0%,rgba(67,56,202,.08),transparent 60%);
+ --badge-bg:rgba(67,56,202,.12);--badge-ink:var(--p-text);--bar:linear-gradient(180deg,#4338CA 0%,#0EA5E9 100%)}
+body[data-topic=ukraine-russia]{--deep:#002B5C;--deep-acc:#FFD700;--p:#0057B7;--s:#FFD700;--p-text:light-dark(#0057B7,#6EA8FF);--s-text:light-dark(#A16207,#FFD700);--alert:light-dark(#D52B1E,#FF6B60);--swap2:#EAB308;
+ --wash:linear-gradient(135deg,rgba(0,87,183,.11) 0%,rgba(255,215,0,.16) 100%);--pill:linear-gradient(135deg,rgba(0,87,183,.15) 0%,rgba(255,215,0,.22) 100%);--pill-ink:var(--p-text);
+ --border:rgba(0,87,183,.36);--glow:radial-gradient(circle at 80% 0%,rgba(0,87,183,.08),transparent 60%);
+ --badge-bg:rgba(0,87,183,.12);--badge-ink:var(--p-text);
+ --bar:linear-gradient(180deg,#0057B7 0%,#0057B7 50%,#FFD700 50%,#FFD700 100%)}
+body[data-topic=front]{--deep:#0F172A;--deep-acc:#FDA4AF;--p:#334155;--s:#F43F5E;--p-text:light-dark(#1E293B,#E2E8F0);--s-text:light-dark(#BE123C,#FDA4AF);
+ --wash:linear-gradient(135deg,rgba(51,65,85,.08) 0%,rgba(244,63,94,.07) 100%);--pill:linear-gradient(135deg,rgba(51,65,85,.12) 0%,rgba(244,63,94,.10) 100%);--pill-ink:var(--p-text);
+ --border:rgba(51,65,85,.25);--glow:none;--badge-bg:rgba(244,63,94,.12);--badge-ink:var(--s-text);--bar:linear-gradient(180deg,#334155 0%,#F43F5E 100%);--read-bg:var(--soft);--read-ink:var(--label);--dot:#F43F5E}
+body[data-topic=good]{--deep:#78350F;--deep-acc:#FDE68A;--p:#D97706;--s:#DB2777;--p-text:light-dark(#B45309,#FBBF24);--s-text:light-dark(#BE185D,#F9A8D4);
+ --wash:linear-gradient(135deg,rgba(217,119,6,.10) 0%,rgba(219,39,119,.12) 100%);--pill:linear-gradient(135deg,rgba(217,119,6,.14) 0%,rgba(219,39,119,.16) 100%);--pill-ink:var(--p-text);
+ --border:rgba(217,119,6,.32);--glow:radial-gradient(circle at 80% 0%,rgba(219,39,119,.08),transparent 60%);
+ --badge-bg:rgba(219,39,119,.12);--badge-ink:var(--s-text);--bar:linear-gradient(180deg,#D97706 0%,#D97706 55%,#DB2777 55%,#DB2777 100%);
+ --read-bg:rgba(217,119,6,.09);--read-ink:var(--p-text);--dot:#DB2777}
+body[data-topic=dv]{--deep:#7C2D12;--deep-acc:#FED7AA;--p:#C2410C;--s:#0369A1;--p-text:light-dark(#C2410C,#FDBA74);--s-text:light-dark(#0369A1,#7DD3FC);
+ --wash:linear-gradient(135deg,rgba(194,65,12,.10) 0%,rgba(3,105,161,.12) 100%);--pill:linear-gradient(135deg,rgba(194,65,12,.14) 0%,rgba(3,105,161,.16) 100%);--pill-ink:var(--p-text);
+ --border:rgba(194,65,12,.32);--glow:radial-gradient(circle at 80% 0%,rgba(3,105,161,.08),transparent 60%);
+ --badge-bg:rgba(3,105,161,.12);--badge-ink:var(--s-text);--bar:linear-gradient(180deg,#C2410C 0%,#C2410C 55%,#0369A1 55%,#0369A1 100%);
+ --read-bg:rgba(194,65,12,.09);--read-ink:var(--p-text);--dot:#0369A1}
+body[data-topic=sports]{--deep:#1E3A8A;--deep-acc:#FDE68A;--p:#B91C1C;--s:#1D4ED8;--p-text:light-dark(#B91C1C,#FCA5A5);--s-text:light-dark(#1D4ED8,#93C5FD);
+ --wash:linear-gradient(135deg,rgba(185,28,28,.09) 0%,rgba(29,78,216,.11) 100%);--pill:linear-gradient(135deg,rgba(185,28,28,.13) 0%,rgba(29,78,216,.15) 100%);--pill-ink:var(--p-text);
+ --border:rgba(185,28,28,.30);--glow:radial-gradient(circle at 80% 0%,rgba(29,78,216,.08),transparent 60%);
+ --badge-bg:rgba(29,78,216,.12);--badge-ink:var(--s-text);--bar:linear-gradient(180deg,#B91C1C 0%,#B91C1C 55%,#1D4ED8 55%,#1D4ED8 100%);
+ --read-bg:rgba(185,28,28,.08);--read-ink:var(--p-text);--dot:#1D4ED8}
+body[data-topic=soccer]{--deep:#14532D;--deep-acc:#FDE68A;--p:#15803D;--s:#CA8A04;--p-text:light-dark(#15803D,#4ADE80);--s-text:light-dark(#A16207,#FACC15);
+ --wash:linear-gradient(135deg,rgba(21,128,61,.09) 0%,rgba(202,138,4,.11) 100%);--pill:linear-gradient(135deg,rgba(21,128,61,.13) 0%,rgba(202,138,4,.15) 100%);--pill-ink:var(--p-text);
+ --border:rgba(21,128,61,.30);--glow:radial-gradient(circle at 80% 0%,rgba(202,138,4,.08),transparent 60%);
+ --badge-bg:rgba(202,138,4,.12);--badge-ink:var(--s-text);--bar:linear-gradient(180deg,#15803D 0%,#15803D 55%,#CA8A04 55%,#CA8A04 100%);
+ --read-bg:rgba(21,128,61,.08);--read-ink:var(--p-text);--dot:#CA8A04}
+body[data-topic=hockey]{--deep:#1E3A8A;--deep-acc:#BAE6FD;--p:#0E7490;--s:#1E40AF;--p-text:light-dark(#0E7490,#67E8F9);--s-text:light-dark(#1E40AF,#93C5FD);
+ --wash:linear-gradient(135deg,rgba(14,116,144,.09) 0%,rgba(30,64,175,.11) 100%);--pill:linear-gradient(135deg,rgba(14,116,144,.13) 0%,rgba(30,64,175,.15) 100%);--pill-ink:var(--p-text);
+ --border:rgba(14,116,144,.30);--glow:radial-gradient(circle at 80% 0%,rgba(30,64,175,.08),transparent 60%);
+ --badge-bg:rgba(30,64,175,.12);--badge-ink:var(--s-text);--bar:linear-gradient(180deg,#0E7490 0%,#0E7490 55%,#1E40AF 55%,#1E40AF 100%);
+ --read-bg:rgba(14,116,144,.08);--read-ink:var(--p-text);--dot:#1E40AF}
+body[data-topic=home]{--deep:#134E4A;--deep-acc:#FCD34D;--p:#0F766E;--s:#B45309;--p-text:light-dark(#0F766E,#2DD4BF);--s-text:light-dark(#B45309,#FBBF24);
+ --wash:linear-gradient(135deg,rgba(15,118,110,.10) 0%,rgba(180,83,9,.12) 100%);--pill:linear-gradient(135deg,rgba(15,118,110,.14) 0%,rgba(180,83,9,.16) 100%);--pill-ink:var(--p-text);
+ --border:rgba(15,118,110,.32);--glow:radial-gradient(circle at 80% 0%,rgba(180,83,9,.08),transparent 60%);
+ --badge-bg:rgba(180,83,9,.12);--badge-ink:var(--s-text);--bar:linear-gradient(180deg,#0F766E 0%,#0F766E 55%,#B45309 55%,#B45309 100%);
+ --read-bg:rgba(15,118,110,.09);--read-ink:var(--p-text);--dot:#B45309}
+body[data-topic=ai]{--deep:#1E1B4B;--deep-acc:#67E8F9;--p:#4F46E5;--s:#0891B2;--p-text:light-dark(#4338CA,#A5B4FC);--s-text:light-dark(#0E7490,#67E8F9);
+ --wash:linear-gradient(135deg,rgba(79,70,229,.10) 0%,rgba(8,145,178,.12) 100%);--pill:linear-gradient(135deg,rgba(79,70,229,.14) 0%,rgba(8,145,178,.16) 100%);--pill-ink:var(--p-text);
+ --border:rgba(79,70,229,.32);--glow:radial-gradient(circle at 80% 0%,rgba(8,145,178,.08),transparent 60%);
+ --badge-bg:rgba(8,145,178,.12);--badge-ink:var(--s-text);--bar:linear-gradient(180deg,#4F46E5 0%,#4F46E5 55%,#0891B2 55%,#0891B2 100%);
+ --read-bg:rgba(79,70,229,.09);--read-ink:var(--p-text);--dot:#0891B2}
+body[data-topic=italia]{--deep:#14532D;--deep-acc:#FCA5A5;--p:#009246;--s:#CE2B37;--p-text:light-dark(#047857,#4ADE80);--s-text:light-dark(#B91C1C,#FCA5A5);
+ --wash:linear-gradient(135deg,rgba(0,146,70,.10) 0%,rgba(206,43,55,.12) 100%);--pill:linear-gradient(135deg,rgba(0,146,70,.14) 0%,rgba(206,43,55,.16) 100%);--pill-ink:var(--p-text);
+ --border:rgba(0,146,70,.32);--glow:radial-gradient(circle at 80% 0%,rgba(206,43,55,.08),transparent 60%);
+ --badge-bg:rgba(206,43,55,.12);--badge-ink:var(--s-text);--bar:linear-gradient(180deg,#009246 0%,#009246 55%,#CE2B37 55%,#CE2B37 100%);
+ --read-bg:rgba(0,146,70,.09);--read-ink:var(--p-text);--dot:#CE2B37}
+body[data-topic=concerts]{--deep:#3B0764;--deep-acc:#F9A8D4;--p:#7C3AED;--s:#DB2777;--p-text:light-dark(#6D28D9,#C4B5FD);--s-text:light-dark(#BE185D,#F9A8D4);
+ --wash:linear-gradient(135deg,rgba(124,58,237,.10) 0%,rgba(219,39,119,.12) 100%);--pill:linear-gradient(135deg,rgba(124,58,237,.14) 0%,rgba(219,39,119,.16) 100%);--pill-ink:var(--p-text);
+ --border:rgba(124,58,237,.32);--glow:radial-gradient(circle at 80% 0%,rgba(219,39,119,.08),transparent 60%);
+ --badge-bg:rgba(219,39,119,.12);--badge-ink:var(--s-text);--bar:linear-gradient(180deg,#7C3AED 0%,#7C3AED 55%,#DB2777 55%,#DB2777 100%);
+ --read-bg:rgba(124,58,237,.09);--read-ink:var(--p-text);--dot:#DB2777}
+body[data-topic=local]{--deep:#14532D;--deep-acc:#FDBA74;--p:#166534;--s:#EA580C;--p-text:light-dark(#166534,#4ADE80);--s-text:light-dark(#C2410C,#FDBA74);
+ --wash:linear-gradient(135deg,rgba(22,101,52,.10) 0%,rgba(234,88,12,.12) 100%);--pill:linear-gradient(135deg,rgba(22,101,52,.14) 0%,rgba(234,88,12,.16) 100%);--pill-ink:var(--p-text);
+ --border:rgba(22,101,52,.32);--glow:radial-gradient(circle at 80% 0%,rgba(234,88,12,.08),transparent 60%);
+ --badge-bg:rgba(234,88,12,.12);--badge-ink:light-dark(#C2410C,#FDBA74);--bar:linear-gradient(180deg,#166534 0%,#166534 55%,#EA580C 55%,#EA580C 100%);
+ --read-bg:rgba(22,101,52,.09);--read-ink:light-dark(#166534,#86EFAC);--dot:#EA580C}
+body[data-topic=dolphins]{--deep:#005778;--deep-acc:#FF8A50;--p:#008E97;--s:#00B4B8;--p-text:light-dark(#007A82,#3CC8D0);--s-text:light-dark(#D9480F,#FF8A50);
+ --wash:linear-gradient(135deg,rgba(0,180,184,.14) 0%,rgba(204,251,241,.55) 100%);--pill:linear-gradient(135deg,rgba(0,180,184,.18) 0%,rgba(204,251,241,.65) 100%);--pill-ink:light-dark(#007A82,#0B3442);
+ --border:rgba(0,142,151,.38);--glow:radial-gradient(circle at 75% 10%,rgba(0,180,184,.15),transparent 65%);
+ --badge-bg:rgba(252,76,2,.12);--badge-ink:light-dark(#FC4C02,#FF8A50);--bar:linear-gradient(180deg,#008E97 0%,#008E97 70%,#FC4C02 70%,#FC4C02 100%);
+ --hero-ink:light-dark(#0B3442,#E6FAFA);--read-bg:rgba(0,142,151,.12);--read-ink:light-dark(#00737A,#5FD6DB);--dot:#FC4C02}
+body[data-topic=mets]{--deep:#002D72;--deep-acc:#FF7A3D;--p:#002D72;--s:#FF5910;--p-text:light-dark(#002D72,#8FB0FF);--s-text:light-dark(#D9480F,#FF8A50);
+ --wash:linear-gradient(135deg,rgba(0,45,114,.12) 0%,rgba(255,89,16,.18) 100%);--pill:linear-gradient(90deg,#002D72 0%,#FF5910 100%);--pill-ink:#FFFFFF;
+ --border:rgba(0,45,114,.35);--glow:radial-gradient(circle at 75% 10%,rgba(255,89,16,.10),transparent 65%);
+ --badge-bg:rgba(255,89,16,.12);--badge-ink:light-dark(#FF5910,#FF8A50);--bar:linear-gradient(180deg,#002D72 0%,#002D72 60%,#FF5910 60%,#FF5910 100%);
+ --hero-ink:light-dark(#13235B,#E8EDFF);--read-bg:rgba(0,45,114,.09);--read-ink:light-dark(#002D72,#A9C0FF);--dot:#FF5910}
+body[data-topic=hawks]{--deep:#141414;--deep-acc:#FDB927;--p:#C8102E;--s:#FDB927;--p-text:light-dark(#C8102E,#FF7086);--s-text:light-dark(#A16207,#FDB927);
+ --wash:linear-gradient(135deg,rgba(200,16,46,.10) 0%,rgba(253,185,39,.18) 100%);--pill:linear-gradient(135deg,rgba(200,16,46,.14) 0%,rgba(253,185,39,.22) 100%);--pill-ink:var(--p-text);
+ --border:rgba(200,16,46,.35);--glow:radial-gradient(circle at 75% 10%,rgba(200,16,46,.09),transparent 65%);
+ --badge-bg:rgba(200,16,46,.11);--badge-ink:var(--p-text);--bar:linear-gradient(180deg,#C8102E 0%,#C8102E 55%,#FDB927 55%,#FDB927 100%);
+ --read-bg:rgba(200,16,46,.08);--read-ink:light-dark(#9F1239,#FF9AA8);--dot:#FDB927}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) body[data-topic=dolphins]{--wash:linear-gradient(135deg,rgba(0,180,184,.18) 0%,rgba(0,142,151,.08) 100%);--pill:linear-gradient(135deg,rgba(0,180,184,.32) 0%,rgba(0,142,151,.18) 100%);--pill-ink:#5FD6DB}}
+:root[data-theme=dark] body[data-topic=dolphins]{--wash:linear-gradient(135deg,rgba(0,180,184,.18) 0%,rgba(0,142,151,.08) 100%);--pill:linear-gradient(135deg,rgba(0,180,184,.32) 0%,rgba(0,142,151,.18) 100%);--pill-ink:#5FD6DB}
+/* Dark OLED variant: Markets */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) body[data-topic=markets]{--canvas:#080A0C;--card:#12161E;--ink:#FFFFFF;--ink2:#CBD5E1;--label:#94A3B8;--mute:#64748B;--line:rgba(255,255,255,.07);
+ --p:#10B981;--p-text:#10B981;--up:#10B981;
+ --wash:linear-gradient(135deg,rgba(16,185,129,.10) 0%,rgba(6,78,59,.20) 100%);--border:rgba(16,185,129,.28);
+ --glow:radial-gradient(circle at 15% 0%,rgba(16,185,129,.15),transparent 70%);
+ --read-bg:rgba(16,185,129,.16);--read-ink:#34D399;--bar:linear-gradient(180deg,#10B981 0%,#059669 100%);--cb:rgba(16,185,129,.16)}
+:root:not([data-theme=light]) body[data-topic=markets] .card,:root:not([data-theme=light]) body[data-topic=markets] .fig{border:1px solid var(--cb);box-shadow:0 2px 12px rgba(0,0,0,.2)}
+:root:not([data-theme=light]) body[data-topic=markets] .fig:hover{border-color:rgba(16,185,129,.32);box-shadow:0 0 14px rgba(16,185,129,.08)}
+:root:not([data-theme=light]) body[data-topic=markets] .fn{border:1px solid var(--cb)}
+:root:not([data-theme=light]) body[data-topic=markets] .hero{box-shadow:0 4px 20px rgba(0,0,0,.3)}
+:root:not([data-theme=light]) body[data-topic=markets] .hero::before{content:"";position:absolute;top:0;left:12%;right:12%;height:2px;background:linear-gradient(90deg,transparent,#10B981,transparent)}
+:root:not([data-theme=light]) body[data-topic=markets] .hero p{color:#fff;font-size:19px;line-height:1.38}
+:root:not([data-theme=light]) body[data-topic=markets] .rpill{border:1px solid rgba(16,185,129,.25)}
+:root:not([data-theme=light]) body[data-topic=markets] .badge{background:rgba(16,185,129,.12);color:#34D399}
+:root:not([data-theme=light]) body[data-topic=markets] nav{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.08);gap:4px;box-shadow:none}
+:root:not([data-theme=light]) body[data-topic=markets] nav button{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.10);color:#94A3B8}
+:root:not([data-theme=light]) body[data-topic=markets] nav button[aria-selected=true]{background:#10B981;background-image:none;border-color:#10B981;color:#042F2E;font-weight:600;box-shadow:0 0 12px rgba(16,185,129,.35)}
+:root:not([data-theme=light]) body[data-topic=markets] .new h3{color:#10B981;font-size:14px;font-weight:600}
+:root:not([data-theme=light]) body[data-topic=markets] .new li::marker{color:#10B981}
+:root:not([data-theme=light]) body[data-topic=markets] .new ul{color:#94A3B8}
+:root:not([data-theme=light]) body[data-topic=markets] .chip,:root:not([data-theme=light]) body[data-topic=markets] sup button{color:#10B981}
+}
+:root[data-theme=dark] body[data-topic=markets]{--canvas:#080A0C;--card:#12161E;--ink:#FFFFFF;--ink2:#CBD5E1;--label:#94A3B8;--mute:#64748B;--line:rgba(255,255,255,.07);
+ --p:#10B981;--p-text:#10B981;--up:#10B981;
+ --wash:linear-gradient(135deg,rgba(16,185,129,.10) 0%,rgba(6,78,59,.20) 100%);--border:rgba(16,185,129,.28);
+ --glow:radial-gradient(circle at 15% 0%,rgba(16,185,129,.15),transparent 70%);
+ --read-bg:rgba(16,185,129,.16);--read-ink:#34D399;--bar:linear-gradient(180deg,#10B981 0%,#059669 100%);--cb:rgba(16,185,129,.16)}
+:root[data-theme=dark] body[data-topic=markets] .card,:root[data-theme=dark] body[data-topic=markets] .fig{border:1px solid var(--cb);box-shadow:0 2px 12px rgba(0,0,0,.2)}
+:root[data-theme=dark] body[data-topic=markets] .fig:hover{border-color:rgba(16,185,129,.32);box-shadow:0 0 14px rgba(16,185,129,.08)}
+:root[data-theme=dark] body[data-topic=markets] .fn{border:1px solid var(--cb)}
+:root[data-theme=dark] body[data-topic=markets] .hero{box-shadow:0 4px 20px rgba(0,0,0,.3)}
+:root[data-theme=dark] body[data-topic=markets] .hero::before{content:"";position:absolute;top:0;left:12%;right:12%;height:2px;background:linear-gradient(90deg,transparent,#10B981,transparent)}
+:root[data-theme=dark] body[data-topic=markets] .hero p{color:#fff;font-size:19px;line-height:1.38}
+:root[data-theme=dark] body[data-topic=markets] .rpill{border:1px solid rgba(16,185,129,.25)}
+:root[data-theme=dark] body[data-topic=markets] .badge{background:rgba(16,185,129,.12);color:#34D399}
+:root[data-theme=dark] body[data-topic=markets] nav{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.08);gap:4px;box-shadow:none}
+:root[data-theme=dark] body[data-topic=markets] nav button{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.10);color:#94A3B8}
+:root[data-theme=dark] body[data-topic=markets] nav button[aria-selected=true]{background:#10B981;background-image:none;border-color:#10B981;color:#042F2E;font-weight:600;box-shadow:0 0 12px rgba(16,185,129,.35)}
+:root[data-theme=dark] body[data-topic=markets] .new h3{color:#10B981;font-size:14px;font-weight:600}
+:root[data-theme=dark] body[data-topic=markets] .new li::marker{color:#10B981}
+:root[data-theme=dark] body[data-topic=markets] .new ul{color:#94A3B8}
+:root[data-theme=dark] body[data-topic=markets] .chip,:root[data-theme=dark] body[data-topic=markets] sup button{color:#10B981}
+
+*{box-sizing:border-box;min-width:0}
+html,body{overscroll-behavior:none}
+html{background:var(--canvas)}
+body{position:relative;margin:0;background:var(--canvas);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text","SF Pro Display","Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{margin:0}
+a{color:inherit}
+button{font:inherit}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px}
+body::before{content:"";position:absolute;top:0;left:0;right:0;height:480px;background:var(--glow);pointer-events:none;z-index:0}
+header,main{position:relative;z-index:1}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* Header */
+.top{padding:8px 0 0}
+.hrow{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font:700 30px/1.1 -apple-system,BlinkMacSystemFont,"SF Pro Display",sans-serif;letter-spacing:-.02em;color:var(--ink)}
+.team{display:flex;align-items:center;gap:10px;color:var(--p-text);flex-basis:100%;min-height:46px}
+.team:empty{display:none}
+.team svg{width:42px;height:42px;flex:none;filter:drop-shadow(0 2px 4px rgba(0,0,0,.12))}
+.team img{width:46px;height:46px;flex:none;display:block;filter:drop-shadow(0 2px 5px rgba(0,0,0,.14))}
+.tn{font-weight:700;font-size:15px;letter-spacing:.02em;text-transform:uppercase;line-height:1.15}
+.tl{font-size:13px;color:var(--mute)}
+.conflict{display:flex;flex-direction:column;align-items:flex-end;gap:3px}
+.flag-pair{display:flex;align-items:center;gap:8px}
+.flag-item{display:flex;flex-direction:column;align-items:center;gap:3px}
+.team svg.flag-svg{width:36px;height:24px;border-radius:5px;display:block;filter:none;box-shadow:0 1px 3px rgba(0,0,0,.12),inset 0 0 0 1px rgba(0,0,0,.08);outline:1px solid light-dark(rgba(0,0,0,.08),rgba(255,255,255,.15));outline-offset:-1px}
+.flag-label{font-size:9px;font-weight:700;letter-spacing:.04em;color:var(--ink2)}
+.conflict-sub{font-size:9px;font-weight:500;letter-spacing:.08em;color:var(--mute)}
+.meta{display:flex;align-items:center;gap:8px;margin-top:4px;font-size:14px;color:var(--mute)}
+.badge{font-weight:600;font-size:12px;padding:3px 9px;border-radius:6px;background:light-dark(rgba(17,24,39,.06),rgba(255,255,255,.1));color:light-dark(#4B5563,#D1D5DB)}
+.stale{color:var(--warn)}
+
+/* Floating segmented tabs */
+.tabsbar{position:sticky;top:6px;z-index:10;margin:10px 0 12px}
+nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;padding:4px;border-radius:9999px;background:light-dark(rgba(255,255,255,.88),rgba(28,31,37,.88));-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border:1px solid var(--line);box-shadow:0 4px 16px light-dark(rgba(0,0,0,.05),rgba(0,0,0,.4))}
+nav::-webkit-scrollbar{display:none}
+nav button{flex:none;min-height:40px;padding:8px 16px;border-radius:9999px;border:1px solid transparent;background:transparent;color:var(--ink2);font-weight:500;font-size:15px;cursor:pointer;transition:background .2s,color .2s}
+nav button:hover{background:var(--soft)}
+nav button[aria-selected=true]{background:var(--card);background-image:var(--pill);border-color:var(--border);color:var(--pill-ink);font-weight:700;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+body[data-topic=mets] nav button[aria-selected=true]{border-color:transparent;box-shadow:0 4px 14px rgba(0,45,114,.28)}
+body[data-topic=mets] nav button[aria-selected=true]::after{box-shadow:0 0 0 1.5px #fff}
+nav button[aria-selected=true]::after{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--dot);margin-left:7px;vertical-align:2px}
+body:not([data-topic=dolphins]):not([data-topic=mets]):not([data-topic=hawks]) nav button[aria-selected=true]::after{display:none}
+nav button:focus-visible{outline:2px solid var(--p);outline-offset:1px}
+
+/* Cards */
+main{padding:0 0 calc(16px + env(safe-area-inset-bottom))}
+.card{background:var(--card);border-radius:var(--r-card);padding:16px;box-shadow:var(--shadow);margin-bottom:12px}
+.hero{position:relative;overflow:hidden;background:var(--card);background-image:var(--wash);border:1px solid var(--border);border-radius:var(--r-hero);padding:20px;box-shadow:var(--shadow);margin-bottom:12px}
+.hero p{margin:0;font-size:20px;line-height:1.35;font-weight:500;color:var(--hero-ink)}
+.rpill{display:inline-flex;align-items:center;gap:6px;margin-top:14px;padding:5px 9px;border-radius:8px;background:var(--read-bg);font-size:12px;font-weight:500;color:var(--read-ink)}
+.rpill svg{width:14px;height:14px}
+.figs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
+.fig{background:var(--card);border-radius:16px;padding:16px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.ft{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;font-size:13px;color:var(--label);line-height:1.3}
+.ft svg{width:16px;height:16px;flex:none;margin-top:1px}
+.fv{font-size:23px;font-weight:700;line-height:1.15;letter-spacing:-.01em;font-variant-numeric:tabular-nums;margin:6px 0 4px;color:var(--ink);overflow-wrap:anywhere}
+.fc{font-size:13px;color:var(--mute);line-height:1.35}
+svg.i{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.new{position:relative;overflow:hidden;padding-left:20px}
+.new::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--bar)}
+.card h3{font-size:16px;font-weight:700;margin-bottom:6px;color:var(--ink)}
+.new ul{margin:0;padding-left:18px;color:var(--ink2)}
+.new li+li{margin-top:4px}
+.ctx p{margin:0;color:var(--ink2)}
+.empty{color:var(--mute);padding:20px 0}
+.muted{color:var(--mute);font-size:14px;margin:0}
+
+/* Footnote refs */
+sup{line-height:0}
+sup button{border:0;background:none;padding:0 1px;margin:0;font-size:12px;font-weight:600;color:var(--chip,var(--p-text));cursor:pointer}
+.chip{font-size:13px;font-weight:600;color:var(--chip,var(--p-text));background:none;border:0;padding:0;margin-left:4px;cursor:pointer;vertical-align:baseline}
+
+/* Sections */
+section.card h2{font-size:17px;font-weight:700;letter-spacing:-.01em;margin-bottom:4px}
+.it{padding:10px 0;border-top:1px solid var(--line)}
+section.card h2+.it{border-top:0}
+.it p{margin:0;color:var(--ink2);font-size:15.5px}
+.it b{color:var(--ink)}
+.tag{display:inline-block;font-size:11px;font-weight:700;padding:2px 7px;border-radius:6px;margin-right:6px;vertical-align:1px;background:var(--badge-bg);color:var(--badge-ink)}
+
+/* Roster */
+.ros{padding:0}
+.ros summary{display:flex;justify-content:space-between;align-items:center;gap:12px;cursor:pointer;padding:16px;min-height:52px;list-style:none;font-weight:700;font-size:16px}
+.ros summary::-webkit-details-marker{display:none}
+.ros summary .chev{width:18px;height:18px;color:var(--p-text);transition:transform .2s;flex:none}
+.ros[open] summary .chev{transform:rotate(90deg)}
+.ros summary:focus-visible{outline:2px solid var(--p);outline-offset:-2px;border-radius:16px}
+.ros-t{display:flex;flex-direction:column;gap:2px}
+.ros-sub{font-weight:400;font-size:13px;color:var(--mute)}
+.ros-body{padding:0 16px 10px}
+.ros-note{margin:0 0 6px;font-size:14px;color:var(--mute)}
+.ros-g{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--p-text);margin:14px 0 4px}
+.ros-l{list-style:none;margin:0;padding:0}
+.ros-l li{display:grid;grid-template-columns:48px 1fr;gap:10px;padding:8px 0;border-top:1px solid var(--line);font-size:15px}
+.ros-pos{font-size:12px;font-weight:600;color:var(--mute);padding-top:2px;font-variant-numeric:tabular-nums}
+.ros-n{display:block;font-size:13px;color:var(--mute);line-height:1.4}
+.st{display:inline-block;font-size:11px;font-weight:600;padding:1px 6px;border-radius:6px;margin-left:6px;vertical-align:1px}
+.st-out{color:var(--bad);background:light-dark(rgba(185,28,28,.08),rgba(248,113,113,.14))}
+.st-q{color:var(--warn);background:light-dark(rgba(180,83,9,.09),rgba(251,191,36,.14))}
+
+/* Sources: dark footer in the topic's deepest color */
+.fn{background:var(--deep);color:rgba(255,255,255,.88);border-radius:20px;padding:18px 16px 14px;margin:16px 0 0;box-shadow:0 6px 20px rgba(0,0,0,.12)}
+.fn h2{font-size:17px;font-weight:700;margin-bottom:10px;color:#fff;display:flex;align-items:center;gap:8px}
+.fn h2::before{content:"";width:4px;height:16px;border-radius:2px;background:var(--deep-acc)}
+.fn ol{padding-left:24px;margin:0;font-size:14px}
+.fn li{margin-bottom:8px;padding:2px 4px;border-radius:6px;transition:background .3s}
+.fn li::marker{color:var(--deep-acc);font-weight:700;font-variant-numeric:tabular-nums}
+.fn li:last-child{margin-bottom:0}
+.fn li.hl{background:rgba(255,255,255,.14)}
+.fn a{color:#fff;text-decoration-color:rgba(255,255,255,.3);text-underline-offset:2px}
+.k{display:inline-block;font-size:11px;font-weight:600;padding:1px 6px;border-radius:6px;margin-left:6px;white-space:nowrap;background:rgba(255,255,255,.12);color:rgba(255,255,255,.8)}
+.k-ind{color:#86EFAC}.k-pri{color:#7DD3FC}.k-ua{color:#FDE68A}.k-ru{color:#FCA5A5}
+.wl h3{margin-bottom:10px}.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chipa{font-size:13px;font-weight:600;padding:6px 11px;border-radius:999px;background:var(--pill);color:var(--pill-ink);border:1px solid var(--border)}
+.wln{margin-top:10px;font-size:12.5px}
+.gl dl{margin:6px 0 0}.gl .gr{display:flex;gap:12px;padding:8px 0;border-top:1px solid var(--line)}.gl .gr:first-child{border-top:0}
+.gl dt{flex:0 0 44%;font-weight:700;color:var(--p-text);font-style:italic}.gl dd{margin:0;color:var(--ink2);font-size:14px}
+/* Front page */
+nav button{position:relative}
+.ud{position:absolute;top:6px;right:7px;width:7px;height:7px;border-radius:50%;background:#F43F5E;box-shadow:0 0 0 2px light-dark(#fff,#1C1F25)}
+.fp-hero .fp-date{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--s-text);margin-bottom:6px}
+.fp-sec{font-size:13px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--label);margin:18px 4px 8px}
+.fp-card{display:flex;align-items:center;gap:12px;width:100%;text-align:left;font:inherit;color:inherit;background:var(--card);border:0;border-left:4px solid var(--tc);border-radius:16px;padding:12px 12px 12px 12px;margin-bottom:10px;box-shadow:var(--shadow);cursor:pointer;transition:transform .12s}
+.fp-card:active{transform:scale(.985)}
+.fp-card:not(.un){opacity:.82}
+.fp-ic{flex:none;width:40px;height:40px;display:flex}.fp-ic svg,.fp-ic img{width:40px;height:40px;display:block;border-radius:10px}
+.fp-ic svg.flag-svg{width:40px;height:27px;margin-top:6px}
+.fp-tx{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+.fp-top{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.fp-nm{font-weight:700;font-size:14px;color:var(--tc);letter-spacing:.01em}
+.fp-u{font-size:10.5px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:#fff;background:#F43F5E;border-radius:5px;padding:1px 6px}
+.fp-n,.fp-rm{font-size:11.5px;font-weight:600;color:var(--label);background:var(--soft);border-radius:5px;padding:1px 6px}
+.fp-hl{font-size:14.5px;line-height:1.4;color:var(--ink);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.fp-ch{flex:none;width:18px;height:18px;color:var(--mute)}
+/* Death Valley road map */
+.dvsvg .dvpark{fill:light-dark(#F6EBDD,#2A231D);stroke:light-dark(rgba(146,64,14,.55),rgba(253,186,116,.45));stroke-width:1.2;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.dvsvg .dvctx{fill:none;stroke:light-dark(rgba(0,0,0,.22),rgba(255,255,255,.2));stroke-width:1.4;vector-effect:non-scaling-stroke}
+.dvsvg .dvline{fill:none;stroke-width:3.2;vector-effect:non-scaling-stroke;stroke-linecap:round;stroke-linejoin:round}
+.dvsvg .dvhit{fill:none;stroke:transparent;stroke-width:16;vector-effect:non-scaling-stroke;cursor:pointer}
+.dvsvg .dvglow{fill:none;stroke-width:9;opacity:.3;vector-effect:non-scaling-stroke;stroke-linecap:round}
+.dvsvg .dvpl{fill:light-dark(#6B7280,#9CA3AF);font-family:-apple-system,BlinkMacSystemFont,sans-serif;font-weight:600;font-style:italic;paint-order:stroke;stroke:light-dark(rgba(246,235,221,.92),rgba(42,35,29,.92));stroke-linejoin:round;pointer-events:none}
+.dvsvg .dvr{cursor:pointer}.dvsvg .dvp{cursor:pointer}
+.dvsvg .dvpc{stroke:light-dark(#fff,#1C1F25);stroke-width:1.6;vector-effect:non-scaling-stroke}
+.dvsvg .dvp.sel .dvpc{stroke:light-dark(#111827,#fff);stroke-width:2.4}
+.dvbox{background:light-dark(#E9EEF3,#12161C)}
+.dvalert{margin:0 16px 10px;padding:9px 11px;border-radius:10px;font-size:13px;line-height:1.4;background:light-dark(#FEF3C7,rgba(251,191,36,.14));color:light-dark(#92400E,#FCD34D)}
+.dvcap{font-size:13.5px;line-height:1.45;color:var(--ink2);padding:10px 16px 0;min-height:20px}
+.mleg .ln{display:inline-block;width:16px;height:4px;border-radius:2px}
+.mleg .ln.dash{background:repeating-linear-gradient(90deg,var(--label) 0 5px,transparent 5px 8px)}
+.dvh{font-size:12.5px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--label);margin:16px 16px 4px}
+.dvl{list-style:none;margin:0;padding:0 16px}
+.dvl li{display:flex;gap:10px;padding:8px 6px;border-top:1px solid var(--line);border-radius:8px;cursor:pointer;font-size:14px;line-height:1.4;color:var(--ink2)}
+.dvl li:first-child{border-top:0}.dvl li.sel{background:var(--soft)}
+.dvl b{color:var(--ink)}
+.dvd{flex:none;width:10px;height:10px;border-radius:50%;margin-top:5px}
+.dvk{font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--label);background:var(--soft);border-radius:4px;padding:1px 5px;margin-left:6px}
+/* Ukraine battlefield map */
+.mapc{padding:16px 0 12px}
+.mapc .mh{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 16px;margin-bottom:8px}
+.mapc .mh h2{white-space:nowrap;font-size:17px;font-weight:700;letter-spacing:-.01em;margin:0}
+.mapc .mh .asof{font-size:12px;color:var(--mute);margin-top:2px}
+.seg{display:inline-flex;background:var(--soft);border-radius:9px;padding:2px;flex-shrink:0}
+.seg button{border:0;background:none;font:600 12px -apple-system,BlinkMacSystemFont,sans-serif;color:var(--label);padding:6px 11px;border-radius:7px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.mapbox{position:relative;margin:0 8px;border-radius:12px;overflow:hidden;background:light-dark(#E8EEF4,#0B1220)}
+.mapsvg{display:block;width:100%;height:auto;touch-action:manipulation}
+.mapsvg .land{fill:light-dark(#FBFBF8,#1C2129)}
+.mapsvg .obl{fill:none;stroke:light-dark(rgba(0,0,0,.13),rgba(255,255,255,.12));stroke-width:.8;vector-effect:non-scaling-stroke}
+.mapsvg .bdr{fill:none;stroke:light-dark(rgba(0,0,0,.45),rgba(255,255,255,.4));stroke-width:1.3;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.mapsvg .occ{fill:url(#hatch);stroke:light-dark(#B91C1C,#F87171);stroke-width:1.4;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.mapsvg .occ-f{fill:light-dark(rgba(213,43,30,.14),rgba(255,107,96,.16))}
+.mapsvg .hl{stroke:light-dark(rgba(213,43,30,.55),rgba(255,107,96,.5))}
+.mapsvg .g-ru{fill:light-dark(#D52B1E,#FF5A4E);stroke:light-dark(#D52B1E,#FF5A4E);stroke-width:2.2;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.mapsvg .g-ua{fill:light-dark(#0057B7,#5AA0FF);stroke:light-dark(#0057B7,#5AA0FF);stroke-width:2.2;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.mapsvg .ct{fill:light-dark(#374151,#CBD5E1);font-family:-apple-system,BlinkMacSystemFont,sans-serif;font-weight:600;paint-order:stroke;stroke:light-dark(rgba(251,251,248,.9),rgba(28,33,41,.9));stroke-linejoin:round}
+.mapsvg .cd{fill:light-dark(#374151,#CBD5E1)}
+.mapsvg .geo{fill:light-dark(rgba(0,0,0,.28),rgba(255,255,255,.25));font-family:-apple-system,BlinkMacSystemFont,sans-serif;font-weight:600;letter-spacing:.12em}
+.mapsvg .sea{fill:light-dark(rgba(30,64,120,.4),rgba(140,170,220,.35));font-family:-apple-system,BlinkMacSystemFont,sans-serif;font-style:italic}
+.mapsvg .hs{cursor:pointer}
+.mapsvg .hs .core{stroke:#fff;stroke-width:1.5;vector-effect:non-scaling-stroke}
+.mapsvg .hs text{fill:#fff;font-family:-apple-system,BlinkMacSystemFont,sans-serif;font-weight:800;pointer-events:none}
+.mapsvg .hs.sel .core{stroke:light-dark(#111827,#fff);stroke-width:2.5}
+.mapsvg .pulse{transform-box:fill-box;transform-origin:center;animation:hsp 2.4s ease-out infinite}
+@keyframes hsp{0%{transform:scale(.55);opacity:.85}100%{transform:scale(1.25);opacity:0}}
+@media (prefers-reduced-motion:reduce){.mapsvg .pulse{animation:none;opacity:.35}}
+.mleg{display:flex;flex-wrap:wrap;gap:6px 12px;padding:10px 16px 0;font-size:12px;color:var(--label)}
+.mleg span{display:inline-flex;align-items:center;gap:5px}
+.sw{width:12px;height:12px;border-radius:3px;display:inline-block;flex-shrink:0}
+.sw-occ{background:repeating-linear-gradient(45deg,rgba(213,43,30,.55) 0 2px,rgba(213,43,30,.15) 2px 5px);border:1px solid #D52B1E}
+.sw-ru{background:light-dark(#D52B1E,#FF5A4E)}.sw-ua{background:light-dark(#0057B7,#5AA0FF)}
+.sw-hot{border-radius:50%;background:radial-gradient(circle,#FF3B30 0 30%,rgba(255,149,0,.55) 60%,rgba(255,149,0,0) 72%)}
+.sw-str{border-radius:50%;background:radial-gradient(circle,#7C3AED 0 30%,rgba(167,139,250,.5) 60%,rgba(167,139,250,0) 72%)}
+.mstats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:12px 16px 2px}
+.mstat{background:var(--soft);border-radius:10px;padding:8px 10px}
+.mstat .l{font-size:11px;color:var(--label);font-weight:600}
+.mstat .v{font-size:14px;white-space:nowrap;font-weight:700;color:var(--ink);margin-top:2px;font-variant-numeric:tabular-nums}
+.mstat .s{font-size:11px;color:var(--mute);margin-top:1px;font-variant-numeric:tabular-nums}
+.mstat .ru{color:var(--alert)}.mstat .ua{color:var(--p-text)}
+.hsl{list-style:none;margin:10px 0 0;padding:0 16px}
+.hsl li{display:flex;gap:10px;padding:9px 6px;border-top:1px solid var(--line);border-radius:8px;cursor:pointer;transition:background .2s}
+.hsl li.sel{background:var(--soft)}
+.hsn{flex-shrink:0;width:22px;height:22px;border-radius:50%;color:#fff;font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.hsl .t{font-size:14px;line-height:1.42;color:var(--ink2)}
+.hsl .t b{color:var(--ink)}
+.hsl .lv{font-size:11px;font-weight:700;margin-left:6px;text-transform:uppercase;letter-spacing:.04em}
+.mcap{font-size:11.5px;line-height:1.45;color:var(--mute);padding:10px 16px 0}
+.mcap a{color:inherit}
+</style>
+</head>
+<body data-topic="top">
+<header class="top"><div class="wrap">
+ <div class="hrow"><h1>The Daily Brief</h1><div id="team" class="team"></div></div>
+ <div class="meta" id="meta">Loading</div>
+</div></header>
+<div class="tabsbar"><div class="wrap"><nav id="tabs" role="tablist" aria-label="Topics"></nav></div></div>
+<main><div class="wrap" id="view"></div></main>
+
+<script>
+{
+const TABS=[["front","Front page"],["top","Top 10"],["markets","Markets"],["good","Good News"],["local","Local"],["home","Home & Photo"],["ai","AI Policy"],["ukraine","Ukraine-Russia"],["italia","Italiano"],["concerts","Concerts"],["dv","Death Valley"],["sports","Sports"],["soccer","Soccer"],["hockey","Hockey"],["dolphins","Dolphins"],["mets","Mets"],["hawks","Hawks"]];
+const KIND={independent:["Independent","k-ind"],primary:["Primary data","k-pri"],wire:["Wire","k-ind"],news:["News",""],ua_official:["Ukraine official","k-ua"],ru_official:["Russia official","k-ru"],us_official:["US official","k-pri"],eu_official:["EU official","k-pri"],team:["Team source",""],opinion:["Opinion",""],analysis:["Analysis","k-ind"]};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const svg=(d,cls="i")=>`<svg class="${cls}" viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
+const ICON={
+ trend_down:'<polyline points="3 7 9 13 13 9 21 17"/><polyline points="15 17 21 17 21 11"/>',
+ trend_up:'<polyline points="3 17 9 11 13 15 21 7"/><polyline points="15 7 21 7 21 13"/>',
+ calendar:'<rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M3 10h18M8 3v4M16 3v4"/>',
+ rank:'<circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 22l5-3 5 3-1.5-8"/>',
+ info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/>',
+ clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+ chart:'<path d="M4 4v16h16"/><polyline points="7 14 11 10 14 13 20 7"/>',
+ bars:'<path d="M4 20h16M7 16v-5M12 16V8M17 16v-7"/>',
+ globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9M12 3c-2.5 2.6-3.8 5.6-3.8 9s1.3 6.4 3.8 9"/>',
+ drop:'<path d="M12 3c3.5 4.4 6 7.8 6 11a6 6 0 0 1-12 0c0-3.2 2.5-6.6 6-11z"/>',
+ scoreboard:'<rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M12 5v14M6.5 10.5h2v3h-2zM15.5 10.5h2v3h-2z"/>',
+ pause:'<circle cx="12" cy="12" r="9"/><path d="M10 9v6M14 9v6"/>',
+ contract:'<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/>',
+ person:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>',
+ bracket:'<path d="M3 5h4v5H3M3 14h4v5H3M7 7.5h4v9H7M11 12h4"/><circle cx="18" cy="12" r="3"/>',
+ chev:'<path d="M9 5l7 7-7 7"/>'};
+const swapIcon=(a,b)=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path style="stroke:${a}" d="M4 8h15M15 4l4 4-4 4"/><path style="stroke:${b}" d="M20 16H5M9 12l-4 4 4 4"/></svg>`;
+const ACC={neutral:"var(--label)",primary:"var(--p-text)",secondary:"var(--s-text)",alert:"var(--alert)",up:"var(--up)",down:"var(--down)",both:"var(--p-text)"};
+const TEAM={
+ dolphins:{n:"Miami Dolphins",l:"NFL · AFC East",i:'<img src="emblems/dolphins.png" alt="" width="46" height="46">'},
+ mets:{n:"New York Mets",l:"MLB · NL East",i:'<img src="emblems/mets.png" alt="" width="46" height="46">'},
+ front:{n:"Front page",l:"Every section at a glance",i:'<svg viewBox="0 0 42 42" aria-hidden="true"><defs><linearGradient id="lg-front" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0F172A"/><stop offset="1" stop-color="#475569"/></linearGradient></defs><rect width="42" height="42" rx="11" fill="url(#lg-front)"/><rect x="9" y="9" width="10.5" height="10.5" rx="2.5" fill="#fff"/><rect x="22.5" y="9" width="10.5" height="10.5" rx="2.5" fill="rgba(255,255,255,.55)"/><rect x="9" y="22.5" width="10.5" height="10.5" rx="2.5" fill="rgba(255,255,255,.55)"/><rect x="22.5" y="22.5" width="10.5" height="10.5" rx="2.5" fill="#fff"/><circle cx="31.5" cy="10.5" r="4" fill="#F43F5E" stroke="#0F172A" stroke-width="1.5"/></svg>'},
+ top:{n:"Top 10",l:"World · US · Markets & economy",i:'<svg viewBox="0 0 42 42" aria-hidden="true"><defs><linearGradient id="lg-top" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4338CA"/><stop offset="1" stop-color="#0EA5E9"/></linearGradient></defs><rect width="42" height="42" rx="11" fill="url(#lg-top)"/><rect x="9" y="10" width="20" height="23" rx="2.5" fill="#fff"/><path d="M29 15h3a1.5 1.5 0 0 1 1.5 1.5V30a3 3 0 0 1-3 3H26" fill="none" stroke="#fff" stroke-width="2.2"/><rect x="12" y="13.5" width="14" height="5" rx="1" fill="#4338CA"/><path d="M12 22h14M12 25.5h14M12 29h9" stroke="#0EA5E9" stroke-width="1.8" stroke-linecap="round"/></svg>'},
+ markets:{n:"Markets",l:"Rates · Credit · Europe & Japan · LatAm",i:'<svg viewBox="0 0 42 42" aria-hidden="true"><defs><linearGradient id="lg-mkt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#047857"/><stop offset="1" stop-color="#0284C7"/></linearGradient></defs><rect width="42" height="42" rx="11" fill="url(#lg-mkt)"/><path d="M9 31h24" stroke="rgba(255,255,255,.5)" stroke-width="1.8" stroke-linecap="round"/><path d="M13 26v-5M18 26v-9M23 26v-6M28 26v-11" stroke="rgba(255,255,255,.35)" stroke-width="3.2" stroke-linecap="round"/><polyline points="9 24 15 18 20 21 27 12 33 9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="33" cy="9" r="2.4" fill="#fff"/></svg>'},
+ ukraine:{n:"Ukraine-Russia",l:"Front line · Losses · Aid · Diplomacy",i:'<svg viewBox="0 0 42 42" aria-hidden="true"><defs><linearGradient id="lg-ua" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0057B7"/><stop offset="1" stop-color="#002B5C"/></linearGradient></defs><rect width="42" height="42" rx="11" fill="url(#lg-ua)"/><path d="M15.8 28.8L16.3 28.7L16.3 28.3L16.7 27.8L16.7 27.5L17.1 27.4L17.2 26.9L17.1 26.7L17.1 26.2L17.5 26.0L17.5 26.5L17.7 26.1L17.9 26.3L18.0 26.1L18.3 26.4L18.5 26.1L18.7 26.5L19.2 26.3L18.8 26.0L18.8 25.2L18.2 24.9L18.3 24.6L18.0 24.4L18.2 24.4L18.2 23.9L17.9 24.0L17.5 23.5L17.4 23.3L17.6 22.4L17.4 22.1L17.1 22.2L16.8 21.8L16.4 21.6L16.3 21.9L16.1 21.6L16.0 21.7L16.1 21.4L15.6 21.4L15.6 21.2L14.7 20.8L14.0 21.1L13.3 21.0L13.2 21.3L13.1 21.2L12.4 21.5L12.2 22.1L10.6 22.3L10.2 22.7L9.9 22.8L9.3 22.2L8.7 22.3L7.4 22.1L6.8 21.8L6.3 22.2L6.2 21.8L5.8 21.8L5.6 21.4L5.4 21.4L5.2 21.0L5.0 21.0L5.0 20.5L5.3 20.2L5.7 19.2L6.3 19.4L6.0 19.0L6.1 18.6L5.9 17.9L7.8 15.7L8.3 15.6L8.5 15.3L8.5 14.8L8.2 14.6L8.6 14.4L7.7 13.2L7.8 13.0L7.6 12.4L8.3 12.5L9.0 11.7L11.5 11.6L13.9 12.0L14.1 12.5L14.9 12.5L14.9 12.8L15.1 12.4L15.5 12.5L15.8 12.3L16.0 12.6L16.5 12.6L16.7 13.0L16.8 12.6L17.3 12.4L17.5 12.4L17.8 13.1L18.3 12.7L18.7 12.9L19.2 12.7L19.9 13.4L20.1 13.1L19.9 12.4L20.3 11.6L20.6 11.4L20.6 11.2L21.1 11.3L21.6 11.1L22.7 11.3L23.0 11.1L23.1 10.5L24.1 10.7L24.6 10.4L25.1 10.4L25.2 10.6L25.7 10.4L26.2 10.9L26.2 11.5L26.8 12.0L26.7 12.1L26.2 12.3L26.5 12.7L26.4 13.0L26.6 13.1L26.4 13.4L27.1 13.4L27.3 13.6L28.0 13.5L28.1 13.9L28.5 14.0L28.3 14.2L28.7 14.9L28.5 15.0L28.9 15.8L29.8 15.6L30.1 16.0L30.3 15.9L30.7 16.2L32.1 15.6L32.5 15.9L32.5 16.2L33.2 17.0L33.5 16.9L33.5 16.6L33.7 16.6L33.8 16.8L34.3 16.8L34.8 17.2L35.2 17.1L35.4 17.4L35.9 17.5L36.4 17.9L36.9 17.8L36.8 18.1L37.0 18.5L37.0 18.7L36.6 19.3L36.2 19.3L36.3 19.7L36.8 19.7L36.7 19.9L36.3 19.9L36.1 20.5L36.4 20.5L36.6 21.1L36.4 21.2L36.7 21.3L36.3 22.0L36.2 22.6L34.6 22.5L34.5 22.9L33.7 23.2L33.5 23.9L33.7 24.0L33.4 24.6L33.3 24.5L32.4 24.5L32.0 25.0L31.8 24.9L31.1 25.3L31.1 25.3L31.0 25.7L31.0 25.5L30.9 25.3L30.3 25.5L30.1 25.8L30.0 25.6L29.4 25.7L28.7 26.2L28.1 27.1L27.8 27.2L28.4 26.5L28.2 26.0L28.2 26.3L28.0 26.6L27.5 26.9L27.6 27.6L27.9 28.3L28.7 29.3L29.1 29.2L29.3 28.8L29.6 29.1L30.1 28.8L30.7 29.0L30.7 29.2L30.5 29.2L30.4 29.4L30.4 29.9L29.3 30.1L28.7 29.8L28.5 30.2L28.3 30.2L28.0 30.6L27.8 30.5L26.9 30.8L26.7 31.3L26.2 31.6L25.4 31.6L25.0 31.2L25.3 31.1L25.2 30.7L25.4 30.3L25.2 29.8L25.0 29.6L24.8 29.7L24.1 29.1L23.6 29.2L23.4 29.0L24.6 28.0L24.8 28.1L25.7 27.6L25.4 27.5L25.3 27.0L25.2 27.3L25.0 27.3L24.7 27.1L24.7 26.8L24.5 27.0L23.4 27.2L23.0 27.1L23.0 26.9L22.1 26.6L22.6 26.4L22.1 26.1L22.0 26.3L21.6 25.8L23.1 26.2L23.7 25.7L23.1 25.9L22.6 25.7L22.4 25.4L22.5 25.0L22.5 24.9L22.4 24.9L22.5 24.7L22.3 24.7L22.3 24.5L22.2 24.2L22.1 24.2L22.1 24.0L22.0 24.1L22.3 24.5L22.2 24.7L22.5 24.9L22.3 25.2L22.3 25.7L21.6 25.7L21.8 25.2L21.6 25.4L21.5 25.3L21.6 25.5L21.5 25.7L20.4 25.9L20.3 26.3L20.1 26.5L19.8 27.2L19.2 27.9L19.2 27.7L19.1 27.9L18.8 27.9L18.8 28.1L18.6 28.1L18.7 28.3L18.5 28.4L18.3 27.9L18.2 28.6L18.4 28.5L18.3 28.8L18.5 28.9L18.4 29.5L18.2 29.0L17.8 28.9L17.1 29.3L16.8 29.2L16.8 29.5L16.4 29.4L16.0 29.2Z" fill="#FFD700" stroke="#FFD700" stroke-width=".6" stroke-linejoin="round"/></svg>'},
+ home:{n:"Home &amp; Photo",l:"Mortgages · north Cobb housing · photography",i:'<svg viewBox="0 0 42 42" aria-hidden="true"><defs><linearGradient id="lg-0F766E" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0F766E"/><stop offset="1" stop-color="#B45309"/></linearGradient></defs><rect width="42" height="42" rx="11" fill="url(#lg-0F766E)"/><path d="M8 21 21 10l13 11" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 19v13h18V19" fill="rgba(255,255,255,.25)"/><rect x="15" y="22" width="12" height="9" rx="2" fill="#fff"/><circle cx="21" cy="26.5" r="2.6" fill="#0F766E"/><rect x="24.2" y="23.2" width="1.8" height="1.4" rx=".5" fill="#B45309"/></svg>'},
+ ai:{n:"AI Policy",l:"Washington · Georgia · Brussels",i:'<svg viewBox="0 0 42 42" aria-hidden="true"><defs><linearGradient id="lg-4F46E5" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4F46E5"/><stop offset="1" stop-color="#0891B2"/></linearGradient></defs><rect width="42" height="42" rx="11" fill="url(#lg-4F46E5)"/><rect x="12" y="12" width="18" height="18" rx="3.5" fill="none" stroke="#fff" stroke-width="2.4"/><rect x="17" y="17" width="8" height="8" rx="1.5" fill="#fff"/><path d="M16 8v4M21 8v4M26 8v4M16 30v4M21 30v4M26 30v4M8 16h4M8 21h4M8 26h4M30 16h4M30 21h4M30 26h4" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>'},
+ italia:{n:"Italiano",l:"Le notizie, in italiano",i:'<svg viewBox="0 0 42 42" aria-hidden="true"><defs><linearGradient id="lg-ita" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#009246"/><stop offset=".55" stop-color="#0B6E4F"/><stop offset="1" stop-color="#CE2B37"/></linearGradient></defs><rect width="42" height="42" rx="11" fill="url(#lg-ita)"/><path d="M9.8 10.0L10.1 10.2L10.9 9.9L11.5 10.0L12.0 9.5L12.0 9.1L12.6 8.6L12.7 9.2L13.0 9.5L13.4 9.6L13.4 9.9L13.6 10.0L13.6 10.3L13.8 10.3L14.0 10.1L13.8 9.9L13.8 9.7L14.3 9.2L14.4 8.5L14.7 8.5L14.7 8.8L14.9 9.0L15.7 8.8L16.0 9.2L16.2 9.1L16.0 8.9L16.1 8.7L15.9 8.6L15.9 8.4L16.2 8.1L16.7 8.4L16.8 8.1L16.6 8.0L16.8 7.5L17.9 7.7L18.2 7.2L19.3 7.2L20.2 6.9L20.1 7.4L20.4 7.5L20.4 7.7L20.7 8.0L23.3 8.4L23.3 8.6L22.6 9.0L22.7 9.3L23.2 9.3L22.8 9.8L23.1 9.9L23.0 10.3L23.5 10.5L23.7 10.8L23.6 11.0L23.3 10.9L23.5 10.9L23.0 10.4L22.7 10.7L22.8 10.6L22.6 10.5L22.1 10.4L22.0 10.6L22.2 10.6L22.1 10.8L20.7 11.3L21.0 11.0L20.7 11.1L20.7 11.2L20.5 11.2L20.3 11.7L20.2 11.7L20.2 11.8L20.3 11.7L20.3 12.0L20.5 11.9L20.5 12.3L20.6 12.5L20.6 12.4L20.9 12.6L20.8 13.0L20.7 12.8L20.7 13.1L20.4 13.0L20.4 13.9L20.6 14.6L21.3 15.3L23.1 16.4L24.1 19.0L25.0 20.0L25.3 20.2L25.4 20.4L26.2 20.8L28.2 20.9L28.3 21.2L27.7 21.7L27.9 22.1L30.1 23.1L30.9 23.8L32.0 24.3L32.0 24.6L32.4 24.8L33.0 25.7L32.7 26.6L32.1 26.3L31.7 25.3L31.0 25.2L30.3 24.9L30.6 24.7L29.9 24.7L29.1 25.8L29.2 26.2L28.9 26.7L29.0 27.0L29.5 27.1L30.3 27.7L30.2 28.0L30.2 28.5L30.4 28.7L30.3 28.9L30.2 29.0L29.6 29.0L29.1 29.3L29.0 29.6L29.1 30.3L28.3 31.1L28.1 31.6L27.3 31.6L27.2 30.9L27.6 30.7L27.8 30.1L27.6 29.7L28.2 29.5L28.4 29.2L28.1 28.6L27.9 27.6L27.5 26.9L27.5 26.4L27.2 25.8L26.7 26.1L26.4 26.0L26.2 25.6L25.7 25.4L25.9 25.0L25.5 24.2L24.6 24.5L24.9 24.1L24.5 23.8L24.0 23.9L23.9 23.6L23.3 22.7L23.0 22.8L22.5 22.6L22.0 22.7L21.7 22.3L21.2 22.1L20.4 21.4L20.2 21.0L19.9 20.7L19.5 20.6L19.2 19.9L18.6 19.5L18.1 19.6L18.1 19.5L18.2 19.3L18.2 19.1L17.7 18.6L17.3 18.5L17.4 18.2L16.9 18.1L16.9 17.3L16.5 16.6L16.4 15.7L16.0 15.2L15.5 14.9L15.5 15.1L14.3 14.3L14.3 14.4L13.4 14.1L12.8 14.4L12.0 15.5L10.8 15.8L10.8 15.6L11.2 15.1L11.1 14.8L10.5 14.9L9.7 14.6L9.5 14.3L9.6 14.1L9.5 13.8L9.7 13.4L9.9 13.4L9.8 13.0L9.3 12.8L9.2 12.5L9.0 12.3L9.5 12.2L10.0 11.8L10.1 11.4L9.8 11.1L9.7 10.8L9.4 10.6L9.4 10.4ZM27.0 30.7L27.2 30.7L26.3 32.1L26.1 32.9L26.1 33.3L26.4 33.5L26.3 33.6L26.6 34.1L26.2 34.4L26.1 35.1L24.9 34.7L24.5 34.1L23.3 33.7L22.2 32.9L21.9 32.8L21.8 32.6L21.2 32.6L20.7 32.0L20.9 31.4L21.3 31.2L21.3 30.9L21.7 31.4L22.0 31.2L22.1 31.0L22.5 30.9L22.7 31.2L22.9 31.2L23.5 31.5L23.9 31.3L24.9 31.3L25.7 31.0L26.1 31.1L26.4 30.8L26.5 30.9ZM15.2 23.9L15.4 24.8L15.1 25.3L15.3 25.8L15.1 28.0L15.0 28.4L14.9 28.5L14.4 28.2L14.2 28.3L13.9 28.1L14.0 28.2L13.9 28.4L13.9 28.8L13.5 29.1L13.3 28.9L13.1 29.1L12.9 28.6L12.6 28.2L12.7 27.9L12.6 27.7L12.7 27.2L12.7 26.7L12.9 26.9L13.0 26.9L12.8 26.8L12.9 26.5L12.6 26.3L12.6 26.0L12.8 25.8L12.8 25.3L12.6 25.1L12.6 24.8L12.4 24.4L12.1 24.5L12.2 23.5L12.4 23.8L12.9 23.8L13.5 23.5L14.3 22.6L14.4 22.7L14.4 22.8L14.4 22.8L14.7 22.9L14.7 23.1L14.8 23.0L15.0 23.0L14.9 23.3L15.2 23.3L14.8 23.6L15.1 23.6L15.3 23.8Z" fill="#fff" stroke="#fff" stroke-width=".5" stroke-linejoin="round"/></svg>'},
+ concerts:{n:"Concerts",l:"Atlanta-area tour alerts",i:'<svg viewBox="0 0 42 42" aria-hidden="true"><defs><linearGradient id="lg-7C3AED" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7C3AED"/><stop offset="1" stop-color="#DB2777"/></linearGradient></defs><rect width="42" height="42" rx="11" fill="url(#lg-7C3AED)"/><path d="M17 28V13l13-3v15" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"/><circle cx="14" cy="28" r="3.6" fill="#fff"/><circle cx="27" cy="25" r="3.6" fill="#fff"/></svg>'},
+ good:{n:"Good News",l:"Progress the headlines miss",i:'<svg viewBox="0 0 42 42" aria-hidden="true"><defs><linearGradient id="lg-good" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F59E0B"/><stop offset="1" stop-color="#EC4899"/></linearGradient></defs><rect width="42" height="42" rx="11" fill="url(#lg-good)"/><circle cx="21" cy="21" r="6.5" fill="#fff"/><g stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M21 8v3.5M21 30.5V34M8 21h3.5M30.5 21H34M11.8 11.8l2.5 2.5M27.7 27.7l2.5 2.5M11.8 30.2l2.5-2.5M27.7 14.3l2.5-2.5"/></g></svg>'},
+ dv:{n:"Death Valley",l:"Conditions · Rare events · Sky calendar",i:'<svg viewBox="0 0 42 42" aria-hidden="true"><defs><linearGradient id="lg-dv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C2410C"/><stop offset="1" stop-color="#7C2D12"/></linearGradient></defs><rect width="42" height="42" rx="11" fill="url(#lg-dv)"/><path d="M6 21 13 12l4 5 5-8 6 8 3-3 5 7Z" fill="#FED7AA"/><path d="M6 21h30" stroke="#fff" stroke-width="1.4"/><path d="M6 21 13 30l4-5 5 8 6-8 3 3 5-7Z" fill="rgba(254,215,170,.42)"/><circle cx="30" cy="9" r="2.6" fill="#fff"/><circle cx="30" cy="33" r="2.6" fill="rgba(255,255,255,.45)"/></svg>'},
+ sports:{n:"Sports roundup",l:"CFB · Soccer · Fights · Golf · NASCAR · Rugby",i:'<svg viewBox="0 0 42 42" aria-hidden="true"><defs><linearGradient id="lg-spt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#B91C1C"/><stop offset="1" stop-color="#1E3A8A"/></linearGradient></defs><rect width="42" height="42" rx="11" fill="url(#lg-spt)"/><path d="M14.5 10h13v6.5a6.5 6.5 0 0 1-13 0Z" fill="#FDE68A"/><path d="M14.5 12.2h-2.6a3.2 3.2 0 0 0 2.9 4.9M27.5 12.2h2.6a3.2 3.2 0 0 1-2.9 4.9" fill="none" stroke="#FDE68A" stroke-width="1.8" stroke-linecap="round"/><path d="m21 12.3.9 1.9 2 .3-1.5 1.4.4 2-1.8-1-1.8 1 .4-2-1.5-1.4 2-.3Z" fill="#B91C1C"/><rect x="19.6" y="22.6" width="2.8" height="4.4" fill="#FDE68A"/><rect x="15" y="27" width="12" height="3.6" rx="1.2" fill="#fff"/></svg>'},
+ soccer:{n:"Soccer",l:"Atlanta United · Italy · Ukraine",i:'<svg viewBox="0 0 42 42" aria-hidden="true"><defs><linearGradient id="lg-soc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#15803D"/><stop offset="1" stop-color="#14532D"/></linearGradient></defs><rect width="42" height="42" rx="11" fill="url(#lg-soc)"/><path d="M0 31h42" stroke="rgba(255,255,255,.25)" stroke-width="1.2"/><circle cx="21" cy="20" r="10.5" fill="#fff"/><path d="m21 14.6 4.4 3.2-1.7 5.2h-5.4l-1.7-5.2Z" fill="#14532D"/><path d="M21 14.6V9.6M25.4 17.8l4.7-1.6M23.7 23l2.9 4.1M18.3 23l-2.9 4.1M16.6 17.8l-4.7-1.6" stroke="#14532D" stroke-width="1.3"/><rect x="6" y="34" width="6" height="3" rx="1" fill="#009246"/><rect x="12" y="34" width="6" height="3" rx="1" fill="#CE2B37"/><rect x="24" y="34" width="6" height="3" rx="1" fill="#0057B7"/><rect x="30" y="34" width="6" height="3" rx="1" fill="#FFD700"/></svg>'},
+ hockey:{n:"Hockey",l:"Gladiators · Rock Lobsters · NHL to Atlanta",i:'<svg viewBox="0 0 42 42" aria-hidden="true"><defs><linearGradient id="lg-hky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E7490"/><stop offset="1" stop-color="#1E3A8A"/></linearGradient></defs><rect width="42" height="42" rx="11" fill="url(#lg-hky)"/><path d="M11 8l12 19h6" fill="none" stroke="#E0F2FE" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M31 8L19 27h-6" fill="none" stroke="#BAE6FD" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="21" cy="33" rx="6" ry="2.4" fill="#0F172A"/><ellipse cx="21" cy="32" rx="6" ry="2.4" fill="#1E293B"/></svg>'},
+ local:{n:"Atlanta &amp; Woodstock",l:"Metro Atlanta · Cherokee · north Cobb",i:'<svg viewBox="0 0 42 42" aria-hidden="true"><defs><linearGradient id="lg-loc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#166534"/><stop offset="1" stop-color="#EA580C"/></linearGradient></defs><rect width="42" height="42" rx="11" fill="url(#lg-loc)"/><path d="M7 33V22h4v-5h4v16M17 33V12h5v21M24 33V18h4v-4h3v19" fill="rgba(255,255,255,.28)"/><path d="M21 9c-4.4 0-8 3.4-8 7.7 0 5.6 8 14.3 8 14.3s8-8.7 8-14.3C29 12.4 25.4 9 21 9z" fill="#fff"/><circle cx="21" cy="16.8" r="3" fill="#EA580C"/></svg>'},
+ hawks:{n:"Atlanta Hawks",l:"NBA · East, Southeast",i:'<img src="emblems/hawks.png" alt="" width="46" height="46">'}};
+const FLAGS='<div class="conflict"><div class="flag-pair"><div class="flag-item"><svg class="flag-svg" viewBox="0 0 36 24" role="img" aria-label="Ukraine flag"><rect width="36" height="12" fill="#0057B7"/><rect y="12" width="36" height="12" fill="#FFD700"/></svg><span class="flag-label">UKRAINE</span></div><div class="flag-item"><svg class="flag-svg" viewBox="0 0 36 24" role="img" aria-label="Russia flag"><rect width="36" height="8" fill="#FFFFFF"/><rect y="8" width="36" height="8" fill="#0039A6"/><rect y="16" width="36" height="8" fill="#D52B1E"/></svg><span class="flag-label">RUSSIA</span></div></div><div class="conflict-sub">CONFLICT BRIEFING</div></div>';
+const LBL={en:{read:"min read",since:"Since the last update",none:"No changes since the previous update.",ctx:"The week in context",src:"Sources",gl:"Words worth keeping",watch:"Watching for Atlanta-area dates",new:"New"},
+ it:{read:"min di lettura",since:"Dall'ultimo aggiornamento",none:"Nessuna novità dall'ultimo aggiornamento.",ctx:"La settimana in breve",src:"Fonti",gl:"Parole utili",watch:"Artisti seguiti",new:"Nuovo"}};
+const LANG={italia:"it"};
+const tabsEl=document.getElementById("tabs"),view=document.getElementById("view"),meta=document.getElementById("meta"),teamEl=document.getElementById("team");
+let data=null,cur="top";const rosOpen={};
+tabsEl.innerHTML=TABS.map(([id,n])=>`<button role="tab" id="t-${id}" data-id="${id}">${n}</button>`).join("");
+tabsEl.addEventListener("click",e=>{const b=e.target.closest("button");if(b)go(b.dataset.id)});
+document.addEventListener("toggle",e=>{const d=e.target;if(d.classList&&d.classList.contains("ros"))rosOpen[d.id.slice(4)]=d.open},true);
+const refs=(r,id)=>(r&&r.length)?`<sup>${r.map(n=>`<button data-fn="${id}-${esc(n)}">[${esc(n)}]</button>`).join("")}</sup>`:"";
+function figIcon(f){if(f.icon&&(ICON[f.icon]||f.icon==="swap"))return f.icon;const l=String(f.label||"").toLowerCase(),c=String(f.change||"").trim();
+ if(/next/.test(l))return"calendar";if(/last|swap/.test(l))return"swap";if(/draft|order|seed|standing|rank|division|southeast/.test(l))return"rank";
+ if(/^[-−]/.test(c))return"trend_down";if(/^\+/.test(c))return"trend_up";return"info"}
+function figAcc(f,topic,icon){if(f.accent&&ACC[f.accent])return f.accent;
+ if(topic==="ukraine"&&/russia/i.test(f.label||""))return"alert";
+ if(topic==="markets"||topic==="top"){if(icon==="trend_up")return"up";if(icon==="trend_down")return"down"}return"primary"}
+function fig(f,id){const ic=figIcon(f),a=figAcc(f,id,ic),col=ACC[a];
+ const icon=ic==="swap"?swapIcon(col,a==="both"?"var(--swap2,var(--s-text))":col):`<span style="color:${col};display:flex">${svg(ICON[ic])}</span>`;
+ const chip=f.ref?`<button class="chip" style="--chip:${col}" data-fn="${id}-${esc(f.ref)}">[${esc(f.ref)}]</button>`:"";
+ return `<div class="fig"><div class="ft"><span>${esc(f.label)}</span>${icon}</div><div class="fv"${f.emph?` style="color:${col}"`:""}>${esc(f.value)}</div>${f.change||chip?`<div class="fc">${esc(f.change)}${chip}</div>`:""}</div>`}
+let BASE=null,FRONT=null,mapView="front",hsSel=-1;
+try{mapView=localStorage.getItem("brief-mapview")||"front"}catch(e){}
+const VB={front:[505,112,492,560],all:[0,0,994,672]};
+const fmt=n=>Number(n).toLocaleString("en-US",{maximumFractionDigits:0});
+const fkm=n=>n==null?"-":(n>=100?fmt(n):Number(n).toFixed(n<10?1:0));
+const HS_LV={3:["Intense","#E11D48"],2:["Active","#EA580C"],1:["Watch","#CA8A04"]};
+function proj(lon,lat){const p=BASE.proj;return[(lon-p.lon0)*p.cos*p.k,(p.lat1-lat)*p.k]}
+function hotspots(t){const m=t.map||{};return (m.hotspots||[]).filter(h=>isFinite(h.lat)&&isFinite(h.lon)).map((h,i)=>({...h,level:Math.max(1,Math.min(3,+h.level||1)),i})).sort((a,b)=>b.level-a.level||a.i-b.i)}
+function mapCard(t,id){
+ if(!BASE)return `<div class="card mapc"><div class="mh"><h2>Front line and hot zones</h2></div><p class="muted" style="padding:0 16px">Loading map</p></div>`;
+ const vb=VB[mapView]||VB.front,[vx,vy,vw,vh]=vb,fs=vw*0.03,s=vw/700,F=FRONT,hs=hotspots(t),m=t.map||{};
+ const per=F&&F[mapView==="front"?"d7":"d30"]||null,d30=F&&F.d30,d7=F&&F.d7;
+ let g=`<svg class="mapsvg" viewBox="${vb.join(" ")}" role="img" aria-label="Map of Ukraine showing Russian-occupied territory and current hot zones">
+ <defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45) scale(${(vw/700).toFixed(2)})"><rect width="7" height="7" class="occ-f"/><line x1="0" y1="0" x2="0" y2="7" class="hl" stroke-width="2.2"/></pattern>
+ <radialGradient id="hg3"><stop offset="0" stop-color="#FF2D20" stop-opacity=".9"/><stop offset=".45" stop-color="#FF6A00" stop-opacity=".55"/><stop offset="1" stop-color="#FFB000" stop-opacity="0"/></radialGradient>
+ <radialGradient id="hg2"><stop offset="0" stop-color="#FF5A1F" stop-opacity=".8"/><stop offset=".45" stop-color="#FF9500" stop-opacity=".45"/><stop offset="1" stop-color="#FFC300" stop-opacity="0"/></radialGradient>
+ <radialGradient id="hg1"><stop offset="0" stop-color="#F59E0B" stop-opacity=".7"/><stop offset=".5" stop-color="#FCD34D" stop-opacity=".35"/><stop offset="1" stop-color="#FDE68A" stop-opacity="0"/></radialGradient>
+ <radialGradient id="hgs"><stop offset="0" stop-color="#7C3AED" stop-opacity=".75"/><stop offset=".5" stop-color="#A78BFA" stop-opacity=".35"/><stop offset="1" stop-color="#C4B5FD" stop-opacity="0"/></radialGradient></defs>
+ <path class="land" d="${BASE.border}"/>${BASE.oblasts.map(o=>`<path class="obl" d="${o.d}"/>`).join("")}`;
+ if(F&&F.occupied)g+=`<path class="occ" fill-rule="evenodd" d="${F.occupied}"/>`;
+ const chg=mapView==="front"?(d30||d7):d30;
+ if(chg){if(chg.ua)g+=`<path class="g-ua" d="${chg.ua}"/>`;if(chg.ru)g+=`<path class="g-ru" d="${chg.ru}"/>`}
+ g+=`<path class="bdr" d="${BASE.border}"/>`;
+ const geo=(t,lon,lat,k=1)=>{const[x,y]=proj(lon,lat);return `<text class="geo" x="${x.toFixed(1)}" y="${y.toFixed(1)}" font-size="${(fs*.85*k).toFixed(1)}" text-anchor="middle">${t}</text>`};
+ const sea=(t,lon,lat)=>{const[x,y]=proj(lon,lat);return `<text class="sea" x="${x.toFixed(1)}" y="${y.toFixed(1)}" font-size="${(fs*.9).toFixed(1)}" text-anchor="middle">${t}</text>`};
+ g+=geo("RUSSIA",39.2,50.75)+geo("BELARUS",27.6,52.15)+sea("Black Sea",mapView==="front"?33.2:31.5,44.75)+sea("Sea of Azov",36.6,46.15);
+ const R={3:50,2:38,1:27};
+ hs.forEach((h,n)=>{const[x,y]=proj(+h.lon,+h.lat),st=h.type==="strike",r=R[h.level]*s*(st?.85:1),gid=st?"hgs":"hg"+h.level,col=st?"#7C3AED":HS_LV[h.level][1];
+  g+=`<g class="hs${hsSel===n?" sel":""}" data-hs="${n}"><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r.toFixed(1)}" fill="url(#${gid})"/>${h.level===3&&!st?`<circle class="pulse" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(r*.9).toFixed(1)}" fill="none" stroke="${col}" stroke-width="2" vector-effect="non-scaling-stroke"/>`:""}<circle class="core" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(fs*.48).toFixed(1)}" fill="${col}"/><text x="${x.toFixed(1)}" y="${(y+fs*.24).toFixed(1)}" font-size="${(fs*.62).toFixed(1)}" text-anchor="middle">${n+1}</text></g>`});
+ let cg="";
+ const hxy=hs.map(h=>proj(+h.lon,+h.lat));
+ for(const c of BASE.cities){if(mapView==="all"&&!c.major)continue;if(c.x<vx||c.x>vx+vw||c.y<vy||c.y>vy+vh)continue;
+  if(hxy.some(([x,y])=>Math.hypot(x-c.x,y-c.y)<fs*1.6))continue;
+  const lw=c.n.length*fs*.56,hit=(x0,x1)=>x0<vx||x1>vx+vw||hxy.some(([x,y])=>x>x0-fs*.5&&x<x1+fs*.5&&Math.abs(y-c.y)<fs*.9);
+  let right=c.x<vx+vw*.82;if(hit(...(right?[c.x,c.x+lw]:[c.x-lw,c.x])))right=!right;if(hit(...(right?[c.x,c.x+lw]:[c.x-lw,c.x])))continue;
+  const r=(c.cap?3.2:2.2)*s,top=c.n==="Kramatorsk";
+  cg+=`<circle class="cd" cx="${c.x}" cy="${c.y}" r="${r.toFixed(1)}"/><text class="ct" x="${(top?c.x:c.x+(right?r+3*s:-r-3*s)).toFixed(1)}" y="${(top?c.y-r-fs*.35:c.y+fs*.35).toFixed(1)}" font-size="${(fs*(c.cap?1:.9)).toFixed(1)}" stroke-width="${(fs*.28).toFixed(1)}" text-anchor="${top?"middle":right?"start":"end"}">${esc(c.n)}</text>`}
+ g+=cg+`</svg>`;
+ const asof=[F&&F.asof?"Lines "+new Date(F.asof+"T12:00:00").toLocaleDateString([],{month:"short",day:"numeric"}):"",m.as_of?"zones "+m.as_of:""].filter(Boolean).join(" · ");
+ let h=`<div class="card mapc"><div class="mh"><div><h2>Battlefield map</h2>${asof?`<div class="asof">${esc(asof)}</div>`:""}</div><div class="seg" role="group" aria-label="Map view"><button data-mv="front" aria-pressed="${mapView==="front"}">Front</button><button data-mv="all" aria-pressed="${mapView==="all"}">All Ukraine</button></div></div><div class="mapbox">${g}</div>`;
+ const pl=chg?`${Math.round((new Date(F.asof)-new Date(chg.since))/864e5)}d`:"";
+ h+=`<div class="mleg"><span><i class="sw sw-occ"></i>Russian-occupied</span>${chg?`<span><i class="sw sw-ru"></i>Russian gains, ${pl}</span><span><i class="sw sw-ua"></i>Ukrainian gains, ${pl}</span>`:""}<span><i class="sw sw-hot"></i>Ground fighting</span>${hs.some(x=>x.type==="strike")?`<span><i class="sw sw-str"></i>Strike target</span>`:""}</div>`;
+ if(F&&F.stats){const ch=(o,l)=>o?`<div class="mstat"><div class="l">${l}</div><div class="v"><span class="ru">+${fkm(o.ru_km2)}</span> / <span class="ua">+${fkm(o.ua_km2)}</span></div><div class="s">km², RU / UA</div></div>`:"";
+  h+=`<div class="mstats"><div class="mstat"><div class="l">Occupied</div><div class="v">${F.stats.occupied_pct}%</div><div class="s">${fmt(F.stats.occupied_km2)} km²</div></div>${ch(d7,"Last 7 days")}${ch(d30,"Last 30 days")}</div>`;
+  if(F.ytd)h+=`<div class="mcap" style="padding-top:8px">Since ${new Date(F.ytd.since+"T12:00:00").toLocaleDateString([],{month:"short",day:"numeric"})}: Russia +${fmt(F.ytd.ru_km2)} km², Ukraine +${fmt(F.ytd.ua_km2)} km², net Russian gain ${fmt(F.ytd.net_km2)} km².</div>`}
+ if(hs.length)h+=`<ul class="hsl">${hs.map((x,n)=>{const st=x.type==="strike",lv=st?["Strikes","#7C3AED"]:HS_LV[x.level];return `<li data-hs="${n}" id="hs-${n}"${hsSel===n?' class="sel"':""}><span class="hsn" style="background:${lv[1]}">${n+1}</span><span class="t">${x.new?'<span class="tag">New</span>':""}<b>${esc(x.name)}</b><span class="lv" style="color:${lv[1]}">${lv[0]}</span>${refs(x.refs,id)}<br>${esc(x.note)}</span></li>`}).join("")}</ul>`;
+ h+=`<p class="mcap">Lines and km² changes: <a href="https://deepstatemap.live/" target="_blank" rel="noopener">DeepState</a>, a Ukrainian volunteer OSINT map, via a daily public archive. It tracks ISW closely but is not neutral, and small changes can be redrawing. Hot zones are the brief's read of ISW and the cited sources; tap a number for detail.</p></div>`;
+ return h}
+const TCOL={soccer:"light-dark(#15803D,#4ADE80)",hockey:"light-dark(#0E7490,#67E8F9)",sports:"light-dark(#B91C1C,#FCA5A5)",good:"light-dark(#D97706,#FBBF24)",dv:"light-dark(#C2410C,#FDBA74)",top:"light-dark(#4F46E5,#A5B4FC)",markets:"light-dark(#059669,#34D399)",local:"light-dark(#16A34A,#4ADE80)",home:"light-dark(#0F766E,#2DD4BF)",ai:"light-dark(#6366F1,#A5B4FC)",ukraine:"light-dark(#0057B7,#6EA8FF)",italia:"light-dark(#009246,#4ADE80)",concerts:"light-dark(#9333EA,#C4B5FD)",dolphins:"light-dark(#008E97,#3CC8D0)",mets:"light-dark(#E8500E,#FF8A50)",hawks:"light-dark(#C8102E,#FF7086)"};
+let SEEN={};try{SEEN=JSON.parse(localStorage.getItem("brief-seen")||"{}")}catch(e){}
+function sig(t){if(!t)return"";const x=JSON.stringify([t.headline,t.whats_new]);let h=0;for(let i=0;i<x.length;i++)h=(h*31+x.charCodeAt(i))|0;return String(h)}
+function newCount(t){let n=0;for(const s of (t&&t.sections)||[])for(const i of s.items||[])if(i.new)n++;return n}
+function unread(id){const t=data&&data.tabs&&data.tabs[id];return !!t&&SEEN[id]!==sig(t)}
+function markSeen(id){const t=data&&data.tabs&&data.tabs[id];if(!t)return;SEEN[id]=sig(t);try{localStorage.setItem("brief-seen",JSON.stringify(SEEN))}catch(e){}}
+function dots(){for(const b of tabsEl.children){const id=b.dataset.id;let d=b.querySelector(".ud");const on=id!=="front"&&unread(id);if(on&&!d){d=document.createElement("span");d.className="ud";d.setAttribute("aria-label","unread");b.appendChild(d)}if(!on&&d)d.remove()}}
+function renderFront(){
+ if(!data||!data.tabs){view.innerHTML=`<p class="empty">No brief here yet. The next scheduled update will fill this page.</p>`;return}
+ const ids=TABS.map(t=>t[0]).filter(id=>id!=="front"&&data.tabs[id]);
+ const rows=ids.map((id,i)=>({id,i,t:data.tabs[id],u:unread(id),n:newCount(data.tabs[id])}));
+ rows.sort((a,b)=>(b.u-a.u)||(b.u&&a.u?(b.n-a.n):0)||(a.i-b.i));
+ const nu=rows.filter(r=>r.u).length,d=data.updated?new Date(data.updated):new Date();
+ let h=`<div class="hero fp-hero"><div class="fp-date">${esc(d.toLocaleDateString([],{weekday:"long",month:"long",day:"numeric"}))}</div><p>${nu?`${nu} of ${rows.length} sections have news you haven't opened yet.`:"You're caught up on every section."}</p></div>`;
+ const card=r=>{const tm=TEAM[r.id]||{},name=(TABS.find(x=>x[0]===r.id)||[])[1]||r.id;
+  return `<button class="fp-card${r.u?" un":""}" data-go="${r.id}" style="--tc:${TCOL[r.id]||"var(--p)"}"><span class="fp-ic">${tm.i||""}</span><span class="fp-tx"><span class="fp-top"><span class="fp-nm">${esc(name)}</span>${r.u&&r.n?`<span class="fp-n">${r.n} new</span>`:""}${r.t.read_min?`<span class="fp-rm">${esc(r.t.read_min)} min</span>`:""}</span><span class="fp-hl"${LANG[r.id]?` lang="${LANG[r.id]}"`:""}>${esc(r.t.headline||"")}</span></span>${svg(ICON.chev,"i fp-ch")}</button>`};
+ const un=rows.filter(r=>r.u),rd=rows.filter(r=>!r.u);
+ if(un.length)h+=`<h3 class="fp-sec">New since you last looked</h3>`+un.map(card).join("");
+ if(rd.length)h+=`<h3 class="fp-sec">Already read</h3>`+rd.map(card).join("");
+ view.innerHTML=h;
+}
+let DVB=null,dvView="central",dvSel=null;
+try{dvView=localStorage.getItem("brief-dvview")||"central"}catch(e){}
+const DVVB={central:[250,260,250,255],all:[0,0,630,740]};
+const RST={open:["Open","light-dark(#15803D,#4ADE80)"],closed:["Closed","light-dark(#DC2626,#F87171)"],caution:["Caution","light-dark(#D97706,#FBBF24)"],unlisted:["Not listed","light-dark(#6B7280,#9CA3AF)"]};
+function dvMapCard(t,id){
+ const R=t.roads;if(!R)return"";
+ if(!DVB)return `<div class="card mapc"><div class="mh"><h2>Road status</h2></div><p class="muted" style="padding:0 16px">Loading map</p></div>`;
+ const vb=DVVB[dvView]||DVVB.central,[vx,vy,vw,vh]=vb,s=vw/630,fs=vw*0.03;
+ const st={};for(const it of R.items)st[it.id]=it;
+ const col=id=>(RST[(st[id]||{}).status]||RST.unlisted)[1];
+ let g=`<svg class="mapsvg dvsvg" viewBox="${vb.join(" ")}" role="img" aria-label="Death Valley road status map">`;
+ g+=`<path class="dvpark" d="${DVB.boundary}"/>`;
+ for(const c of DVB.context||[])g+=`<path class="dvctx" d="${c}"/>`;
+ const order=r=>({open:2,caution:1,unlisted:0,closed:3}[(st[r.id]||{}).status]??0);
+ for(const r of [...DVB.roads].filter(r=>st[r.id]).sort((a,b)=>order(a)-order(b))){
+  const sel=dvSel===r.id,dash=r.kind==="unpaved"?` stroke-dasharray="${(vw*.021).toFixed(1)} ${(vw*.013).toFixed(1)}"`:"";
+  g+=`<g class="dvr${sel?" sel":""}" data-rd="${r.id}"><path class="dvhit" d="${r.d}"/>${sel?`<path class="dvglow" d="${r.d}" style="stroke:${col(r.id)}"/>`:""}<path class="dvline" d="${r.d}" style="stroke:${col(r.id)}"${dash}/></g>`}
+ for(const p of DVB.pins){if(!st[p.id])continue;const sel=dvSel===p.id,rr=(sel?6.5:4.6)*s;
+  g+=`<g class="dvp${sel?" sel":""}" data-rd="${p.id}"><circle cx="${p.x}" cy="${p.y}" r="${(rr*2.2).toFixed(1)}" fill="transparent"/><circle class="dvpc" cx="${p.x}" cy="${p.y}" r="${rr.toFixed(1)}" style="fill:${col(p.id)}"/></g>`}
+ for(const c of DVB.places){if(dvView==="all"&&!c.major)continue;if(c.x<vx||c.x>vx+vw||c.y<vy||c.y>vy+vh)continue;
+  const a=c.a||(c.x<vx+vw*.7?"r":"l"),o=4*s,lx=a==="r"?c.x+o:a==="l"?c.x-o:c.x,ly=a==="t"?c.y-fs*.55:a==="b"?c.y+fs*1.15:c.y+fs*.35,an=a==="r"?"start":a==="l"?"end":"middle";
+  g+=`<circle class="cd" cx="${c.x}" cy="${c.y}" r="${(2.4*s).toFixed(1)}"/><text class="ct" x="${lx.toFixed(1)}" y="${ly.toFixed(1)}" font-size="${(fs*.85).toFixed(1)}" stroke-width="${(fs*.26).toFixed(1)}" text-anchor="${an}">${esc(c.n)}</text>`}
+ if(dvView==="central")for(const p of DVB.pins){const it=st[p.id];if(!it||p.x<vx||p.x>vx+vw||p.y<vy||p.y>vy+vh)continue;const nm=it.name.replace(/ \(.*\)/,"").replace(/ (Road|Canyon)$/,"").replace(" and "," & ").replace(/ Canyons$/,""),a=p.a||"r";
+  const lx=a==="r"?p.x+5.5*s:a==="l"?p.x-5.5*s:a==="tr"?p.x-3*s:p.x,ly=a==="b"?p.y+fs*.95:(a==="t"||a==="tr")?p.y-fs*.62:p.y+fs*.28;
+  g+=`<text class="dvpl" x="${lx.toFixed(1)}" y="${ly.toFixed(1)}" font-size="${(fs*.66).toFixed(1)}" stroke-width="${(fs*.22).toFixed(1)}" text-anchor="${a==="l"?"end":(a==="r"||a==="tr")?"start":"middle"}">${esc(nm)}</text>`}
+ g+=`</svg>`;
+ const cnt={};for(const it of R.items)cnt[it.status]=(cnt[it.status]||0)+1;
+ const selIt=dvSel&&st[dvSel];
+ let h=`<div class="card mapc"><div class="mh"><div><h2>Road status</h2><div class="asof">Park update ${esc(R.updated||"")}</div></div><div class="seg" role="group" aria-label="Map view"><button data-dvv="central" aria-pressed="${dvView==="central"}">Central</button><button data-dvv="all" aria-pressed="${dvView==="all"}">Whole park</button></div></div>`;
+ if(R.alert)h+=`<p class="dvalert">${esc(R.alert)}${R.ref?refs([R.ref],id):""}</p>`;
+ h+=`<div class="mapbox dvbox">${g}</div>`;
+ h+=`<p class="dvcap">${selIt?`<b>${esc(selIt.name)}</b> <span style="color:${(RST[selIt.status]||RST.unlisted)[1]}">${(RST[selIt.status]||RST.unlisted)[0]}</span>. ${esc(selIt.note||"")}`:"Tap a road or dot for its status."}</p>`;
+ h+=`<div class="mleg"><span><i class="ln" style="background:${RST.open[1]}"></i>Open ${cnt.open||0}</span><span><i class="ln" style="background:${RST.closed[1]}"></i>Closed ${cnt.closed||0}</span><span><i class="ln" style="background:${RST.caution[1]}"></i>Caution ${cnt.caution||0}</span>${cnt.unlisted?`<span><i class="ln" style="background:${RST.unlisted[1]}"></i>Not listed ${cnt.unlisted}</span>`:""}<span><i class="ln dash"></i>Dirt road</span></div>`;
+ const grp=[["closed","Closed"],["open","Open"],["caution","Caution: dirt roads not listed individually"],["unlisted","Not on the park's list"]];
+ for(const [k,lab] of grp){const its=R.items.filter(i=>i.status===k);if(!its.length)continue;
+  h+=`<h3 class="dvh">${lab}</h3><ul class="dvl">${its.map(i=>`<li data-rd="${i.id}"${dvSel===i.id?' class="sel"':""}><span class="dvd" style="background:${RST[k][1]}"></span><span class="t"><b>${esc(i.name)}</b>${i.type==="unpaved"?'<span class="dvk">dirt</span>':""}<br>${esc(i.note||"")}</span></li>`).join("")}</ul>`}
+ h+=`<p class="mcap">Statuses mirror the National Park Service's Current Conditions page${R.ref?refs([R.ref],id):""}. Road lines are drawn for orientation and are approximate; dots mark short spur roads. Not for navigation.</p></div>`;
+ return h}
+function render(){
+ for(const b of tabsEl.children)b.setAttribute("aria-selected",b.dataset.id===cur);
+ {const sb=document.getElementById("t-"+cur);if(sb){const l=sb.offsetLeft-tabsEl.offsetLeft,r=l+sb.offsetWidth;if(l<tabsEl.scrollLeft||r>tabsEl.scrollLeft+tabsEl.clientWidth)tabsEl.scrollLeft=Math.max(0,l-40)}}
+ document.body.dataset.topic=cur==="ukraine"?"ukraine-russia":cur;view.lang=LANG[cur]||"en";
+ const tm=TEAM[cur];teamEl.innerHTML=tm?`${tm.i}<div><div class="tn">${tm.n}</div><div class="tl">${tm.l}</div></div>`:"";
+ dots();
+ if(cur==="front"){renderFront();return}
+ const t=data&&data.tabs&&data.tabs[cur];
+ if(t){markSeen(cur);dots()}
+ if(!t){view.innerHTML=`<p class="empty">No brief here yet. The next scheduled update will fill this tab.</p>`;return}
+ const id=cur,L=LBL[LANG[id]||"en"];let h="";
+ if(t.headline||t.read_min)h+=`<div class="hero"><p>${esc(t.headline)}</p>${t.read_min?`<span class="rpill">${svg(ICON.clock)}${esc(t.read_min)} ${L.read}</span>`:""}</div>`;
+ if(t.figures&&t.figures.length)h+=`<div class="figs">${t.figures.map(f=>fig(f,id)).join("")}</div>`;
+ if(id==="ukraine")h+=mapCard(t,id);
+ if(id==="dv")h+=dvMapCard(t,id);
+ if(t.whats_new)h+=`<div class="card new"><h3>${L.since}</h3>${t.whats_new.length?`<ul>${t.whats_new.map(w=>`<li>${esc(w.text)}${refs(w.refs,id)}</li>`).join("")}</ul>`:`<p class="muted">${L.none}</p>`}</div>`;
+ if(t.context&&t.context.text)h+=`<div class="card ctx"><h3>${L.ctx}</h3><p>${esc(t.context.text)}${refs(t.context.refs,id)}</p></div>`;
+ if(t.watchlist&&t.watchlist.length)h+=`<div class="card wl"><h3>${L.watch}</h3><div class="chips">${t.watchlist.map(a=>`<span class="chipa">${esc(a)}</span>`).join("")}</div>${t.watch_note?`<p class="muted wln">${esc(t.watch_note)}</p>`:""}</div>`;
+ const R=t.roster;
+ if(R&&R.groups&&R.groups.length){
+  const ST={out:["Out","st-out"],ir:["IR","st-out"],q:["Questionable","st-q"],dtd:["Day-to-day","st-q"]};
+  h+=`<details class="card ros" id="ros-${id}"${rosOpen[id]?" open":""}><summary><span class="ros-t"><span>${esc(R.title||"Who's who")}</span><span class="ros-sub">${esc(R.as_of||"")}</span></span>${svg(ICON.chev,"i chev")}</summary><div class="ros-body">`;
+  if(R.note)h+=`<p class="ros-note">${esc(R.note)}${refs(R.refs,id)}</p>`;
+  for(const g of R.groups)h+=`<h3 class="ros-g">${esc(g.name)}</h3><ul class="ros-l">${(g.players||[]).map(p=>{const st=ST[String(p.status||"").toLowerCase()];return `<li><span class="ros-pos">${esc(p.pos)}</span><span><b>${esc(p.name)}</b>${st?`<span class="st ${st[1]}">${st[0]}</span>`:""}${p.note?`<span class="ros-n">${esc(p.note)}${refs(p.refs,id)}</span>`:""}</span></li>`}).join("")}</ul>`;
+  h+=`</div></details>`;
+ }
+ for(const s of t.sections||[])h+=`<section class="card"><h2>${esc(s.heading)}</h2>${(s.items||[]).map(i=>`<div class="it"><p>${i.new?`<span class="tag">${L.new}</span>`:""}${i.lead?`<b>${esc(i.lead)}</b>${refs(i.refs,id)} `:""}${esc(i.text)}${i.lead?"":refs(i.refs,id)}</p></div>`).join("")}</section>`;
+ if(t.glossary&&t.glossary.length)h+=`<div class="card gl"><h2>${L.gl}</h2><dl>${t.glossary.map(g=>`<div class="gr"><dt lang="it">${esc(g.it)}</dt><dd>${esc(g.en)}</dd></div>`).join("")}</dl></div>`;
+ if(t.sources&&t.sources.length)h+=`<div class="card fn"><h2>${L.src}</h2><ol>${t.sources.map(s=>{const k=KIND[s.kind];const lbl=esc(s.outlet)+(s.title?": "+esc(s.title):"");return `<li id="fn-${id}-${esc(s.n)}" value="${esc(s.n)}">${s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${lbl}</a>`:lbl}${k?`<span class="k ${k[1]}">${k[0]}</span>`:""}</li>`}).join("")}</ol></div>`;
+ view.innerHTML=h;
+}
+view.addEventListener("click",e=>{const fg=e.target.closest("[data-go]");if(fg){go(fg.dataset.go);return}
+ const dvv=e.target.closest("[data-dvv]");if(dvv){dvView=dvv.dataset.dvv;try{localStorage.setItem("brief-dvview",dvView)}catch(_){}const y=window.scrollY;render();window.scrollTo(0,y);return}
+ const rd=e.target.closest("[data-rd]");if(rd&&!e.target.closest("[data-fn]")){const id=rd.dataset.rd;dvSel=dvSel===id&&rd.tagName==="LI"?null:id;const y=window.scrollY;render();window.scrollTo(0,y);if(rd.tagName!=="LI"){const li=document.querySelector('.dvl li[data-rd="'+id+'"]');if(li)li.scrollIntoView({behavior:"smooth",block:"nearest"})}return}
+ const mv=e.target.closest("[data-mv]");if(mv){mapView=mv.dataset.mv;try{localStorage.setItem("brief-mapview",mapView)}catch(_){}const y=window.scrollY;render();window.scrollTo(0,y);return}
+ const hb=e.target.closest("[data-hs]");if(hb&&!e.target.closest("[data-fn]")){const n=+hb.dataset.hs;hsSel=hsSel===n&&hb.tagName==="LI"?-1:n;const y=window.scrollY;render();window.scrollTo(0,y);if(hb.tagName!=="LI"){const li=document.getElementById("hs-"+n);if(li)li.scrollIntoView({behavior:"smooth",block:"nearest"})}return}});
+view.addEventListener("click",e=>{const b=e.target.closest("[data-fn]");if(!b)return;const li=document.getElementById("fn-"+b.dataset.fn);if(li){document.querySelectorAll(".hl").forEach(x=>x.classList.remove("hl"));li.classList.add("hl");li.scrollIntoView({behavior:"smooth",block:"center"})}});
+function go(id){if(!TABS.some(t=>t[0]===id))id="front";cur=id;if(location.hash!=="#"+id)history.replaceState(null,"","#"+id);render();window.scrollTo(0,0);try{localStorage.setItem("brief-tab",id)}catch(e){}}
+window.addEventListener("hashchange",()=>go(location.hash.slice(1)));
+function stamp(){
+ if(!data||!data.updated){meta.textContent="Awaiting first brief";return}
+ const d=new Date(data.updated),hrs=(Date.now()-d)/36e5;
+ const ts=d.toLocaleDateString([],{weekday:"short",month:"short",day:"numeric"})+" at "+d.toLocaleTimeString([],{hour:"numeric",minute:"2-digit"});
+ meta.innerHTML=`<span class="badge">${esc(data.run||"Update")}</span><span>${esc(ts)}</span>${hrs>8?'<span class="stale">· over 8 hours old</span>':""}`;
+}
+async function load(){
+ const get=(u,nc)=>fetch(u+(nc?"?t="+Date.now():""),nc?{cache:"no-store"}:{}).then(r=>r.ok?r.json():null).catch(()=>null);
+ const [d,b,f,v]=await Promise.all([get("data.json",1),BASE?Promise.resolve(BASE):get("map/base.json",0),get("map/front.json",1),DVB?Promise.resolve(DVB):get("map/dv.json",0)]);
+ data=d;BASE=b||BASE;FRONT=f||FRONT;DVB=v||DVB;
+ stamp();render();
+}
+let start=location.hash.slice(1);
+cur=TABS.some(t=>t[0]===start)?start:"front";
+render();load();
+document.addEventListener("visibilitychange",()=>{if(!document.hidden)load()});
+}
+</script>
+</body>
+</html>

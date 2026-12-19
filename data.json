@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-19T12:40:34-05:00",
- "run": "Midday",
+ "updated": "2026-12-19T18:40:28-05:00",
+ "run": "Evening",
  "tabs": {
   "top": {
-   "headline": "Stocks closed the week up about 3% and the 10y held at 4.98% with a January Fed hike largely priced, while Houthi strikes on Saudi energy sites and drone attacks off Romania, where F-16s downed a drone Saturday, widened the threat to shipping.",
+   "headline": "Stocks closed the week up about 3% with the 10y at 4.98% and a January Fed hike largely priced; over the weekend the Houthis told Saudi Red Sea ports to evacuate, and Japan confirmed its 66 trillion yen defense buildup.",
    "read_min": 4,
    "figures": [
     {
@@ -41,15 +41,15 @@
    ],
    "whats_new": [
     {
-     "text": "Romanian F-16s shot down a drone that entered Romanian airspace over the Black Sea on Saturday, a day after drones hit three ships off its coast; the Defense Ministry did not say where it came from.",
+     "text": "Houthis now claim hits on three Jazan power stations and urged evacuation of all Saudi Red Sea ports; Saudi Arabia confirmed only a transformer fire with a brief, limited outage.",
      "refs": [
-      16
+      14
      ]
     },
     {
-     "text": "Otherwise quiet: markets are closed for the weekend, and no confirmation yet that Japan's cabinet adopted its defense plan.",
+     "text": "Confirmed: Japan's cabinet adopted the 66.3 trillion yen five-year defense plan on Dec 18.",
      "refs": [
-      5
+      15
      ]
     }
    ],
@@ -66,40 +66,39 @@
      "heading": "World",
      "items": [
       {
-       "lead": "Houthis hit Saudi energy sites; oil shrugs",
-       "text": "The Houthis say they struck oil, gas and power facilities across Saudi Arabia, including Riyadh, Jazan and the Eastern Province; the Saudi Press Agency confirmed a projectile hit a Jazan power plant on Dec 17 with no casualties, and the coalition vowed a response. Iran's Revolutionary Guard said four tankers exploded near Hormuz the same day. Brent still settled Friday at only 87.80 dollars, up 9 cents, and WTI at 80.69, so markets are pricing disruption risk, not lost supply.",
+       "lead": "Houthis widen Saudi campaign, warn Red Sea ports",
+       "text": "The Houthis now claim strikes on three power stations in Saudi Arabia's Jazan region, after earlier claims against oil, gas and power sites including Riyadh, and on Dec 19 called for the evacuation of all Saudi ports on the Red Sea coast. Saudi Arabia's Energy Ministry confirmed only an attack that set a transformer on fire and briefly cut power to a small number of customers, while the Saudi-led coalition said it acted against three vessels it accused of smuggling supplies into the Houthi-held Ras Isa port. Brent settled Friday at only 87.80 dollars, so markets are pricing disruption risk, not lost supply.",
        "refs": [
+        14,
         3,
-        4,
         1
        ],
-       "new": false
+       "new": true
       },
       {
        "lead": "Drones hit ships in NATO waters again",
        "text": "Drones struck three merchant ships in Romanian waters on Dec 18, and one captain is missing, Reuters reported; Bucharest blamed Russia. On Saturday Romanian F-16s shot down a drone that entered Romanian airspace over the Black Sea, origin not identified. Foreign ministers of eight countries meeting in Berlin called for an end to attacks on commercial shipping in the Black Sea, Hormuz and the Red Sea.",
        "refs": [
         3,
-        16
-       ],
-       "new": true
-      },
-      {
-       "lead": "Japan plans a 66 trillion yen defense buildup",
-       "text": "Prime Minister Takaichi's government announced on Dec 11 about 66.3 trillion yen of defense spending for FY2027 to FY2031, more than 1.5 times the current plan, aiming for defense-related spending near 3% of GDP by FY2031; the cabinet was scheduled to adopt the revised security documents on Dec 18, but adoption was not yet confirmed in reports found this morning. Reuters says the plan prepares industry for a long conflict, including wartime factory conversion and mass drone production. A corporate tax increase is the funding backstop, which matters for JGB supply.",
-       "refs": [
-        5,
-        6,
-        3
+        13
        ],
        "new": false
+      },
+      {
+       "lead": "Japan adopts a 66 trillion yen defense buildup",
+       "text": "Japan's cabinet adopted revised security and defense documents on Dec 18, the first rewrite since 2022: about 66.3 trillion yen (411 billion dollars) of defense spending for FY2027 to FY2031, up from 43 trillion yen, and about 20 trillion yen in FY2031 alone, roughly 3% of projected GDP. It also orders a study, due in FY2027, of nuclear power for submarines, and keeps the three non-nuclear principles; China calls it neo-militarism. A corporate tax increase is the funding backstop, which matters for JGB supply.",
+       "refs": [
+        15,
+        3
+       ],
+       "new": true
       },
       {
        "lead": "Ukraine keeps hitting the Crimean Bridge rail line",
        "text": "ISW says a Ukrainian strike overnight Dec 17-18 did limited damage to the bridge's rail section and ties it to a campaign to cut Russia's supply lines to occupied Crimea; Crimea's occupation head said rail traffic was suspended, and residents reported a second wave of strikes early Dec 19 (damage unverified). Road traffic has been halted since a Nov 17 strike, so Russia's land route through southern Ukraine carries more of the load.",
        "refs": [
-        14,
-        15
+        11,
+        12
        ],
        "new": false
       },
@@ -107,8 +106,8 @@
        "lead": "EU opens the last of Ukraine's accession talks",
        "text": "On Dec 18 the EU opened cluster 4 (green agenda and connectivity) and cluster 5 (agriculture and cohesion) with Ukraine and Moldova, so all six clusters and all 33 chapters are now open, with benchmarks set for closing them. Hungary and Slovakia had dropped their blocks on Dec 17.",
        "refs": [
-        7,
-        8
+        4,
+        5
        ],
        "new": false
       },
@@ -116,7 +115,7 @@
        "lead": "Brussels fines TikTok 1.9 billion euros",
        "text": "The European Commission fined TikTok 1.9 billion euros, the largest penalty yet under the Digital Services Act, finding that infinite scroll, autoplay and other design features are addictive and harmful for its roughly 190 million EU users. TikTok says it will appeal.",
        "refs": [
-        9
+        6
        ],
        "new": false
       }
@@ -138,8 +137,8 @@
        "lead": "BoJ hikes to a 31-year high",
        "text": "The Bank of Japan raised its policy rate 25 bp to 1.5% on Friday, the highest since 1995 and its third hike of 2026, in a 7-2 vote with two members preferring a pause, and signaled more hikes in 2027 if its forecasts hold. The JGB 10y rose to about 2.70%, while the yen weakened, with dollar-yen ending near 161.7.",
        "refs": [
-        10,
-        11,
+        7,
+        8,
         1
        ],
        "new": false
@@ -149,7 +148,7 @@
        "text": "France's parliament passed the 2027 budget, Macron's last before the presidential election, removing a source of risk for French bonds. It targets a deficit of 5% of GDP from an expected 5.4% this year, but debt still rises to about 122% of GDP, so ING sees no fiscal turnaround (analysis).",
        "refs": [
         3,
-        12
+        9
        ],
        "new": false
       },
@@ -158,7 +157,7 @@
        "text": "Commerce is reported to be adding 47 entities to its trade blacklist, and a senator asked agencies to preserve Nvidia-related records. This follows Commerce Secretary Lutnick's Thursday testimony that 127,000 Nvidia H200 chips went to China under license. The US-China tariff truce expires Jan 10.",
        "refs": [
         1,
-        13
+        10
        ],
        "new": false
       }
@@ -189,93 +188,86 @@
     },
     {
      "n": 4,
-     "outlet": "News On AIR (citing Saudi Press Agency)",
-     "title": "Houthi attack hits Saudi power plant in Jazan (Dec 17)",
-     "url": "https://newsonair.gov.in/houthi-attack-hits-saudi-power-plant-in-jazan/",
-     "kind": "news"
-    },
-    {
-     "n": 5,
-     "outlet": "Korea Herald",
-     "title": "Cabinet to adopt revised security documents Friday (Japan, Dec 18)",
-     "url": "https://biz.heraldcorp.com/article/10973341",
-     "kind": "news"
-    },
-    {
-     "n": 6,
-     "outlet": "The Defense Post",
-     "title": "Japan security overhaul: drafts approved, Cabinet approval expected Dec 18",
-     "url": "https://thedefensepost.com/2026/12/17/japan-security-overhaul/",
-     "kind": "news"
-    },
-    {
-     "n": 7,
      "outlet": "European Western Balkans",
      "title": "EU opens negotiations with Ukraine and Moldova on the final accession clusters (Dec 18)",
      "url": "https://europeanwesternbalkans.com/2026/12/18/eu-opens-negotiations-with-ukraine-and-moldova-on-the-final-accession-clusters/",
      "kind": "news"
     },
     {
-     "n": 8,
+     "n": 5,
      "outlet": "IntelliNews",
      "title": "EU clears Ukraine, Moldova to open final accession clusters as Hungary, Slovakia relent",
      "url": "https://www.intellinews.com/eu-clears-ukraine-moldova-to-open-final-accession-clusters-as-hungary-slovakia-relent/",
      "kind": "news"
     },
     {
-     "n": 9,
+     "n": 6,
      "outlet": "Il Post",
      "title": "La Commissione Europea ha multato TikTok per 1,9 miliardi di euro (Dec 17)",
      "url": "https://www.ilpost.it/2026/12/17/tiktok-multa-commissione-europea-dipendenza/",
      "kind": "news"
     },
     {
-     "n": 10,
+     "n": 7,
      "outlet": "Trading Economics",
      "title": "Bank of Japan raises key rate to 1.5% (Dec 18, 2026)",
      "url": "https://tradingeconomics.com/japan/interest-rate",
      "kind": "news"
     },
     {
-     "n": 11,
+     "n": 8,
      "outlet": "Trading Economics",
      "title": "Japan 10-year JGB yield after BoJ hike (Dec 18)",
      "url": "https://tradingeconomics.com/japan/government-bond-yield",
      "kind": "news"
     },
     {
-     "n": 12,
+     "n": 9,
      "outlet": "ING Think",
      "title": "France's 2027 budget looks set to pass, but offers no fiscal turnaround (Dec 14)",
      "url": "https://think.ing.com/articles/frances-2027-budget-looks-set-to-pass-but-offers-no-fiscal-turnaround/",
      "kind": "analysis"
     },
     {
-     "n": 13,
+     "n": 10,
      "outlet": "Fortune",
      "title": "Lutnick says Alice Huang will be indicted 'very soon' as Sen. Andy Kim calls on him to resign",
      "url": "https://fortune.com/2026/12/17/lutnick-bessent-greer-megaspeed-senate-banking-hearing-nvidia-china/",
      "kind": "news"
     },
     {
-     "n": 14,
+     "n": 11,
      "outlet": "ISW (via Kyiv Post)",
      "title": "Russian Offensive Campaign Assessment, December 18, 2026 (key takeaways)",
      "url": "https://www.kyivpost.com/post/93412",
      "kind": "independent"
     },
     {
-     "n": 15,
+     "n": 12,
      "outlet": "Euromaidan Press",
      "title": "Kerch bridge rail arch still standing after five or six hits, subscribers tell Crimean channel (Dec 18)",
      "url": "https://euromaidanpress.com/2026/12/18/kerch-bridge-rail-arch-still-standing-after-five-or-six-hits-subscribers-tell-crimean-channel/",
      "kind": "news"
     },
     {
-     "n": 16,
+     "n": 13,
      "outlet": "Kyiv Independent",
      "title": "Romanian F-16 pilots shoot down drone over Black Sea (Dec 19)",
      "url": "https://kyivindependent.com/romanian-f-16-pilots-shoot-down-drone-over-black-sea/",
+     "kind": "news"
+    },
+    {
+     "n": 14,
+     "outlet": "Al Jazeera",
+     "title": "Houthis claim strikes on Saudi power stations, urge port evacuations (Dec 19)",
+     "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations",
+     "kind": "news"
+    },
+    {
+     "n": 15,
+     "outlet": "The Defense Post",
+     "title": "Japan adopts new defense strategy with $411B five-year spending plan (Dec 18)",
+     "url": "https://thedefensepost.com/2026/12/18/japan-new-defense-strategy/",
      "kind": "news"
     }
    ]
@@ -365,7 +357,14 @@
      "accent": "neutral"
     }
    ],
-   "whats_new": [],
+   "whats_new": [
+    {
+     "text": "Markets closed for the weekend. Japan's cabinet adopted its 66.3 trillion yen five-year defense plan on Dec 18, confirming the JGB supply angle.",
+     "refs": [
+      21
+     ]
+    }
+   ],
    "context": {
     "text": "The week was a round trip in rates: the 10y fell to a three-month low near 4.84% on Dec 15 on AI-funding and hike fears, then a chip-led equity rebound, firm core data and higher oil took it back to 4.98%, up 10 bp on the week with the 2y up 6 bp. Global tightening resumed with the ECB on Thursday and the BoJ on Friday, while the BoE held 5-4. HY OAS widened to 391 bp on Dec 15 and was back to 371 bp by Dec 17, and the dollar logged its eighth straight weekly gain.",
     "refs": [
@@ -453,12 +452,12 @@
        "new": false
       },
       {
-       "lead": "Japan's defense plan adds a fiscal angle",
-       "text": "Japan's cabinet was scheduled to adopt revised security documents on Friday that set about 66.3 trillion yen of defense spending for FY2027 to FY2031, more than 1.5 times the current 43 trillion yen plan, and target defense-related spending near 3% of GDP by FY2031. Funding is to come mainly from higher tax revenue and spending reforms, with a corporate tax increase as a backstop, which matters for JGB supply expectations.",
+       "lead": "Japan's defense plan is now official",
+       "text": "Japan's cabinet adopted the revised security documents on Dec 18: about 66.3 trillion yen of defense spending for FY2027 to FY2031, more than 1.5 times the current 43 trillion yen plan, and about 20 trillion yen in FY2031 alone, roughly 3% of projected GDP. Funding is to come mainly from higher tax revenue and spending reforms, with a corporate tax increase as a backstop, which matters for JGB supply expectations.",
        "refs": [
         21
        ],
-       "new": false
+       "new": true
       },
       {
        "lead": "ECB at 2.75%, Bund at 3.18%",
@@ -726,9 +725,9 @@
     },
     {
      "n": 21,
-     "outlet": "Korea Herald",
-     "title": "Cabinet to adopt revised security documents Friday (Japan, Dec 18)",
-     "url": "https://biz.heraldcorp.com/article/10973341",
+     "outlet": "The Defense Post",
+     "title": "Japan adopts new defense strategy with $411B five-year spending plan (Dec 18)",
+     "url": "https://thedefensepost.com/2026/12/18/japan-new-defense-strategy/",
      "kind": "news"
     },
     {
@@ -1528,15 +1527,15 @@
    ],
    "whats_new": [
     {
-     "text": "Added: CBS reports a June State Department cable flagged 12 suspected chip smugglers moving at least 1.2 billion dollars of hardware to China, and a source says Commerce acted on none; Lutnick calls it fake news.",
+     "text": "Added: Colorado's ADMT and chatbot laws take effect Jan 1 with the attorney general's rules Jan 14, but he will not enforce the ADMT law for three months.",
      "refs": [
-      19
+      21
      ]
     },
     {
-     "text": "Added: Virginia Gov. Spanberger's proposal to let the state restrict AI computing power in a declared emergency, with fines up to 1 million dollars a day. Dropped the TikTok DSA fine (covered in Top 10).",
+     "text": "Added: Nvidia's new compliance terms ask neocloud customers to report suspected export-rule breaches and vet their users (CNBC).",
      "refs": [
-      20
+      22
      ]
     }
    ],
@@ -1577,7 +1576,7 @@
        "refs": [
         19
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Beijing's chip claim, Washington's denial",
@@ -1654,6 +1653,14 @@
        "refs": [
         20
        ],
+       "new": false
+      },
+      {
+       "lead": "Colorado's AI laws start Jan 1, with enforcement on hold",
+       "text": "Colorado's automated decision-making (ADMT) law and chatbot safety law, enacted in May, take effect Jan 1, 2027, and the attorney general's final implementing rules on Jan 14. In a Dec 11 letter, Attorney General Phil Weiser said he will not enforce the ADMT law for its first three months and will then give 60 days to cure violations that are not knowing or repeated, and asked lawmakers to clarify that the laws do not appear to cover government agencies or schools, per an Ogletree Deakins analysis.",
+       "refs": [
+        21
+       ],
        "new": true
       }
      ]
@@ -1669,6 +1676,20 @@
         17
        ],
        "new": false
+      }
+     ]
+    },
+    {
+     "heading": "Industry commitments",
+     "items": [
+      {
+       "lead": "Nvidia makes cloud resellers police export rules",
+       "text": "Nvidia is asking neoclouds, the AI computing providers that rent out its chips, to report any known or suspected breaches of the new US export rules directly to Nvidia and to vet the downstream users of their computing power, CNBC reported after seeing the compliance documents; shipments may be delayed. It follows Commerce Secretary Lutnick's testimony and the reported State Department cable on chip smuggling.",
+       "refs": [
+        22,
+        1
+       ],
+       "new": true
       }
      ]
     },
@@ -1852,6 +1873,20 @@
      "title": "Spanberger seeks power to restrict dangerous AI models in emergencies (Dec 10)",
      "url": "https://virginiamercury.com/2026/12/10/spanberger-seeks-power-to-restrict-dangerous-ai-models-in-emergencies/",
      "kind": "news"
+    },
+    {
+     "n": 21,
+     "outlet": "National Law Review (Ogletree Deakins, analysis)",
+     "title": "Colorado AI rules take effect January 14, 2027, amid AG concerns (Dec 18)",
+     "url": "https://natlawreview.com/article/colorado-ai-rules-take-effect-january-14-2027-amid-ag-concerns",
+     "kind": "analysis"
+    },
+    {
+     "n": 22,
+     "outlet": "Quartz (citing CNBC)",
+     "title": "Nvidia asks AI cloud providers to report export control violations (Dec 18)",
+     "url": "https://qz.com/nvidia-ai-cloud-providers-report-export-violations-121826",
+     "kind": "news"
     }
    ]
   },
@@ -1894,13 +1929,10 @@
    ],
    "whats_new": [
     {
-     "text": "First edition of the Policy Desk: government actions from the past week and what is scheduled through mid-January.",
-     "refs": []
-    },
-    {
-     "text": "Since Friday: senators are discussing a slimmed-down defense bill limited to troop pay raises and military construction; no vote is scheduled.",
+     "text": "The Senate stayed in Saturday with cloture filed on the college sports bill, a health extenders package and the Section 702 extension; no final votes yet, and still no defense bill vote scheduled.",
      "refs": [
-      2
+      15,
+      16
      ]
     }
    ],
@@ -1923,7 +1955,7 @@
         3,
         2
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -1952,13 +1984,14 @@
      "heading": "Moving",
      "items": [
       {
-       "lead": "Surveillance authority extension passes the House",
-       "text": "The House voted 333-88 on Dec 16 to extend Section 702 of the Foreign Intelligence Surveillance Act, which lets agencies collect communications of foreigners abroad without a warrant, to June 17, 2027. The authorization lapsed June 12, 2026, though collection can continue until March 2027 under the surveillance court's existing approval. Senate Majority Leader John Thune said there is no path forward for now, and the bill dies if not passed by Jan 3.",
+       "lead": "Senate works the weekend on three House-passed bills",
+       "text": "The Senate stayed in session Saturday past its Dec 18 target, with cloture filed on three House-passed bills: the Protect College Sports Act as amended by the House (218-205 on Dec 15), a health extenders package (358-6 on Dec 14) that overhauls Medicaid pharmacy reimbursement and expands Medicare Part B coverage of some pharmacist testing and treatment, and a Section 702 surveillance extension to June 17, 2027 (333-88 on Dec 16) with no warrant requirement. Each cloture vote needs 60 votes and can be followed by up to 30 hours of debate; Sen. Mike Lee (R-Utah) has said he will block the 702 extension, and vote order was unsettled. Anything not passed by Jan 3 dies.",
        "refs": [
-        6,
-        3
+        15,
+        16,
+        6
        ],
-       "new": false
+       "new": true
       }
      ]
     },
@@ -2176,11 +2209,25 @@
      "title": "Trump says US will extend trade truce with China (Dec 10)",
      "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china",
      "kind": "news"
+    },
+    {
+     "n": 15,
+     "outlet": "Senate Democrats (floor schedule)",
+     "title": "Schedule for Saturday, December 19, 2026 (cloture filings)",
+     "url": "https://www.democrats.senate.gov/2026/12/18/schedule-for-saturday-december-19-2026",
+     "kind": "primary"
+    },
+    {
+     "n": 16,
+     "outlet": "Political.org",
+     "title": "Senate stays in past Dec. 18 target to take up college sports bill, health package and FISA extension (Dec 19)",
+     "url": "https://political.org/2026/12/19/senate-stays-in-past-dec-18-target-to-take-up-college-sports-bill-health-package-and-fisa-extension/",
+     "kind": "news"
     }
    ]
   },
   "ukraine": {
-   "headline": "Ukraine hit the Crimean Bridge rail line again on Dec 18 and reportedly overnight into Dec 19, part of a campaign ISW says aims to cut Russia's supply to Crimea, while Zelensky pushes for one unbroken Dec 24 to Jan 8 ceasefire the Kremlin has not accepted; the front barely moved (Russia +10.6 km2 in 7 days, per DeepState).",
+   "headline": "Ukraine says it hit a Krasnodar refinery and a Shahed launch base after two nights of strikes on the Crimean Bridge rail line, while holiday pauses from Dec 24 now cover the Black Sea on Russia's terms and Kyiv still seeks one unbroken truce; the front barely moved (Russia +10.6 km2 in 7 days, per DeepState).",
    "read_min": 4,
    "figures": [
     {
@@ -2226,13 +2273,19 @@
    ],
    "whats_new": [
     {
-     "text": "Romanian F-16s shot down a drone over the Black Sea in Romanian airspace on Dec 19, a day after drones hit three ships off its coast; origin not identified.",
+     "text": "Ukraine's General Staff claims hits on the Ilsky refinery and a Shahed launch base at Primorsko-Akhtarsk in Krasnodar Krai overnight into Dec 19 (unverified).",
      "refs": [
-      23
+      24
      ]
     },
     {
-     "text": "No new ISW assessment since the morning edition; DeepState's Dec 19 figures are unchanged (Russia +10.6 km2 in 7 days).",
+     "text": "Holiday pauses: the Kremlin says they cover the Black Sea if Ukraine stages no attacks there; Zelensky says Kyiv will mirror Russia and proposed Abu Dhabi for talks after New Year.",
+     "refs": [
+      25
+     ]
+    },
+    {
+     "text": "No newer ISW assessment yet; DeepState unchanged at Russia +10.6 km2 over 7 days.",
      "refs": [
       2
      ]
@@ -2262,23 +2315,24 @@
       },
       {
        "lead": "Ukraine widens strikes on Russian industry and airbases",
-       "text": "Russian Telegram channels reported explosions and thick smoke at the Rostvertol military helicopter plant in Rostov-on-Don overnight into Dec 19; the governor said six apartment buildings were damaged, and the independent outlet ASTRA assesses the plant was likely hit (not verified). A large fire was reported at the 6.6 million ton Ilsky refinery in Krasnodar Krai late Dec 18, hit before on Nov 16. ISW reports strikes on military airfields in Bryansk and Lipetsk oblasts; Ukraine's General Staff says it hit Seshcha airfield, home to an Il-76 and An-124 transport regiment (Ukrainian claim, extent not given). Russia's MoD claims 180 drones downed over Crimea, Rostov, Krasnodar and the seas overnight (Russian claim).",
+       "text": "Ukraine's General Staff says it hit the Ilsky oil refinery (about 6.6 million tons a year) and a Shahed drone launch base at Primorsko-Akhtarsk, both in Krasnodar Krai, overnight into Dec 19; Russia did not confirm and RFE/RL could not verify (Ukrainian claim). Russian Telegram channels reported explosions at the Rostvertol helicopter plant in Rostov-on-Don the same night, which the independent outlet ASTRA assesses was likely hit. ISW reports strikes on military airfields in Bryansk and Lipetsk oblasts; Russia's MoD claims 180 drones downed overnight (Russian claim).",
        "refs": [
+        24,
         13,
-        14,
         1,
-        6
+        14
        ],
-       "new": false
+       "new": true
       },
       {
        "lead": "Russia's strikes continue, now with helicopters",
-       "text": "Ukraine's Air Force says Russia launched 3 ballistic missiles and 155 drones overnight into Dec 19 and 126 drones were downed, with hits at 14 locations (Ukrainian claim), after 192 drones the night before. Regional officials report 8 killed and 39 injured in a day, including 4 killed in Donetsk Oblast (2 in Kramatorsk) and 1 in Zaporizhzhia; a Ka-52 attack helicopter killed 2 in Sumy Oblast.",
+       "text": "Ukraine's Air Force says Russia launched 3 ballistic missiles and 155 drones overnight into Dec 19 and 126 drones were downed, with hits at 14 locations (Ukrainian claim), after 192 drones the night before. Regional officials report 8 killed and 39 injured in a day, including 4 killed in Donetsk Oblast; a Ka-52 attack helicopter killed 2 in Sumy Oblast. Later on Dec 19 a strike on Zaporizhzhia killed 1 and injured 11, setting a high-rise on fire, per the regional governor.",
        "refs": [
         12,
+        24,
         1
        ],
-       "new": false
+       "new": true
       },
       {
        "lead": "Black Sea: ships hit, then a drone downed over Romania",
@@ -2287,7 +2341,7 @@
         15,
         23
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -2345,12 +2399,13 @@
      "items": [
       {
        "lead": "Kyiv pushes one unbroken holiday ceasefire",
-       "text": "Russia has announced three pauses: 00:01 Dec 24 to midnight Dec 26, 00:01 Dec 31 to 00:01 Jan 2, and 00:01 Jan 6 to 00:01 Jan 8, Moscow time. Zelensky proposed instead one uninterrupted ceasefire from Dec 24 to Jan 8 across all Ukrainian territory and Black Sea waters, says envoy Witkoff will pass it to Moscow, and says he discussed extending it past Jan 8 with Trump. He said he has seen no positive signal; Peskov noted Russia's Defense Ministry terms do not mention the Black Sea, and ISW says the Kremlin keeps rejecting a lasting front-wide ceasefire.",
+       "text": "Russia's three pauses run 00:01 Dec 24 to midnight Dec 26, 00:01 Dec 31 to 00:01 Jan 2, and 00:01 Jan 6 to 00:01 Jan 8, Moscow time. Peskov first said they excluded the Black Sea, then said they cover it as long as Ukraine stages no attacks there; Zelensky says Ukraine will mirror Russia, still wants one uninterrupted ceasefire from Dec 24 to Jan 8 that Witkoff may have passed to Moscow, and proposed Abu Dhabi for the next three-way talks after New Year. He says he has heard no positive signal, and ISW says the Kremlin keeps rejecting a lasting front-wide ceasefire.",
        "refs": [
+        25,
         9,
         1
        ],
-       "new": false
+       "new": true
       },
       {
        "lead": "New US proposals, Moscow says it has not seen them",
@@ -2617,6 +2672,20 @@
      "title": "Romanian F-16 pilots shoot down drone over Black Sea (Dec 19)",
      "url": "https://kyivindependent.com/romanian-f-16-pilots-shoot-down-drone-over-black-sea/",
      "kind": "news"
+    },
+    {
+     "n": 24,
+     "outlet": "RFE/RL",
+     "title": "Russia continues strikes on Zaporizhzhia as Ukraine claims attack on Shahed drone base (Dec 19)",
+     "url": "https://www.rferl.org/a/ukraine-russia-shahed-zaporizhzhya-strikes/33924155.html",
+     "kind": "news"
+    },
+    {
+     "n": 25,
+     "outlet": "The Defense Post",
+     "title": "Zelensky wants holiday ceasefires with Russia extended beyond January 8 (Dec 19)",
+     "url": "https://thedefensepost.com/2026/12/19/zelensky-wants-holiday-ceasefires-with-russia-extended-beyond-january-8/",
+     "kind": "news"
     }
    ],
    "map": {
@@ -2655,13 +2724,13 @@
       "lon": 35.79,
       "level": 3,
       "type": "ground",
-      "note": "ISW (Dec 17) puts Russian forces about 25 km from Zaporizhzhia City, not the under 2 km Belousov claimed; no assaults near Orikhiv on Dec 18, per Ukraine's General Staff, and a strike on Zaporizhzhia killed 1.",
+      "note": "ISW (Dec 17) puts Russian forces about 25 km from Zaporizhzhia City, not the under 2 km Belousov claimed; no assaults near Orikhiv on Dec 18, per Ukraine's General Staff. A strike on Zaporizhzhia on Dec 19 killed 1 and injured 11.",
       "refs": [
        3,
        16,
-       12
+       24
       ],
-      "new": false
+      "new": true
      },
      {
       "name": "Huliaipole",
@@ -2726,16 +2795,17 @@
       "new": false
      },
      {
-      "name": "Ilsky refinery",
+      "name": "Krasnodar Krai: Ilsky refinery",
       "lat": 44.85,
       "lon": 38.56,
-      "level": 1,
+      "level": 2,
       "type": "strike",
-      "note": "A large fire was reported at the 6.6 million ton refinery in Krasnodar Krai late Dec 18 during a Ukrainian attack (unverified).",
+      "note": "Ukraine's General Staff says it hit the Ilsky refinery overnight into Dec 19 and a Shahed launch base at Primorsko-Akhtarsk on the Azov coast (Ukrainian claim, unverified); the refinery had been hit before on Nov 16.",
       "refs": [
+       24,
        14
       ],
-      "new": false
+      "new": true
      }
     ]
    }
@@ -3017,12 +3087,11 @@
    "watch_note": "Tell Claude which artists to add. Seeded from artists you've mentioned before.",
    "whats_new": [
     {
-     "text": "No change: no new Atlanta-area dates from Muse or Last Dinosaurs, and no new big rock or alternative tour stops for Atlanta found since Friday evening.",
-     "refs": []
-    },
-    {
-     "text": "Harry Styles (Mercedes-Benz Stadium, May 21 and 22, 2027) dropped from the new-announcements list; it was announced in September.",
-     "refs": []
+     "text": "No change: no new Atlanta-area dates from Muse or Last Dinosaurs, and no new big rock or alternative Atlanta announcements found since this morning.",
+     "refs": [
+      3,
+      5
+     ]
     }
    ],
    "context": {
@@ -3125,7 +3194,7 @@
    ]
   },
   "dv": {
-   "headline": "Death Valley is quiet: road statuses are unchanged since the park's Dec 17 update, Lake Manly was last reported on the flats Dec 16, and the latest NWS forecast gives the park no rain through Christmas Eve, just a windy Sunday and a cold week.",
+   "headline": "Death Valley is quiet but windy: road statuses are unchanged since the park's Dec 17 update, Lake Manly was last reported on the flats Dec 16, and a Wind Advisory with 50 mph gusts runs Sunday afternoon to Monday morning ahead of a dry, cold week.",
    "read_min": 3,
    "figures": [
     {
@@ -3163,13 +3232,13 @@
    ],
    "whats_new": [
     {
-     "text": "NWS Las Vegas (Dec 18) forecasts no rain or snow for the park through Thursday Dec 24: south winds gusting to 35 mph Sunday with blowing dust Sunday night, then Furnace Creek highs falling from 73 Sunday to about 57 by Tuesday.",
+     "text": "NWS Las Vegas issued a Wind Advisory for the park, 4 pm Sunday to 10 am Monday, with gusts to 50 mph.",
      "refs": [
-      6
+      11
      ]
     },
     {
-     "text": "No change to NPS road statuses: the page is still dated Dec 17, 5:05 pm PT.",
+     "text": "No change to NPS road statuses: still dated Dec 17, 5:05 pm PT.",
      "refs": [
       2
      ]
@@ -3198,16 +3267,17 @@
       },
       {
        "lead": "Roads unchanged since Dec 17",
-       "text": "The park's Dec 17, 5:05 pm PT update still lists three paved closures: Artist's Drive, Badwater Road from Badwater to Shoshone, and Bonnie Clare Road and Scotty's Castle, which has no reopening date. Dante's View, Ubehebe Crater and the North Highway are off the closed list, but the page names no open paved roads, so confirm before driving them. Mosaic, Desolation Canyon, Natural Bridge and Keane Wonder roads are open; Titus Canyon's one-way section and five other canyon and mountain dirt roads stay closed, with caution on all dirt roads.",
+       "text": "Checked this evening, the park's page is still dated Dec 17, 5:05 pm PT and lists three paved closures: Artist's Drive, Badwater Road from Badwater to Shoshone, and Bonnie Clare Road and Scotty's Castle, which has no reopening date. Dante's View, Ubehebe Crater and the North Highway are off the closed list, but the page names no open paved roads, so confirm before driving them. Mosaic, Desolation Canyon, Natural Bridge and Keane Wonder roads are open; Titus Canyon's one-way section and five other canyon and mountain dirt roads stay closed, with caution on all dirt roads.",
        "refs": [
         2
        ],
        "new": false
       },
       {
-       "lead": "Dry, windy Sunday, then a cold week",
-       "text": "The NWS Las Vegas forecast issued Friday Dec 18 has Furnace Creek sunny near 72 today and 73 Sunday, then south winds gusting to 35 mph Sunday afternoon and patchy blowing dust Sunday night. Monday turns breezy and cooler (about 63), and Tuesday through Thursday highs sit near 57 with lows of 36 to 40, and 22 to 25 in the mountains. No rain, snow, watches or warnings for the park.",
+       "lead": "Wind advisory Sunday night, then a cold week",
+       "text": "NWS Las Vegas has a Wind Advisory for the park from 4 pm Sunday to 10 am Monday: south winds 20 to 30 mph with gusts to 50 mph, hard going for high-profile vehicles. Its Dec 18 forecast has Furnace Creek near 73 Sunday with blowing dust Sunday night, then about 63 Monday and highs near 57 Tuesday through Thursday, with lows of 36 to 40 and 22 to 25 in the mountains. No rain or snow is forecast.",
        "refs": [
+        11,
         6
        ],
        "new": true
@@ -3406,6 +3476,13 @@
      "title": "Death Valley's Lake Manly returns as Badwater Road reopens (Dec 9)",
      "url": "https://www.fox5vegas.com/2026/12/09/death-valleys-lake-manly-returns-badwater-road-reopens/",
      "kind": "news"
+    },
+    {
+     "n": 11,
+     "outlet": "NWS Las Vegas (alert text via GovOneStop)",
+     "title": "Wind Advisory for Death Valley National Park, 4 pm Sun Dec 20 to 10 am Mon Dec 21",
+     "url": "https://govonestop.com/nws/california-nevada-moderate-wind-advisory-effective-12192026-1354",
+     "kind": "primary"
     }
    ],
    "roads": {
@@ -3634,30 +3711,30 @@
    }
   },
   "sports": {
-   "headline": "BYU knocked defending champion Indiana out of the playoff 31-21 and gets Georgia in Atlanta on New Year's Day, three more first-round games are today, and the Senate still has not voted on the college sports bill.",
+   "headline": "Iowa upset Tennessee 25-24 and Texas led Boise State 24-0 at half on a CFP Saturday that ends with Texas Tech at Miami tonight; City and Liverpool won to close on Arsenal, and the college sports bill still awaits a Senate vote.",
    "read_min": 2,
    "figures": [
     {
-     "label": "CFP opener",
-     "value": "BYU 31, Indiana 21",
-     "change": "BYU plays Georgia Jan 1, Peach Bowl",
-     "ref": 1,
+     "label": "CFP first round",
+     "value": "Iowa 25, Tenn. 24",
+     "change": "Iowa plays Notre Dame Jan 1, Cotton Bowl",
+     "ref": 12,
      "icon": "scoreboard",
      "accent": "primary"
     },
     {
      "label": "Premier League",
-     "value": "Arsenal +6",
-     "change": "34 pts after 15, over Man City",
-     "ref": 6,
+     "value": "Arsenal +3",
+     "change": "34 pts after 15; City 31 after 16",
+     "ref": 14,
      "icon": "rank",
      "accent": "secondary"
     },
     {
      "label": "La Liga",
-     "value": "Barcelona +8",
-     "change": "48 pts after 17, over Real Madrid",
-     "ref": 8,
+     "value": "Barcelona +11",
+     "change": "51 pts; Real Madrid play Sunday",
+     "ref": 16,
      "icon": "rank",
      "accent": "secondary"
     },
@@ -3665,42 +3742,39 @@
      "label": "Daytona 500",
      "value": "Feb 21",
      "change": "a week later than usual",
-     "ref": 11,
+     "ref": 9,
      "icon": "calendar",
      "accent": "neutral"
     }
    ],
    "whats_new": [
     {
-     "text": "BYU beat defending champion Indiana 31-21 Friday in Provo, helped by a 100-yard interception return, and faces No. 1 Georgia in the Peach Bowl on Jan 1.",
+     "text": "Iowa beat Tennessee 25-24 on a late self-recovered fumble touchdown and plays Notre Dame in the Cotton Bowl; Texas led Boise State 24-0 at half after Madsen's injury.",
      "refs": [
-      1
+      12,
+      13
      ]
     },
     {
-     "text": "No Senate vote yet on the college sports bill as of Saturday morning; a vote is still expected this weekend.",
+     "text": "Haaland's double put City within three of Arsenal and Gakpo's double lifted Liverpool to third; Barcelona won 3-0 for 12 straight.",
      "refs": [
-      4
+      14,
+      15,
+      16
      ]
     },
     {
-     "text": "Correction: Arsenal vs Manchester United is Sunday at 11:30 am ET, not Saturday.",
+     "text": "Senate stayed in Saturday for the college sports bill; no vote yet.",
      "refs": [
-      7
-     ]
-    },
-    {
-     "text": "Barcelona go into the weekend eight points clear in Spain and host Real Sociedad today.",
-     "refs": [
-      8
+      17
      ]
     }
    ],
    "context": {
     "text": "Ohio State's Jeremiah Smith won the Heisman last Saturday, and on Tuesday the House passed the college sports bill 218-205 and sent it back to the Senate. The playoff opened Friday with the defending champion going out in Provo. Outside football it is a quiet stretch: the UFC is on its holiday break and NASCAR and golf are in their offseasons.",
     "refs": [
-     12,
-     13,
+     10,
+     11,
      1
     ]
    },
@@ -3715,23 +3789,24 @@
         1,
         2
        ],
-       "new": true
-      },
-      {
-       "lead": "Three more games today",
-       "text": "Iowa (10-2) at Tennessee (10-2) at noon ET on ABC, Boise State (11-2) at Texas (10-3) at 3:30 on TNT, and Texas Tech (11-2) at Miami (11-2) at 7:30 on TNT. The winners go to the Cotton Bowl against Notre Dame, the Rose Bowl against Wake Forest and the Fiesta Bowl against Utah. The title game is Jan 25 in Las Vegas.",
-       "refs": [
-        3,
-        2
-       ],
        "new": false
       },
       {
-       "lead": "College sports bill still waiting on the Senate",
-       "text": "The House passed the Protect College Sports Act 218-205 on Dec 15, adding a cap on fired coaches' buyouts and a 20% cap on international players per roster. The bill would give the NCAA an antitrust exemption to set and enforce rules on NIL pay, transfers and spending. Majority Leader John Thune filed cloture on Dec 17 and a vote is expected this weekend: if the Senate agrees to the House version it goes to President Trump, who is expected to sign; if it changes the bill, it goes back to a House that is out until after Christmas; if nothing happens, it dies when the session ends Jan 3. The Senate first passed it 77-22 in September.",
+       "lead": "Iowa stuns Tennessee; Texas rolls",
+       "text": "No. 11 Iowa won 25-24 at No. 6 Tennessee when quarterback Hank Brown fumbled into the end zone and recovered it himself for the go-ahead 17-yard touchdown with 2:35 left; Iowa plays No. 3 Notre Dame in the Cotton Bowl on Jan 1 at noon ET. Texas led No. 12 Boise State 24-0 at halftime after Broncos quarterback Maddux Madsen left with an apparent head injury; the final was not in at press time, and the winner gets Wake Forest in the Rose Bowl. Texas Tech (11-2) at Miami (11-2) kicks off at 7:30 pm ET on TNT, the winner facing Utah in the Fiesta Bowl.",
        "refs": [
-        4,
-        5
+        12,
+        13,
+        2
+       ],
+       "new": true
+      },
+      {
+       "lead": "College sports bill still waiting on the Senate",
+       "text": "The House passed the Protect College Sports Act 218-205 on Dec 15, adding a cap on fired coaches' buyouts and a 20% cap on international players per roster; the bill would give the NCAA an antitrust exemption to set and enforce rules on NIL pay, transfers and spending. The Senate stayed in Saturday to take it up, but the House version needs 60 votes for cloture and can then take up to 30 hours of debate, so final passage could slip into next week; if the Senate agrees it goes to President Trump, and if nothing happens it dies Jan 3.",
+       "refs": [
+        17,
+        4
        ],
        "new": true
       }
@@ -3741,19 +3816,21 @@
      "heading": "Soccer",
      "items": [
       {
-       "lead": "Arsenal six clear going into the weekend",
-       "text": "Arsenal have 34 points from 15 games, ahead of Manchester City (28), Brighton (27) and Liverpool (26). Today City host Hull at 10 am ET and Liverpool host Tottenham at 12:30 pm ET; Arsenal host Manchester United on Sunday at 11:30 am ET.",
+       "lead": "City and Liverpool close on Arsenal",
+       "text": "Manchester City beat Hull 2-1 on two Erling Haaland goals, his 14th and 15th of the league season, to move within three points of Arsenal (34), and Liverpool beat Tottenham 2-1 with two Cody Gakpo goals to go third, five points back. Arsenal host Manchester United on Sunday at 11:30 am ET.",
        "refs": [
-        6,
-        7
+        14,
+        15,
+        5
        ],
        "new": true
       },
       {
-       "lead": "Barcelona eight clear in Spain",
-       "text": "Barcelona lead La Liga with 48 points from 17 games, eight ahead of Real Madrid and 13 ahead of Atletico. Barcelona host Real Sociedad today, Real Madrid play at Deportivo on Sunday night, and Athletic Club vs Real Betis on Monday closes Spain's 2026.",
+       "lead": "Barcelona end 2026 with 12 straight wins",
+       "text": "Barcelona beat Real Sociedad 3-0, with Raphinha scoring twice in the first five minutes, for a 12th consecutive win. They reach 51 points, 11 ahead of Real Madrid, who play at Deportivo on Sunday night.",
        "refs": [
-        8
+        16,
+        6
        ],
        "new": true
       }
@@ -3766,7 +3843,7 @@
        "lead": "Heavyweights in Ghana on Sunday",
        "text": "Jarrell Miller fights Tony Yoka over 12 rounds at the Grand Arena in Accra on Sunday, with the main card around 7 pm ET on DAZN.",
        "refs": [
-        9
+        7
        ],
        "new": false
       },
@@ -3774,7 +3851,7 @@
        "lead": "UFC on break",
        "text": "The UFC is off for the holidays and returns Jan 16 in Dallas, with Yair Rodriguez against Steve Garcia.",
        "refs": [
-        10
+        8
        ],
        "new": false
       }
@@ -3787,10 +3864,10 @@
        "lead": "Sunday",
        "text": "Arsenal vs Manchester United at 11:30 am ET; Miller vs Yoka main card around 7 pm ET.",
        "refs": [
-        7,
-        9
+        5,
+        7
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "New Year's",
@@ -3799,15 +3876,15 @@
         3,
         1
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Further out",
        "text": "UFC Dallas Jan 16, the CFP title game Jan 25 in Las Vegas, and the Daytona 500 on Feb 21.",
        "refs": [
-        10,
+        8,
         2,
-        11
+        9
        ],
        "new": false
       }
@@ -3838,78 +3915,106 @@
     },
     {
      "n": 4,
-     "outlet": "WVVA",
-     "title": "Senate expected to vote on college sports overhaul this weekend (Dec 19)",
-     "url": "https://www.wvva.com/2026/12/19/senate-expected-vote-college-sports-overhaul-this-weekend/",
-     "kind": "news"
-    },
-    {
-     "n": 5,
      "outlet": "Clerk of the House",
      "title": "Roll Call 364: S. 4668, Protect College Sports Act, on passage (Dec 15)",
      "url": "https://clerk.house.gov/evs/2026/roll364",
      "kind": "us_official"
     },
     {
-     "n": 6,
-     "outlet": "Football Web Pages",
-     "title": "Premier League fixtures Dec 19, 2026 and table",
-     "url": "https://www.footballwebpages.co.uk/premier-league/20261219",
-     "kind": "news"
-    },
-    {
-     "n": 7,
+     "n": 5,
      "outlet": "t-online",
      "title": "Arsenal vs Manchester United, Premier League matchday 16, Dec 20, 2026",
      "url": "https://www.t-online.de/sport/live-ticker/fussball/premier-league/sdc_fm-58672/arsenal-manunited-premier-league-im-liveticker.html",
      "kind": "news"
     },
     {
-     "n": 8,
+     "n": 6,
      "outlet": "The Hans India",
      "title": "La Liga 2026/27: Barcelona host Real Sociedad as Madrid clubs face away tests (Dec 18)",
      "url": "https://www.thehansindia.com/sports/la-liga-202627-barcelona-host-real-sociedad-as-madrid-clubs-face-away-tests-1152676",
      "kind": "news"
     },
     {
-     "n": 9,
+     "n": 7,
      "outlet": "Boxing News",
      "title": "Jarrell Miller vs Tony Yoka, Accra, Dec 20, 2026",
      "url": "https://boxingnews.com/event/jarrell-miller-vs-tony-yoka-2026-12-20",
      "kind": "news"
     },
     {
-     "n": 10,
+     "n": 8,
      "outlet": "Cageside Press",
      "title": "Fights join Rodriguez-Garcia UFC Dallas card",
      "url": "https://cagesidepress.com/2026/11/19/fights-join-rodriguez-garcia-ufc-dallas-card/",
      "kind": "news"
     },
     {
-     "n": 11,
+     "n": 9,
      "outlet": "NASCAR.com",
      "title": "NASCAR reveals initial on-track schedule for 2027 Daytona Speedweeks",
      "url": "https://www.nascar.com/news-media/2026/12/10/nascar-reveals-initial-on-track-schedule-for-2027-daytona-speedweeks/",
      "kind": "primary"
     },
     {
-     "n": 12,
+     "n": 10,
      "outlet": "AP via OPB",
      "title": "Ohio State's Jeremiah Smith is the fifth true wide receiver to win the Heisman Trophy",
      "url": "https://www.opb.org/article/2026/12/12/ohio-state-s-jeremiah-smith-is-the-fifth-true-wide-receiver-to-win-the-heisman-trophy/",
      "kind": "wire"
     },
     {
-     "n": 13,
+     "n": 11,
      "outlet": "The Hill",
      "title": "House passes Protect College Sports Act, sending bill back to Senate",
      "url": "https://thehill.com/homenews/house/6283784-house-passes-protect-college-sports-ncaa/amp/",
+     "kind": "news"
+    },
+    {
+     "n": 12,
+     "outlet": "College Football Playoff",
+     "title": "CFP First Round recap: No. 11 Iowa at No. 6 Tennessee (Dec 19)",
+     "url": "https://collegefootballplayoff.com/sports/2026/12/19/R1-iowa-at-tenn",
+     "kind": "primary"
+    },
+    {
+     "n": 13,
+     "outlet": "ESPN",
+     "title": "Boise State quarterback Madsen injured in first half of CFP game at Texas (Dec 19)",
+     "url": "https://www.espn.com/college-football/story/_/id/50831216/boise-state-quarterback-maddux-madsen-injured-texas",
+     "kind": "news"
+    },
+    {
+     "n": 14,
+     "outlet": "NBC Sports",
+     "title": "Manchester City 2-1 Hull City: recap (Dec 19)",
+     "url": "https://www.nbcsports.com/soccer/live/manchester-city-vs-hull-city-live-updates-score-goals-highlights-2026-december-19",
+     "kind": "news"
+    },
+    {
+     "n": 15,
+     "outlet": "Sky Sports",
+     "title": "Liverpool 2-1 Tottenham: Cody Gakpo scores twice as Reds go third (Dec 19)",
+     "url": "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600",
+     "kind": "news"
+    },
+    {
+     "n": 16,
+     "outlet": "beIN Sports",
+     "title": "Barcelona vs Real Sociedad (3-0): Raphinha scores twice as Barca end 2026 with 12 consecutive wins",
+     "url": "https://www.beinsports.com/en-us/soccer/la-liga/articles/all-goals-barcelona-vs-real-sociedad-laliga-2026-12-19",
+     "kind": "news"
+    },
+    {
+     "n": 17,
+     "outlet": "Political.org",
+     "title": "Senate stays in past Dec. 18 target to take up college sports bill, health package and FISA extension (Dec 19)",
+     "url": "https://political.org/2026/12/19/senate-stays-in-past-dec-18-target-to-take-up-college-sports-bill-health-package-and-fisa-extension/",
      "kind": "news"
     }
    ]
   },
   "soccer": {
-   "headline": "Inter won 5-1 at Lecce to stay five points behind Serie A leaders Lazio, Roma host Juventus this afternoon, and Italy and Ukraine both drew five-team Euro 2028 qualifying groups that start in March.",
+   "headline": "Lazio lead Serie A by five over Inter after Milan were held 1-1 by Como and Juventus won 3-0 in Rome; Italy and Ukraine open Euro 2028 qualifying in March.",
    "read_min": 3,
    "figures": [
     {
@@ -3947,29 +4052,10 @@
    ],
    "whats_new": [
     {
-     "text": "Inter won 5-1 at Lecce Friday, with two goals from Nicolo Barella, to stay five points behind Lazio, who won 6-2 at Frosinone earlier in the evening.",
+     "text": "Milan drew 1-1 with Como and Juventus won 3-0 at Roma, so Inter stay second, five behind Lazio, with Milan third on 35.",
      "refs": [
-      1,
-      3
-     ]
-    },
-    {
-     "text": "Added: the Euro 2028 qualifying draw (Dec 6, Belfast) put Italy with Bosnia and Herzegovina, Albania, Finland and Andorra, and Ukraine with Greece, Hungary, Kazakhstan and Liechtenstein.",
-     "refs": [
-      5,
-      6
-     ]
-    },
-    {
-     "text": "Correction: Roma vs Juventus is today at 2:45 pm ET, not Sunday.",
-     "refs": [
-      4
-     ]
-    },
-    {
-     "text": "Polissya go into the Ukrainian winter break seven points clear.",
-     "refs": [
-      7
+      17,
+      18
      ]
     }
    ],
@@ -4005,7 +4091,7 @@
        "refs": [
         5
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Mancini's rebuild",
@@ -4028,16 +4114,17 @@
         1,
         2
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Lazio rout Frosinone",
-       "text": "The unbeaten leaders won 6-2 at Frosinone on Friday, with Nicolo Rovella scoring twice. Milan host Como and Roma host Juventus today, and Atalanta host Napoli on Sunday.",
+       "text": "The unbeaten leaders won 6-2 at Frosinone on Friday, with Nicolo Rovella scoring twice. On Saturday Milan drew 1-1 with Como (Christian Pulisic, then Nico Paz) and sit third on 35, and Juventus won 3-0 at Roma through Kolo Muani, a Woltemade penalty and Francisco Conceicao, Roma's third straight league defeat and first home league loss of 2026. Atalanta host Napoli on Sunday.",
        "refs": [
         3,
-        4
+        17,
+        18
        ],
-       "new": false
+       "new": true
       },
       {
        "lead": "Catanzaro in form",
@@ -4045,7 +4132,7 @@
        "refs": [
         8
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -4059,7 +4146,7 @@
         6,
         13
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -4073,7 +4160,7 @@
         7,
         16
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -4082,7 +4169,7 @@
      "items": [
       {
        "lead": "Serie A this weekend (ET)",
-       "text": "Today: Milan vs Como at noon, Roma vs Juventus at 2:45 pm. Sunday: Fiorentina vs Bologna at 6:30 am, Atalanta vs Napoli at 2:45 pm.",
+       "text": "Sunday: Fiorentina vs Bologna at 6:30 am, Atalanta vs Napoli at 2:45 pm.",
        "refs": [
         4
        ],
@@ -4221,6 +4308,20 @@
      "title": "Polissya knock Shakhtar off the top of the UPL",
      "url": "https://sport.znaj.ua/576887-polissya-skinulo-shahtar-z-vershini-upl-yakiy-rozgrom-zrobiv-zhitomirciv-liderami",
      "kind": "news"
+    },
+    {
+     "n": 17,
+     "outlet": "ESPN",
+     "title": "Milan 1-1 Como (Dec 19, 2026) game analysis",
+     "url": "https://www.espn.com/soccer/report/_/gameId/401875044",
+     "kind": "news"
+    },
+    {
+     "n": 18,
+     "outlet": "Football Italia",
+     "title": "Roma 0-3 Juventus: Giallorossi crisis (Dec 19)",
+     "url": "https://football-italia.net/serie-a-roma-0-3-juventus-giallorossi-crisis/",
+     "kind": "news"
     }
    ]
   },
@@ -4261,33 +4362,7 @@
      "accent": "primary"
     }
    ],
-   "whats_new": [
-    {
-     "text": "Gladiators beat Greenville 4-0 Friday behind Ethan Haider's 36-save shutout, ending a five-game losing streak; they are now 9-16-1-1.",
-     "refs": [
-      2,
-      1
-     ]
-    },
-    {
-     "text": "Rock Lobsters won 7-4 at Quad City Friday on a Daniil Glukharev hat trick, ending a five-game losing streak.",
-     "refs": [
-      3
-     ]
-    },
-    {
-     "text": "No NHL announcement on Atlanta since Friday: no application accepted, no vote, no award.",
-     "refs": [
-      7
-     ]
-    },
-    {
-     "text": "Carolina won 4-3 in overtime at Colorado and lead the NHL with 57 points; Nashville is 18-10-7.",
-     "refs": [
-      11
-     ]
-    }
-   ],
+   "whats_new": [],
    "context": {
     "text": "Both local teams went into the weekend on five-game losing streaks and both broke them Friday night. On the NHL front, the December board meeting reached no conclusion on a second Texas team and put the franchise price at up to $3.5 billion; Atlanta remains an expression of interest with no formal application.",
     "refs": [
@@ -4307,7 +4382,7 @@
         2,
         1
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -4321,7 +4396,7 @@
         3,
         6
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -4357,7 +4432,7 @@
        "refs": [
         11
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "The parent club",
@@ -4365,7 +4440,7 @@
        "refs": [
         11
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -4474,7 +4549,7 @@
    ]
   },
   "dolphins": {
-   "headline": "Still 1-12 and No. 1 in the 2027 draft order, Miami plays at Green Bay Sunday at 1 pm ET; Malik Willis starts if activated from injured reserve by Saturday's 4 pm ET deadline, otherwise Kyle McCord does, and next week's Chargers game is a draft-order showdown.",
+   "headline": "Still 1-12 and No. 1 in the 2027 draft order, Miami plays at Green Bay Sunday at 1 pm ET with Malik Willis back from injured reserve to start against his old team, and next week's Chargers game is a draft-order showdown.",
    "read_min": 2,
    "figures": [
     {
@@ -4512,7 +4587,7 @@
    ],
    "whats_new": [
     {
-     "text": "Hafley says Willis starts over McCord if activated from injured reserve by the 4 pm ET Saturday deadline.",
+     "text": "Willis was activated from injured reserve Saturday and is set to start at Green Bay.",
      "refs": [
       9
      ]
@@ -4553,8 +4628,8 @@
        "new": false
       },
       {
-       "lead": "Willis questionable for Lambeau",
-       "text": "Willis, back from core muscle surgery and on injured reserve since Week 9, was limited in practice all week and is listed questionable with a groin injury. Hafley said Friday that Willis starts over Kyle McCord if he is activated; the deadline is 4 pm ET Saturday, and if he is not activated, McCord makes a sixth straight start and Willis aims for next week.",
+       "lead": "Willis activated to face his old team",
+       "text": "Miami activated Malik Willis from injured reserve on Saturday and removed him from the injury report, so he returns after a five-game absence with a core injury; Hafley had said Willis starts over Kyle McCord if activated. Willis has completed 58.2% of his passes for 1,396 yards, 6 touchdowns and 6 interceptions this season, and in 2024-25 at Green Bay he completed nearly 79% with no interceptions in 11 appearances.",
        "refs": [
         9,
         8
@@ -4683,10 +4758,10 @@
     },
     {
      "n": 9,
-     "outlet": "CBS Sports (RotoWire)",
-     "title": "Dolphins' Kyle McCord: Would not start if Willis activated from IR (Dec 18)",
-     "url": "https://www.cbssports.com/fantasy/football/news/dolphins-kyle-mccord-would-not-start-if-willis-activated-from-ir/",
-     "kind": "news"
+     "outlet": "AP (via ABC News)",
+     "title": "Dolphins activate Malik Willis from injured reserve, a sign he'll play vs. Packers on Sunday (Dec 19)",
+     "url": "https://abcnews.com/Sports/wireStory/dolphins-activate-malik-willis-injured-reserve-sign-hell-139063830",
+     "kind": "wire"
     }
    ],
    "roster": {
@@ -5321,14 +5396,7 @@
      "accent": "primary"
     }
    ],
-   "whats_new": [
-    {
-     "text": "Aaron Wiggins is now out tonight (was day-to-day); Orlando is also missing Isaac, Penda and Nelson besides Banchero and Wagner, and Carter Jr. is day-to-day.",
-     "refs": [
-      13
-     ]
-    }
-   ],
+   "whats_new": [],
    "context": {
     "text": "Over the past week Atlanta went 2-2: knocked out of the NBA Cup semifinal by Boston, a road win at Portland that cost them Jalen Johnson to an ankle sprain, a lopsided loss at Phoenix without him, then a second-half comeback at Denver.",
     "refs": [
@@ -5371,7 +5439,7 @@
         13,
         9
        ],
-       "new": true
+       "new": false
       }
      ]
     },

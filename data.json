@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-19T08:49:56-05:00",
- "run": "Morning",
+ "updated": "2026-12-19T12:40:34-05:00",
+ "run": "Midday",
  "tabs": {
   "top": {
-   "headline": "Stocks closed the week up about 3% and the 10y held at 4.98% with a January Fed hike largely priced, while Houthi strikes on Saudi energy sites and drone hits on ships in Romanian waters widened the threat to shipping, and Ukraine hit the Crimean Bridge rail line again.",
+   "headline": "Stocks closed the week up about 3% and the 10y held at 4.98% with a January Fed hike largely priced, while Houthi strikes on Saudi energy sites and drone attacks off Romania, where F-16s downed a drone Saturday, widened the threat to shipping.",
    "read_min": 4,
    "figures": [
     {
@@ -41,36 +41,15 @@
    ],
    "whats_new": [
     {
-     "text": "Oil settled Friday at $87.80 Brent and $80.69 WTI, below the intraday quotes in the last version, as the Houthis claimed strikes on Saudi oil, gas and power sites.",
+     "text": "Romanian F-16s shot down a drone that entered Romanian airspace over the Black Sea on Saturday, a day after drones hit three ships off its coast; the Defense Ministry did not say where it came from.",
      "refs": [
-      1,
-      3
-     ]
-    },
-    {
-     "text": "Drones hit three merchant ships in Romanian waters; foreign ministers of eight countries in Berlin called for an end to attacks on commercial shipping.",
-     "refs": [
-      3
-     ]
-    },
-    {
-     "text": "Ukraine struck the Crimean Bridge rail line again; ISW confirms limited damage from the Dec 17-18 strike and a second wave was reported early Dec 19.",
-     "refs": [
-      15,
       16
      ]
     },
     {
-     "text": "France's parliament passed its 2027 budget.",
+     "text": "Otherwise quiet: markets are closed for the weekend, and no confirmation yet that Japan's cabinet adopted its defense plan.",
      "refs": [
-      3,
-      13
-     ]
-    },
-    {
-     "text": "Commerce is reported to be adding 47 entities to its trade blacklist. Dropped: the defense bill, Russia missile-industry and Philippine vice president items (stale or settled).",
-     "refs": [
-      1
+      5
      ]
     }
    ],
@@ -94,14 +73,14 @@
         4,
         1
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Drones hit ships in NATO waters again",
-       "text": "Drones struck three merchant ships in Romanian waters, and one captain is missing, Reuters reported. It follows three vessels hit near Sulina on Nov 14, when Romania tied the attacks to Russia's war against Ukraine and said it would act with NATO allies. Foreign ministers of eight countries meeting in Berlin called for an end to attacks on commercial shipping in the Black Sea, Hormuz and the Red Sea.",
+       "text": "Drones struck three merchant ships in Romanian waters on Dec 18, and one captain is missing, Reuters reported; Bucharest blamed Russia. On Saturday Romanian F-16s shot down a drone that entered Romanian airspace over the Black Sea, origin not identified. Foreign ministers of eight countries meeting in Berlin called for an end to attacks on commercial shipping in the Black Sea, Hormuz and the Red Sea.",
        "refs": [
         3,
-        5
+        16
        ],
        "new": true
       },
@@ -109,8 +88,8 @@
        "lead": "Japan plans a 66 trillion yen defense buildup",
        "text": "Prime Minister Takaichi's government announced on Dec 11 about 66.3 trillion yen of defense spending for FY2027 to FY2031, more than 1.5 times the current plan, aiming for defense-related spending near 3% of GDP by FY2031; the cabinet was scheduled to adopt the revised security documents on Dec 18, but adoption was not yet confirmed in reports found this morning. Reuters says the plan prepares industry for a long conflict, including wartime factory conversion and mass drone production. A corporate tax increase is the funding backstop, which matters for JGB supply.",
        "refs": [
+        5,
         6,
-        7,
         3
        ],
        "new": false
@@ -119,17 +98,17 @@
        "lead": "Ukraine keeps hitting the Crimean Bridge rail line",
        "text": "ISW says a Ukrainian strike overnight Dec 17-18 did limited damage to the bridge's rail section and ties it to a campaign to cut Russia's supply lines to occupied Crimea; Crimea's occupation head said rail traffic was suspended, and residents reported a second wave of strikes early Dec 19 (damage unverified). Road traffic has been halted since a Nov 17 strike, so Russia's land route through southern Ukraine carries more of the load.",
        "refs": [
-        15,
-        16
+        14,
+        15
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "EU opens the last of Ukraine's accession talks",
        "text": "On Dec 18 the EU opened cluster 4 (green agenda and connectivity) and cluster 5 (agriculture and cohesion) with Ukraine and Moldova, so all six clusters and all 33 chapters are now open, with benchmarks set for closing them. Hungary and Slovakia had dropped their blocks on Dec 17.",
        "refs": [
-        8,
-        9
+        7,
+        8
        ],
        "new": false
       },
@@ -137,7 +116,7 @@
        "lead": "Brussels fines TikTok 1.9 billion euros",
        "text": "The European Commission fined TikTok 1.9 billion euros, the largest penalty yet under the Digital Services Act, finding that infinite scroll, autoplay and other design features are addictive and harmful for its roughly 190 million EU users. TikTok says it will appeal.",
        "refs": [
-        10
+        9
        ],
        "new": false
       }
@@ -153,14 +132,14 @@
         1,
         2
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "BoJ hikes to a 31-year high",
        "text": "The Bank of Japan raised its policy rate 25 bp to 1.5% on Friday, the highest since 1995 and its third hike of 2026, in a 7-2 vote with two members preferring a pause, and signaled more hikes in 2027 if its forecasts hold. The JGB 10y rose to about 2.70%, while the yen weakened, with dollar-yen ending near 161.7.",
        "refs": [
+        10,
         11,
-        12,
         1
        ],
        "new": false
@@ -170,18 +149,18 @@
        "text": "France's parliament passed the 2027 budget, Macron's last before the presidential election, removing a source of risk for French bonds. It targets a deficit of 5% of GDP from an expected 5.4% this year, but debt still rises to about 122% of GDP, so ING sees no fiscal turnaround (analysis).",
        "refs": [
         3,
-        13
+        12
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Chips to China: more curbs, more scrutiny",
        "text": "Commerce is reported to be adding 47 entities to its trade blacklist, and a senator asked agencies to preserve Nvidia-related records. This follows Commerce Secretary Lutnick's Thursday testimony that 127,000 Nvidia H200 chips went to China under license. The US-China tariff truce expires Jan 10.",
        "refs": [
         1,
-        14
+        13
        ],
-       "new": true
+       "new": false
       }
      ]
     }
@@ -217,86 +196,86 @@
     },
     {
      "n": 5,
-     "outlet": "Romania Insider",
-     "title": "Romania calls for NATO support after three commercial vessels hit by drones in Black Sea waters (Nov 16)",
-     "url": "https://www.romania-insider.com/society/romania-calls-nato-support-three-commercial-vessels-hit",
-     "kind": "news"
-    },
-    {
-     "n": 6,
      "outlet": "Korea Herald",
      "title": "Cabinet to adopt revised security documents Friday (Japan, Dec 18)",
      "url": "https://biz.heraldcorp.com/article/10973341",
      "kind": "news"
     },
     {
-     "n": 7,
+     "n": 6,
      "outlet": "The Defense Post",
      "title": "Japan security overhaul: drafts approved, Cabinet approval expected Dec 18",
      "url": "https://thedefensepost.com/2026/12/17/japan-security-overhaul/",
      "kind": "news"
     },
     {
-     "n": 8,
+     "n": 7,
      "outlet": "European Western Balkans",
      "title": "EU opens negotiations with Ukraine and Moldova on the final accession clusters (Dec 18)",
      "url": "https://europeanwesternbalkans.com/2026/12/18/eu-opens-negotiations-with-ukraine-and-moldova-on-the-final-accession-clusters/",
      "kind": "news"
     },
     {
-     "n": 9,
+     "n": 8,
      "outlet": "IntelliNews",
      "title": "EU clears Ukraine, Moldova to open final accession clusters as Hungary, Slovakia relent",
      "url": "https://www.intellinews.com/eu-clears-ukraine-moldova-to-open-final-accession-clusters-as-hungary-slovakia-relent/",
      "kind": "news"
     },
     {
-     "n": 10,
+     "n": 9,
      "outlet": "Il Post",
      "title": "La Commissione Europea ha multato TikTok per 1,9 miliardi di euro (Dec 17)",
      "url": "https://www.ilpost.it/2026/12/17/tiktok-multa-commissione-europea-dipendenza/",
      "kind": "news"
     },
     {
-     "n": 11,
+     "n": 10,
      "outlet": "Trading Economics",
      "title": "Bank of Japan raises key rate to 1.5% (Dec 18, 2026)",
      "url": "https://tradingeconomics.com/japan/interest-rate",
      "kind": "news"
     },
     {
-     "n": 12,
+     "n": 11,
      "outlet": "Trading Economics",
      "title": "Japan 10-year JGB yield after BoJ hike (Dec 18)",
      "url": "https://tradingeconomics.com/japan/government-bond-yield",
      "kind": "news"
     },
     {
-     "n": 13,
+     "n": 12,
      "outlet": "ING Think",
      "title": "France's 2027 budget looks set to pass, but offers no fiscal turnaround (Dec 14)",
      "url": "https://think.ing.com/articles/frances-2027-budget-looks-set-to-pass-but-offers-no-fiscal-turnaround/",
      "kind": "analysis"
     },
     {
-     "n": 14,
+     "n": 13,
      "outlet": "Fortune",
      "title": "Lutnick says Alice Huang will be indicted 'very soon' as Sen. Andy Kim calls on him to resign",
      "url": "https://fortune.com/2026/12/17/lutnick-bessent-greer-megaspeed-senate-banking-hearing-nvidia-china/",
      "kind": "news"
     },
     {
-     "n": 15,
+     "n": 14,
      "outlet": "ISW (via Kyiv Post)",
      "title": "Russian Offensive Campaign Assessment, December 18, 2026 (key takeaways)",
      "url": "https://www.kyivpost.com/post/93412",
      "kind": "independent"
     },
     {
-     "n": 16,
+     "n": 15,
      "outlet": "Euromaidan Press",
      "title": "Kerch bridge rail arch still standing after five or six hits, subscribers tell Crimean channel (Dec 18)",
      "url": "https://euromaidanpress.com/2026/12/18/kerch-bridge-rail-arch-still-standing-after-five-or-six-hits-subscribers-tell-crimean-channel/",
+     "kind": "news"
+    },
+    {
+     "n": 16,
+     "outlet": "Kyiv Independent",
+     "title": "Romanian F-16 pilots shoot down drone over Black Sea (Dec 19)",
+     "url": "https://kyivindependent.com/romanian-f-16-pilots-shoot-down-drone-over-black-sea/",
      "kind": "news"
     }
    ]
@@ -386,39 +365,7 @@
      "accent": "neutral"
     }
    ],
-   "whats_new": [
-    {
-     "text": "Correction: Brent settled Friday at $87.80 (+$0.09) and WTI at $80.69 (-$0.22); the last version's $90.48 and $81.60 were intraday quotes.",
-     "refs": [
-      1
-     ]
-    },
-    {
-     "text": "Settlement detail: 2y 4.813%, 10y 4.975%, 30y 5.369%; CME FedWatch shows 21 bp of hiking priced for January, 39 bp by March and 57 bp by September. Williams said policy needs to be more restrictive.",
-     "refs": [
-      1
-     ]
-    },
-    {
-     "text": "Japan's cabinet was set to adopt a 66.3 trillion yen five-year defense plan on Friday, with a possible corporate tax increase to fund it.",
-     "refs": [
-      21
-     ]
-    },
-    {
-     "text": "France's parliament passed the 2027 budget, which targets a 5% of GDP deficit.",
-     "refs": [
-      13,
-      12
-     ]
-    },
-    {
-     "text": "Added: Chile's surprise hike to 4.75% and Argentina's Q3 GDP drop of 1.6% q/q; dropped stale items on retail sales, CPI, payrolls, CCC stress and Brazil's Copom.",
-     "refs": [
-      16
-     ]
-    }
-   ],
+   "whats_new": [],
    "context": {
     "text": "The week was a round trip in rates: the 10y fell to a three-month low near 4.84% on Dec 15 on AI-funding and hike fears, then a chip-led equity rebound, firm core data and higher oil took it back to 4.98%, up 10 bp on the week with the 2y up 6 bp. Global tightening resumed with the ECB on Thursday and the BoJ on Friday, while the BoE held 5-4. HY OAS widened to 391 bp on Dec 15 and was back to 371 bp by Dec 17, and the dollar logged its eighth straight weekly gain.",
     "refs": [
@@ -438,7 +385,7 @@
         1,
         2
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Williams: policy needs to be more restrictive",
@@ -446,7 +393,7 @@
        "refs": [
         1
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Fed at 4.00-4.25%, funding calm",
@@ -464,7 +411,7 @@
         1,
         9
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -488,7 +435,7 @@
         17,
         1
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -511,7 +458,7 @@
        "refs": [
         21
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "ECB at 2.75%, Bund at 3.18%",
@@ -529,7 +476,7 @@
         11,
         1
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "France passes its 2027 budget",
@@ -538,7 +485,7 @@
         13,
         12
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -561,7 +508,7 @@
        "refs": [
         16
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -576,7 +523,7 @@
         13,
         22
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Stocks extend the rebound",
@@ -585,7 +532,7 @@
         1,
         2
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Dollar: eight weeks up",
@@ -594,7 +541,7 @@
         2,
         1
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -610,7 +557,7 @@
         3,
         19
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Tue Dec 22",
@@ -621,7 +568,7 @@
         20,
         19
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Wed Dec 23",
@@ -631,7 +578,7 @@
         19,
         1
        ],
-       "new": true
+       "new": false
       }
      ]
     }
@@ -1581,22 +1528,15 @@
    ],
    "whats_new": [
     {
-     "text": "Senators are discussing a 'skinny' defense bill with troop pay raises and military construction; reporting on it does not mention the chip export provisions, Armed Services Chairman Wicker wants the full bill, and no vote is scheduled.",
+     "text": "Added: CBS reports a June State Department cable flagged 12 suspected chip smugglers moving at least 1.2 billion dollars of hardware to China, and a source says Commerce acted on none; Lutnick calls it fake news.",
      "refs": [
-      5
+      19
      ]
     },
     {
-     "text": "Anthropic and OpenAI responded to the four-state suit over frontier AI; no judge or hearing date has been reported.",
+     "text": "Added: Virginia Gov. Spanberger's proposal to let the state restrict AI computing power in a declared emergency, with fines up to 1 million dollars a day. Dropped the TikTok DSA fine (covered in Top 10).",
      "refs": [
-      13
-     ]
-    },
-    {
-     "text": "Added to the calendar: the EU's comment deadline of Jan 8 on its AI Act deepfake and child-abuse-material bans, and Georgia's Jan 11 session start.",
-     "refs": [
-      17,
-      11
+      20
      ]
     }
    ],
@@ -1620,7 +1560,7 @@
         5,
         6
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Lutnick on the record",
@@ -1630,6 +1570,14 @@
         2
        ],
        "new": false
+      },
+      {
+       "lead": "Diplomats flagged chip smugglers, Commerce did not act (reported)",
+       "text": "CBS News reported a June 2026 State Department cable documenting at least 1.2 billion dollars of restricted chips and hardware, including Nvidia Blackwell Ultra processors, reaching China over 18 months through networks in and around Taiwan; it named 12 suspected smuggling companies and recommended adding them to the Entity List. A source told CBS that Commerce took no action on any of the 12, and Commerce added no entities for more than 13 months until it blacklisted Megaspeed in November. Lutnick called the report 'fake news' and says enforcement has strengthened.",
+       "refs": [
+        19
+       ],
+       "new": true
       },
       {
        "lead": "Beijing's chip claim, Washington's denial",
@@ -1645,7 +1593,7 @@
        "refs": [
         7
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Where preemption stands",
@@ -1668,13 +1616,13 @@
         11,
         10
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Chatbot law already on the books",
        "text": "SB 540, signed by Gov. Kemp this year, takes effect July 1, 2027. It requires chatbot disclosures, age verification in some situations, privacy tools and steps to protect minors, enforced by the attorney general with civil penalties of up to 10,000 dollars per knowing violation.",
        "refs": [
-        19
+        18
        ],
        "new": false
       }
@@ -1690,7 +1638,7 @@
         13,
         14
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "New York probes Nvidia's board",
@@ -1699,6 +1647,14 @@
         15
        ],
        "new": false
+      },
+      {
+       "lead": "Virginia wants emergency power over AI compute",
+       "text": "Gov. Abigail Spanberger (D) proposed on Dec 10 that Virginia be able to restrict computing power for 'dangerous' AI models during a declared state of emergency, with fines of up to 1 million dollars a day for defying an order; her office calls it the first such power in the country. The package also includes safety testing and incident reporting for frontier developers, attorney general penalties of up to 1 million dollars per AI-generated child sexual abuse image, and a right to sue over deceptive deepfakes. Spanberger says the aim is AI developed 'safely and responsibly'; no bill numbers or industry response have been reported.",
+       "refs": [
+        20
+       ],
+       "new": true
       }
      ]
     },
@@ -1711,14 +1667,6 @@
        "refs": [
         16,
         17
-       ],
-       "new": true
-      },
-      {
-       "lead": "Record DSA fine for TikTok",
-       "text": "The European Commission fined TikTok 1.9 billion euros under the Digital Services Act, finding that infinite scroll, autoplay and other design features make the app addictive for its roughly 190 million EU users. It is the largest DSA fine so far, and TikTok says it will appeal. The EU is regulating algorithmic feed design through the DSA rather than the AI Act.",
-       "refs": [
-        18
        ],
        "new": false
       }
@@ -1734,7 +1682,7 @@
         4,
         2
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "EU comment deadline Jan 8",
@@ -1742,7 +1690,7 @@
        "refs": [
         17
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Georgia, from Jan 11",
@@ -1886,16 +1834,23 @@
     },
     {
      "n": 18,
-     "outlet": "Il Post",
-     "title": "La Commissione Europea ha multato TikTok per 1,9 miliardi di euro (Dec 17)",
-     "url": "https://www.ilpost.it/2026/12/17/tiktok-multa-commissione-europea-dipendenza/",
+     "outlet": "Privacy Daily",
+     "title": "Georgia AI Chatbots Bill Signed, Will Take Effect July 2027 (May 13)",
+     "url": "https://privacy-daily.com/article/2026/05/13/georgia-ai-chatbots-bill-signed-will-take-effect-july-2027-2605130044",
      "kind": "news"
     },
     {
      "n": 19,
-     "outlet": "Privacy Daily",
-     "title": "Georgia AI Chatbots Bill Signed, Will Take Effect July 2027 (May 13)",
-     "url": "https://privacy-daily.com/article/2026/05/13/georgia-ai-chatbots-bill-signed-will-take-effect-july-2027-2605130044",
+     "outlet": "IBTimes (citing CBS News)",
+     "title": "U.S. diplomats flagged 12 suspected Nvidia chip smugglers; Commerce took no action: report (Dec 17)",
+     "url": "https://ibtimes.com/state-department-china-ai-chip-smuggling-3811000",
+     "kind": "news"
+    },
+    {
+     "n": 20,
+     "outlet": "Virginia Mercury",
+     "title": "Spanberger seeks power to restrict dangerous AI models in emergencies (Dec 10)",
+     "url": "https://virginiamercury.com/2026/12/10/spanberger-seeks-power-to-restrict-dangerous-ai-models-in-emergencies/",
      "kind": "news"
     }
    ]
@@ -2271,59 +2226,15 @@
    ],
    "whats_new": [
     {
-     "text": "ISW says Ukraine's multi-axis strike on the Crimean (Kerch) Bridge overnight Dec 17-18 did limited damage to the railway section and fits a campaign to cut supply lines to Crimea; Crimea's occupation head said traffic was suspended, and local channels reported a second wave of strikes overnight into Dec 19 (damage unverified).",
+     "text": "Romanian F-16s shot down a drone over the Black Sea in Romanian airspace on Dec 19, a day after drones hit three ships off its coast; origin not identified.",
      "refs": [
-      1,
-      7,
-      8
+      23
      ]
     },
     {
-     "text": "Zelensky proposed one unbroken ceasefire from Dec 24 to Jan 8, Black Sea included, in place of Russia's three short pauses, and says he raised going past Jan 8 with Trump; Peskov noted Russia's terms do not mention the Black Sea, and ISW says the Kremlin keeps rejecting a lasting front-wide ceasefire.",
+     "text": "No new ISW assessment since the morning edition; DeepState's Dec 19 figures are unchanged (Russia +10.6 km2 in 7 days).",
      "refs": [
-      9,
-      1
-     ]
-    },
-    {
-     "text": "Peskov said on Dec 18 that Moscow knows nothing of the new US peace proposals Witkoff and Kushner handed Ukraine at the Dec 16 Belarus border meeting.",
-     "refs": [
-      11,
-      10
-     ]
-    },
-    {
-     "text": "Putin raised Russia's authorized military strength to 2,443,830, including 1,552,700 service members, on Dec 18.",
-     "refs": [
-      5,
-      1
-     ]
-    },
-    {
-     "text": "Overnight into Dec 19 Russia launched 3 ballistic missiles and 155 drones, 126 drones downed (Ukrainian Air Force claim); 8 killed and 39 injured across Ukraine in a day, and a Ka-52 helicopter attack killed 2 in Sumy Oblast.",
-     "refs": [
-      12
-     ]
-    },
-    {
-     "text": "Ukraine reportedly hit the Rostvertol helicopter plant in Rostov-on-Don and the Ilsky refinery (both unverified), and ISW reports strikes on airfields in Bryansk and Lipetsk oblasts.",
-     "refs": [
-      13,
-      14,
-      1
-     ]
-    },
-    {
-     "text": "Drones hit three merchant ships off Romania's coast on Dec 18; Romania's Foreign Ministry blamed Russia.",
-     "refs": [
-      15
-     ]
-    },
-    {
-     "text": "Ukraine's National Guard commander claims Dobropillia is cleared of Russian troops; Valerii Zaluzhnyi resigned as ambassador to the UK.",
-     "refs": [
-      6,
-      17
+      2
      ]
     }
    ],
@@ -2347,7 +2258,7 @@
         7,
         8
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Ukraine widens strikes on Russian industry and airbases",
@@ -2358,7 +2269,7 @@
         1,
         6
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Russia's strikes continue, now with helicopters",
@@ -2367,13 +2278,14 @@
         12,
         1
        ],
-       "new": true
+       "new": false
       },
       {
-       "lead": "Drone strikes on ships off a NATO coast",
-       "text": "Drones hit three merchant ships off Romania on Dec 18, including the Panama-flagged Oris Sofi, set on fire about 13 km from Sulina while bound for Ukraine's Izmail port; its 14 crew were rescued. Romanian authorities did not say where the drones came from, but the Foreign Ministry blamed Russia for 'yet another irresponsible escalation'.",
+       "lead": "Black Sea: ships hit, then a drone downed over Romania",
+       "text": "Drones hit three merchant ships off Romania on Dec 18, including the Panama-flagged Oris Sofi, set on fire about 13 km from Sulina while bound for Ukraine's Izmail port; its 14 crew were rescued, and Romania's Foreign Ministry blamed Russia for 'yet another irresponsible escalation'. Around 4 pm local time on Dec 19, Romanian F-16s shot down a drone that entered Romanian airspace over the Black Sea; the Defense Ministry did not identify its origin. President Nicusor Dan said ports now have surveillance cameras that can detect underwater drones and radar coverage has been expanded.",
        "refs": [
-        15
+        15,
+        23
        ],
        "new": true
       }
@@ -2389,7 +2301,7 @@
         1,
         3
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "DeepState: a near-frozen front",
@@ -2398,7 +2310,7 @@
         2,
         3
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Ukrainian gains north of Kharkiv and near Lyman",
@@ -2407,7 +2319,7 @@
         1,
         16
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Ukraine claims Dobropillia cleared",
@@ -2415,7 +2327,7 @@
        "refs": [
         6
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Zaporizhzhia axis",
@@ -2438,7 +2350,7 @@
         9,
         1
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "New US proposals, Moscow says it has not seen them",
@@ -2447,7 +2359,7 @@
         10,
         11
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Zaluzhnyi quits London post",
@@ -2455,7 +2367,7 @@
        "refs": [
         17
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -2469,7 +2381,7 @@
         5,
         1
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Recruiting slows as bonuses climb",
@@ -2478,7 +2390,7 @@
         6,
         3
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Hard count of Russian dead",
@@ -2495,7 +2407,7 @@
         22,
         6
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -2509,7 +2421,7 @@
         20,
         19
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "22nd sanctions package in force",
@@ -2517,7 +2429,7 @@
        "refs": [
         18
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Russia's war economy under strain",
@@ -2539,7 +2451,7 @@
        "refs": [
         1
        ],
-       "new": true
+       "new": false
       }
      ]
     }
@@ -2698,6 +2610,13 @@
      "title": "General Staff: Russia has lost 1,694,757 troops in Ukraine since Feb. 24, 2022 (Dec 19)",
      "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-694-757-troops-in-ukraine-since-feb-24-2022/",
      "kind": "news"
+    },
+    {
+     "n": 23,
+     "outlet": "Kyiv Independent",
+     "title": "Romanian F-16 pilots shoot down drone over Black Sea (Dec 19)",
+     "url": "https://kyivindependent.com/romanian-f-16-pilots-shoot-down-drone-over-black-sea/",
+     "kind": "news"
     }
    ],
    "map": {
@@ -2715,7 +2634,7 @@
        7,
        8
       ],
-      "new": true
+      "new": false
      },
      {
       "name": "Kostiantynivka",
@@ -2768,7 +2687,7 @@
        1,
        16
       ],
-      "new": true
+      "new": false
      },
      {
       "name": "North of Kharkiv",
@@ -2780,7 +2699,7 @@
       "refs": [
        1
       ],
-      "new": true
+      "new": false
      },
      {
       "name": "Dobropillia",
@@ -2792,7 +2711,7 @@
       "refs": [
        6
       ],
-      "new": true
+      "new": false
      },
      {
       "name": "Rostov-on-Don (Rostvertol)",
@@ -2804,7 +2723,7 @@
       "refs": [
        13
       ],
-      "new": true
+      "new": false
      },
      {
       "name": "Ilsky refinery",
@@ -2816,7 +2735,7 @@
       "refs": [
        14
       ],
-      "new": true
+      "new": false
      }
     ]
    }
@@ -4555,7 +4474,7 @@
    ]
   },
   "dolphins": {
-   "headline": "Still 1-12 and No. 1 in the 2027 draft order after the Chargers fell to 2-12 Thursday, Miami plays at Green Bay Sunday at 1 pm ET with Malik Willis questionable and not yet activated from injured reserve; next week's game against the Chargers is a draft-order showdown.",
+   "headline": "Still 1-12 and No. 1 in the 2027 draft order, Miami plays at Green Bay Sunday at 1 pm ET; Malik Willis starts if activated from injured reserve by Saturday's 4 pm ET deadline, otherwise Kyle McCord does, and next week's Chargers game is a draft-order showdown.",
    "read_min": 2,
    "figures": [
     {
@@ -4593,9 +4512,9 @@
    ],
    "whats_new": [
     {
-     "text": "The Chargers lost to the 49ers Thursday and are 2-12, so Miami stays alone at No. 1 in the draft order, with the Dolphins and Chargers meeting in Week 16.",
+     "text": "Hafley says Willis starts over McCord if activated from injured reserve by the 4 pm ET Saturday deadline.",
      "refs": [
-      2
+      9
      ]
     }
    ],
@@ -4618,7 +4537,7 @@
         2,
         5
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -4635,12 +4554,12 @@
       },
       {
        "lead": "Willis questionable for Lambeau",
-       "text": "Willis, back from core muscle surgery and on injured reserve since Week 9, was limited in practice all week and is listed questionable with a groin injury; he has not been activated. Hafley says Willis has to physically be able to play and it depends on how he feels. McCord would make a sixth straight start if Willis cannot go.",
+       "text": "Willis, back from core muscle surgery and on injured reserve since Week 9, was limited in practice all week and is listed questionable with a groin injury. Hafley said Friday that Willis starts over Kyle McCord if he is activated; the deadline is 4 pm ET Saturday, and if he is not activated, McCord makes a sixth straight start and Willis aims for next week.",
        "refs": [
-        7,
+        9,
         8
        ],
-       "new": false
+       "new": true
       },
       {
        "lead": "Injuries",
@@ -4671,7 +4590,7 @@
        "refs": [
         2
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "McCord audition",
@@ -4760,6 +4679,13 @@
      "outlet": "WPTV",
      "title": "Dolphins QB Malik Willis day-to-day as Miami prepares for Hafley's homecoming test in Green Bay (Dec 16)",
      "url": "https://www.wptv.com/sports/football/dolphins/dolphins-qb-malik-willis-day-to-day-as-miami-prepares-for-hafleys-homecoming-test-in-green-bay",
+     "kind": "news"
+    },
+    {
+     "n": 9,
+     "outlet": "CBS Sports (RotoWire)",
+     "title": "Dolphins' Kyle McCord: Would not start if Willis activated from IR (Dec 18)",
+     "url": "https://www.cbssports.com/fantasy/football/news/dolphins-kyle-mccord-would-not-start-if-willis-activated-from-ir/",
      "kind": "news"
     }
    ],
@@ -5013,14 +4939,7 @@
      "accent": "neutral"
     }
    ],
-   "whats_new": [
-    {
-     "text": "Sports Business Journal reports the Mets floated a 40 million dollar a year asking price for the next Citi Field naming-rights deal, double what Citi pays now (reported, not a deal).",
-     "refs": [
-      10
-     ]
-    }
-   ],
+   "whats_new": [],
    "context": {
     "text": "The past week was about labor, not players: MLB and the union met twice after the lockout began, made progress only on side issues such as discipline, betting and transactions, and remain split on a hard cap. Talks now break until January, and House Democrats have asked MLB for team financial data by Dec 23.",
     "refs": [
@@ -5090,7 +5009,7 @@
        "refs": [
         10
        ],
-       "new": true
+       "new": false
       }
      ]
     }
@@ -5366,7 +5285,7 @@
    }
   },
   "hawks": {
-   "headline": "Idle Friday, the 16-10 Hawks sit fourth in the East and host a short-handed Orlando tonight at 7 pm ET, still without Jalen Johnson and CJ McCollum, with Oklahoma City in Atlanta on Sunday.",
+   "headline": "The 16-10 Hawks, fourth in the East, host a short-handed 14-12 Orlando tonight at 7 pm ET without Jalen Johnson, CJ McCollum or Aaron Wiggins, with Oklahoma City in Atlanta on Sunday.",
    "read_min": 2,
    "figures": [
     {
@@ -5404,13 +5323,7 @@
    ],
    "whats_new": [
     {
-     "text": "Hawks did not play Friday; they are fourth in the East, a half game ahead of 16-11 Detroit.",
-     "refs": [
-      2
-     ]
-    },
-    {
-     "text": "Tonight vs Orlando: Johnson, McCollum, Gueye, Newell and Veesaar are out and Aaron Wiggins is day-to-day; Orlando is without Paolo Banchero and Franz Wagner.",
+     "text": "Aaron Wiggins is now out tonight (was day-to-day); Orlando is also missing Isaac, Penda and Nelson besides Banchero and Wagner, and Carter Jr. is day-to-day.",
      "refs": [
       13
      ]
@@ -5435,7 +5348,7 @@
         2,
         8
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -5453,7 +5366,7 @@
       },
       {
        "lead": "Injury list for Orlando",
-       "text": "Jalen Johnson (left ankle sprain, expected out at least 10 to 14 days), CJ McCollum (calf), Mouhamed Gueye, Asa Newell (foot) and Henri Veesaar (torn ACL) are out tonight, and bench scorer Aaron Wiggins is day-to-day. Johnson will be reevaluated after the initial window.",
+       "text": "Jalen Johnson (left ankle sprain, expected out at least 10 to 14 days), CJ McCollum (calf), Mouhamed Gueye, Asa Newell (foot), Henri Veesaar (torn ACL) and now bench scorer Aaron Wiggins are out tonight. Johnson will be reevaluated after the initial window. Orlando (14-12) is without Paolo Banchero, Franz Wagner, Jonathan Isaac, Noah Penda and Izaiyah Nelson, with Wendell Carter Jr. day-to-day.",
        "refs": [
         13,
         9
@@ -5490,7 +5403,7 @@
         13,
         3
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -5511,7 +5424,7 @@
        "refs": [
         2
        ],
-       "new": true
+       "new": false
       }
      ]
     }

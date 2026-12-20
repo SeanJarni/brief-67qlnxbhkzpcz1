@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-20T12:40:28-05:00",
- "run": "Midday",
+ "updated": "2026-12-20T18:40:34-05:00",
+ "run": "Evening",
  "tabs": {
   "top": {
-   "headline": "The Senate passed China chip export curbs by unanimous consent early Sunday, sending them to a House vote Monday, while a Houthi drone hit a Jeddah gas facility and Iran says four more tankers burned in Hormuz; crude reopens Sunday evening into a holiday week where Wednesday's PCE tests a market pricing a January Fed hike.",
+   "headline": "Crude opened about 2 dollars lower near 88 dollars Sunday evening despite a weekend of attacks from a Houthi drone on a Jeddah gas facility to a drone strike that briefly halted pumping at Iraq's Basra terminal and two more claimed tanker blasts in Hormuz; the House votes Monday on the Senate's China chip export package, and Wednesday's PCE tests a market pricing a January Fed hike.",
    "read_min": 4,
    "figures": [
     {
@@ -32,31 +32,30 @@
     },
     {
      "label": "Brent",
-     "value": "$87.80",
-     "change": "Dec 18 settle per Newsquawk; reopens Sun evening",
-     "ref": 1,
+     "value": "~$88",
+     "change": "Sun evening open, about -$2 vs Fri (FX Leaders)",
+     "ref": 22,
      "icon": "drop",
      "accent": "alert"
     }
    ],
    "whats_new": [
     {
-     "text": "The Senate passed the Export Controls Modernization Act, bundling the Chip Security, AI OVERWATCH and MATCH Acts, by unanimous consent early Sunday; the House is expected to take it up Monday under a two-thirds rule.",
+     "text": "A drone hit a tanker in a Basra ship-to-ship transfer area Sunday and Iraq halted crude pumping there as a precaution; no attacker named.",
      "refs": [
-      19,
-      20
+      21
      ]
     },
     {
-     "text": "Iran's Revolutionary Guard navy says four tankers doing ship-to-ship crude transfers were hit by explosions in the eastern Strait of Hormuz since early Saturday; no ships named and not independently verified.",
+     "text": "Iran's Revolutionary Guard navy reports two more tanker explosions in and near the Strait of Hormuz Sunday, after four Saturday; unverified.",
      "refs": [
-      17
+      21
      ]
     },
     {
-     "text": "Ukraine's General Staff now claims the Crimean Bridge rail section was hit 20 times with Flamingo and Neptune missiles and is unusable; Russia has not commented.",
+     "text": "Brent opened about 2 dollars lower near 88 dollars Sunday evening, per FX Leaders.",
      "refs": [
-      18
+      22
      ]
     }
    ],
@@ -82,11 +81,13 @@
        "new": false
       },
       {
-       "lead": "Gulf ship attacks at a wartime high",
-       "text": "Risk firm Orbital counts 15 merchant ships struck in the Gulf Dec 12-18, and UKMTO puts Hormuz traffic about 80% below pre-war levels. Iran's Revolutionary Guard navy says four more tankers doing what it calls unauthorized ship-to-ship crude transfers were hit by explosions in the eastern strait since early Saturday, blaming mines; it named no ships and the claims are unverified. Iran says it has begun breaking the US naval blockade of its ports and Trump says he is no longer seeking a deal. Gulf oil exports are back to roughly 80% of pre-war levels via the strait and pipelines, which has kept Brent near 90 dollars rather than far higher.",
+       "lead": "Gulf attacks spread to Iraq's Basra terminal",
+       "text": "A drone hit the tanker SHT2 in a Basra ship-to-ship transfer area in Iraqi waters on Sunday, and crude pumping there was halted as a precaution; Iraq named no attacker and said it is unclear how exports will be affected (Reuters via Euronews). Iran's Revolutionary Guard navy says two more tankers exploded Sunday, one north of Ghanam Island and one in the western Strait of Hormuz, after four it reported Saturday, blaming mines; no ships were named and the claims are unverified. Risk firm Orbital counted 15 merchant ships struck in the Gulf Dec 12-18, and UKMTO puts Hormuz traffic about 80% below pre-war levels. Brent opened about 2 dollars lower near 88 dollars Sunday evening, per FX Leaders, so the weekend did not add a fresh risk premium.",
        "refs": [
+        21,
         5,
-        17
+        17,
+        22
        ],
        "new": true
       },
@@ -98,7 +99,7 @@
         4,
         9
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Japan adopts a 66 trillion yen defense buildup",
@@ -158,7 +159,7 @@
         19,
         20
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Farm bill heads to Trump",
@@ -311,11 +312,25 @@
      "title": "Senate passes bipartisan AI chip export controls targeting China, sends package to House (Dec 20)",
      "url": "https://www.foxbusiness.com/politics/senate-passes-bipartisan-ai-chip-export-controls-targeting-china-sends-package-house",
      "kind": "news"
+    },
+    {
+     "outlet": "Euronews (citing Reuters)",
+     "title": "Drone strike halts oil pumping in Basra as IRGC reports tanker blasts in the Strait of Hormuz (Dec 20)",
+     "url": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor",
+     "kind": "news",
+     "n": 21
+    },
+    {
+     "outlet": "FX Leaders",
+     "title": "Brent and WTI crude oil reverse gains as global supply and US PCE weigh (Dec 20)",
+     "url": "https://www.fxleaders.com/news/2026/12/20/brent-and-wti-crude-oil-reverse-gains-monday-as-global-supply-and-us-pce-weigh/",
+     "kind": "news",
+     "n": 22
     }
    ]
   },
   "markets": {
-   "headline": "Treasuries head into the holiday week near their highs, 10y 4.98% with about 21 bp of January hiking priced; the weekend risk sits in oil after a Houthi drone hit a Jeddah gas facility and Iran claimed four more tanker blasts in Hormuz, and Wednesday's PCE and GDP are the week's real test.",
+   "headline": "Treasuries head into the holiday week near their highs, 10y 4.98% with about 21 bp of January hiking priced; crude shrugged off weekend attacks from Jeddah to Basra and Hormuz, with Brent opening about 2 dollars lower near 88 dollars, so Wednesday's PCE and GDP remain the week's real test.",
    "read_min": 4,
    "figures": [
     {
@@ -392,31 +407,30 @@
     },
     {
      "label": "Brent",
-     "value": "$87.80",
-     "change": "+$0.09 settle Dec 18 (Newsquawk; The National shows $90.02)",
-     "ref": 1,
+     "value": "~$88",
+     "change": "Sun evening open, about -$2 vs Fri (FX Leaders)",
+     "ref": 25,
      "icon": "drop",
      "accent": "alert"
     }
    ],
    "whats_new": [
     {
-     "text": "Iran's Revolutionary Guard navy says four tankers doing ship-to-ship crude transfers were hit by explosions in the eastern Strait of Hormuz since early Saturday, blaming mines; no ships named, unverified. Adds to the Jeddah strike as a test for crude at Sunday evening's open.",
+     "text": "Brent opened about 2 dollars lower near 88 dollars Sunday evening (FX Leaders), suggesting Friday's close was above 90 dollars; Monday's settle replaces the figure row.",
      "refs": [
-      23
+      25
      ]
     },
     {
-     "text": "Brent's Friday close differs by source: Newsquawk shows a 87.80 dollar settle, The National 90.02 dollars and a 5.5% weekly gain; the figure row keeps Newsquawk until Monday's settle clarifies.",
+     "text": "A drone hit a tanker in a Basra ship-to-ship transfer area Sunday and Iraq halted crude pumping there as a precaution; export impact unclear.",
      "refs": [
-      1,
       24
      ]
     },
     {
-     "text": "The Senate passed China chip export curbs, including the MATCH Act aimed at allied chip-tool sales, by unanimous consent; House vote expected Monday. Relevant to Nvidia and chip-equipment names when trading opens.",
+     "text": "Iran's Revolutionary Guard navy reports two more tanker explosions Sunday in and near Hormuz, after four Saturday; unverified.",
      "refs": [
-      25
+      24
      ]
     }
    ],
@@ -483,15 +497,6 @@
         1
        ],
        "new": false
-      },
-      {
-       "lead": "Micron: AI demand meets financing limits",
-       "text": "Micron's fiscal Q1 revenue was a record 63.6 billion dollars and it guided Q2 to 68 billion, but its CEO said data center financing and export-control licensing are weighing on demand. The stock lagged again Friday and Micron filed a mixed shelf registration, a reminder that AI capex is increasingly funded in debt and capital markets.",
-       "refs": [
-        14,
-        1
-       ],
-       "new": false
       }
      ]
     },
@@ -502,7 +507,7 @@
        "lead": "BoJ hikes to 1.5%, yen still weak",
        "text": "The Bank of Japan raised its policy rate 25 bp to 1.5% on Friday, the highest since 1995, in a 7-2 vote with Asada and Sato preferring a hold, and said it will keep raising rates if its outlook holds. The JGB 10y rose about 4 bp to 2.70%, but the yen weakened, with dollar-yen ending near 161.70; a March hike is about 60% priced and June fully. Tokyo December CPI is due Thursday.",
        "refs": [
-        15,
+        14,
         6,
         1,
         9
@@ -513,7 +518,7 @@
        "lead": "Japan's defense plan adds to JGB supply questions",
        "text": "Japan's cabinet adopted revised security documents on Dec 18: about 66.3 trillion yen of defense spending for FY2027 to FY2031, more than 1.5 times the current 43 trillion yen plan, and about 20 trillion yen in FY2031 alone, roughly 3% of GDP. Funding is to come mainly from higher tax revenue and spending reforms, with a corporate tax increase as a backstop.",
        "refs": [
-        16
+        15
        ],
        "new": false
       },
@@ -521,7 +526,7 @@
        "lead": "ECB at 2.75%, Bund at 3.18%",
        "text": "The ECB raised its deposit rate 25 bp to 2.75% on Thursday, effective Dec 23, its third hike of 2026, and staff now see inflation at 3.1% in 2026 and 2027 and at target only in 2029. Guidance stays meeting by meeting. The Bund 10y held near 3.18% Friday.",
        "refs": [
-        17,
+        16,
         5
        ],
        "new": false
@@ -530,7 +535,7 @@
        "lead": "UK: hold, then hot retail sales",
        "text": "The BoE held at 4% on Thursday in a 5-4 vote, with four members voting for 4.25%, and left a February hike open. Friday's November retail sales rose 0.3% m/m against a 0.3% drop expected, and MPC member Mann said a tighter stance is warranted. Final Q3 GDP is due Tuesday.",
        "refs": [
-        18,
+        17,
         1
        ],
        "new": false
@@ -539,8 +544,8 @@
        "lead": "France passes its 2027 budget",
        "text": "France's parliament passed the 2027 budget, Macron's last before the presidential election, which Reuters says reassured investors. It targets a deficit of 5% of GDP from an expected 5.4% in 2026, while debt still rises to about 122% of GDP, so ING sees no fiscal turnaround (analysis).",
        "refs": [
-        19,
-        20
+        18,
+        19
        ],
        "new": false
       }
@@ -550,13 +555,13 @@
      "heading": "Other movers",
      "items": [
       {
-       "lead": "Oil: weekend escalation from Jeddah to Hormuz",
-       "text": "Crude settled Friday at WTI 80.69 dollars and Brent 87.80 per Newsquawk, while The National reports Brent at 90.02 dollars, up 5.5% on the week; the sources disagree on the level. Over the weekend the Houthis declared Saudi Red Sea ports targets and on Sunday the coalition said a Houthi drone hit an LPG facility in Jeddah, with no damage reported. Iran's Revolutionary Guard navy says four tankers doing ship-to-ship transfers were hit by explosions in the eastern Strait of Hormuz since early Saturday (unverified), after Orbital counted 15 ships struck in the Gulf Dec 12-18.",
+       "lead": "Oil: opens lower despite the weekend attacks",
+       "text": "Brent opened about 2 dollars lower near 88 dollars Sunday evening, per FX Leaders, which puts Friday's close above 90 dollars, in line with The National (90.02) rather than Newsquawk's 87.80 settle; the IEA's surplus outlook is still the counterweight to Gulf risk. The weekend brought a Houthi drone hit on an LPG facility in Jeddah, a drone strike on a tanker in a Basra transfer area that briefly halted Iraqi crude pumping there (Reuters via Euronews), and Iran's Revolutionary Guard reporting two more tanker blasts in Hormuz on Sunday after four Saturday (unverified). Orbital counted 15 ships struck in the Gulf Dec 12-18.",
        "refs": [
-        1,
-        24,
+        25,
+        22,
         8,
-        23,
+        24,
         11
        ],
        "new": true
@@ -574,9 +579,9 @@
        "lead": "Chips: Senate passes export curbs",
        "text": "The Senate passed the Export Controls Modernization Act by unanimous consent early Sunday, bundling the Chip Security, AI OVERWATCH and MATCH Acts; MATCH would press allied toolmakers to match US curbs on chipmaking equipment sales to China. The House is expected to vote Monday under a two-thirds rule, and the White House has not said whether Trump would sign.",
        "refs": [
-        25
+        23
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Dollar: eight weeks up",
@@ -598,7 +603,7 @@
        "refs": [
         8,
         9,
-        21,
+        20,
         3
        ],
        "new": false
@@ -607,8 +612,8 @@
        "lead": "Tue Dec 22",
        "text": "Conference Board consumer confidence at 10:00 ET (November 103.3) and the Richmond Fed index. Treasury auctions 13 billion dollars of 20-year bonds and runs a 10-20y liquidity-support buyback. UK final Q3 GDP and November public borrowing; RBA minutes.",
        "refs": [
+        20,
         21,
-        22,
         9
        ],
        "new": false
@@ -619,8 +624,8 @@
        "refs": [
         10,
         9,
-        21,
-        22
+        20,
+        21
        ],
        "new": false
       },
@@ -729,87 +734,87 @@
     },
     {
      "n": 14,
-     "outlet": "StockAnalysis",
-     "title": "Micron revenue grows 366% to $63.6B and guides to $68B, shares fall after hours",
-     "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/",
-     "kind": "news"
-    },
-    {
-     "n": 15,
      "outlet": "Trading Economics",
      "title": "Bank of Japan raises key rate to 1.5% (Dec 18, 2026)",
      "url": "https://tradingeconomics.com/japan/interest-rate",
      "kind": "news"
     },
     {
-     "n": 16,
+     "n": 15,
      "outlet": "The Defense Post",
      "title": "Japan adopts new defense strategy with $411B five-year spending plan (Dec 18)",
      "url": "https://thedefensepost.com/2026/12/18/japan-new-defense-strategy/",
      "kind": "news"
     },
     {
-     "n": 17,
+     "n": 16,
      "outlet": "ZeroHedge",
      "title": "ECB hikes to 2.75% as expected, now sees inflation above target until 2029",
      "url": "https://www.zerohedge.com/markets/ecb-hikes-275-expected-now-sees-inflation-above-target-until-2029-lagarde-leaves-2027",
      "kind": "news"
     },
     {
-     "n": 18,
+     "n": 17,
      "outlet": "MLQ.ai",
      "title": "Bank of England holds Bank Rate at 4% in knife-edge 5-4 vote, warns February hike remains possible",
      "url": "https://mlq.ai/news/bank-of-england-holds-bank-rate-at-4-in-knife-edge-5-4-vote-warns-february-hike-remains-possible/",
      "kind": "news"
     },
     {
-     "n": 19,
+     "n": 18,
      "outlet": "Reuters (via Devdiscourse)",
      "title": "Reuters World News Summary (Dec 19)",
      "url": "https://www.devdiscourse.com/article/international/4023264-reuters-world-news-summary",
      "kind": "wire"
     },
     {
-     "n": 20,
+     "n": 19,
      "outlet": "ING Think",
      "title": "France's 2027 budget looks set to pass, but offers no fiscal turnaround (Dec 14)",
      "url": "https://think.ing.com/articles/frances-2027-budget-looks-set-to-pass-but-offers-no-fiscal-turnaround/",
      "kind": "analysis"
     },
     {
-     "n": 21,
+     "n": 20,
      "outlet": "FinancialJuice",
      "title": "Week Ahead: Economic Indicators 21st - 25th December (US)",
      "url": "https://features.financialjuice.com/2026/12/18/week-ahead-economic-indicators-21st-25th-december-us/",
      "kind": "news"
     },
     {
-     "n": 22,
+     "n": 21,
      "outlet": "Trading Economics",
      "title": "Week Ahead - Dec 21st",
      "url": "https://tradingeconomics.com/articles/12182026183700.htm",
      "kind": "news"
     },
     {
-     "n": 23,
-     "outlet": "Daily Sabah (agencies)",
-     "title": "Houthi drone hits Jeddah gas firm while tanker blasts rock Hormuz (Dec 20)",
-     "url": "https://www.dailysabah.com/world/mid-east/houthi-drone-hits-jeddah-gas-firm-while-tanker-blasts-rock-hormuz",
-     "kind": "news"
-    },
-    {
-     "n": 24,
+     "n": 22,
      "outlet": "The National",
      "title": "Oil prices on pace for 5 per cent weekly gain as Iran escalates Hormuz attacks (Dec 18)",
      "url": "https://www.thenationalnews.com/business/energy/2026/12/18/oil-prices-on-pace-for-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/",
      "kind": "news"
     },
     {
-     "n": 25,
+     "n": 23,
      "outlet": "Fox Business",
      "title": "Senate passes bipartisan AI chip export controls targeting China, sends package to House (Dec 20)",
      "url": "https://www.foxbusiness.com/politics/senate-passes-bipartisan-ai-chip-export-controls-targeting-china-sends-package-house",
      "kind": "news"
+    },
+    {
+     "outlet": "Euronews (citing Reuters)",
+     "title": "Drone strike halts oil pumping in Basra as IRGC reports tanker blasts in the Strait of Hormuz (Dec 20)",
+     "url": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor",
+     "kind": "news",
+     "n": 24
+    },
+    {
+     "outlet": "FX Leaders",
+     "title": "Brent and WTI crude oil reverse gains as global supply and US PCE weigh (Dec 20)",
+     "url": "https://www.fxleaders.com/news/2026/12/20/brent-and-wti-crude-oil-reverse-gains-monday-as-global-supply-and-us-pce-weigh/",
+     "kind": "news",
+     "n": 25
     }
    ]
   },
@@ -1667,23 +1672,7 @@
      "accent": "secondary"
     }
    ],
-   "whats_new": [
-    {
-     "text": "The Senate passed the Export Controls Modernization Act (S. 6088) by unanimous consent early Sunday, bundling the AI OVERWATCH, Chip Security and MATCH Acts that had ridden on the failed defense bill; no recorded vote.",
-     "refs": [
-      18,
-      19,
-      20
-     ]
-    },
-    {
-     "text": "The House is expected to take up the package Monday under suspension, needing two-thirds; it must pass identical text before the bill goes to Trump, and the White House has not stated a position.",
-     "refs": [
-      20,
-      21
-     ]
-    }
-   ],
+   "whats_new": [],
    "context": {
     "text": "The week moved the AI fight from who writes the rules to chip exports and the courts. Commerce Secretary Lutnick confirmed under oath on Dec 17 that 127,000 Nvidia H200 chips went to China under license, and four states asked a federal judge to supervise frontier AI developers. Congress's chip curbs failed with the defense bill in both chambers, then passed the Senate on their own by unanimous consent on Sunday, leaving a single House vote before this Congress ends Jan 3.",
     "refs": [
@@ -1705,7 +1694,7 @@
         19,
         20
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "House vote Monday decides whether it becomes law",
@@ -1715,7 +1704,7 @@
         21,
         20
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Chip EQUIP Act heads to Trump",
@@ -1819,7 +1808,7 @@
         2,
         20
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "EU comment deadline Jan 8",
@@ -2037,31 +2026,9 @@
    ],
    "whats_new": [
     {
-     "text": "The Senate failed 56-42 at 3:36 am Sunday to advance the defense bill, four short of 60, and wrapped up votes for the year.",
+     "text": "No major government actions that affect you since the last update; no signing or veto of the four bills sent to Trump was reported by Sunday evening, and the House meets Monday for its last day.",
      "refs": [
-      1,
       2
-     ]
-    },
-    {
-     "text": "Passed overnight and sent to Trump: the Protect College Sports Act 71-27, the Section 702 extension to June 17, 2027 73-25, and the health extenders package by voice vote.",
-     "refs": [
-      4,
-      5,
-      6
-     ]
-    },
-    {
-     "text": "Added: the Senate passed the five-year farm bill 88-9 on Friday, sending it to Trump.",
-     "refs": [
-      7
-     ]
-    },
-    {
-     "text": "No signing or veto was reported over the weekend, and no further Georgia gas tax extension has been announced.",
-     "refs": [
-      2,
-      10
      ]
     }
    ],
@@ -2084,7 +2051,7 @@
         1,
         3
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -2110,7 +2077,7 @@
        "refs": [
         4
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Surveillance program extended to June 17, 2027",
@@ -2119,7 +2086,7 @@
         5,
         2
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Health package cleared by voice vote",
@@ -2127,7 +2094,7 @@
        "refs": [
         6
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Five-year farm bill sent to Trump, 88-9",
@@ -2135,7 +2102,7 @@
        "refs": [
         7
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -2161,7 +2128,7 @@
        "refs": [
         2
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Dec 30: Georgia gas tax",
@@ -2379,13 +2346,13 @@
    ],
    "whats_new": [
     {
-     "text": "Ukraine's General Staff claims the Crimean Bridge rail section was hit 20 times, including FP-5 Flamingo missiles at an arch support, and is unusable; it also claims hits on Pantsir and S-400 air defense in Crimea. Russia has not commented.",
+     "text": "Brovdi, Ukraine's drone forces commander, claims Russia is already using forced mobilization and could lose 100,000 troops a month in 2027 (unverified).",
      "refs": [
-      25
+      24
      ]
     },
     {
-     "text": "Militarnyi cites satellite imagery showing deformation of the rail arch and damage to track and metal structures; the imagery source is not named.",
+     "text": "Kharkiv Oblast: 14 injured, including 6 children, in Russian drone and bomb attacks; front picture unchanged, ISW's Dec 20 assessment not yet published.",
      "refs": [
       25
      ]
@@ -2407,21 +2374,22 @@
        "lead": "Ukraine claims Crimean Bridge rail span knocked out",
        "text": "Ukraine's General Staff says a multi-stage overnight operation into Dec 20 by the SBU's Alpha unit, the Unmanned Systems Forces and military intelligence hit the bridge's rail section 20 times, including several FP-5 Flamingo missiles at the junction of an arch support column, plus Neptune missiles and missile-drones, leaving it unusable and rail traffic fully halted (Ukrainian claim); it also claims hits on Pantsir and S-400 systems in Crimea. Militarnyi cites satellite imagery showing the rail arch deformed, without naming the source, and Russia has not commented beyond suspending rail traffic; occupation head Aksyonov put the attack at 200 drones and missiles. ISW (Dec 19) already assessed Ukraine's strikes had badly degraded Russian ground supply lines feeding Crimea, and Sevastopol has a 40-liter fuel limit from Dec 19.",
        "refs": [
-        25,
+        23,
         8,
         7
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Russia: 311 drones overnight, Zaporizhzhia hardest hit",
-       "text": "Ukraine's Air Force says Russia launched 311 drones overnight into Dec 20 (125 jet-powered) and 230 were downed, with hits at 12 locations (Ukrainian claim). Regional officials report 7 killed and 88 injured over the past day, including 4 killed and 65 injured in Zaporizhzhia Oblast, where a substation hit left over 40,000 families without power; 12 were injured in Kharkiv, including 5 children. Zelensky says Russia used about 2,200 drones, over 1,000 guided bombs and 25 missiles in the past week, and that Kyiv has waited too long for US anti-ballistic missile packages.",
+       "text": "Ukraine's Air Force says Russia launched 311 drones overnight into Dec 20 (125 jet-powered) and 230 were downed, with hits at 12 locations (Ukrainian claim). Regional officials report 7 killed and 88 injured over the past day, including 4 killed and 65 injured in Zaporizhzhia Oblast, where a substation hit left over 40,000 families without power; 12 were injured in Kharkiv, including 5 children. Zelensky says Russia used about 2,200 drones, over 1,000 guided bombs and 25 missiles in the past week, and that Kyiv has waited too long for US anti-ballistic missile packages. Kharkiv Oblast's governor reported 14 injured, including 6 children, and 11 apartment buildings damaged.",
        "refs": [
         10,
         11,
-        13
+        13,
+        25
        ],
-       "new": false
+       "new": true
       },
       {
        "lead": "Ukraine keeps hitting Russian oil and drone bases",
@@ -2438,8 +2406,8 @@
        "text": "ISW assesses Russian drones struck three commercial vessels in or just outside Romanian waters on the evening of Dec 18, and Romania's president says there is no doubt they were launched from Crimea; the Panama-flagged Oris Sofi burned about 13 km from Sulina and its 14 crew were rescued. On Dec 19 Romanian F-16s shot down a drone that entered Romanian airspace over the Black Sea; Bucharest did not name its origin.",
        "refs": [
         1,
-        19,
-        20
+        18,
+        19
        ],
        "new": false
       }
@@ -2508,14 +2476,6 @@
         17
        ],
        "new": false
-      },
-      {
-       "lead": "Zaluzhnyi quits London post",
-       "text": "Former commander in chief Valerii Zaluzhnyi submitted his resignation as ambassador to the UK, his spokesperson confirmed on Dec 18, without giving a reason. Zelensky plans a diplomatic reshuffle on Dec 22 and must approve it.",
-       "refs": [
-        18
-       ],
-       "new": false
       }
      ]
     },
@@ -2523,10 +2483,18 @@
      "heading": "Force generation and losses",
      "items": [
       {
+       "lead": "Ukraine's drone chief: Russian losses could hit 100,000 a month",
+       "text": "Robert Brovdi, commander of Ukraine's Unmanned Systems Forces, told the Kyiv Independent that Russia is already conducting forced mobilization and that its monthly losses could reach 100,000 in 2027 (Ukrainian official claim, not independently verified). He called Ukraine's campaign to isolate Crimea Operation Griffin's Claws, the effort behind this week's bridge strikes.",
+       "refs": [
+        24
+       ],
+       "new": true
+      },
+      {
        "lead": "Ukraine narrows draft deferments",
        "text": "Prime Minister Koretskyi told DW tens of thousands of companies and thousands of workers will lose eligibility for draft deferments as defense, energy, utilities, communications and health firms are reassessed; firms can now reserve at most 95% of draft-age staff, down from 100%. About 1.4 million draft-age men hold deferments, per the Economy Ministry, and DW says the transition period for companies ends Dec 20.",
        "refs": [
-        24
+        22
        ],
        "new": false
       },
@@ -2555,18 +2523,10 @@
      "heading": "Funding, sanctions and war economy",
      "items": [
       {
-       "lead": "EU opens the last accession clusters",
-       "text": "The EU opened clusters 4 and 5 with Ukraine and Moldova on Dec 18, so all six clusters and 33 chapters are open with closing benchmarks set.",
-       "refs": [
-        21
-       ],
-       "new": false
-      },
-      {
        "lead": "22nd sanctions package in force",
        "text": "The EU's 22nd package took effect Dec 18 and extends the export ban to crude glycerol of 30% purity or more, a precursor of nitroglycerin for explosives and propellant.",
        "refs": [
-        22
+        20
        ],
        "new": false
       },
@@ -2574,7 +2534,7 @@
        "lead": "Russia's war bill",
        "text": "Reuters calculates from Belousov's Dec 17 figures that Russia will spend about 223 billion dollars on its military in 2026, 54% above budget and about 8% of GDP, while its refineries run at about half capacity under Ukrainian strikes (Reuters via ISW).",
        "refs": [
-        23,
+        21,
         7
        ],
        "new": false
@@ -2705,58 +2665,58 @@
     {
      "n": 18,
      "outlet": "Kyiv Independent",
-     "title": "Ukraine's ambassador to UK Valerii Zaluzhnyi resigns (Dec 18)",
-     "url": "https://kyivindependent.com/ukraines-ambassador-to-uk-valerii-zaluzhnyi-resigns/",
-     "kind": "news"
-    },
-    {
-     "n": 19,
-     "outlet": "Kyiv Independent",
      "title": "Drones strike 3 ships off Romania's Black Sea coast (Dec 19)",
      "url": "https://kyivindependent.com/drones-strike-3-ships-off-romanias-black-sea-coast/",
      "kind": "news"
     },
     {
-     "n": 20,
+     "n": 19,
      "outlet": "Kyiv Independent",
      "title": "Romanian F-16 pilots shoot down drone over Black Sea (Dec 19)",
      "url": "https://kyivindependent.com/romanian-f-16-pilots-shoot-down-drone-over-black-sea/",
      "kind": "news"
     },
     {
-     "n": 21,
-     "outlet": "European Western Balkans",
-     "title": "EU opens negotiations with Ukraine and Moldova on the final accession clusters (Dec 18)",
-     "url": "https://europeanwesternbalkans.com/2026/12/18/eu-opens-negotiations-with-ukraine-and-moldova-on-the-final-accession-clusters/",
-     "kind": "news"
-    },
-    {
-     "n": 22,
+     "n": 20,
      "outlet": "Kyiv Independent",
      "title": "EU bans exports to Russia of key explosives component after Kyiv Independent investigation (Dec 18)",
      "url": "https://kyivindependent.com/eu-bans-exports-to-russia-of-key-explosives-component-after-kyiv-independent-investigation/",
      "kind": "news"
     },
     {
-     "n": 23,
+     "n": 21,
      "outlet": "Kyiv Independent (citing Reuters)",
      "title": "Russia overspends on military by 54% in 2026, Reuters reports",
      "url": "https://kyivindependent.com/russia-overspends-on-military-by-54-in-2026-reuters-reports/",
      "kind": "news"
     },
     {
-     "n": 24,
+     "n": 22,
      "outlet": "DW (via O Povo)",
      "title": "Ucrania endurece regras para convocacao a guerra (Dec 17)",
      "url": "https://www.opovo.com.br/noticias/mundo/2026/12/17/ucrania-endurece-regras-para-convocacao-a-guerra.html",
      "kind": "news"
     },
     {
-     "n": 25,
+     "n": 23,
      "outlet": "Militarnyi (citing General Staff)",
      "title": "Railway section of Crimea Bridge rendered unusable for rail transport, General Staff says (Dec 20)",
      "url": "https://militarnyi.com/en/news/railway-section-of-crimea-bridge-rendered-unusable-for-rail-transport-general-staff-says/",
      "kind": "ua_official"
+    },
+    {
+     "outlet": "Kyiv Independent",
+     "title": "Front page: Brovdi interview, Russian losses and Crimea strategy (Dec 19-20)",
+     "url": "https://kyivindependent.com/",
+     "kind": "news",
+     "n": 24
+    },
+    {
+     "outlet": "Ukrainian Women's Guard (citing regional officials)",
+     "title": "War in Ukraine today: latest news, 20 December 2026",
+     "url": "https://uavarta.org/en/war-in-ukraine-today-latest-news-20-december-2026-photo/",
+     "kind": "ua_official",
+     "n": 25
     }
    ],
    "map": {
@@ -2770,11 +2730,11 @@
       "type": "strike",
       "note": "Ukraine's General Staff claims 20 hits overnight into Dec 20, including Flamingo missiles, left the rail section unusable; Militarnyi cites satellite imagery of a deformed arch. Russia suspended rail traffic but has not commented on damage; ISW says the strikes have badly degraded supply lines to Crimea.",
       "refs": [
-       25,
+       23,
        8,
        1
       ],
-      "new": true
+      "new": false
      },
      {
       "name": "Zaporizhzhia",
@@ -3166,13 +3126,13 @@
    ]
   },
   "concerts": {
-   "headline": "No Atlanta-area dates from Muse or Last Dinosaurs; Muse's tour does continue in Europe in 2027 but with no North American shows, and U2 at Mercedes-Benz Stadium on Aug 17, 2027 joins Foo Fighters as the big rock date.",
+   "headline": "No Atlanta-area dates for any of the three watchlist artists: Muse's 2027 run is Europe only, Last Dinosaurs are not touring, and Marshmello's nearest listed show is Ultra in Miami on Mar 26; U2 and Foo Fighters remain the big 2027 rock dates.",
    "read_min": 1,
    "figures": [
     {
      "label": "Watchlist alerts",
      "value": "0 new",
-     "change": "No Atlanta-area dates announced",
+     "change": "None for Muse, Last Dinosaurs or Marshmello",
      "icon": "info",
      "accent": "neutral"
     },
@@ -3193,29 +3153,21 @@
    "watch_note": "Tell Claude which artists to add. Seeded from artists you've mentioned before.",
    "whats_new": [
     {
-     "text": "Correction: Muse's Wow! Signal tour did not end in December. It resumes Jan 10, 2027 in Lisbon and runs through European summer festivals, with no North American dates.",
+     "text": "Marshmello, now on the watchlist, has no Atlanta-area dates; his nearest listed show is Ultra Music Festival in Miami, Mar 26, 2027.",
      "refs": [
-      3
+      9
      ]
     },
     {
-     "text": "Added to the Atlanta list: U2 at Mercedes-Benz Stadium Aug 17, All Time Low at Coca-Cola Roxy Jul 11 and Slayyyter at State Farm Arena Jun 4, all announced in the past month and already on sale.",
+     "text": "Rechecked Muse and Last Dinosaurs: no change.",
      "refs": [
-      5,
-      6,
-      7
-     ]
-    },
-    {
-     "text": "No presales or on-sales for notable Atlanta rock or alternative shows found for the next two weeks.",
-     "refs": [
-      6,
-      7
+      3,
+      4
      ]
     }
    ],
    "context": {
-    "text": "Still no Atlanta-area dates for either watchlist artist: Muse's 2027 schedule so far is Europe only, and Last Dinosaurs list nothing upcoming. The Atlanta calendar for 2027 filled out over the past month with U2, Foo Fighters and Bon Jovi stadium shows, all announced since late November.",
+    "text": "Still no Atlanta-area dates for any watchlist artist: Muse's 2027 schedule so far is Europe only, Last Dinosaurs list nothing upcoming, and newly added Marshmello's winter dates are in the West and Miami. The Atlanta calendar for 2027 filled out over the past month with U2, Foo Fighters and Bon Jovi stadium shows, all announced since late November.",
     "refs": [
      3,
      4,
@@ -3232,7 +3184,7 @@
        "refs": [
         3
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Last Dinosaurs",
@@ -3241,6 +3193,14 @@
         4
        ],
        "new": false
+      },
+      {
+       "lead": "Marshmello",
+       "text": "No Atlanta-area dates. JamBase lists New Year's shows in Minneapolis (Dec 30), Denver (Dec 31) and San Bernardino (Jan 1), Las Vegas Jan 23 and Aspen Jan 29-30; the closest to Atlanta is Ultra Music Festival in Miami on Mar 26, 2027.",
+       "refs": [
+        9
+       ],
+       "new": true
       }
      ]
     },
@@ -3262,7 +3222,7 @@
        "refs": [
         5
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "All Time Low",
@@ -3270,7 +3230,7 @@
        "refs": [
         6
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Slayyyter",
@@ -3278,7 +3238,7 @@
        "refs": [
         7
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Bon Jovi",
@@ -3347,11 +3307,18 @@
      "title": "Bon Jovi announces tour stop in Atlanta",
      "url": "https://www.wsbtv.com/news/local/bon-jovi-announces-tour-stop-atlanta/F5ELPGBFUJCPZEGZNOEDR7A3PI/",
      "kind": "news"
+    },
+    {
+     "outlet": "JamBase",
+     "title": "Marshmello tour dates",
+     "url": "https://www.jambase.com/band/marshmello",
+     "kind": "news",
+     "n": 9
     }
    ]
   },
   "dv": {
-   "headline": "Death Valley is quiet but windy today: no Lake Manly report newer than Dec 16, roads as of the park's Dec 17 update, and a Wind Advisory with gusts to 50 mph from 4 pm today to 10 am Monday ahead of a dry, cold week.",
+   "headline": "Death Valley is quiet but windy: no Lake Manly report newer than Dec 16, roads as of the park's Dec 17 update, and a Wind Advisory with gusts to 50 mph until 10 am Monday ahead of a dry, cold week.",
    "read_min": 3,
    "figures": [
     {
@@ -3389,7 +3356,7 @@
    ],
    "whats_new": [
     {
-     "text": "No change: the park's conditions page, rechecked this morning, is still dated Dec 17, 5:05 pm PT with the same closures; no newer Lake Manly report turned up, and the Wind Advisory starts at 4 pm today.",
+     "text": "No change: the park's conditions page is still dated Dec 17, 5:05 pm PT with the same closures; no newer Lake Manly report, and the Wind Advisory runs until 10 am Monday.",
      "refs": [
       2,
       11
@@ -3410,7 +3377,7 @@
      "items": [
       {
        "lead": "Lake Manly, last seen Dec 16",
-       "text": "The newest report found, EarthSky on Dec 16, has the lake covering part of the Badwater flats a few inches deep; no newer report or satellite imagery turned up this morning. Boating is not allowed, and the park asks visitors not to drag kayaks or boards across the salt, since the marks outlast the water.",
+       "text": "The newest report found, EarthSky on Dec 16, has the lake covering part of the Badwater flats a few inches deep; no newer report or satellite imagery turned up today. Boating is not allowed, and the park asks visitors not to drag kayaks or boards across the salt, since the marks outlast the water.",
        "refs": [
         1,
         5
@@ -3419,7 +3386,7 @@
       },
       {
        "lead": "Roads unchanged since Dec 17",
-       "text": "Rechecked this morning, the park's page is still dated Dec 17, 5:05 pm PT and lists three paved closures: Artist's Drive, Badwater Road from Badwater to Shoshone, and Bonnie Clare Road and Scotty's Castle, which has no reopening date. Park officials told local TV on Dec 17 that North Highway to the Grapevine area, Dante's View, Emigrant Canyon, Mosaic, Grotto Canyon, Mustard Canyon and Salt Creek roads had reopened, with debris and soft shoulders still throughout the park. Titus Canyon's one-way section and five other canyon and mountain dirt roads stay closed, with caution on all dirt roads. The reopenings are not yet reflected on the park's page, so confirm before driving.",
+       "text": "Rechecked this evening, the park's page is still dated Dec 17, 5:05 pm PT and lists three paved closures: Artist's Drive, Badwater Road from Badwater to Shoshone, and Bonnie Clare Road and Scotty's Castle, which has no reopening date. Park officials told local TV on Dec 17 that North Highway to the Grapevine area, Dante's View, Emigrant Canyon, Mosaic, Grotto Canyon, Mustard Canyon and Salt Creek roads had reopened, with debris and soft shoulders still throughout the park. Titus Canyon's one-way section and five other canyon and mountain dirt roads stay closed, with caution on all dirt roads. The reopenings are not yet reflected on the park's page, so confirm before driving.",
        "refs": [
         2,
         12
@@ -3427,8 +3394,8 @@
        "new": false
       },
       {
-       "lead": "Wind advisory from 4 pm today, then a cold week",
-       "text": "NWS Las Vegas has a Wind Advisory for the park from 4 pm today to 10 am Monday: south winds 20 to 30 mph with gusts to 50 mph, hard going for high-profile vehicles. The latest zone forecast found, issued Dec 18, has Furnace Creek near 73 today with blowing dust tonight, then about 63 Monday and highs near 57 Tuesday through Thursday, with lows of 36 to 40 and 22 to 25 in the mountains. No rain or snow is forecast.",
+       "lead": "Wind advisory until 10 am Monday, then a cold week",
+       "text": "NWS Las Vegas has a Wind Advisory in effect for the park until 10 am Monday: south winds 20 to 30 mph with gusts to 50 mph, hard going for high-profile vehicles. The latest zone forecast found, issued Dec 18, has Furnace Creek near 73 Sunday with blowing dust Sunday night, then about 63 Monday and highs near 57 Tuesday through Thursday, with lows of 36 to 40 and 22 to 25 in the mountains. No rain or snow is forecast.",
        "refs": [
         11,
         6
@@ -3878,7 +3845,7 @@
    }
   },
   "sports": {
-   "headline": "Texas routed Boise State 44-18 and Miami beat Texas Tech 35-33 in double overtime to set the CFP quarterfinals, and the Senate passed the college sports bill early Sunday, sending it to President Trump.",
+   "headline": "Arsenal beat Manchester United 3-2 to go six points clear and leave United bottom of the Premier League, Real Madrid cut Barcelona's lead to eight, and Jarrell Miller climbed off the canvas to stop Tony Yoka in Accra; the CFP quarterfinals start Dec 30.",
    "read_min": 3,
    "figures": [
     {
@@ -3899,59 +3866,46 @@
     },
     {
      "label": "Premier League",
-     "value": "Arsenal +3",
-     "change": "34 pts after 15; City 31, Liverpool 29 after 16",
-     "ref": 8,
+     "value": "Arsenal +6",
+     "change": "37 pts after 16; City 31, Liverpool 29",
+     "ref": 17,
      "icon": "rank",
      "accent": "neutral"
     },
     {
      "label": "La Liga",
-     "value": "Barcelona +11",
-     "change": "51 pts; Real Madrid at Deportivo today",
-     "ref": 10,
+     "value": "Barcelona +8",
+     "change": "51 pts; Real Madrid 43 after 3-0 at Deportivo",
+     "ref": 18,
      "icon": "rank",
      "accent": "neutral"
     }
    ],
    "whats_new": [
     {
-     "text": "Texas beat Boise State 44-18 (Arch Manning three TD passes to Ryan Wingo) and Miami beat Texas Tech 35-33 in double overtime.",
+     "text": "Arsenal 3-2 Manchester United: Arsenal six clear on 37 points, United bottom with 11.",
      "refs": [
-      3,
-      4
+      17
      ]
     },
     {
-     "text": "The Senate passed the Protect College Sports Act early Sunday; it now goes to President Trump.",
+     "text": "Real Madrid won 3-0 at Deportivo (Mbappe 2, Bellingham) to trail Barcelona by eight.",
      "refs": [
-      6
+      18
      ]
     },
     {
-     "text": "Rest of Saturday's Premier League: Newcastle won 4-1 at Brentford, Leeds beat Fulham 3-0, Bournemouth and Coventry drew 1-1.",
+     "text": "Jarrell Miller stopped Tony Yoka in round four after being knocked down in the first, then called out Anthony Joshua.",
      "refs": [
-      8
-     ]
-    },
-    {
-     "text": "Correction: Miller vs Yoka is at the State House Forecourt in Accra, main card 1 pm ET, not 7 pm.",
-     "refs": [
-      12
-     ]
-    },
-    {
-     "text": "Golf: Patrick Reed commits to his PGA Tour return at the American Express Jan 21-24; McIlroy says he has discussed a DP World Tour stake.",
-     "refs": [
-      13,
-      14
+      19,
+      20
      ]
     }
    ],
    "context": {
     "text": "Ohio State's Jeremiah Smith won the Heisman on Dec 12, the House passed the college sports bill 218-205 on Dec 15, and the Senate cleared it early today. The playoff's first round knocked out defending champion Indiana and No. 6 Tennessee, while the two home favorites on Saturday, Texas and Miami, both advanced. Outside football it is the offseason for the UFC, NASCAR and golf, where the news is LIV's collapse sending players back toward the PGA and DP World tours.",
     "refs": [
-     18,
+     15,
      7,
      1
     ]
@@ -3967,7 +3921,7 @@
         3,
         4
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Quarterfinals set",
@@ -3977,17 +3931,17 @@
         5,
         1
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "College sports bill passes the Senate",
        "text": "The Senate passed the Protect College Sports Act 71-27 at 1:45 am Sunday, per ESPN, after the House passed it 218-205 on Dec 15, so it goes to President Trump, who OutKick reports wants to sign it on the College GameDay set during the playoff. It caps fired coaches' buyouts at the annual salary, limits international players to 20% of a roster, sets a five-year eligibility window, restricts transfers, creates a $200 million fund for catastrophically injured players, and gives the NCAA limited antitrust protection while preempting conflicting state laws. NCAA president Charlie Baker said the NCAA has begun planning implementation.",
        "refs": [
-        19,
+        16,
         6,
         7
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -3995,22 +3949,22 @@
      "heading": "Soccer",
      "items": [
       {
-       "lead": "Arsenal's lead down to three",
-       "text": "Manchester City beat Hull 2-1 and Liverpool beat Tottenham 2-1 on Saturday, leaving Arsenal on 34 points with a game in hand on City (31) and Liverpool (29). Newcastle won 4-1 at Brentford and Leeds beat Fulham 3-0 to sit fifth. Arsenal host Manchester United today at 11:30 am ET.",
+       "lead": "Arsenal beat United, six clear",
+       "text": "Arsenal beat Manchester United 3-2 at the Emirates on Sunday with goals from Christos Tzolis, Piero Hincapie and Kai Havertz, while Bruno Fernandes scored both for United. That puts Arsenal on 37 points after 16 games, six clear of Manchester City (31) and eight ahead of Liverpool (29), and drops United to the bottom of the table with 11 points from 16 games.",
        "refs": [
-        8,
-        9
+        17,
+        8
        ],
        "new": true
       },
       {
-       "lead": "Barcelona 11 clear in Spain",
-       "text": "Barcelona beat Real Sociedad 3-0 Saturday for a 12th straight win and 51 points. Second-placed Real Madrid play at Deportivo today at 3 pm ET.",
+       "lead": "Real Madrid cut Barcelona's lead to eight",
+       "text": "Real Madrid won 3-0 at Deportivo on Sunday, Kylian Mbappe scoring twice (one a penalty) and Jude Bellingham once, to reach 43 points, eight behind Barcelona (51), who beat Real Sociedad 3-0 Saturday for a 12th straight league win.",
        "refs": [
-        10,
-        11
+        18,
+        9
        ],
-       "new": false
+       "new": true
       }
      ]
     },
@@ -4018,10 +3972,12 @@
      "heading": "Fights",
      "items": [
       {
-       "lead": "Miller vs Yoka today in Accra",
-       "text": "Jarrell Miller and Tony Yoka meet in a heavyweight fight at the State House Forecourt in Accra, Ghana, the first boxing card at that venue. DAZN lists the main card at 1 pm ET and the main event ring walk around 4:55 pm ET, times subject to change.",
+       "lead": "Miller gets up to stop Yoka",
+       "text": "Jarrell Miller was dropped by a right hook in the first round, then stopped Tony Yoka at 2:14 of the fourth in Accra, Ghana, and called out new champion Anthony Joshua afterward. Miller is the WBA's No. 1-ranked heavyweight; on the undercard Theo Allotey knocked out Charlie Edwards in the 10th.",
        "refs": [
-        12
+        19,
+        20,
+        21
        ],
        "new": true
       }
@@ -4034,17 +3990,17 @@
        "lead": "Reed's PGA Tour return set",
        "text": "Patrick Reed committed to the American Express, Jan 21-24 in La Quinta, Calif., his first PGA Tour start since June 2022. He earned the card through the DP World Tour's route back for LIV players, finishing in the Race to Dubai top 10 after wins in Dubai and Qatar. LIV players who stayed until the league folded this fall, including Jon Rahm and Bryson DeChambeau, now play the DP World Tour while serving suspensions.",
        "refs": [
-        13
+        10
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "McIlroy talks DP World Tour stake",
        "text": "Rory McIlroy said on RTE's Howler podcast that he has talked with DP World Tour executives about helping the tour, possibly through an ownership stake, adding that nothing is set in stone (as reported).",
        "refs": [
-        14
+        11
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -4052,32 +4008,22 @@
      "heading": "On deck",
      "items": [
       {
-       "lead": "Today (ET)",
-       "text": "Arsenal vs Manchester United 11:30 am; Miller vs Yoka main card 1 pm; Deportivo vs Real Madrid 3 pm.",
-       "refs": [
-        9,
-        12,
-        11
-       ],
-       "new": true
-      },
-      {
        "lead": "CFP quarterfinals",
        "text": "Fiesta Bowl, Miami vs Utah, Dec 30; Jan 1: Cotton (Iowa vs Notre Dame, noon), Rose (Texas vs Wake Forest), Peach (BYU vs Georgia, 4 pm, Atlanta).",
        "refs": [
         2,
         4
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Further out",
        "text": "Champions Cup rugby round 3 Jan 8-10, UFC Dallas Jan 16, the American Express Jan 21-24, the CFP title game Jan 25 in Las Vegas, and the Daytona 500 Feb 21.",
        "refs": [
-        16,
-        15,
+        13,
+        12,
         2,
-        17
+        14
        ],
        "new": false
       }
@@ -4143,91 +4089,105 @@
     },
     {
      "n": 9,
-     "outlet": "t-online",
-     "title": "Arsenal vs Manchester United, Premier League matchday 16, Dec 20, 2026",
-     "url": "https://www.t-online.de/sport/live-ticker/fussball/premier-league/sdc_fm-58672/arsenal-manunited-premier-league-im-liveticker.html",
-     "kind": "news"
-    },
-    {
-     "n": 10,
      "outlet": "beIN Sports",
      "title": "Barcelona vs Real Sociedad (3-0): Raphinha scores twice as Barca end 2026 with 12 consecutive wins",
      "url": "https://www.beinsports.com/en-us/soccer/la-liga/articles/all-goals-barcelona-vs-real-sociedad-laliga-2026-12-19",
      "kind": "news"
     },
     {
-     "n": 11,
-     "outlet": "Real Madrid",
-     "title": "The Deportivo-Real Madrid match will be played on Sunday, December 20, at 9:00 pm CET",
-     "url": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/el-deportivo-real-madrid-se-jugara-el-domingo-20-de-diciembre-a-las-21-00-h-30-11-2026",
-     "kind": "team"
-    },
-    {
-     "n": 12,
-     "outlet": "DAZN",
-     "title": "Jarrell Miller vs. Tony Yoka: how to watch, date, ringwalks, undercard",
-     "url": "https://www.dazn.com/en-US/news/boxing/miller-vs-yoka-how-to-watch-fight-time-ringwalks-prediction-undercard-news-odds/xfkpqbpqvxrv1ssk6wyxdpeq4",
-     "kind": "primary"
-    },
-    {
-     "n": 13,
+     "n": 10,
      "outlet": "Irish Golfer",
      "title": "'Feels like fate': Patrick Reed announces official PGA Tour return date (Dec 18)",
      "url": "https://irishgolfer.ie/latest-golf-news/2026/12/18/feels-like-fate-patrick-reed-announces-official-pga-tour-return-date/",
      "kind": "news"
     },
     {
-     "n": 14,
+     "n": 11,
      "outlet": "Zire Golf",
      "title": "Rory McIlroy opens door to DP World Tour ownership stake after talks with executives (Dec 18)",
      "url": "https://ziregolf.com/rory-mcilroy-dp-world-tour-ownership-stake/",
      "kind": "news"
     },
     {
-     "n": 15,
+     "n": 12,
      "outlet": "Cageside Press",
      "title": "Fights join Rodriguez-Garcia UFC Dallas card",
      "url": "https://cagesidepress.com/2026/11/19/fights-join-rodriguez-garcia-ufc-dallas-card/",
      "kind": "news"
     },
     {
-     "n": 16,
+     "n": 13,
      "outlet": "All.Rugby",
      "title": "Champions Cup fixtures and results 2026-27",
      "url": "https://all.rugby/tournament/champions-cup/fixtures-results",
      "kind": "news"
     },
     {
-     "n": 17,
+     "n": 14,
      "outlet": "NASCAR.com",
      "title": "NASCAR reveals initial on-track schedule for 2027 Daytona Speedweeks",
      "url": "https://www.nascar.com/news-media/2026/12/10/nascar-reveals-initial-on-track-schedule-for-2027-daytona-speedweeks/",
      "kind": "primary"
     },
     {
-     "n": 18,
+     "n": 15,
      "outlet": "AP via OPB",
      "title": "Ohio State's Jeremiah Smith is the fifth true wide receiver to win the Heisman Trophy",
      "url": "https://www.opb.org/article/2026/12/12/ohio-state-s-jeremiah-smith-is-the-fifth-true-wide-receiver-to-win-the-heisman-trophy/",
      "kind": "wire"
     },
     {
-     "n": 19,
+     "n": 16,
      "outlet": "ESPN",
      "title": "Senate passes Protect College Sports Act; NCAA calls it 'huge win'",
      "url": "https://www.espn.com/college-sports/story/_/id/50835734/senate-passes-protect-college-sports-act-ncaa-calls-huge-win",
      "kind": "news"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "Manchester United go bottom of Premier League table after defeat to Arsenal (Dec 20)",
+     "url": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal",
+     "kind": "news",
+     "n": 17
+    },
+    {
+     "outlet": "YSScores",
+     "title": "Real Madrid overcome Deportivo A Coruna and continue pursuit of FC Barcelona (Dec 20)",
+     "url": "https://ysscores.com/en/news/14129416/real-madrid-overcome-deportivo-a-coru%C3%B1a-and-continue-pursuit-of-fc-barcelona",
+     "kind": "news",
+     "n": 18
+    },
+    {
+     "outlet": "MyJoyOnline",
+     "title": "The Showdown II: Miller beats Yoka via 4th round stoppage (Dec 20)",
+     "url": "https://www.myjoyonline.com/the-showdown-ii-miller-beats-yoka-via-4th-round-stoppage/",
+     "kind": "news",
+     "n": 19
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "title": "Jarrell Miller climbs off the canvas to knock out Tony Yoka in Ghana, calls out Anthony Joshua",
+     "url": "https://sports.yahoo.com/boxing/live/jarrell-miller-vs-tony-yoka-live-results-round-by-round-updates-ring-walks-for-todays-ghana-fights-161500357.html",
+     "kind": "news",
+     "n": 20
+    },
+    {
+     "outlet": "DAZN",
+     "title": "Jarrell Miller vs Tony Yoka live blog and results",
+     "url": "https://www.dazn.com/en-GB/news/boxing/jarrell-big-baby-miller-vs-tony-yoka-live-blog-live-updates-results-highlights/q1l3ibhmuno811ay4c303mj42",
+     "kind": "primary",
+     "n": 21
     }
    ]
   },
   "soccer": {
-   "headline": "Lazio stay five clear of Inter after Saturday, with Napoli 10th before tonight's trip to Atalanta; new FIGC president Adriano Galliani has kept Mancini as Italy coach.",
+   "headline": "Lazio stay five clear of Inter after round 16, Napoli were pegged back twice in a 2-2 draw at Atalanta, and new FIGC president Adriano Galliani holds his first federal council on Dec 23 with Mancini kept as Italy coach.",
    "read_min": 3,
    "figures": [
     {
      "label": "Serie A",
      "value": "Lazio 42",
-     "change": "+5 on Inter, Milan 35; Sunday games pending",
+     "change": "+5 on Inter; Milan 35, Roma and Como 33",
      "ref": 1,
      "icon": "rank",
      "accent": "primary"
@@ -4236,7 +4196,7 @@
      "label": "FIGC",
      "value": "Dec 23",
      "change": "Galliani's first federal council",
-     "ref": 7,
+     "ref": 5,
      "icon": "calendar",
      "accent": "secondary"
     },
@@ -4244,7 +4204,7 @@
      "label": "Euro 2028 qualifiers",
      "value": "Mar 26, 2027",
      "change": "Italy Group K, Ukraine Group H",
-     "ref": 8,
+     "ref": 6,
      "icon": "calendar",
      "accent": "neutral"
     },
@@ -4252,38 +4212,25 @@
      "label": "Ukrainian league",
      "value": "Polissya +7",
      "change": "at the winter break, after round 16",
-     "ref": 10,
+     "ref": 8,
      "icon": "rank",
      "accent": "neutral"
     }
    ],
    "whats_new": [
     {
-     "text": "Table after Saturday: Lazio 42, Inter 37, Milan 35, Roma and Como 33, Juventus 27; Napoli are 10th on 20 before tonight at Atalanta.",
+     "text": "Atalanta 2-2 Napoli: Hojlund and McTominay scored for Napoli, Kessie (penalty) and Krstovic for Atalanta; Napoli on 21 points.",
      "refs": [
-      1
-     ]
-    },
-    {
-     "text": "Added: Adriano Galliani was elected FIGC president, confirmed Mancini as coach and accepted Claudio Ranieri's resignation from Club Italia.",
-     "refs": [
-      6,
-      7
-     ]
-    },
-    {
-     "text": "Correction: Atlanta United did make a move after Dunbar, signing homegrown forward Italo Jenkins on Dec 15.",
-     "refs": [
-      11
+      12
      ]
     }
    ],
    "context": {
     "text": "Lazio won the Rome derby last weekend to go five clear, and this weekend's wins by Lazio and Inter left the gap unchanged while Roma lost a third straight. Off the pitch the federation changed hands: Galliani beat Giovanni Malago for the FIGC presidency and backed Mancini toward Euro 2028 qualifying, where Italy and Ukraine already know their groups.",
     "refs": [
-     13,
-     6,
-     8
+     11,
+     4,
+     6
     ]
    },
    "sections": [
@@ -4294,10 +4241,10 @@
        "lead": "Homegrown forward signed",
        "text": "Atlanta signed academy product Italo Jenkins, 21, on Dec 15 through 2027-28 with club options to 2030-31; he was the Summit League's offensive player of the year with 12 goals at Nebraska-Omaha. He follows winger Cameron Dunbar (Dec 10) and homegrown defender Braden Dunham. The 14-game sprint season runs February to May before the 2027-28 season starts in July.",
        "refs": [
-        11,
-        12
+        9,
+        10
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -4308,10 +4255,10 @@
        "lead": "Galliani in charge, Mancini stays",
        "text": "Adriano Galliani was elected FIGC president over Giovanni Malago and confirmed Roberto Mancini as head coach; Club Italia president Claudio Ranieri, who had said he would quit if Galliani won, resigned. Galliani met Mancini and his staff on Dec 17, said the goal is to win the Euro, and holds his first federal council on Dec 23. Qualifying opens in March away at Andorra and at home to Finland.",
        "refs": [
-        6,
-        7
+        4,
+        5
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -4329,21 +4276,13 @@
        "new": false
       },
       {
-       "lead": "Napoli 10th",
-       "text": "Napoli sit 10th on 20 points, two behind Atalanta, before tonight's game in Bergamo.",
+       "lead": "Napoli held 2-2 at Atalanta",
+       "text": "Napoli twice led in Bergamo, through Rasmus Hojlund (15') and Scott McTominay (45+1'), but Atalanta answered with a Franck Kessie penalty (40') and Nikola Krstovic (65'). Napoli move to 21 points, still two behind Atalanta.",
        "refs": [
-        1,
-        4
+        12,
+        1
        ],
        "new": true
-      },
-      {
-       "lead": "Catanzaro at home",
-       "text": "Catanzaro, who have won four of their last six in Serie B, host Arezzo today in round 18.",
-       "refs": [
-        5
-       ],
-       "new": false
       }
      ]
     },
@@ -4351,29 +4290,20 @@
      "heading": "On deck",
      "items": [
       {
-       "lead": "Today (ET)",
-       "text": "Fiorentina vs Bologna 6:30 am, Catanzaro vs Arezzo in Serie B, Atalanta vs Napoli 2:45 pm.",
-       "refs": [
-        4,
-        5
-       ],
-       "new": true
-      },
-      {
        "lead": "This week",
        "text": "FIGC federal council Dec 23 picks Galliani's two vice presidents.",
        "refs": [
-        7
+        5
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Further out",
        "text": "Atlanta United's sprint season and the Ukrainian league, led by Polissya, restart in February; Euro 2028 qualifying starts March 26, with Ukraine under Andrea Maldera in Group H with Greece, Hungary, Kazakhstan and Liechtenstein.",
        "refs": [
-        12,
         10,
-        9
+        8,
+        7
        ],
        "new": false
       }
@@ -4404,78 +4334,71 @@
     },
     {
      "n": 4,
-     "outlet": "Sisal (blog)",
-     "title": "Probabili formazioni 16a giornata Serie A 2026-27: programma e orari",
-     "url": "https://www.sisal.it/scommesse-matchpoint/blog/fuori-campo/fantacalcio-probabili-formazioni-16-giornata-serie-a-2026-27",
-     "kind": "news"
-    },
-    {
-     "n": 5,
-     "outlet": "Sports Mole",
-     "title": "Catanzaro vs Arezzo, Serie B gameweek 18 (Dec 20)",
-     "url": "https://www.sportsmole.co.uk/football/serie-b/catanzaro-vs-arezzo_game_264737.html",
-     "kind": "news"
-    },
-    {
-     "n": 6,
      "outlet": "Calcio e Finanza",
      "title": "Galliani: Mancini resta Ct. Accettate le dimissioni di Ranieri (Dec 14)",
      "url": "https://www.calcioefinanza.it/2026/12/14/galliani-mancini-ct-dimissioni-ranieri/",
      "kind": "news"
     },
     {
-     "n": 7,
+     "n": 5,
      "outlet": "ANSA",
      "title": "Galliani incontra Mancini e lo staff, 'saro vicino come un presidente di club' (Dec 17)",
      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/galliani-incontra-mancini-e-lo-staff-saro-vicino-come-un-presidente-di-club_144cc295-c12a-4e21-a106-e42fbd9bfc47.html",
      "kind": "wire"
     },
     {
-     "n": 8,
+     "n": 6,
      "outlet": "Il Sole 24 Ore",
      "title": "Euro 2028: Italia to face Bosnia again, group stage rules and qualifying fixtures (Dec 6)",
      "url": "https://en.ilsole24ore.com/art/euro-2028-italia-to-face-bosnia-again-group-stage-rules-and-qualifying-fixtures-AJuzQvdC",
      "kind": "news"
     },
     {
-     "n": 9,
+     "n": 7,
      "outlet": "Odessa Journal",
      "title": "Euro 2028: Ukraine to begin qualifying campaign in March 2027 (Dec 7)",
      "url": "https://odessa-journal.com/euro-2028-ukraine-to-begin-qualifying-campaign-in-march-2027",
      "kind": "news"
     },
     {
-     "n": 10,
+     "n": 8,
      "outlet": "Znaj.ua",
      "title": "Polissya pull away from the chasers as the UPL breaks for winter (Dec 15)",
      "url": "https://sport.znaj.ua/578100-polissya-tikaye-vid-peresliduvachiv-z-yakim-vidrivom-upl-pishla-na-zimovu-pauzu",
      "kind": "news"
     },
     {
-     "n": 11,
+     "n": 9,
      "outlet": "Atlanta United",
      "title": "Atlanta United signs forward Italo Jenkins to Homegrown contract (Dec 15)",
      "url": "https://www.atlutd.com/news/atlanta-united-signs-forward-italo-jenkins-homegrown-contract-december-2026",
      "kind": "team"
     },
     {
-     "n": 12,
+     "n": 10,
      "outlet": "Scarves and Spikes",
      "title": "MLS announces details for 2027 Sprint Season",
      "url": "https://scarvesandspikes.com/2026/03/19/mls-sprint-season-2027-details/",
      "kind": "news"
     },
     {
-     "n": 13,
+     "n": 11,
      "outlet": "AFP via Kuwait Times",
      "title": "Lazio go 5 points clear after derby win over Roma; Inter, Milan held",
      "url": "https://kuwaittimes.com/article/55509/sports/football/lazio-go-5-points-clear-after-derby-win-over-roma-inter-milan-held/",
      "kind": "wire"
+    },
+    {
+     "outlet": "ANSA",
+     "title": "Serie A: Atalanta-Napoli termina 2-2 (Dec 20)",
+     "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/serie-a-atalanta-napoli-termina-2-2-cronaca-e-foto_1160cd80-ce72-40e5-bcdd-6fa9430b726a.html",
+     "kind": "wire",
+     "n": 12
     }
    ]
   },
   "hockey": {
-   "headline": "The Gladiators beat Greenville 4-2 for a second straight win and host them again today, the Rock Lobsters lost 4-3 at Quad City for a weekend split, and the NHL still has no formal Atlanta application.",
+   "headline": "The Gladiators closed a three-game home set with Greenville on Sunday after winning the first two (Sunday's result not yet posted), the Rock Lobsters split in Quad City, and the NHL still has no formal Atlanta application.",
    "read_min": 2,
    "figures": [
     {
@@ -4513,21 +4436,10 @@
    ],
    "whats_new": [
     {
-     "text": "Gladiators beat Greenville 4-2 Saturday, Colton Friesen scoring twice, for two straight wins.",
+     "text": "No new results confirmed: Sunday's Gladiators-Greenville game result was not yet posted, and the NHL has said nothing new on Atlanta.",
      "refs": [
-      2
-     ]
-    },
-    {
-     "text": "Rock Lobsters lost 4-3 at Quad City Saturday, the winner coming 32 seconds after Athens tied it in the third.",
-     "refs": [
-      4
-     ]
-    },
-    {
-     "text": "Edmonton moved to 56 points, one behind Carolina.",
-     "refs": [
-      11
+      12,
+      6
      ]
     }
    ],
@@ -4551,7 +4463,7 @@
         3,
         1
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -4565,7 +4477,7 @@
         4,
         5
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -4602,21 +4514,13 @@
        "refs": [
         11
        ],
-       "new": true
+       "new": false
       }
      ]
     },
     {
      "heading": "On deck",
      "items": [
-      {
-       "lead": "Today",
-       "text": "Gladiators host Greenville at 3:10 pm at Gas South Arena (Toy Story Night).",
-       "refs": [
-        2
-       ],
-       "new": true
-      },
       {
        "lead": "Next dates",
        "text": "Gladiators host Savannah Dec 26 and Greenville Dec 29. Rock Lobsters play at Pensacola Dec 23, 26 and 27, then host Fayetteville Dec 31 and Roanoke Jan 2.",
@@ -4717,56 +4621,62 @@
    ]
   },
   "dolphins": {
-   "headline": "Miami (1-12) kicks off at Green Bay at 1 pm ET with Malik Willis starting against his old team and lead back Ollie Gordon II and safety Dante Trader Jr. inactive; the Dolphins are still No. 1 in the 2027 draft order, while the 7-6 Packers play to keep their playoff hopes alive.",
+   "headline": "Miami lost 28-7 at Green Bay to fall to 1-13 in Malik Willis's return, but stays No. 1 in the 2027 draft order and hosts the 2-12 Chargers on Dec 27 in a game that could decide the top pick.",
    "read_min": 2,
    "figures": [
     {
      "label": "Record",
-     "value": "1-12",
-     "change": "7 straight losses",
-     "ref": 7,
+     "value": "1-13",
+     "change": "8 straight losses",
+     "ref": 8,
      "icon": "trend_down",
      "accent": "primary"
     },
     {
      "label": "2027 draft order",
      "value": "No. 1",
-     "change": "Chargers 2-12, Titans 2-11 next",
-     "ref": 4,
+     "change": "Chargers 2-12, Titans 3-11 next",
+     "ref": 8,
      "icon": "rank",
      "accent": "primary"
     },
     {
      "label": "Last game",
-     "value": "L 23-29 vs CHI",
-     "change": "Sun Dec 13",
+     "value": "L 7-28 at GB",
+     "change": "Sun Dec 20",
      "ref": 7,
      "icon": "scoreboard",
      "accent": "primary"
     },
     {
      "label": "Next game",
-     "value": "at Green Bay (7-6)",
-     "change": "Today, Sun Dec 20, 1:00 pm ET",
-     "ref": 5,
+     "value": "vs LA Chargers (2-12)",
+     "change": "Sun Dec 27, 1:00 pm ET, Hard Rock Stadium",
+     "ref": 7,
      "icon": "calendar",
      "accent": "primary"
     }
    ],
    "whats_new": [
     {
-     "text": "Inactives: RB Ollie Gordon II and S Dante Trader Jr., both starters, plus QB Brady Cook (emergency third quarterback), CB Marcellas Dial Jr. and G Christian Haynes. Rookie Kaytron Allen may get most of the carries.",
+     "text": "Lost 28-7 at Green Bay: Willis 9 of 15 for 110 yards and a touchdown to Kevin Coleman Jr.; eighth straight loss.",
      "refs": [
-      10
+      7
+     ]
+    },
+    {
+     "text": "Still No. 1 in the draft order at 1-13; the Titans won to reach 3-11, Chargers 2-12 are next up on Dec 27.",
+     "refs": [
+      8
      ]
     }
    ],
    "context": {
-    "text": "The week opened with a competitive 29-23 loss to 11-2 Chicago and ended with Willis back from a five-game stint on injured reserve to start at Green Bay. The Chargers' Thursday loss to San Francisco left them at 2-12, one win more than Miami, in the race for the top pick.",
+    "text": "The week opened with a competitive 29-23 loss to 11-2 Chicago and ended with a 28-7 defeat at Green Bay in Willis's first start since returning from injured reserve. Miami holds the No. 1 pick by one game over the Chargers, who visit next week.",
     "refs": [
+     3,
      7,
-     2,
-     5
+     8
     ]
    },
    "sections": [
@@ -4775,12 +4685,11 @@
      "items": [
       {
        "lead": "Bottom of the league, top of the draft",
-       "text": "Miami is 1-12 and holds the No. 1 pick in the 2027 order, ahead of the 2-12 Chargers and 2-11 Titans; none of the teams near the top played Saturday. This was a planned teardown year under first-year coach Jeff Hafley.",
+       "text": "Miami is 1-13 and still holds the No. 1 pick in the 2027 order, ahead of the 2-12 Chargers and the 3-11 Titans, who won Sunday; the Jets (with Indianapolis's pick) and Eagles are next at 4-10. This was a planned teardown year under first-year coach Jeff Hafley.",
        "refs": [
-        4,
-        5
+        8
        ],
-       "new": false
+       "new": true
       }
      ]
     },
@@ -4788,31 +4697,12 @@
      "heading": "Latest",
      "items": [
       {
-       "lead": "Willis starts at Lambeau today",
-       "text": "Miami activated Malik Willis from injured reserve on Saturday after a five-game absence with a groin/core injury, and he starts over rookie Kyle McCord at 1 pm ET. Willis has 1,396 yards, 6 touchdowns and 6 interceptions this season; in 2024-25 as a Packers backup he completed nearly 79% with no interceptions.",
+       "lead": "Packers 28, Dolphins 7",
+       "text": "Malik Willis, back from injured reserve, tied it 7-7 in the second quarter with a 38-yard touchdown pass to Kevin Coleman Jr. but finished 9 of 15 for 110 yards plus 38 rushing yards, as Green Bay pulled away on touchdowns by Jordan Love (run and a pass to Christian Watson), Chris Brooks and Josh Jacobs. Rookie linebacker Jacob Rodriguez had 14 tackles and Josh Uche two sacks.",
        "refs": [
-        2,
-        3
-       ],
-       "new": false
-      },
-      {
-       "lead": "Gordon and Trader inactive",
-       "text": "Running back Ollie Gordon II (ankle) and safety Dante Trader Jr. (groin, quad) are inactive, along with Brady Cook, Marcellas Dial Jr. and Christian Haynes. Rookie Kaytron Allen may get most of the rushing attempts over Jaylen Wright, as at the end of the Chicago game. Right tackle Austin Jackson, tight end Greg Dulcich and receiver Caleb Douglas carried no designation.",
-       "refs": [
-        10,
-        1
+        7
        ],
        "new": true
-      },
-      {
-       "lead": "Packers are short on the defensive line",
-       "text": "Green Bay ruled out defensive tackles Warren Brinson and Karl Brooks, cornerback Brandon Cisse and edge Collin Oliver; Josh Jacobs and Micah Parsons were limited Friday but carry no designation. The 7-6 Packers' playoff hopes were called on life support after a 40-37 loss to Buffalo in which they led 30-13.",
-       "refs": [
-        1,
-        6
-       ],
-       "new": false
       }
      ]
     },
@@ -4821,27 +4711,28 @@
      "items": [
       {
        "lead": "Every win costs draft position",
-       "text": "Holding the top pick would put Miami in line for the best quarterback in the class; Texas's Arch Manning and Oregon's Dante Moore were the names most cited before the season. Today's 1 pm slate also has the Titans hosting the Colts and Atlanta at Washington, both affecting the top of the order.",
+       "text": "Holding the top pick would put Miami in line for the best quarterback in the class; Texas's Arch Manning and Oregon's Dante Moore were the names most cited before the season. Tennessee's win Sunday gives Miami a two-game cushion over the Titans with three games left.",
        "refs": [
-        8,
-        5
+        4,
+        8
        ],
        "new": false
       },
       {
        "lead": "Chargers next week",
-       "text": "Miami faces the 2-12 Chargers in Week 16, the team directly behind it in the draft order, so that game could decide who picks first.",
+       "text": "Miami hosts the 2-12 Chargers on Sunday, Dec 27 at 1 pm ET, the team directly behind it in the draft order, so the game could decide who picks first.",
        "refs": [
-        4
+        7,
+        8
        ],
        "new": false
       },
       {
        "lead": "Willis or McCord in 2027?",
-       "text": "McCord threw for 315 yards against Chicago in his fifth start. Willis, signed as the opening-day starter, now gets a late look, and how both play shapes whether quarterback is a must-fix in April.",
+       "text": "McCord threw for 315 yards against Chicago in his fifth start. Willis, signed as the opening-day starter, managed 110 passing yards in his return at Green Bay, and how both play in the last three games shapes whether quarterback is a must-fix in April.",
        "refs": [
-        7,
-        3
+        3,
+        7
        ],
        "new": false
       }
@@ -4851,21 +4742,12 @@
      "heading": "Fan tidbits",
      "items": [
       {
-       "lead": "Lambeau reunion",
-       "text": "Hafley is a former Packers defensive coordinator, and several Dolphins have Packers ties. Miami leads the all-time series 10-7, but Green Bay has won seven of the last nine meetings.",
+       "lead": "Rookie receivers",
+       "text": "Chris Bell and Caleb Douglas became the first rookie pair in Dolphins history to each pass 250 receiving yards in a season, Bell getting there on a 16-yard catch at Green Bay.",
        "refs": [
-        6
+        7
        ],
-       "new": false
-      },
-      {
-       "lead": "Bright spot",
-       "text": "Chop Robinson notched a career-best seventh sack against Chicago, and he is off the injury report for Green Bay.",
-       "refs": [
-        7,
-        1
-       ],
-       "new": false
+       "new": true
       }
      ]
     }
@@ -4880,74 +4762,60 @@
     },
     {
      "n": 2,
-     "outlet": "AP (via ABC News)",
-     "title": "Dolphins activate Malik Willis from injured reserve, a sign he'll play vs. Packers on Sunday (Dec 19)",
-     "url": "https://abcnews.com/Sports/wireStory/dolphins-activate-malik-willis-injured-reserve-sign-hell-139063830",
-     "kind": "wire"
-    },
-    {
-     "n": 3,
      "outlet": "WPTV",
      "title": "Dolphins QB Malik Willis day-to-day as Miami prepares for Hafley's homecoming test in Green Bay (Dec 16)",
      "url": "https://www.wptv.com/sports/football/dolphins/dolphins-qb-malik-willis-day-to-day-as-miami-prepares-for-hafleys-homecoming-test-in-green-bay",
      "kind": "news"
     },
     {
-     "n": 4,
-     "outlet": "Fox Sports",
-     "title": "2027 NFL draft order (updated Dec 17)",
-     "url": "https://www.foxsports.com/stories/nfl/2027-nfl-draft-order",
-     "kind": "news"
-    },
-    {
-     "n": 5,
-     "outlet": "Pro-Football-Reference",
-     "title": "2026 NFL Week 15 schedule and scores",
-     "url": "https://www.pro-football-reference.com/years/2026/week_15.htm",
-     "kind": "independent"
-    },
-    {
-     "n": 6,
-     "outlet": "FOX11 Green Bay",
-     "title": "Week 15 preview of Packers and Dolphins (Dec 16)",
-     "url": "https://fox11online.com/sports/packers-and-nfl/week-15-preview-of-green-bay-and-dolphins",
-     "kind": "news"
-    },
-    {
-     "n": 7,
+     "n": 3,
      "outlet": "CBS12",
      "title": "Dolphins inspired by resiliency after battling but losing to heavily favored Bears",
      "url": "https://cbs12.com/sports/content/dolphins-inspired-by-resiliency-after-battling-but-losing-to-heavily-favored-bears",
      "kind": "news"
     },
     {
-     "n": 8,
+     "n": 4,
      "outlet": "CBS Sports",
      "title": "Tank for Arch? Dolphins join top five contenders for No. 1 2027 NFL Draft pick after Jaylen Waddle trade",
      "url": "https://www.cbssports.com/nfl/news/nfl-draft-arch-manning-dolphins-jaylen-waddle-trade",
      "kind": "news"
     },
     {
-     "n": 9,
+     "n": 5,
      "outlet": "AP (via Fox Sports)",
      "title": "Dolphins QB Willis returns to practice after 4-week stint on IR",
      "url": "https://www.foxsports.com/articles/nfl/dolphins-qb-willis-returns-to-practice-after-4week-stint-on-ir",
      "kind": "wire"
     },
     {
-     "n": 10,
+     "n": 6,
      "outlet": "SI (All Dolphins)",
      "title": "Week 15 Dolphins-Packers inactive info: two starters down (Dec 20)",
      "url": "https://www.si.com/nfl/dolphins/onsi/week-15-dolphins-packers-inactive-info-two-starters-down-01maa4q7f3e6",
      "kind": "news"
+    },
+    {
+     "outlet": "Miami Dolphins",
+     "title": "Game Recap: Dolphins come up short against Packers, 28-7 (Dec 20)",
+     "url": "https://www.miamidolphins.com/news/game-recap-dolphins-come-up-short-against-packers-28-7",
+     "kind": "team",
+     "n": 7
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "title": "Where the Dolphins stand right now in the 2027 NFL Draft order (Dec 20)",
+     "url": "https://sports.yahoo.com/nfl/articles/where-dolphins-stand-now-2027-230757540.html",
+     "kind": "news",
+     "n": 8
     }
    ],
    "roster": {
     "title": "Who's who: starters and key backups",
-    "as_of": "ESPN depth chart, Dec 14; injuries per Dec 20 inactives",
+    "as_of": "ESPN depth chart, Dec 14; Dec 20 game at Green Bay",
     "refs": [
-     10,
-     2
+     6,
+     7
     ],
     "note": "Starters on each side of the ball plus the quarterbacks. Status tags reflect the final injury report.",
     "groups": [
@@ -4957,9 +4825,9 @@
        {
         "pos": "QB1",
         "name": "Malik Willis",
-        "note": "Activated from IR Saturday; starts at Green Bay",
+        "note": "Started at Green Bay: 9 of 15, 110 yards, TD",
         "refs": [
-         2
+         7
         ]
        },
        {
@@ -4967,7 +4835,7 @@
         "name": "Kyle McCord",
         "note": "Rookie; five starts, 315 yards vs Chicago",
         "refs": [
-         7
+         3
         ]
        },
        {
@@ -4975,7 +4843,7 @@
         "name": "Brady Cook",
         "note": "Inactive as emergency third quarterback",
         "refs": [
-         10
+         6
         ]
        }
       ]
@@ -4989,7 +4857,7 @@
         "note": "Lead back; inactive at Green Bay (ankle)",
         "status": "out",
         "refs": [
-         10
+         6
         ]
        },
        {
@@ -4997,7 +4865,7 @@
         "name": "Jaylen Wright",
         "note": "Next man up at running back and the top kick returner; rookie Kaytron Allen may get most carries",
         "refs": [
-         10
+         6
         ]
        },
        {
@@ -5010,7 +4878,11 @@
        },
        {
         "pos": "WR",
-        "name": "Chris Bell"
+        "name": "Chris Bell",
+        "note": "Rookie; past 250 receiving yards",
+        "refs": [
+         7
+        ]
        },
        {
         "pos": "WR",
@@ -5064,12 +4936,16 @@
         "name": "Chop Robinson",
         "note": "Top pass rusher; career-best 7th sack vs Chicago",
         "refs": [
-         7
+         3
         ]
        },
        {
         "pos": "EDGE",
-        "name": "Josh Uche"
+        "name": "Josh Uche",
+        "note": "Two sacks at Green Bay",
+        "refs": [
+         7
+        ]
        },
        {
         "pos": "DT",
@@ -5085,7 +4961,7 @@
         "note": "Veteran interior lineman; out about a month",
         "status": "ir",
         "refs": [
-         3
+         2
         ]
        },
        {
@@ -5096,7 +4972,7 @@
        {
         "pos": "LB",
         "name": "Jacob Rodriguez",
-        "note": "Rookie; 8 tackles and an INT vs Chicago",
+        "note": "Rookie; 14 tackles at Green Bay",
         "refs": [
          7
         ]
@@ -5123,7 +4999,7 @@
         "note": "Rookie first-round pick; season-ending shoulder surgery",
         "status": "ir",
         "refs": [
-         9
+         5
         ]
        },
        {
@@ -5131,7 +5007,7 @@
         "name": "Dante Trader Jr.",
         "note": "Inactive at Green Bay (groin, quad)",
         "refs": [
-         10
+         6
         ],
         "status": "out"
        },
@@ -5569,14 +5445,7 @@
      "accent": "primary"
     }
    ],
-   "whats_new": [
-    {
-     "text": "Oklahoma City's list grew: Alex Caruso (ankle sprain) and Ajay Mitchell (torn ACL and MCL) are now out with Jalen Williams, Holmgren, Wallace and Sorber; Jaylin Williams is questionable.",
-     "refs": [
-      12
-     ]
-    }
-   ],
+   "whats_new": [],
    "context": {
     "text": "The past week turned on Jalen Johnson's left ankle sprain at Portland: Atlanta then lost the NBA Cup semifinal to Boston and lost at Phoenix, before rallying from 17 down to win at Denver and grinding past Orlando on Saturday. The two straight wins have kept the Hawks fourth in the East while Johnson is out.",
     "refs": [
@@ -5630,7 +5499,7 @@
         12,
         11
        ],
-       "new": true
+       "new": false
       }
      ]
     },

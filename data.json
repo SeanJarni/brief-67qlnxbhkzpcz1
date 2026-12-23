@@ -1,77 +1,83 @@
 {
- "updated": "2026-12-23T06:40:33-05:00",
- "run": "Morning",
+ "updated": "2026-12-23T12:40:36-05:00",
+ "run": "Midday",
  "tabs": {
   "top": {
-   "headline": "Treasuries hold just above 5% into this morning's November PCE as Trump hedges on the China chip curbs and Beijing weighs rare earth retaliation, oil eases after he said there is no immediate plan to attack Iran, and Russia pounded Kyiv and Zaporizhzhia hours before tonight's holiday pause.",
+   "headline": "November core PCE rose 0.2% to 3.4% y/y, the highest since 2023, keeping a January hike about 85% priced and the 10y near 5.04%, while oil fell about 3% after Trump said there is no immediate plan to attack Iran and Russian strikes killed at least 15 in Ukraine hours before tonight's holiday pause.",
    "read_min": 4,
    "figures": [
     {
      "label": "UST 10y",
-     "value": "5.03%",
-     "change": "+1 bp in Asia Wed; about 5.01% Tue close",
-     "ref": 6,
+     "value": "5.04%",
+     "change": "+2 bp by late morning Wed after PCE",
+     "ref": 19,
      "icon": "trend_up",
      "accent": "up"
     },
     {
-     "label": "Brent",
-     "value": "$93.12",
-     "change": "-0.8% Wed Asia after a 5-day run; Tue settle 93.90",
-     "ref": 6,
+     "label": "WTI",
+     "value": "$81.52",
+     "change": "-3.45% at 6:25 am ET Wed (Feb contract)",
+     "ref": 16,
      "icon": "drop",
      "accent": "down"
     },
     {
      "label": "Core PCE (Nov)",
-     "value": "+0.2% m/m seen",
-     "change": "8:30 am ET today; about 3.4% y/y expected",
-     "ref": 3,
-     "icon": "calendar",
-     "accent": "primary"
+     "value": "3.4% y/y",
+     "change": "+0.2% m/m; highest since Nov 2023",
+     "ref": 17,
+     "icon": "chart",
+     "accent": "alert"
     },
     {
      "label": "Jan Fed hike odds",
      "value": "~85%",
-     "change": "25 bp on Jan 27, CME FedWatch as of Tue",
-     "ref": 10,
+     "change": "25 bp on Jan 27, late morning Wed after PCE",
+     "ref": 19,
      "icon": "chart",
      "accent": "alert"
     }
    ],
    "whats_new": [
     {
-     "text": "Trump said \"We'll see\" on the chip curbs and texted the WSJ overnight that only Nvidia's Blackwell and future top chips should be restricted; Reuters reports China is weighing broader rare earth curbs.",
+     "text": "November PCE: core +0.2% m/m and 3.4% y/y, up from 3.3% and the highest since November 2023; headline 3.8% y/y. The Q3 GDP third estimate confirmed 4.3% growth.",
      "refs": [
-      1,
-      2
+      17,
+      18
      ]
     },
     {
-     "text": "Russia's ballistic barrage on Kyiv killed 2 and cut power to more than 330,000, and an attack on Zaporizhzhia killed 7, before the first holiday pause starts at 4:01 pm ET.",
+     "text": "The 10y rose about 2 bp to 5.04% by late morning and stocks edged up, the S&P 500 +0.16% at 11:31 am ET.",
      "refs": [
-      4,
-      5
+      19
      ]
     },
     {
-     "text": "Trump said there is no immediate plan to attack Iran after meeting Israeli PM Gadi Eisenkot; Brent slipped 0.8% in Asia.",
-     "refs": [
-      6
-     ]
-    },
-    {
-     "text": "Merrill Lynch and Wells Fargo paused Brighthouse annuity sales after its downgrades.",
+     "text": "Oil fell about 3% in early trading, WTI to 81.52 dollars, after Trump said there is no immediate plan to attack Iran.",
      "refs": [
       16
+     ]
+    },
+    {
+     "text": "The toll from Russia's pre-truce strikes rose to at least 15, including 9 to 11 in Zaporizhzhia; the first holiday pause starts at 4:01 pm ET.",
+     "refs": [
+      14,
+      15
+     ]
+    },
+    {
+     "text": "No signing or veto of the China chip bill as of midday.",
+     "refs": [
+      20
      ]
     }
    ],
    "context": {
     "text": "The week ran on tightening abroad and softness at home: the Fed's Dec 9 hike was followed by the ECB and the BoJ, the 10y climbed from near 4.84% on Dec 15 back above 5%, and Tuesday's confidence slump showed households feeling it. Attacks on shipping spread from Hormuz to the Red Sea, Basra and Saudi Arabia's Jazan, lifting Brent to a three-week high before Wednesday's dip. Congress closed its year by sending Trump the China chip curbs, a farm bill and three other measures but not the defense bill, and the chip bill has turned into a standoff with both Trump and Beijing.",
     "refs": [
-     6,
-     7,
+     4,
+     5,
      1
     ]
    },
@@ -87,23 +93,23 @@
         2,
         3
        ],
-       "new": true
+       "new": false
       },
       {
-       "lead": "Russia pounds Kyiv and Zaporizhzhia before the truce",
-       "text": "A ballistic missile barrage on Kyiv just before midnight killed 2, injured about 20 and left more than 330,000 without power, and a three-hour attack on Zaporizhzhia killed 7, per Ukrainian officials via AP. Russia's first 48-hour holiday pause starts at 4:01 pm ET today; Russia's MoD claims it downed 852 Ukrainian drones overnight, 581 of them headed for the Moscow region, where all three main airports were restricted (unverified).",
+       "lead": "Russian strikes kill at least 15 before the truce",
+       "text": "A ballistic barrage on Kyiv just before midnight killed 2 and injured at least 29 (Mayor Klitschko), and attacks on Zaporizhzhia from Tuesday evening into Wednesday killed 9 per local officials or 11 per the State Emergency Service, with 3 more dead in Dnipropetrovsk region and 1 in Kharkiv region. Zelensky says Russia used about 30 ballistic missiles and more than 140 drones; the first 48-hour holiday pause starts at 4:01 pm ET today, and Ukraine's military reports no signs of Russian ceasefire preparations.",
        "refs": [
-        4,
-        5
+        14,
+        15
        ],
        "new": true
       },
       {
-       "lead": "Trump: no immediate plan to attack Iran",
-       "text": "After talks in Florida with Israeli Prime Minister Gadi Eisenkot, Trump told reporters there is no \"immediate plan\" for an attack on Iran. That came after Houthi claims Tuesday of strikes on Saudi Arabia's Jazan port, the Uthmaniyah gas plant and Aramco sites in Riyadh, which the Saudi-led coalition said it partly intercepted, and tanker hits off Iraq and the UAE.",
+       "lead": "Trump: no immediate Iran attack plan; oil drops 3%",
+       "text": "After talks in Florida with Israeli Prime Minister Gadi Eisenkot, Trump said there is no \"immediate plan\" for an attack on Iran, and oil fell about 3% in early US trading, WTI to 81.52 dollars. Iran's navy claims another tanker hit a mine near Hormuz early Wednesday (unconfirmed), after Houthi claims Tuesday of strikes on Saudi Arabia's Jazan port and Aramco sites, which the Saudi-led coalition said it partly intercepted.",
        "refs": [
-        6,
-        7
+        16,
+        5
        ],
        "new": true
       },
@@ -111,10 +117,10 @@
        "lead": "ISW sees no Russian gains; DeepState shows Ukraine ahead this week",
        "text": "ISW's Dec 22 assessment confirms no Russian advances on any axis and geolocated Ukrainian gains in northwestern Kostiantynivka. Per DeepState, Ukraine regained 85.9 sq km over the past 7 days against Russia's 10.0, though Russia is still up a net 829 sq km since Jan 1.",
        "refs": [
-        8,
-        9
+        6,
+        7
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -122,48 +128,48 @@
      "heading": "US, markets and economy",
      "items": [
       {
-       "lead": "November PCE at 8:30 am, January hike about 85% priced",
-       "text": "Economists polled by Reuters see headline PCE easing to 3.7% y/y and core edging up to 3.4%, with Bloomberg's survey at +0.2% m/m for core; Q3 GDP, durable goods, claims and new home sales also land today. CME FedWatch priced about an 85% chance of a 25 bp hike on Jan 27 as of Tuesday; fed funds are 4.00-4.25%.",
+       "lead": "Core PCE 3.4%, highest since 2023; January hike still about 85%",
+       "text": "November core PCE rose 0.2% m/m and 3.4% y/y, up from 3.3%, while headline rose 0.1% m/m and 3.8% y/y with October revised up to 3.9%; spending rose 0.4% and income 0.3%. Core topped the 3.3% consensus some surveys had, and the Q3 GDP third estimate confirmed 4.3% annualized growth. Traders still price about an 85% chance of a 25 bp hike on Jan 27; fed funds are 4.00-4.25%.",
        "refs": [
-        3,
-        10
+        17,
+        18,
+        19
        ],
        "new": true
       },
       {
-       "lead": "10y holds above 5% after a strong 20-year sale",
-       "text": "The 10y closed Tuesday near 5.01% and traded at 5.03% in Asia, with the 2y at 4.85%. Tuesday's 13 billion dollar 20-year reopening cleared at 5.440% with a 2.80 bid-to-cover, the most since January, and the Conference Board's confidence plunge to 92.2 from 102.4 barely moved yields.",
+       "lead": "10y up to 5.04% after PCE",
+       "text": "The 10y rose about 2 bp to 5.04% by late morning after closing Tuesday near 5.02%. Tuesday's 13 billion dollar 20-year reopening had cleared at 5.440% with a 2.80 bid-to-cover, the most since January.",
        "refs": [
-        11,
-        12,
-        13
+        19,
+        8
        ],
-       "new": false
+       "new": true
       },
       {
-       "lead": "S&P cuts Nvidia to AA-; chips end the rally",
-       "text": "S&P cut Nvidia one notch to AA- with a negative outlook, citing management oversight failures and probes into possible export-control violations. Semis fell 4.7% Tuesday and the S&P 500 lost 0.42% to 7,318.07, ending a four-day run; Nasdaq futures were down 0.4% overnight.",
+       "lead": "S&P cut Nvidia to AA-; stocks steady, rare earth names jump",
+       "text": "S&P cut Nvidia one notch to AA- with a negative outlook, citing management oversight failures and probes into possible export-control violations; semis fell 4.7% Tuesday. On Wednesday the S&P 500 was up 0.16% at 7,330 at 11:31 am ET, while MP Materials rose 6.3% premarket on Reuters' report that China is weighing broader rare earth curbs.",
        "refs": [
-        14,
-        15,
-        3
-       ],
-       "new": false
-      },
-      {
-       "lead": "Brokers pause Brighthouse annuity sales",
-       "text": "Merrill Lynch and Wells Fargo paused new sales of Brighthouse annuities after Moody's cut its senior debt to Ba1 (junk) and S&P cut it to BBB-, following the collapse of Aquarian's 4.1 billion dollar takeover. The shares fell 6.4% Tuesday, a test of distribution for a large annuity writer.",
-       "refs": [
+        9,
+        19,
         16
        ],
        "new": true
       },
       {
+       "lead": "Brokers pause Brighthouse annuity sales",
+       "text": "Merrill Lynch and Wells Fargo paused new sales of Brighthouse annuities after Moody's cut its senior debt to Ba1 (junk) and S&P cut it to BBB-, following the collapse of Aquarian's 4.1 billion dollar takeover. The shares fell 6.4% Tuesday, a test of distribution for a large annuity writer.",
+       "refs": [
+        10
+       ],
+       "new": false
+      },
+      {
        "lead": "Yen near 4-month low, JGB 10y at 2.72%",
        "text": "Dollar-yen held near 161.65 and the JGB 10y rose 1.5 bp to 2.720% despite last week's BoJ hike to 1.5%, the highest since 1995, after a softer 20 to 40 year liquidity auction (3.60 cover versus 3.98). Tokyo CPI and a Ueda speech come Thursday.",
        "refs": [
-        6,
-        17
+        4,
+        11
        ],
        "new": false
       },
@@ -171,10 +177,10 @@
        "lead": "Farm bill signed today; defense bill dies Jan 3",
        "text": "Trump is scheduled to sign the five-year farm bill at 4 pm today at Mar-a-Lago, per US officials, while five other bills wait. The 1.15 trillion dollar defense authorization dies when Congress turns over Jan 3 unless both chambers return; three House Republicans asked for a Dec 28 session, but none is scheduled.",
        "refs": [
-        18,
-        19
+        12,
+        13
        ],
-       "new": true
+       "new": false
       }
      ]
     }
@@ -203,20 +209,6 @@
     },
     {
      "n": 4,
-     "outlet": "AP (via KPRC)",
-     "title": "Russian missile barrages kill civilians in Ukrainian cities on eve of Christmas ceasefire (Dec 23)",
-     "url": "https://www.click2houston.com/news/world/2026/12/23/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire/",
-     "kind": "wire"
-    },
-    {
-     "n": 5,
-     "outlet": "The Moscow Times",
-     "title": "Drones Hit Russia, Missiles Pummel Ukraine Ahead of Holiday Truce (Dec 23)",
-     "url": "https://www.themoscowtimes.com/2026/12/23/drones-hit-russia-missiles-pummel-ukraine-ahead-of-holiday-truce-a812602",
-     "kind": "news"
-    },
-    {
-     "n": 6,
      "outlet": "Bloomberg (via SWI swissinfo.ch)",
      "title": "Stocks Drop on Concern Over Chip Curbs, Oil Falls: Markets Wrap (Dec 23)",
      "url": "https://www.swissinfo.ch/eng/stocks-drop-on-concern-over-chip-curbs,-oil-falls:-markets-wrap/92586361",
@@ -227,111 +219,132 @@
      "title": "Saudi port attacked as Houthis step up strikes (Dec 22)",
      "url": "https://rigzone.com/news/wire/saudi_port_attacked_as_houthis_step_up_strikes-22-dec-2026-185375-article",
      "kind": "wire",
-     "n": 7
+     "n": 5
     },
     {
-     "n": 8,
+     "n": 6,
      "outlet": "ISW",
      "title": "Russian Offensive Campaign Assessment, December 22, 2026",
      "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-22-2026",
      "kind": "independent"
     },
     {
-     "n": 9,
+     "n": 7,
      "outlet": "DeepState",
      "title": "Occupied territory map",
      "url": "https://deepstatemap.live/",
      "kind": "analysis"
     },
     {
-     "n": 10,
-     "outlet": "Zacks (via Yahoo Finance)",
-     "title": "Stock Market News for Dec 22, 2026",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-22-105700499.html",
-     "kind": "news"
-    },
-    {
-     "n": 11,
-     "outlet": "CEO Economy",
-     "title": "WTI crude jumps 3.14% to $84.51 as Treasury yields hold steady (Dec 22 markets wrap)",
-     "url": "https://ceoeconomy.com/article/markets-wrap-2026-12-22",
-     "kind": "news"
-    },
-    {
-     "n": 12,
+     "n": 8,
      "outlet": "The Company Chronicle",
      "title": "Buyers bid $36 billion for $13 billion of 20-year Treasuries at 5.44% (Dec 22)",
      "url": "https://thecompanychronicle.com/story/twenty-year-treasury-auction-5-44-percent-december-22-2026",
      "kind": "news"
     },
     {
-     "n": 13,
-     "outlet": "Finwire",
-     "title": "US December consumer confidence 92.2 vs 102.0 expected (Dec 22)",
-     "url": "https://finwire.io/news/stock-markets-news/us-december-consumer-confidence-922-vs-1020-expected",
-     "kind": "news"
-    },
-    {
-     "n": 14,
+     "n": 9,
      "outlet": "Reuters (via Korea Times)",
      "title": "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny (Dec 22)",
      "url": "https://www.koreatimes.co.kr/world/20261223/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny",
      "kind": "wire"
     },
     {
-     "n": 15,
-     "outlet": "Vista Partners (market wrap)",
-     "title": "Wall Street slips as chip curbs, Nvidia downgrade, higher oil and weak confidence end four-day rally (Dec 22)",
-     "url": "https://vistapglobal.com/wall-street-slips-as-chip-curbs-nvidia-downgrade-higher-oil-and-weak-confidence-end-four-day-rally-tuesday-december-22-2026-amrz-ant-cibr-eprx-hstxf-modd-nvda-ser-spcx-tenb-well/",
-     "kind": "news"
-    },
-    {
-     "n": 16,
+     "n": 10,
      "outlet": "InsuranceNewsNet",
      "title": "Merrill Lynch, Wells Fargo pause Brighthouse sales due to ratings change",
      "url": "https://insurancenewsnet.com/innarticle/merrill-lynch-wells-fargo-pause-brighthouse-sales-due-to-ratings-change",
      "kind": "news"
     },
     {
-     "n": 17,
+     "n": 11,
      "outlet": "Newsquawk",
      "title": "Daily US Opening News - 22nd December 2026",
      "url": "https://www.newsquawk.com/headlines/daily-us-opening-news---22nd-december-2026",
      "kind": "news"
     },
     {
-     "n": 18,
+     "n": 12,
      "outlet": "CBS News (via Yahoo News)",
      "title": "Trump to sign first farm bill since 2018 (Dec 22)",
      "url": "https://www.yahoo.com/news/politics/articles/trump-sign-first-farm-bill-210010231.html",
      "kind": "news"
     },
     {
-     "n": 19,
+     "n": 13,
      "outlet": "Roll Call",
      "title": "Dems plan 2027 war hearings as Republicans want 2026 NDAA vote (Dec 23)",
      "url": "https://rollcall.com/2026/12/23/dems-plan-2027-war-hearings-as-republicans-want-2026-ndaa-vote",
      "kind": "news"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Ukraine hit by deadly strikes in Kyiv, Zaporizhzhia ahead of Christmas ceasefire (Dec 23)",
+     "url": "https://abcnews.com/International/damage-ballistic-missile-attack-reported-kyiv-mayor/story?id=139130856",
+     "kind": "news",
+     "n": 14
+    },
+    {
+     "outlet": "HNGN",
+     "title": "Russia Pounds Ukraine on Eve of Christmas Truce, Killing 12 (Dec 23)",
+     "url": "https://www.hngn.com/articles/274220/20261223/russia-pounds-ukraine-eve-christmas-truce-killing-12.htm",
+     "kind": "news",
+     "n": 15
+    },
+    {
+     "outlet": "The Company Chronicle",
+     "title": "Before the bell: Oil drops 3%, Dow futures rise and inflation data lands at 8:30 (Dec 23)",
+     "url": "https://thecompanychronicle.com/story/before-the-bell-december-23-2026",
+     "kind": "news",
+     "n": 16
+    },
+    {
+     "outlet": "Unusual Whales (citing BEA)",
+     "title": "November PCE prices rose 0.1%, slowing from 0.3%, as core annual rate hit 3.4% (Dec 23)",
+     "url": "https://unusualwhales.com/news/november-pce-prices-slow-core-annual-rate-rises-2026-12-23",
+     "kind": "news",
+     "n": 17
+    },
+    {
+     "outlet": "Briefs",
+     "title": "Core PCE Hits Three-Year High; Markets Slip (Dec 23)",
+     "url": "https://www.briefs.co/news/core-pce-climbs-to-three-year-high-markets-slip/",
+     "kind": "news",
+     "n": 18
+    },
+    {
+     "outlet": "The Motley Fool",
+     "title": "Stock Market Midday, Dec. 23: Markets Edge Higher, Disney Sets New 52-Week High",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-midday-dec-23-markets-edge-higher-disney-sets-new-52-week-high/",
+     "kind": "news",
+     "n": 19
+    },
+    {
+     "outlet": "Quartz",
+     "title": "Trump warns AI chip export bill could spark a trade war (Dec 23)",
+     "url": "https://qz.com/trump-warns-ai-chip-export-bill-trade-war-122326",
+     "kind": "news",
+     "n": 20
     }
    ]
   },
   "markets": {
-   "headline": "Treasuries sit just above 5% into the 8:30 am November PCE (core seen +0.2% m/m, about 3.4% y/y): the 10y was 5.03% in Asia, Brent eased 0.8% after Trump said there is no immediate plan to attack Iran, and Asian chip stocks fell again as Trump hedged on signing the China chip bill.",
+   "headline": "November core PCE came in at 3.4% y/y (+0.2% m/m), the highest since 2023, and the 10y rose to 5.04% with a January hike still about 85% priced, while oil fell about 3% after Trump said there is no immediate plan to attack Iran.",
    "read_min": 4,
    "figures": [
     {
      "label": "UST 2y",
      "value": "4.85%",
      "change": "-1 bp, Tue Dec 22 close",
-     "ref": 4,
+     "ref": 3,
      "icon": "chart",
      "accent": "neutral"
     },
     {
      "label": "UST 10y",
-     "value": "5.03%",
-     "change": "+1 bp in Asia Wed; about 5.01% Tue close",
-     "ref": 1,
+     "value": "5.04%",
+     "change": "+2 bp by late morning Wed after PCE",
+     "ref": 15,
      "icon": "trend_up",
      "accent": "up"
     },
@@ -339,15 +352,23 @@
      "label": "2s10s",
      "value": "+17 bp",
      "change": "Tue Dec 22 close",
-     "ref": 4,
+     "ref": 3,
      "icon": "bars",
      "accent": "neutral"
+    },
+    {
+     "label": "Core PCE (Nov)",
+     "value": "3.4% y/y",
+     "change": "+0.2% m/m; from 3.3%, highest since Nov 2023",
+     "ref": 17,
+     "icon": "chart",
+     "accent": "alert"
     },
     {
      "label": "20y auction",
      "value": "5.440%",
      "change": "Dec 22; 2.80x cover vs 2.63 in Nov",
-     "ref": 5,
+     "ref": 4,
      "icon": "bars",
      "accent": "neutral"
     },
@@ -355,7 +376,7 @@
      "label": "US IG OAS",
      "value": "97 bp",
      "change": "as of Dec 18, last FRED print retrieved",
-     "ref": 6,
+     "ref": 5,
      "icon": "chart",
      "accent": "neutral"
     },
@@ -363,7 +384,7 @@
      "label": "US HY OAS",
      "value": "357 bp",
      "change": "-8 bp vs 365 on Dec 18, latest print per newsletter",
-     "ref": 7,
+     "ref": 6,
      "icon": "trend_down",
      "accent": "down"
     },
@@ -371,7 +392,7 @@
      "label": "Bund 10y",
      "value": "3.23%",
      "change": "as of Tue 10:30 GMT",
-     "ref": 8,
+     "ref": 7,
      "icon": "chart",
      "accent": "neutral"
     },
@@ -401,60 +422,55 @@
     },
     {
      "label": "Brent",
-     "value": "$93.12",
-     "change": "-0.8% Wed Asia, ends 5-day run; Tue settle 93.90",
-     "ref": 1,
+     "value": "$88.37",
+     "change": "-3.24% at 6:25 am ET Wed, March contract",
+     "ref": 16,
      "icon": "drop",
      "accent": "down"
     },
     {
      "label": "WTI",
-     "value": "$83.82",
-     "change": "-0.6% Wed Asia; Tue settle 84.34",
-     "ref": 1,
+     "value": "$81.52",
+     "change": "-3.45% at 6:25 am ET Wed, Feb contract",
+     "ref": 16,
      "icon": "drop",
      "accent": "down"
     }
    ],
    "whats_new": [
     {
-     "text": "Trump said there is no immediate plan to attack Iran after meeting Israeli PM Eisenkot; Brent slipped 0.8% to 93.12 dollars in Asia, ending a five-day gain.",
+     "text": "November PCE: headline +0.1% m/m, 3.8% y/y (October revised to 3.9%); core +0.2% m/m, 3.4% y/y from 3.3%. Income +0.3%, spending +0.4%, saving rate 4.2%; Q3 GDP confirmed at 4.3%.",
      "refs": [
-      1
+      17,
+      18
      ]
     },
     {
-     "text": "Trump declined to endorse the China chip export bill (\"We'll see\") and told the WSJ it could harm the US chip industry; Taiwan fell 3.6% and the Nikkei over 1%, while the Hang Seng rose 1.6%.",
+     "text": "The 10y rose about 2 bp to 5.04% by late morning; a January hike stayed about 85% priced, Polymarket 87% from 85%.",
      "refs": [
-      2
+      15,
+      17
      ]
     },
     {
-     "text": "The 10y rose 1 bp to 5.03% and the JGB 10y 1.5 bp to 2.720% overnight; the euro fell 0.2% to 1.0679 and DXY was 106.16.",
+     "text": "Oil fell about 3% early, WTI (Feb) to 81.52 and Brent (Mar) to 88.37, after Trump said there is no immediate plan to attack Iran.",
      "refs": [
-      1,
-      2
+      16
      ]
     },
     {
-     "text": "Merrill Lynch and Wells Fargo paused Brighthouse annuity sales after Moody's and S&P downgrades; Brighthouse shares fell 6.4% Tuesday.",
+     "text": "The S&P 500 was up 0.16% at 11:31 am ET; rare earth miners jumped premarket on the China curbs report.",
      "refs": [
-      11,
-      7
-     ]
-    },
-    {
-     "text": "The latest ICE BofA HY OAS print is 357 bp, down from 365 bp on Dec 18, per a closing newsletter; FRED itself could not be reached this run.",
-     "refs": [
-      7
+      15,
+      16
      ]
     }
    ],
    "context": {
     "text": "Rates round-tripped over the week: the 10y hit a three-month low near 4.84% on Dec 15 on AI-funding and hike fears, then firm data, a chip rebound and higher oil took it back above 5% by Monday, where it has held with a January hike about 85% priced. HY OAS swung from 391 bp on Dec 15 to about 357 bp in the latest print, even as the ECB and BoJ hiked and the BoE held 5-4. Shipping attacks spread from Hormuz to the Red Sea, Basra and Saudi Jazan, lifting Brent from a four-month low to about 94 dollars before Trump's Iran comment trimmed it overnight.",
     "refs": [
-     17,
-     7,
+     14,
+     6,
      1
     ]
    },
@@ -463,37 +479,37 @@
      "heading": "Treasuries, rates & the Fed",
      "items": [
       {
-       "lead": "PCE at 8:30 is the last big test before January",
-       "text": "Economists polled by Reuters see November headline PCE easing to 3.7% y/y from 3.8% and core edging up to 3.4%; Bloomberg's survey has core +0.2% m/m. The Q3 GDP third estimate, durable goods, jobless claims and new home sales also land today, and Fed projections show inflation not back at 2% until 2029.",
+       "lead": "Core PCE 3.4%, highest since November 2023",
+       "text": "November headline PCE rose 0.1% m/m and 3.8% y/y (October revised up to 3.9%), and core rose 0.2% m/m and 3.4% y/y from 3.3%, above the 3.3% consensus some surveys had. Personal income rose 0.3% and spending 0.4%, with the saving rate at 4.2%; the Q3 GDP third estimate confirmed 4.3% annualized growth.",
        "refs": [
-        2,
-        1
+        17,
+        18
        ],
        "new": true
       },
       {
-       "lead": "10y holds just above 5%",
-       "text": "The 10y closed Tuesday around 5.01% to 5.02% (sources differ), the 2y at 4.85% (-1 bp) and the 30y about 5.41%, leaving 2s10s near +17 bp. In Asia on Wednesday the 10y rose 1 bp to 5.03% as chip worries and higher oil kept the bid away.",
+       "lead": "10y rises to 5.04% after the data",
+       "text": "The 10y rose about 2 bp to 5.04% by late morning Wednesday after closing Tuesday near 5.02%; the 2y closed Tuesday at 4.85% (-1 bp) and the 30y about 5.41%, leaving 2s10s near +17 bp.",
        "refs": [
-        4,
-        1
+        15,
+        3
        ],
        "new": true
       },
       {
-       "lead": "January hike about 85% priced",
-       "text": "CME FedWatch showed about an 85% chance of a 25 bp hike at the Jan 26-27 meeting as of Tuesday, after futures priced about 61 bp of hikes by September on Monday. Fed funds are 4.00-4.25% after the Dec 9 hike.",
+       "lead": "January hike still about 85% priced",
+       "text": "About an 85% chance of a 25 bp hike at the Jan 26-27 meeting stayed priced after the PCE, and Polymarket's odds rose to 87% from 85% a day earlier; Unusual Whales also cites Governor Bowman saying inflation was \"more persistent than I expected.\" Fed funds are 4.00-4.25% after the Dec 9 hike.",
        "refs": [
-        12,
-        13
+        15,
+        17
        ],
-       "new": false
+       "new": true
       },
       {
        "lead": "20-year reopening drew solid demand",
        "text": "Tuesday's 13 billion dollar 20-year reopening cleared at 5.440% with a 2.80 bid-to-cover, up from 2.63 in November and the highest since January; dealers took just 6.3%, the smallest since January.",
        "refs": [
-        5
+        4
        ],
        "new": false
       },
@@ -501,7 +517,7 @@
        "lead": "Confidence plunge barely moved yields",
        "text": "The Conference Board index fell to 92.2 in December from 102.4 against a consensus near 102, with expectations at 73.8, below the 80 recession-signal line; yields were little changed on the miss.",
        "refs": [
-        14
+        11
        ],
        "new": false
       }
@@ -514,25 +530,25 @@
        "lead": "Brokers pause Brighthouse annuity sales",
        "text": "Merrill Lynch and Wells Fargo paused new sales of Brighthouse annuities, including its Shield RILAs, after Moody's cut its senior unsecured debt to Ba1 (junk) on Dec 9 and S&P cut the issuer to BBB- about a week later, following the collapse of Aquarian's 4.1 billion dollar takeover. Shares fell 6.4% Tuesday and its 5.625% 2030 bond's Z-spread widened 55 bp to about 322 bp on Dec 21, per a market newsletter; a 757 million dollar maturity is due June 2027.",
        "refs": [
-        11,
-        7
+        10,
+        6
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "HY spreads grind tighter",
        "text": "The ICE BofA US HY OAS printed 357 bp in the latest reading, from 365 bp on Dec 18 and 391 bp on Dec 15, with BBB OAS at 121 bp and CDX HY at 356, per a closing newsletter; the IG OAS was 97 bp on Dec 18, the last FRED print retrieved.",
        "refs": [
-        7,
-        6
+        6,
+        5
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "S&P cut Nvidia to AA-",
        "text": "S&P cut Nvidia one notch to AA- from AA with a negative outlook, citing management oversight failures and probes into possible export-control violations. Reuters says it is unlikely to disrupt financing near term, but further cuts could raise borrowing costs.",
        "refs": [
-        10
+        9
        ],
        "new": false
       },
@@ -540,7 +556,7 @@
        "lead": "Fed freezes big-bank capital surcharge",
        "text": "The Fed said the additional capital requirement for the largest banks stays at 2026 levels through Dec 31, 2027, removing a near-term capital step-up for the biggest bank issuers.",
        "refs": [
-        8
+        7
        ],
        "new": false
       }
@@ -554,15 +570,15 @@
        "text": "The JGB 10y rose 1.5 bp to 2.720% on Wednesday and dollar-yen held at 161.65, near a four-month yen low despite last week's BoJ hike to 1.5%. Tuesday's enhanced-liquidity auction of 20 to 40 year JGBs drew a softer 3.60 cover (prior 3.98); Tokyo CPI and a Ueda speech come Thursday.",
        "refs": [
         1,
-        8
+        7
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Bunds near 3.23%, ECB hawks still talking",
        "text": "The Bund 10y was 3.23% Tuesday, up from 3.18% on Dec 18, as Dutch TTF gas rebounded above 70 euros/MWh; ECB member Kazaks said some further rate rise may be needed after the hike to 2.75%. The FT reports Italy's Meloni plans pre-election tax cuts, a BTP watch point.",
        "refs": [
-        8
+        7
        ],
        "new": false
       },
@@ -570,7 +586,7 @@
        "lead": "UK GDP revised down, borrowing undershoots",
        "text": "UK Q3 GDP was revised to 0.6% q/q (expected 0.7%), but business investment rose 2.4% and November borrowing was 8.7 billion pounds versus 10.9 billion expected; gilts held a thin range after the BoE's 5-4 hold.",
        "refs": [
-        8
+        7
        ],
        "new": false
       }
@@ -580,20 +596,20 @@
      "heading": "Other movers",
      "items": [
       {
-       "lead": "Oil dips after Trump's Iran comment",
-       "text": "Brent settled Tuesday at 93.90 dollars (+3.6%, fifth straight gain) and WTI at 84.34 after tanker hits off Iraq and the UAE and Houthi claims of strikes on Saudi sites. In Asia, Brent fell 0.8% to 93.12 and WTI 0.6% to 83.82 after Trump said there is no immediate plan for an attack on Iran; Brent is still on course for a 54% gain in 2026.",
+       "lead": "Oil drops about 3% on Trump's Iran comment",
+       "text": "WTI (Feb) fell 3.45% to 81.52 dollars and Brent (Mar) 3.24% to 88.37 by 6:25 am ET after Trump said there is no immediate plan for an attack on Iran; Brent's front month had settled Tuesday at 93.90 (+3.6%, a fifth straight gain). Iran's navy claims another tanker hit a mine near Hormuz early Wednesday, which has not been confirmed.",
        "refs": [
-        9,
-        1
+        16,
+        8
        ],
        "new": true
       },
       {
-       "lead": "Chip selloff spreads to Asia",
-       "text": "Taiwan fell 3.6% and the Nikkei over 1% as Trump said only \"We'll see\" on signing the chip bill and told the WSJ it could hurt US chipmakers; Nasdaq futures were down 0.4%. Tuesday the S&P 500 lost 0.42% to 7,318.07, the Nasdaq 1.08% and the semiconductor ETF 4.7%.",
+       "lead": "US stocks steady, rare earth names jump",
+       "text": "The S&P 500 was up 0.16% at 7,330 and the Nasdaq 0.35% at 11:31 am ET after Tuesday's chip selloff. MP Materials rose 6.3% and USA Rare Earth 7.0% premarket on Reuters' report that China is weighing broader rare earth curbs, while TSMC's US shares fell 2.0%; overnight Taiwan fell 3.6% and the Nikkei 1.3%.",
        "refs": [
-        2,
-        3
+        15,
+        16
        ],
        "new": true
       },
@@ -604,7 +620,7 @@
         2,
         1
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -612,12 +628,12 @@
      "heading": "On deck",
      "items": [
       {
-       "lead": "Wed Dec 23",
-       "text": "8:30 am ET: November PCE (core +0.2% m/m per Bloomberg; 3.4% y/y per Reuters poll, some surveys 3.3%; headline 3.7%), Q3 GDP third estimate, durable goods and jobless claims, then new home sales. Treasury sells 28 billion dollars of 2-year FRNs and 24 billion of 5-year TIPS.",
+       "lead": "Wed Dec 23, rest of day",
+       "text": "Treasury sells 28 billion dollars of 2-year FRNs and 24 billion of 5-year TIPS.",
        "refs": [
         1,
         2,
-        15
+        12
        ],
        "new": false
       },
@@ -625,8 +641,8 @@
        "lead": "Thu Dec 24 / Fri Dec 25",
        "text": "US stocks close at 1 pm and bond trading ends at 2 pm ET Thursday; markets are shut Friday for Christmas. Tokyo December CPI and a speech by BoJ Governor Ueda are due Thursday.",
        "refs": [
-        15,
-        16
+        12,
+        13
        ],
        "new": false
       }
@@ -650,108 +666,115 @@
     },
     {
      "n": 3,
-     "outlet": "Vista Partners (market wrap)",
-     "title": "Wall Street slips as chip curbs, Nvidia downgrade, higher oil and weak confidence end four-day rally (Dec 22)",
-     "url": "https://vistapglobal.com/wall-street-slips-as-chip-curbs-nvidia-downgrade-higher-oil-and-weak-confidence-end-four-day-rally-tuesday-december-22-2026-amrz-ant-cibr-eprx-hstxf-modd-nvda-ser-spcx-tenb-well/",
-     "kind": "news"
-    },
-    {
-     "n": 4,
      "outlet": "CEO Economy",
      "title": "WTI crude jumps 3.14% to $84.51 as Treasury yields hold steady (Dec 22 markets wrap)",
      "url": "https://ceoeconomy.com/article/markets-wrap-2026-12-22",
      "kind": "news"
     },
     {
-     "n": 5,
+     "n": 4,
      "outlet": "The Company Chronicle",
      "title": "Buyers bid $36 billion for $13 billion of 20-year Treasuries at 5.44% (Dec 22)",
      "url": "https://thecompanychronicle.com/story/twenty-year-treasury-auction-5-44-percent-december-22-2026",
      "kind": "news"
     },
     {
-     "n": 6,
+     "n": 5,
      "outlet": "FRED (ICE BofA)",
      "title": "ICE BofA US Corporate Index Option-Adjusted Spread (latest print Dec 18)",
      "url": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
      "kind": "primary"
     },
     {
-     "n": 7,
+     "n": 6,
      "outlet": "The Fed Up Report (newsletter)",
      "title": "Closing Recap, Tuesday December 22, 2026",
      "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-tuesday-1eb",
      "kind": "analysis"
     },
     {
-     "n": 8,
+     "n": 7,
      "outlet": "Newsquawk",
      "title": "Daily US Opening News - 22nd December 2026",
      "url": "https://www.newsquawk.com/headlines/daily-us-opening-news---22nd-december-2026",
      "kind": "news"
     },
     {
-     "n": 9,
+     "n": 8,
      "outlet": "Global Oil Shock (citing CNBC data)",
      "title": "Brent crude price: $93.90 close as tanker attacks spread (Dec 22)",
      "url": "https://globaloilshock.com/en/news/brent-crude-price-tankers-hit-iraq-uae-22-december-2026/",
      "kind": "news"
     },
     {
-     "n": 10,
+     "n": 9,
      "outlet": "Reuters (via Korea Times)",
      "title": "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny (Dec 22)",
      "url": "https://www.koreatimes.co.kr/world/20261223/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny",
      "kind": "wire"
     },
     {
-     "n": 11,
+     "n": 10,
      "outlet": "InsuranceNewsNet",
      "title": "Merrill Lynch, Wells Fargo pause Brighthouse sales due to ratings change",
      "url": "https://insurancenewsnet.com/innarticle/merrill-lynch-wells-fargo-pause-brighthouse-sales-due-to-ratings-change",
      "kind": "news"
     },
     {
-     "n": 12,
-     "outlet": "Zacks (via Yahoo Finance)",
-     "title": "Stock Market News for Dec 22, 2026",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-22-105700499.html",
-     "kind": "news"
-    },
-    {
-     "n": 13,
-     "outlet": "Newsquawk",
-     "title": "US Market Wrap: Stocks and yields climb in quiet holiday trade as attention turns to PCE (Dec 21)",
-     "url": "https://www.newsquawk.com/headlines/us-market-wrap---stocks-and-yields-climb-in-quiet-holiday-trade-as-attention-turns-to-pce",
-     "kind": "news"
-    },
-    {
-     "n": 14,
+     "n": 11,
      "outlet": "Finwire",
      "title": "US December consumer confidence 92.2 vs 102.0 expected (Dec 22)",
      "url": "https://finwire.io/news/stock-markets-news/us-december-consumer-confidence-922-vs-1020-expected",
      "kind": "news"
     },
     {
-     "n": 15,
+     "n": 12,
      "outlet": "Aktiencheck",
      "title": "US bonds: ten-year closes above 5 percent for the first time since December 8 (Dec 22)",
      "url": "https://aktiencheck.de/en/artikel/us-anleihen-zehnjaehrige-5-02-prozent-20-jahres-auktion-pce",
      "kind": "news"
     },
     {
-     "n": 16,
+     "n": 13,
      "outlet": "Newsquawk",
      "title": "Week in Focus, 21st-24th December 2026: US PCE, Chinese LPR, Tokyo CPI, RBA and BoC minutes",
      "url": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc",
      "kind": "news"
     },
     {
-     "n": 17,
+     "n": 14,
      "outlet": "Stocktwits",
      "title": "The Weekly Spread: AI rebound hits Treasuries as dollar extends win streak to eight weeks (Dec 18)",
      "url": "https://stocktwits.com/news-articles/markets/equity/the-weekly-bond-spread-ai-rebound-hits-treasuries-as-dollar-extends-win-streak-to-eight-weeks/cNdIO9RRa5u",
      "kind": "news"
+    },
+    {
+     "outlet": "The Motley Fool",
+     "title": "Stock Market Midday, Dec. 23: Markets Edge Higher, Disney Sets New 52-Week High",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-midday-dec-23-markets-edge-higher-disney-sets-new-52-week-high/",
+     "kind": "news",
+     "n": 15
+    },
+    {
+     "outlet": "The Company Chronicle",
+     "title": "Before the bell: Oil drops 3%, Dow futures rise and inflation data lands at 8:30 (Dec 23)",
+     "url": "https://thecompanychronicle.com/story/before-the-bell-december-23-2026",
+     "kind": "news",
+     "n": 16
+    },
+    {
+     "outlet": "Unusual Whales (citing BEA)",
+     "title": "November PCE prices rose 0.1%, slowing from 0.3%, as core annual rate hit 3.4% (Dec 23)",
+     "url": "https://unusualwhales.com/news/november-pce-prices-slow-core-annual-rate-rises-2026-12-23",
+     "kind": "news",
+     "n": 17
+    },
+    {
+     "outlet": "Briefs",
+     "title": "Core PCE Hits Three-Year High; Markets Slip (Dec 23)",
+     "url": "https://www.briefs.co/news/core-pce-climbs-to-three-year-high-markets-slip/",
+     "kind": "news",
+     "n": 18
     }
    ]
   },
@@ -1622,24 +1645,32 @@
    ]
   },
   "ai": {
-   "headline": "Trump said \"We'll see\" on the China chip curbs (S. 6088) and in an overnight text to the WSJ said only Nvidia's Blackwell and future top chips should be restricted, while China threatened countermeasures and, per Reuters, is weighing broader rare earth export curbs.",
-   "read_min": 3,
+   "headline": "No step change this week: Anthropic's Claude Opus 5.6 and Google's Gemini Helium shipped with independently measured but incremental gains (Opus 5.6 now tops Artificial Analysis's index at 65 yet slipped on agentic office work), and the China chip bill was still unsigned at midday.",
+   "read_min": 6,
    "figures": [
     {
-     "label": "Chip export package (S. 6088)",
-     "value": "Unsigned",
-     "change": "Trump on Dec 22: \"I just got it\"; no signing or veto as of Wed morning",
-     "ref": 1,
-     "icon": "contract",
+     "label": "Top of AA Intelligence Index v5.1",
+     "value": "65",
+     "change": "Claude Opus 5.6 (max), Dec 21; Fable 5.2 62, GPT-6.3 Astra 61",
+     "ref": 21,
+     "icon": "rank",
      "accent": "primary"
     },
     {
-     "label": "Georgia and Colorado AI laws",
-     "value": "Jan 1",
-     "change": "GA human review of AI insurance denials; CO ADMT and chatbot laws",
-     "ref": 2,
-     "icon": "calendar",
-     "accent": "secondary"
+     "label": "METR task-horizon doubling",
+     "value": "~3.6 months",
+     "change": "Nov 20 update; 95% interval 2.1 to 4.9 months",
+     "ref": 30,
+     "icon": "clock",
+     "accent": "neutral"
+    },
+    {
+     "label": "Chip export package (S. 6088)",
+     "value": "Unsigned",
+     "change": "No signing or veto as of Wed midday",
+     "ref": 19,
+     "icon": "contract",
+     "accent": "primary"
     },
     {
      "label": "EU AI Act comments",
@@ -1648,70 +1679,208 @@
      "ref": 3,
      "icon": "clock",
      "accent": "secondary"
-    },
-    {
-     "label": "Georgia session opens",
-     "value": "Jan 11",
-     "change": "Up to 40 legislative days",
-     "ref": 4,
-     "icon": "calendar",
-     "accent": "secondary"
     }
    ],
    "whats_new": [
     {
-     "text": "Trump on S. 6088 Tuesday: \"We'll see. I'm looking at it now. I just got it.\" In a text to the WSJ after 2 am Wednesday he said the US should shield only Nvidia's Blackwell and future elite chips, \"Sell them everything else,\" and that the bill would likely cause a large-scale trade war.",
+     "text": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 on Dec 21; Artificial Analysis scores Opus 5.6 at 65, first on its index, but lower than Opus 5.5 on its agentic office-work test.",
      "refs": [
-      1
+      20,
+      21
      ]
     },
     {
-     "text": "China's Commerce Ministry threatened unspecified countermeasures Tuesday; Reuters reports, citing people familiar, that Beijing is weighing broader rare earth export curbs, possibly an outright ban.",
+     "text": "This week's ratings: no step change. Opus 5.6, Sonnet 5.6, Gemini Helium and the Mistral 5 previews are incremental; OpenAI's restricted GPT-6.2 Cyber and GPT-Ada are too early to call.",
      "refs": [
-      5
+      21,
+      23,
+      25,
+      27
      ]
     },
     {
-     "text": "A White House Super Intelligence task force memo told agency heads to enforce existing consumer protection and other laws against AI harms.",
+     "text": "S. 6088 still had no signing or veto as of midday Wednesday.",
      "refs": [
-      6
-     ]
-    },
-    {
-     "text": "Rep. Gregory Meeks (D-N.Y.), expected to chair House Foreign Affairs, said Democrats will pass the chip bill again in the new Congress if Trump vetoes it.",
-     "refs": [
-      7
+      19
      ]
     }
    ],
    "context": {
-    "text": "The week moved the AI fight to chip exports. Commerce Secretary Lutnick confirmed under oath on Dec 17 that 127,000 Nvidia H200 chips went to China under license, and four states had asked a federal judge in Rhode Island on Dec 16 to supervise frontier AI developers. Congress's chip curbs failed with the defense bill, then passed on their own, unanimously in the Senate and 331-0 in the House, and Trump has since voiced doubts about signing them as China threatens retaliation.",
+    "text": "Over the past month the frontier moved in three steps: Google's Gemini 4 Neon (Nov 18), OpenAI's GPT-6.3 Astra (Dec 11) and Anthropic's Claude Opus 5.6 (Dec 21), each a few points apart on Artificial Analysis's index, with Astra posting the largest independently measured jump on Epoch's open Erdos problems. On policy, Congress sent Trump unanimous China chip curbs, which he has questioned while China weighs rare earth retaliation.",
     "refs": [
-     8,
-     9,
+     22,
+     29,
      1
     ]
    },
    "sections": [
     {
+     "heading": "Shipped",
+     "items": [
+      {
+       "lead": "Incremental: Claude Opus 5.6 and Sonnet 5.6 (Anthropic)",
+       "text": "Released Dec 21 in the Claude apps and Claude Code on paid plans (Sonnet 5.6 also on Free), the API, AWS, Google Cloud and Microsoft Foundry, at unchanged prices of 4 and 20 dollars per million input and output tokens for Opus and 2 and 10 for Sonnet. Anthropic says Opus 5.6 works for hours with little steering and reads charts, diagrams and 3D designs better, with no benchmark numbers on its changelog. Artificial Analysis independently scores Opus 5.6 at 65 on its index, up 10 on Opus 5.5, with its biggest gains on terminal coding and automation tasks and a much lower cost per task, but both new models score below their predecessors on AA-Briefcase, its agentic office-work test; structured outputs no longer guarantee a schema match.",
+       "refs": [
+        20,
+        21
+       ],
+       "new": true
+      },
+      {
+       "lead": "Incremental: Gemini Helium (Google)",
+       "text": "Released Dec 18 in the Gemini API, AI Studio, the Gemini app (free users through auto selection) and Workspace, at 1.50 and 7.50 dollars per million input and output tokens with a 1 million token window; it takes over Google's fast, high-volume work from earlier Flash models. Artificial Analysis scores it 55 at its highest effort, level with Claude Opus 5.5 at about a third of the cost per task, and 3 to 5 points above Gemini 4 Hydrogen at each effort level. The catch: its hallucination rate on AA-Omniscience is 18% at xhigh, more than double Hydrogen's 8%, and 59% at minimal effort.",
+       "refs": [
+        24,
+        23
+       ],
+       "new": true
+      },
+      {
+       "lead": "Too early to call: GPT-6.2 Cyber and GPT-Ada (OpenAI)",
+       "text": "Released Dec 21 to approved customers only: GPT-6.2 Cyber, which OpenAI calls its strongest model for finding exploits and patching bugs, through its Daybreak Red program and Amazon Bedrock, and GPT-Ada, the first model in a Voyager program for a small group of companies and research groups, which OpenAI says it tested on chip design, kernel optimization and forecasting. Pricing is undisclosed and the only evidence is OpenAI's own claims, not independently checked.",
+       "refs": [
+        25
+       ],
+       "new": true
+      },
+      {
+       "lead": "Incremental: Mistral 5 Flash and Nano previews (open weights)",
+       "text": "Mistral published preview weights Dec 17: Flash is a 422 billion parameter mixture-of-experts model (about 24 billion active per token), priced at 0.21 and 0.60 dollars per million tokens on Mistral's API, and Nano about 6.7 billion active. Artificial Analysis places Flash among the top open-weight models, behind Kimi K3.1 Pro and DeepSeek V4.1 Flash. Limits: companies with more than 1 billion dollars in revenue or model-as-a-service businesses need a commercial license, Flash needs about eight H100s to run, and Mistral calls its cyber safety testing preliminary.",
+       "refs": [
+        27
+       ],
+       "new": true
+      }
+     ]
+    },
+    {
+     "heading": "Measured",
+     "items": [
+      {
+       "lead": "Artificial Analysis: three labs within four points",
+       "text": "Artificial Analysis's index v5.1 (Dec 18) combines nine tests of knowledge work, coding, science and general knowledge that it runs itself; it scores Claude Opus 5.6 (max) 65, Claude Fable 5.2 (max) 62, GPT-6.3 Astra (max) 61 and Gemini 4 Neon (xhigh) 59. Gaps of one to three points are small for a composite that shifts with each version (scores fell about 3 points on average when a physics test was swapped in), and cost per task ranges from about 3 dollars for Opus 5.6 at xhigh to 33 dollars for Fable 5.2 at max.",
+       "refs": [
+        22,
+        21
+       ],
+       "new": true
+      },
+      {
+       "lead": "Epoch: GPT-6.3 Astra solved about 21 of 68 open Erdos problems",
+       "text": "On Epoch AI's FrontierMath: Erdos benchmark, which asks models to prove or disprove 68 problems open as of August 2026 in machine-checked Lean proofs, with 72 hours and 300 dollars per attempt, GPT-6.3 Astra scored 30.9% (standard error 5.6 points) against 11.8% for GPT-6.2 Sol, 7.4% for Gemini 4 Neon and 2.9% for Fable 5.2 and Opus 5.5, per FourWeekMBA's reading of Epoch's published data. Epoch has not yet listed which problems were solved, and says some formal problem statements were only partly reviewed by experts.",
+       "refs": [
+        28,
+        29
+       ],
+       "new": true
+      },
+      {
+       "lead": "METR: task horizons still doubling every few months; judgment lags",
+       "text": "METR's Nov 20 update, covering public models up to Opus 5.5 and GPT-6 Astra, estimates that the length of software and research tasks models complete half the time doubles about every 3.6 months (95% interval 2.1 to 4.9), reaching up to 27 hours on its verifiable subset. It also finds models do worse than human experts on judgment-heavy tasks and that model graders overrate strong models' work; most human task times are researcher estimates rather than measured baselines, and this month's releases are not yet included.",
+       "refs": [
+        30
+       ],
+       "new": true
+      }
+     ]
+    },
+    {
+     "heading": "What it changes in practice",
+     "items": [
+      {
+       "lead": "Top-end runs got cheaper; office work still needs checking",
+       "text": "The common thread of this month's releases is cost: Artificial Analysis measures Opus 5.6 reaching Fable 5.2's index score at about a tenth of the cost per task, and Gemini Helium matching Opus 5.5 at about a third, so long coding, terminal and data tasks that were expensive at top effort got cheaper to run. Agentic office work (documents, spreadsheets, presentations) was flat or worse for Anthropic's new models on AA-Briefcase, and Helium hallucinates more than its predecessor, so fact-heavy output still needs checking. A question to ask: which of my tasks were held back by cost rather than by reliability?",
+       "refs": [
+        21,
+        23
+       ],
+       "new": true
+      }
+     ]
+    },
+    {
+     "heading": "The frontier now",
+     "items": [
+      {
+       "lead": "Anthropic: Claude Opus 5.6 (Dec 21)",
+       "text": "First on Artificial Analysis's index at 65 and leads its terminal coding and automation tests; weaker than Opus 5.5 on agentic office work. Claude Fable 5.2, the larger and costlier tier, scores 62.",
+       "refs": [
+        21,
+        22
+       ],
+       "new": true
+      },
+      {
+       "lead": "OpenAI: GPT-6.3 Astra (Dec 11)",
+       "text": "61 on the index; leads its science and physics tests and Epoch's Erdos set (30.9%). 8 and 40 dollars per million tokens; in ChatGPT Plus and higher plans, Codex and the API.",
+       "refs": [
+        26,
+        22,
+        29
+       ],
+       "new": true
+      },
+      {
+       "lead": "Google: Gemini 4 Neon (Nov 18)",
+       "text": "59 on the index and Google's highest-priced Gemini 4 model at 3 and 15 dollars per million tokens; strong on automation tasks, 7.4% on Epoch's Erdos set. Gemini Helium (Dec 18) is the fast tier.",
+       "refs": [
+        31,
+        22
+       ],
+       "new": true
+      },
+      {
+       "lead": "xAI: Grok 4.7 (Sept 21)",
+       "text": "The newest Grok found in this run's search, at 2 and 6 dollars per million tokens; only xAI's own benchmark results have been reported, some on a benchmark from a company it owns.",
+       "refs": [
+        32
+       ],
+       "new": true
+      },
+      {
+       "lead": "Open weights: Kimi K3.1 Pro and DeepSeek V4.1 Flash",
+       "text": "Moonshot's Kimi K3.1 Pro is the top open-weight model on Artificial Analysis's index at 43, about 20 points below the leaders, with a license that restricts commercial use; DeepSeek V4.1 Flash (Dec 14 version) at 38 is the top permissively licensed one.",
+       "refs": [
+        22
+       ],
+       "new": true
+      }
+     ]
+    },
+    {
+     "heading": "Hype check",
+     "items": [
+      {
+       "lead": "Opus 5.6: \"tops the rankings at a tenth of the cost\"",
+       "text": "The claim circulating since Dec 21 is that Anthropic's Claude Opus 5.6 is now the most capable model at a fraction of rivals' cost. Evidence: Artificial Analysis independently measured 65 on its index against 62 for Fable 5.2 and 61 for GPT-6.3 Astra, and the tenth-of-the-cost figure compares Opus 5.6 at xhigh with Fable 5.2 at max on that one index; Anthropic's claim that it works for hours with little steering has no independent long-task measurement yet, and the same evaluator found it slipped on agentic office work.",
+       "refs": [
+        21,
+        20
+       ],
+       "new": true
+      }
+     ]
+    },
+    {
      "heading": "Washington",
      "items": [
       {
        "lead": "Trump undecided on chip curbs, warns of trade war",
-       "text": "Asked Tuesday whether he would sign S. 6088, Trump said \"We'll see\" and told the Wall Street Journal it \"could drive these stocks down very substantially, which isn't good for us.\" In a follow-up text early Wednesday he wrote that the US should protect only Nvidia's Blackwell and future elite chips, that \"The chip market is crashing!\", that the bill would likely cause a large-scale trade war, and that it could hurt US farm exports to China. No signing or veto has been announced.",
+       "text": "Asked Tuesday whether he would sign S. 6088, Trump said \"We'll see\" and told the Wall Street Journal it \"could drive these stocks down very substantially, which isn't good for us.\" In a follow-up text early Wednesday he wrote that the US should protect only Nvidia's Blackwell and future elite chips, that \"The chip market is crashing!\", that the bill would likely cause a large-scale trade war, and that it could hurt US farm exports to China. No signing or veto has been announced. No signing or veto had been announced by midday Wednesday.",
        "refs": [
         1,
-        7
+        7,
+        19
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "What S. 6088 would do",
        "text": "The Export Controls Modernization Act passed the Senate by unanimous consent on Dec 20 and the House 331-0 on Dec 21. Per its sponsors and House Foreign Affairs chair Brian Mast (R-Fla.), it bars exports of the most advanced AI chips to countries of concern for at least 18 months, requires licenses and notice to Congress for less advanced chips, requires location verification on exported chips, gives allies 150 days to match US controls on chipmaking tools, lets the president sanction foreign actors that steal US AI models, raises civil penalties to four times the transaction value, and gives Commerce 60 days to require licenses for remote cloud access to advanced chips by entities tied to countries of concern.",
        "refs": [
-        10,
-        11,
-        12
+        8,
+        9,
+        10
        ],
        "new": false
       },
@@ -1719,10 +1888,10 @@
        "lead": "The clock: Jan 2 if presented Tuesday",
        "text": "The president has 10 days, Sundays excluded, after formal presentment to sign or veto; Trump said Tuesday he had just received the bill, and per a Tech Times count a bill presented Tuesday reaches its tenth day on Saturday, Jan 2, the day before this Congress ends. Leaving it unsigned while Congress is away could be argued as a pocket veto, which is disputed because of the Senate's pro forma sessions. A veto could be overridden by the current Congress before noon Jan 3; otherwise the new Congress would have to pass it again.",
        "refs": [
-        13,
+        11,
         7
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "White House memo: existing law covers AI harms",
@@ -1730,22 +1899,14 @@
        "refs": [
         6
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Where each side stands",
        "text": "Supporters say Congress is filling a gap: Mast said the US will not let China steal, smuggle or access its most advanced technology, and Rep. Michael McCaul (R-Texas) said that when the executive fails to do its job, Congress must step up; Anthropic and OpenAI backed the measures, per the New York Times. Opponents include Nvidia and AMD, which lobbied against them per the same report, and Trump, who says the bill would hurt chip stocks and risk a trade war.",
        "refs": [
-        14,
+        12,
         1
-       ],
-       "new": true
-      },
-      {
-       "lead": "S&P downgrades Nvidia over export probes",
-       "text": "S&P Global Ratings cut Nvidia one notch to AA- from AA on Dec 22, with a negative outlook, citing failures to make sure internal concerns reached the right executives and investigations into possible violations of US export restrictions. Nvidia is reviewing certain shipments of export-controlled products to Taiwan.",
-       "refs": [
-        15
        ],
        "new": false
       }
@@ -1759,7 +1920,7 @@
        "text": "The General Assembly convenes Jan 11 for up to 40 legislative days, and Governor-elect Keisha Lance Bottoms is sworn in Jan 12; bills filed for the session will post at legis.ga.gov.",
        "refs": [
         4,
-        16
+        13
        ],
        "new": false
       },
@@ -1768,7 +1929,7 @@
        "text": "From Jan 1, a law sponsored by state Sen. Kay Kirkpatrick requires a qualified human to conduct medical review before AI can be used to deny health insurance coverage, with fines, cease-and-desist orders and certification suspensions for private review agents that do not comply. SB 540, the chatbot law, follows on July 1, 2027, requiring disclosures, some age verification and protections for minors, with civil penalties of up to 10,000 dollars per knowing violation.",
        "refs": [
         2,
-        17
+        14
        ],
        "new": false
       }
@@ -1781,7 +1942,7 @@
        "lead": "Colorado's AI laws start Jan 1, enforcement on hold",
        "text": "Colorado's automated decision-making (ADMT) law and chatbot safety law take effect Jan 1, and the attorney general's final rules on Jan 14. Attorney General Phil Weiser said he will not enforce the ADMT law for its first three months, then give 60 days to cure violations that are not knowing or repeated, per an Ogletree Deakins analysis.",
        "refs": [
-        18
+        15
        ],
        "new": false
       }
@@ -1796,13 +1957,13 @@
        "refs": [
         5
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "EU and the Netherlands object to chip-tool curbs",
        "text": "The EU said it regrets Congress's approval of S. 6088 and that extraterritorial export controls run counter to its principles, and Dutch Prime Minister Rob Jetten said he told Trump it was a \"bad, bad bill\"; JPMorgan estimated the MATCH provisions would cut ASML's revenue by about 10%.",
        "refs": [
-        14,
+        12,
         5
        ],
        "new": false
@@ -1811,7 +1972,7 @@
        "lead": "EU AI Act: new bans live, comments open",
        "text": "Under the Digital Omnibus, the AI Act's rules for stand-alone high-risk systems apply from Dec 2, 2027 and for AI in regulated products from Aug 2, 2028, while AI-content marking and two new bans, on AI that generates non-consensual intimate images of identifiable people or child sexual abuse material, have applied since Dec 2, 2026. The Commission is taking comments on draft guidelines for those bans until Jan 8.",
        "refs": [
-        19,
+        16,
         3
        ],
        "new": false
@@ -1825,8 +1986,8 @@
        "lead": "Anthropic limits Claude for AI research",
        "text": "Anthropic said on Dec 18 that, starting with its next Opus model, Claude will by default block help with LLM pretraining data, tokenizers, model architectures, optimizers and scaling, while other machine learning work and Anthropic's own internal research models are exempt; it also says it has delayed its next major pretraining run by at least six weeks. Anthropic says the aim is to slow AI-built-AI feedback loops that could outpace human oversight and to keep efficiency gains from reaching Chinese labs. Nvidia, Elon Musk and Hugging Face CEO Clement Delangue criticized the move, Delangue arguing it concentrates advanced capability in fewer companies, and a Futurum analyst says its competitive effect matters at least as much as the safety rationale (analysis).",
        "refs": [
-        20,
-        21
+        17,
+        18
        ],
        "new": false
       }
@@ -1839,8 +2000,8 @@
        "lead": "S. 6088 is with the White House",
        "text": "With both chambers done, the President's office is the one handling the chip bill; its Senate sponsors, including Sens. Tom Cotton (R-Ark.) and Jim Banks (R-Ind.) with Sen. Elizabeth Warren (D-Mass.), post updates on their official sites.",
        "refs": [
-        10,
-        11
+        8,
+        9
        ],
        "new": false
       },
@@ -1856,7 +2017,7 @@
        "lead": "Georgia, from Jan 11",
        "text": "Your state House member and state senator are listed by address at legis.ga.gov, which also posts bills as filed and committee schedules once the session opens Jan 11.",
        "refs": [
-        16
+        13
        ],
        "new": false
       }
@@ -1915,101 +2076,178 @@
     },
     {
      "n": 8,
-     "outlet": "Fortune",
-     "title": "Lutnick says Alice Huang will be indicted 'very soon' as Sen. Andy Kim calls on him to resign (Dec 17)",
-     "url": "https://fortune.com/2026/12/17/lutnick-bessent-greer-megaspeed-senate-banking-hearing-nvidia-china/",
-     "kind": "news"
-    },
-    {
-     "n": 9,
-     "outlet": "Forbes",
-     "title": "Four States Sue Anthropic, OpenAI And Others To Halt 'High-Risk' AI. Here's The Legal Case (Dec 19)",
-     "url": "https://www.forbes.com/sites/anishasircar/2026/12/19/four-states-sue-anthropic-openai-and-others-to-halt-high-risk-ai-heres-the-legal-case/",
-     "kind": "news"
-    },
-    {
-     "n": 10,
      "outlet": "Quartz",
      "title": "House passes AI chip export controls and sends them to Trump (Dec 21)",
      "url": "https://qz.com/house-passes-ai-chip-export-controls-trump-122126",
      "kind": "news"
     },
     {
-     "n": 11,
+     "n": 9,
      "outlet": "Sen. Tom Cotton",
      "title": "Cotton bill to tighten chip export controls passes Senate (Dec 20)",
      "url": "https://www.cotton.senate.gov/news/press-releases/cotton-bill-to-tighten-chip-export-controls-passes-senate/",
      "kind": "us_official"
     },
     {
-     "n": 12,
+     "n": 10,
      "outlet": "Tech Times",
      "title": "Chip Export Controls: House Adds Senate Bill Curbing China Cloud Rentals to Monday Vote (Dec 21)",
      "url": "https://www.techtimes.com/articles/332804/20261221/chip-export-controls-house-adds-senate-bill-curbing-china-cloud-rentals-monday-vote.htm",
      "kind": "news"
     },
     {
-     "n": 13,
+     "n": 11,
      "outlet": "Tech Times",
      "title": "Chip export bill passed 331-0 can die unsigned if Trump gets it after Tuesday (Dec 22)",
      "url": "https://www.techtimes.com/articles/332842/20261222/chip-export-bill-passed-331-0-can-die-unsigned-if-donald-trump-gets-it-after-tuesday.htm",
      "kind": "news"
     },
     {
-     "n": 14,
+     "n": 12,
      "outlet": "The Next Web",
      "title": "AI chip export controls pass the House 331-0 and head to Trump's desk (Dec 21)",
      "url": "https://thenextweb.com/news/house-passes-ai-chip-export-controls-331-0-trump",
      "kind": "news"
     },
     {
-     "n": 15,
-     "outlet": "Reuters (via Korea Times)",
-     "title": "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny (Dec 22)",
-     "url": "https://www.koreatimes.co.kr/world/20261223/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny",
-     "kind": "wire"
-    },
-    {
-     "n": 16,
+     "n": 13,
      "outlet": "Georgia General Assembly",
      "title": "legis.ga.gov",
      "url": "https://www.legis.ga.gov/",
      "kind": "primary"
     },
     {
-     "n": 17,
+     "n": 14,
      "outlet": "Privacy Daily",
      "title": "Georgia AI Chatbots Bill Signed, Will Take Effect July 2027 (May 13)",
      "url": "https://privacy-daily.com/article/2026/05/13/georgia-ai-chatbots-bill-signed-will-take-effect-july-2027-2605130044",
      "kind": "news"
     },
     {
-     "n": 18,
+     "n": 15,
      "outlet": "National Law Review (Ogletree Deakins, analysis)",
      "title": "Colorado AI rules take effect January 14, 2027, amid AG concerns (Dec 18)",
      "url": "https://natlawreview.com/article/colorado-ai-rules-take-effect-january-14-2027-amid-ag-concerns",
      "kind": "analysis"
     },
     {
-     "n": 19,
+     "n": 16,
      "outlet": "European Parliament",
      "title": "Legislative Train: Digital Omnibus on AI",
      "url": "https://www.europarl.europa.eu/legislative-train/package-digital-package/file-digital-omnibus-on-ai",
      "kind": "eu_official"
     },
     {
-     "n": 20,
+     "n": 17,
      "outlet": "Futurum Group (analysis)",
      "title": "Anthropic Fences Off Pretraining Research but Exempts Its Own Models (Dec 21)",
      "url": "https://futurumgroup.com/insights/anthropic-fences-off-pretraining-research-but-exempts-its-own-models/",
      "kind": "analysis"
     },
     {
-     "n": 21,
+     "n": 18,
      "outlet": "Tech Startups",
      "title": "Anthropic to block Claude from helping researchers build new AI models, sparking industry backlash (Dec 21)",
      "url": "https://techstartups.com/2026/12/21/anthropic-to-block-claude-from-helping-researchers-build-new-ai-models-sparking-industry-backlash/",
      "kind": "news"
+    },
+    {
+     "outlet": "Quartz",
+     "title": "Trump warns AI chip export bill could spark a trade war (Dec 23)",
+     "url": "https://qz.com/trump-warns-ai-chip-export-bill-trade-war-122326",
+     "kind": "news",
+     "n": 19
+    },
+    {
+     "outlet": "Anthropic (Claude changelog)",
+     "title": "Claude Opus 5.6 and Claude Sonnet 5.6 (Dec 21)",
+     "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+     "kind": "primary",
+     "n": 20
+    },
+    {
+     "outlet": "Artificial Analysis",
+     "title": "Claude Opus 5.6 and Sonnet 5.6 (Dec 21)",
+     "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+     "kind": "independent",
+     "n": 21
+    },
+    {
+     "outlet": "Artificial Analysis",
+     "title": "Artificial Analysis Intelligence Index v5.1 (Dec 18)",
+     "url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1",
+     "kind": "independent",
+     "n": 22
+    },
+    {
+     "outlet": "Artificial Analysis",
+     "title": "Gemini Helium (Dec 18)",
+     "url": "https://artificialanalysis.ai/articles/gemini-helium",
+     "kind": "independent",
+     "n": 23
+    },
+    {
+     "outlet": "Google",
+     "title": "Introducing Gemini Helium (Dec 18)",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+     "kind": "primary",
+     "n": 24
+    },
+    {
+     "outlet": "Fortune",
+     "title": "OpenAI debuts GPT-6.2 Cyber and GPT-Ada (Dec 21)",
+     "url": "https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/",
+     "kind": "news",
+     "n": 25
+    },
+    {
+     "outlet": "Fortune",
+     "title": "OpenAI launches new frontier model GPT-6.3 (Dec 11)",
+     "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/",
+     "kind": "news",
+     "n": 26
+    },
+    {
+     "outlet": "Tech Times",
+     "title": "Mistral 5 Flash preview tops non-Chinese open models; firms above $1B revenue must buy license (Dec 21)",
+     "url": "https://www.techtimes.com/articles/332811/20261221/mistral-5-flash-preview-tops-non-chinese-open-models-firms-above-1b-revenue-must-buy-license.htm",
+     "kind": "news",
+     "n": 27
+    },
+    {
+     "outlet": "Epoch AI",
+     "title": "Announcing FrontierMath: Erdos (Sept 1)",
+     "url": "https://epoch.ai/latest/announcing-frontiermath-erdos",
+     "kind": "independent",
+     "n": 28
+    },
+    {
+     "outlet": "FourWeekMBA (reading of Epoch AI data)",
+     "title": "GPT-6.3 Astra Cracks 31% of Epoch Erdos Set, 2.6x Prior Best (Dec 15)",
+     "url": "https://fourweekmba.com/ai-gpt-6-3-astra-cracks-31-of-epoch-erdos-set-2-6x-prior-best/",
+     "kind": "analysis",
+     "n": 29
+    },
+    {
+     "outlet": "METR",
+     "title": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure (Nov 20)",
+     "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+     "kind": "independent",
+     "n": 30
+    },
+    {
+     "outlet": "The Decoder",
+     "title": "Google ships Gemini 4 Neon, its fourth new Gemini model in a month (Nov 18)",
+     "url": "https://the-decoder.com/google-ships-gemini-4-neon-its-fourth-new-gemini-model-in-a-month/",
+     "kind": "news",
+     "n": 31
+    },
+    {
+     "outlet": "SiliconANGLE",
+     "title": "SpaceX launches Grok 4.7 with long-horizon processing, safety upgrades (Sept 21)",
+     "url": "https://siliconangle.com/2026/09/21/spacex-launches-grok-4-7-with-long-horizon-processing-safety-upgrades/",
+     "kind": "news",
+     "n": 32
     }
    ]
   },
@@ -2360,7 +2598,7 @@
    ]
   },
   "ukraine": {
-   "headline": "Russia hit Kyiv with ballistic missiles and pounded Zaporizhzhia hours before the first holiday pause begins at 4:01 pm ET today, killing at least 14, while Ukraine sent hundreds of drones toward Moscow; ISW confirms no Russian advances and DeepState still shows Ukraine out-gaining Russia this week.",
+   "headline": "Russian strikes killed at least 15 across Ukraine in the hours before the first holiday pause begins at 4:01 pm ET today, 9 to 11 of them in Zaporizhzhia and 2 in Kyiv, while ISW confirms no Russian advances and DeepState still shows Ukraine out-gaining Russia this week.",
    "read_min": 4,
    "figures": [
     {
@@ -2420,10 +2658,10 @@
      "accent": "alert"
     },
     {
-     "label": "Killed in Ukraine overnight",
-     "value": "14+",
-     "change": "2 Kyiv, 9 Zaporizhzhia; into Dec 23, UA officials",
-     "ref": 5,
+     "label": "Killed before the truce",
+     "value": "15+",
+     "change": "Zaporizhzhia 9-11, Kyiv 2, Dnipropetrovsk 3, Kharkiv 1; Dec 22-23",
+     "ref": 25,
      "icon": "trend_up",
      "accent": "alert"
     },
@@ -2438,37 +2676,29 @@
    ],
    "whats_new": [
     {
-     "text": "Russia's overnight ballistic missile barrage on Kyiv killed 2 and injured up to 20, including an 8-year-old; more than 330,000 people lost power and electric transit was halted.",
+     "text": "The toll from Russia's pre-truce strikes rose to at least 15: Zaporizhzhia 9 per local officials or 11 per the State Emergency Service, Kyiv 2, Dnipropetrovsk region 3 and Kharkiv region 1.",
      "refs": [
-      6,
-      5
+      25,
+      24
      ]
     },
     {
-     "text": "A three-hour attack on Zaporizhzhia late Tuesday killed 7 and injured 9 (Interior Ministry); at least 14 died across Ukraine overnight, and Zelensky says Russia fired about 30 ballistic missiles plus a cruise missile volley Wednesday.",
+     "text": "Kyiv's mayor now counts at least 29 injured; Zelensky says Russia used about 30 ballistic missiles, cruise missiles and more than 140 drones since Tuesday.",
      "refs": [
-      7,
-      5
+      24
      ]
     },
     {
-     "text": "Russia's MoD claims it downed 852 Ukrainian drones over 18 regions and Crimea; Sobyanin says 581 headed for the Moscow region, and Moscow's three main airports were restricted. No damage confirmed.",
+     "text": "Zaporizhzhia's governor reports 796 strikes on 55 settlements in one day, and Ukraine's military reported no signs of Russian ceasefire preparations ahead of the 4:01 pm ET start.",
      "refs": [
-      5,
-      8
+      25
      ]
     },
     {
-     "text": "Peskov says the holiday pauses are confirmed with no changes and hopes the next US-Russia-Ukraine talks round comes after the New Year holidays.",
+     "text": "DeepState's map is unchanged since this morning; no new ISW assessment since Dec 22.",
      "refs": [
-      9,
+      1,
       10
-     ]
-    },
-    {
-     "text": "ISW (Dec 22): no confirmed Russian advances anywhere; geolocated footage shows Ukraine advanced in northwestern Kostiantynivka.",
-     "refs": [
-      11
      ]
     }
    ],
@@ -2477,7 +2707,7 @@
     "refs": [
      2,
      1,
-     11
+     10
     ]
    },
    "sections": [
@@ -2486,10 +2716,11 @@
      "items": [
       {
        "lead": "First holiday pause starts tonight",
-       "text": "Russia's first 48-hour pause runs from 00:01 Dec 24 Moscow time (4:01 pm ET today) to midnight Dec 26, followed by Dec 31 to Jan 2 and Jan 6 to Jan 8, per Russia's Defense Ministry. Peskov said Dec 22 the ceasefire is confirmed with no changes despite the Crimea bridge strikes and that Moscow is planning on three separate periods; Zelensky backs the pauses, says Ukraine discussed one continuous truce from Dec 24 to Jan 8 with Steve Witkoff, and hopes 700 more prisoners come home during them.",
+       "text": "Russia's first 48-hour pause runs from 00:01 Dec 24 Moscow time (4:01 pm ET today) to midnight Dec 26, followed by Dec 31 to Jan 2 and Jan 6 to Jan 8, per Russia's Defense Ministry. Peskov said Dec 22 the ceasefire is confirmed with no changes despite the Crimea bridge strikes and that Moscow is planning on three separate periods; Zelensky backs the pauses, says Ukraine discussed one continuous truce from Dec 24 to Jan 8 with Steve Witkoff, and hopes 700 more prisoners come home during them. Ukraine's military reported no signs of ceasefire preparations by Russian forces as of Wednesday.",
        "refs": [
         6,
-        9
+        8,
+        25
        ],
        "new": true
       },
@@ -2497,10 +2728,10 @@
        "lead": "No date for talks; Moscow's terms unchanged",
        "text": "Peskov said Russia hopes for another US-Russia-Ukraine round after the New Year holidays, with no venue named; the last round was in Abu Dhabi on Nov 10-11, and Peskov says work on another prisoner exchange is slowed by matching lists. ISW (Dec 20) notes Russian negotiator Igor Kostyukov called Ukraine's demands completely unacceptable, and ISW (Dec 22) says Putin's inflated territorial claims should not be a basis for talks.",
        "refs": [
-        10,
-        12
+        9,
+        11
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -2508,20 +2739,21 @@
      "heading": "Strikes and the air war",
      "items": [
       {
-       "lead": "Ballistic barrage on Kyiv: 2 dead, 330,000 dark",
-       "text": "Russia fired ballistic missiles at Kyiv just before midnight Dec 22, hitting four or more districts: a nine-story building burned in Solomianskyi, the mayor says a five-story building collapsed there, private homes burned in Darnytskyi, and a school took debris. The State Emergency Service counts 2 killed and 18 injured, police say 20; more than 330,000 people were without power and Kyiv suspended electric transit, and the North Bridge was targeted again around 9 am. Zelensky says Russia used about 30 ballistic missiles overnight and a cruise missile volley Wednesday; no Air Force count has been published.",
+       "lead": "Ballistic barrage on Kyiv: 2 dead, 29 injured, 330,000 dark",
+       "text": "Russia fired ballistic missiles at Kyiv just before midnight Dec 22, hitting four or more districts: a nine-story building burned in Solomianskyi, the mayor says a five-story building collapsed there, private homes burned in Darnytskyi, and a school took debris. Two were killed and Mayor Klitschko counts at least 29 injured; more than 330,000 people lost power and Kyiv suspended electric transit. Zelensky says Russia used about 30 ballistic missiles, cruise missiles and more than 140 drones since Tuesday; no full Air Force count has been published.",
        "refs": [
-        13,
-        5
+        12,
+        24
        ],
        "new": true
       },
       {
-       "lead": "Zaporizhzhia: 7 killed in three hours",
-       "text": "A three-hour attack on Zaporizhzhia late Dec 22 killed 7 and injured 9 and damaged a Red Cross building (Interior Ministry, via AP); Governor Semikin says the region took more than 5,000 attacks in the past week. ISW (Dec 22) says Russia is striking Dnipro bridges in Zaporizhzhia, Kremenchuk, Cherkasy and Dnipro to disrupt crossings rather than destroy them, and sees no sign of a ground offensive on the city.",
+       "lead": "Zaporizhzhia: 9 to 11 killed since Tuesday evening",
+       "text": "Attacks from Tuesday evening into Wednesday killed 9 per local officials, including a mother and her two daughters, or 11 with 21 injured per the State Emergency Service; 3 more died in Dnipropetrovsk region and 1 in Kharkiv region. Governor Semikin reports 796 strikes on 55 settlements in a single day and more than 5,000 in a week. ISW (Dec 22) says Russia is striking Dnipro bridges in Zaporizhzhia, Kremenchuk, Cherkasy and Dnipro to disrupt crossings, and sees no sign of a ground offensive on the city.",
        "refs": [
-        7,
-        11
+        24,
+        25,
+        10
        ],
        "new": true
       },
@@ -2530,26 +2762,25 @@
        "text": "Russia's Defense Ministry claims it downed 852 Ukrainian drones over 18 regions and Crimea overnight into Dec 23, and Mayor Sergei Sobyanin says 581 flew toward the Moscow region, 94 shot down near the capital. Sheremetyevo, Vnukovo and Domodedovo were restricted and Yaroslavl closed the M8 highway toward Moscow; Russian officials report 19 injured in Belgorod and Bryansk regions. These are Russian claims; no damage to targets has been confirmed and Kyiv has not commented. Zelensky approved new strikes on missile plants, launch sites and the oil sector on Dec 21.",
        "refs": [
         5,
-        8,
-        14
+        7,
+        13
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Crimea's supply bridges under fire",
        "text": "ISW (Dec 22) says Ukrainian strikes in November and December destroyed the Kerch Bridge roadway and damaged its rail section, with commuter trains resuming Dec 21 at three cars and very slow speed. It also notes Russian-installed official Volodymyr Saldo acknowledged more than 10 drones hit the Henichesk bridge on the Arabat Spit, halting traffic, after Ukraine's General Staff and HUR confirmed strikes on it and the Syvash railway bridge overnight Dec 21-22.",
        "refs": [
-        11,
-        15
+        10,
+        14
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "FP-7 ballistic missile debuts",
        "text": "Zelensky says Ukraine's domestically built FP-7 ballistic missile was 100 percent effective against a Russian target in occupied Kherson Oblast on Dec 22; maker Fire Point says it hit a command post and drone unit site, and an OSINT channel places it west of Lazurne, about 47 km behind the front. ISW notes the first FP-7 use was Oct 1; damage is not independently confirmed.",
        "refs": [
-        11,
-        16
+        10
        ],
        "new": false
       }
@@ -2562,17 +2793,17 @@
        "lead": "ISW: no confirmed Russian gains",
        "text": "ISW's Dec 22 assessment confirms no Russian advances on any axis and calls Russian claims to have taken Malakhove and Starokasyanivske exaggerated, saying the Starokasyanivske footage may be altered. Russian assaults on Kupiansk and toward Orikhiv and Huliaipole failed, per ISW and Ukrainian units.",
        "refs": [
-        11
+        10
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Lyman: Ukraine holds the initiative",
        "text": "ISW (Dec 21) confirms Ukraine retook at least 383 sq km between Aug 1 and Dec 21 and pushed Russian forces back to the Zherebets River, near the roughly 400 sq km Kyiv claims for Operation Vivaldi. Ukraine's 3rd Army Corps claims Ivanivka, Novoliubivka and Myrne in the operation's fifth stage; Russian sources say Russia still holds Terny (ISW Dec 22). Kyiv's claim of more than 5,000 Russian troops eliminated is unverified.",
        "refs": [
         2,
-        11,
-        17
+        10,
+        15
        ],
        "new": false
       },
@@ -2589,16 +2820,16 @@
        "lead": "Kostiantynivka: Ukraine edges forward",
        "text": "Geolocated footage from Dec 21 shows Ukrainian forces advanced in northwestern Kostiantynivka, a city Russia claims to fully control, ISW says (Dec 22). Ukraine's General Staff reported 43 Russian assaults there in the 24 hours to 8 am Dec 22, the most since Sept 28.",
        "refs": [
-        11
+        10
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Pressure on Kramatorsk and Sloviansk",
        "text": "Donetsk governor Vadym Filashkin said Dec 21 that 658 children will be evacuated from front-line areas as the situation deteriorates; per DeepState both cities are under 10 km from the fighting. ISW (Dec 19) says Russia is hitting bridges and supply routes around both cities, likely to prepare renewed attacks.",
        "refs": [
-        18,
-        19
+        16,
+        17
        ],
        "new": false
       }
@@ -2611,17 +2842,17 @@
        "lead": "US interceptors: 'next step in coming days'",
        "text": "After a Dec 22 call with Trump, Zelensky said another step in supplying interceptors would come in the coming days, without naming types or numbers, following his complaints that Washington was delaying Patriot and NASAMS missiles; the White House has not described the call. He also says Gripen jets arrive early next year. More than 60 US lawmakers urged selling at least 100 F-16s to Ukraine by 2030, and the 750 million dollar USAI extension is in limbo after the Senate rejected the NDAA 56-42.",
        "refs": [
-        9,
-        20,
-        21
+        8,
+        18,
+        19
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "EU pays 9.82 billion euros",
        "text": "The EU approved a 9.82 billion euro tranche on Dec 22, 8.37 billion of it for drones, ammunition and air and missile defense, bringing 2026 disbursements to 44.75 billion of 45 billion; 250 million stays unclaimed because Kyiv missed reform deadlines it must meet by November 2027.",
        "refs": [
-        22
+        20
        ],
        "new": false
       }
@@ -2634,7 +2865,7 @@
        "lead": "Ukraine more than doubles drone buying",
        "text": "Ukraine's Defense Ministry says it contracted 2.3 times as many drones in 2026 as in 2025, with interceptor drones up fivefold to offset scarce Patriot missiles, reusable strike drones up threefold, fiber-optic FPVs more than threefold and deep-strike drones about 1.5 times (Ukrainian official figures).",
        "refs": [
-        23
+        21
        ],
        "new": false
       },
@@ -2642,9 +2873,9 @@
        "lead": "Central bank chief out; new envoy to Washington",
        "text": "The Rada approved National Bank governor Andriy Pyshnyi's resignation on Dec 22 by 294 to 1, with no successor named. Zelensky nominated Oleksii Havrysh, ambassador to Norway, for the Washington post vacant since August; and PM Serhii Koretskyi says Veterans Affairs Minister Vitalii Kim will leave to join the military, with a transition at the Rada's January session.",
        "refs": [
-        24,
-        25,
-        20
+        22,
+        23,
+        18
        ],
        "new": false
       }
@@ -2696,140 +2927,140 @@
     },
     {
      "n": 7,
-     "outlet": "AP (via KPRC)",
-     "title": "Russian missile barrages kill civilians in Ukrainian cities on eve of Christmas ceasefire (Dec 23)",
-     "url": "https://www.click2houston.com/news/world/2026/12/23/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire/",
-     "kind": "wire"
-    },
-    {
-     "n": 8,
      "outlet": "Kyiv Post",
      "title": "Ukraine Overnight Drone Attacks Target Russia, Moscow Reports 852 Interceptions (Dec 23)",
      "url": "https://www.kyivpost.com/post/93729",
      "kind": "news"
     },
     {
-     "n": 9,
+     "n": 8,
      "outlet": "The Defense Post",
      "title": "Zelensky Thanks Trump for Air Defense Decision, Expects New US Missiles Shortly (Dec 23)",
      "url": "https://thedefensepost.com/2026/12/23/zelensky-trump-air-defense/",
      "kind": "news"
     },
     {
-     "n": 10,
+     "n": 9,
      "outlet": "TASS (Peskov)",
      "title": "Another round of trilateral talks on Ukraine to follow New Year celebrations, Kremlin (Dec 22)",
      "url": "https://tass.com/politics/2239641",
      "kind": "ru_official"
     },
     {
-     "n": 11,
+     "n": 10,
      "outlet": "ISW",
      "title": "Russian Offensive Campaign Assessment, December 22, 2026",
      "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-22-2026",
      "kind": "independent"
     },
     {
-     "n": 12,
+     "n": 11,
      "outlet": "ISW",
      "title": "Russian Offensive Campaign Assessment, December 20, 2026",
      "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-20-2026",
      "kind": "independent"
     },
     {
-     "n": 13,
+     "n": 12,
      "outlet": "Kyiv Post",
      "title": "Russia Pounds Kyiv With Ballistic Missiles Ahead of Christmas Truce (Dec 23)",
      "url": "https://www.kyivpost.com/post/93713",
      "kind": "news"
     },
     {
-     "n": 14,
+     "n": 13,
      "outlet": "Kyiv Independent",
      "title": "Zelensky approves new long-range strikes against Russia (Dec 21)",
      "url": "https://kyivindependent.com/zelensky-approves-new-long-range-strikes-against-russia/",
      "kind": "news"
     },
     {
-     "n": 15,
+     "n": 14,
      "outlet": "Kyiv Independent",
      "title": "Ukraine strikes 2 bridges linking Crimea to Russian-occupied part of Kherson Oblast, military confirms (Dec 22)",
      "url": "https://kyivindependent.com/ukraine-reportedly-strikes-bridge-linking-crimea-to-russian-occupied-part-of-kherson-oblast/",
      "kind": "news"
     },
     {
-     "n": 16,
-     "outlet": "Kyiv Independent",
-     "title": "Ukraine successfully uses domestically produced ballistic missile against Russian military target for 1st time, Zelensky says (Dec 22)",
-     "url": "https://kyivindependent.com/ukraine-successfully-uses-domestically-produced-ballistic-missile-against-russia-for-1st-time-zelensky-says/",
-     "kind": "news"
-    },
-    {
-     "n": 17,
+     "n": 15,
      "outlet": "Kyiv Independent (citing Brig. Gen. Biletskyi)",
      "title": "Ukraine retakes another 100 square kilometers in Donbas, eliminates over 5,000 Russian troops in Operation Vivaldi, military says (Dec 21)",
      "url": "https://kyivindependent.com/ukraine-retakes-another-100-square-kilometers-in-donbas-eliminates-over-5-000-russian-troops-in-operation-vivaldi-military-says/",
      "kind": "ua_official"
     },
     {
-     "n": 18,
+     "n": 16,
      "outlet": "Kyiv Independent",
      "title": "Over 650 children to be evacuated from Donetsk Oblast as security situation deteriorates, governor says (Dec 22)",
      "url": "https://kyivindependent.com/over-650-children-to-be-evacuated-from-donetsk-oblast-as-security-situation-deteriorates-governor-says/",
      "kind": "news"
     },
     {
-     "n": 19,
+     "n": 17,
      "outlet": "ISW (via Mezha)",
      "title": "Russian Offensive Campaign Assessment, December 19, 2026 (summary of full report)",
      "url": "https://mezha.net/eng/news/mezha-98322bf6f170e37bbf5a6806_russian_offensive_campaign",
      "kind": "independent"
     },
     {
-     "n": 20,
+     "n": 18,
      "outlet": "Kyiv Independent",
      "title": "Ukraine war latest: Zaporizhzhia attacks intensify as Zelensky calls Trump for more air defense (Dec 22)",
      "url": "https://kyivindependent.com/ukraine-war-latest-zaporizhzhia-attacks-intensify-as-zelensky-calls-trump-for-more-air-defense/",
      "kind": "news"
     },
     {
-     "n": 21,
+     "n": 19,
      "outlet": "Kyiv Independent",
      "title": "US Senate fails to pass national defense bill, stalling Ukraine funding (Dec 20)",
      "url": "https://kyivindependent.com/u-s-senate-fails-to-pass-national-defense-bill-stalling-ukraine-funding",
      "kind": "news"
     },
     {
-     "n": 22,
+     "n": 20,
      "outlet": "Kyiv Independent",
      "title": "Ukraine gets 99.5% of 2026 EU loans, but remaining 0.5% points to reform challenges ahead (Dec 22)",
      "url": "https://kyivindependent.com/ukraine-gets-99-5-of-2026-eu-loans-but-remaining-0-5-points-to-reform-challenges-ahead/",
      "kind": "news"
     },
     {
-     "n": 23,
+     "n": 21,
      "outlet": "Kyiv Independent (citing Defense Ministry)",
      "title": "Ukraine more than doubles drone procurement over 2026 (Dec 22)",
      "url": "https://kyivindependent.com/ukraine-more-than-doubles-drone-procurement-over-2026/",
      "kind": "ua_official"
     },
     {
-     "n": 24,
+     "n": 22,
      "outlet": "Kyiv Independent",
      "title": "Ukraine's parliament clears central bank chief's resignation (Dec 22)",
      "url": "https://kyivindependent.com/ukraines-parliament-clears-central-bank-chiefs-resignation/",
      "kind": "news"
     },
     {
-     "n": 25,
+     "n": 23,
      "outlet": "Kyiv Independent",
      "title": "Zelensky announces new US envoy after months of uncertainty (Dec 22)",
      "url": "https://kyivindependent.com/zelensky-announces-new-us-envoy-after-months-of-uncertainty/",
      "kind": "news"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Ukraine hit by deadly strikes in Kyiv, Zaporizhzhia ahead of Christmas ceasefire (Dec 23)",
+     "url": "https://abcnews.com/International/damage-ballistic-missile-attack-reported-kyiv-mayor/story?id=139130856",
+     "kind": "news",
+     "n": 24
+    },
+    {
+     "outlet": "HNGN",
+     "title": "Russia Pounds Ukraine on Eve of Christmas Truce, Killing 12 (Dec 23)",
+     "url": "https://www.hngn.com/articles/274220/20261223/russia-pounds-ukraine-eve-christmas-truce-killing-12.htm",
+     "kind": "news",
+     "n": 25
     }
    ],
    "map": {
-    "as_of": "per ISW Dec 22; DeepState Dec 23; AP and Kyiv Post Dec 23 morning",
+    "as_of": "per ISW Dec 22; DeepState Dec 23; ABC News and HNGN Dec 23 midday",
     "hotspots": [
      {
       "name": "Lyman",
@@ -2840,7 +3071,7 @@
       "note": "ISW confirms at least 383 sq km retaken since Aug 1 and Russian forces pushed back to the Zherebets River; Ukraine claims Ivanivka, Novoliubivka and Myrne in the latest stage, while Russian sources say they still hold Terny (ISW Dec 22).",
       "refs": [
        2,
-       11
+       10
       ],
       "new": false
      },
@@ -2850,10 +3081,10 @@
       "lon": 35.14,
       "level": 3,
       "type": "strike",
-      "note": "A three-hour attack late Dec 22 killed 7 and injured 9 (Interior Ministry); Russia keeps striking the city's Dnipro bridges. ISW sees no Russian ground advance in the oblast and no sign of an offensive on the city.",
+      "note": "Attacks from Tuesday evening into Wednesday killed 9 to 11 (local officials and the State Emergency Service differ); the governor counts 796 strikes in a day. ISW sees no Russian ground advance in the oblast and no sign of an offensive on the city.",
       "refs": [
-       7,
-       11
+       24,
+       10
       ],
       "new": true
      },
@@ -2863,10 +3094,10 @@
       "lon": 30.52,
       "level": 3,
       "type": "strike",
-      "note": "Ballistic barrage just before midnight Dec 22: 2 killed, up to 20 injured, more than 330,000 without power; the North Bridge was targeted again Wednesday morning.",
+      "note": "Ballistic barrage just before midnight Dec 22: 2 killed, at least 29 injured, more than 330,000 without power; the North Bridge was targeted again Wednesday morning.",
       "refs": [
-       13,
-       5
+       12,
+       24
       ],
       "new": true
      },
@@ -2878,9 +3109,9 @@
       "type": "ground",
       "note": "Geolocated footage shows Ukraine advanced in the northwest of the city (ISW Dec 22); Ukraine's General Staff reported 43 Russian assaults in a day, the most since Sept 28.",
       "refs": [
-       11
+       10
       ],
-      "new": true
+      "new": false
      },
      {
       "name": "Kramatorsk and Sloviansk",
@@ -2890,8 +3121,8 @@
       "type": "strike",
       "note": "Per DeepState both cities are under 10 km from fighting; 658 children are being evacuated. ISW says Russia is hitting bridges and supply routes, likely to prepare renewed attacks.",
       "refs": [
-       18,
-       19
+       16,
+       17
       ],
       "new": false
      },
@@ -2903,8 +3134,8 @@
       "type": "strike",
       "note": "Ukraine's General Staff and HUR confirm strikes on the Syvash rail bridge and the Henichesk road bridge overnight Dec 21-22; Russian-installed official Saldo acknowledged traffic on the Henichesk bridge was halted (ISW Dec 22).",
       "refs": [
-       15,
-       11
+       14,
+       10
       ],
       "new": false
      },
@@ -2916,9 +3147,9 @@
       "type": "strike",
       "note": "ISW (Dec 22) says the roadway is destroyed and the rail section damaged; commuter trains resumed Dec 21 at three cars and very slow speed.",
       "refs": [
-       11
+       10
       ],
-      "new": true
+      "new": false
      },
      {
       "name": "Orikhiv",
@@ -2928,9 +3159,9 @@
       "type": "ground",
       "note": "Platoon-sized Russian mechanized assaults toward Novodanylivka and Mala Tokmachka failed Dec 21; Ukraine reports a Russian infiltration northwest at Lukianivske. No Russian advance (ISW Dec 22).",
       "refs": [
-       11
+       10
       ],
-      "new": true
+      "new": false
      },
      {
       "name": "Kupiansk",
@@ -2940,7 +3171,7 @@
       "type": "ground",
       "note": "Limited Russian attacks on Dec 21-22 produced no advance (ISW Dec 22).",
       "refs": [
-       11
+       10
       ],
       "new": false
      }
@@ -4822,7 +5053,7 @@
    ]
   },
   "dolphins": {
-   "headline": "Miami (1-13) hosts the 2-12 Chargers Sunday at 1 pm ET with the No. 1 pick likely riding on it, and there is still no word on whether Malik Willis (groin) can start or whether right guard Jonah Savaiinaea (ankle, highly questionable) can play.",
+   "headline": "Miami (1-13) hosts the 2-12 Chargers Sunday at 1 pm ET with the No. 1 pick likely riding on it; Hafley said Wednesday that Malik Willis will start, while right guard Jonah Savaiinaea (ankle) is unlikely to play.",
    "read_min": 2,
    "figures": [
     {
@@ -4860,13 +5091,13 @@
    ],
    "whats_new": [
     {
-     "text": "No new Dolphins injury news overnight; Hafley said he would have more on Willis on Wednesday.",
+     "text": "Hafley confirmed Wednesday that Malik Willis will start against the Chargers.",
      "refs": [
       13
      ]
     },
     {
-     "text": "The Chargers are banged up too: RB Kimani Vidal (knee), WR Tre' Harris (back), LB Daiyan Henley (knee), CB Donte Jackson (hamstring) and S RJ Mickens (fibula) are all status to be determined for Sunday.",
+     "text": "Right guard Jonah Savaiinaea (ankle) is unlikely to play, per Hafley; Jarrett Kingston would likely start again.",
      "refs": [
       14
      ]
@@ -4907,13 +5138,14 @@
        "new": false
       },
       {
-       "lead": "Injuries: Willis and Savaiinaea unresolved",
-       "text": "Willis, who told Fox he was only 75 to 80% healthy at Green Bay, starts Sunday if healthy, but Hafley said Monday he could not give an honest answer yet. Right guard Savaiinaea (ankle) is highly questionable, with no MRI result reported, and Jarrett Kingston expected to start if he cannot go. RB Ollie Gordon II (ankle) has missed two games, RB Jaylen Wright (shoulder) is day-to-day, WR Jalen Reagor (groin) was getting tests, and Hafley is hopeful but not certain Trey Moore (ankle, out since August) returns from injured reserve.",
+       "lead": "Injuries: Willis starts, Savaiinaea unlikely",
+       "text": "Hafley said Wednesday that Willis, who told Fox he was only 75 to 80% healthy at Green Bay, will start Sunday. Right guard Savaiinaea (ankle) is unlikely to play, with Jarrett Kingston expected to start again. RB Ollie Gordon II (ankle) has missed two games, RB Jaylen Wright (shoulder) is day-to-day, WR Jalen Reagor (groin) was getting tests, and Hafley is hopeful but not certain Trey Moore (ankle) returns from injured reserve.",
        "refs": [
-        4,
-        10
+        13,
+        14,
+        4
        ],
-       "new": false
+       "new": true
       },
       {
        "lead": "Hafley: 'These guys aren't going to quit'",
@@ -4933,8 +5165,8 @@
        "lead": "Chargers Sunday could decide No. 1",
        "text": "Miami hosts the 2-12 Chargers on Sunday, Dec 27 at 1 pm ET, the only team within a game of it in the draft order; the loser likely gets the No. 1 pick. NFL.com puts Miami's chance of the top pick at about 96% with a loss; Miami then plays Buffalo at home and New England away, the Chargers Kansas City and Denver.",
        "refs": [
-        12,
-        11
+        11,
+        10
        ],
        "new": false
       },
@@ -4949,10 +5181,11 @@
       },
       {
        "lead": "Willis or McCord in 2027?",
-       "text": "Rookie Kyle McCord threw for 315 yards against Chicago in his fifth start but was sacked 16 times in five starts; Willis managed 110 passing yards and four sacks in his return and is now uncertain for Sunday. How both play in the last three games shapes whether quarterback is a must-fix in April.",
+       "text": "Rookie Kyle McCord threw for 315 yards against Chicago in his fifth start but was sacked 16 times in five starts; Willis managed 110 passing yards and four sacks in his return and starts again Sunday. How both play in the last three games shapes whether quarterback is a must-fix in April.",
        "refs": [
         3,
-        12
+        11,
+        13
        ],
        "new": false
       }
@@ -5038,38 +5271,38 @@
     },
     {
      "n": 10,
-     "outlet": "South Florida Sun-Sentinel (via Yahoo Sports)",
-     "title": "Health watch this week for Dolphins includes QB Malik Willis (groin) and RG Jonah Savaiinaea (ankle) (Dec 21)",
-     "url": "https://sports.yahoo.com/nfl/articles/health-watch-week-dolphins-includes-174900321.html",
-     "kind": "news"
-    },
-    {
-     "n": 11,
      "outlet": "NFL.com",
      "title": "Race to the No. 1 pick: All eyes on Chargers-Dolphins showdown in Week 16",
      "url": "https://www.nfl.com/news/race-to-the-no-1-pick-all-eyes-on-chargers-dolphins-showdown-in-week-16",
      "kind": "news"
     },
     {
-     "n": 12,
+     "n": 11,
      "outlet": "Palm Beach Post (Tom D'Angelo, via Yahoo Sports)",
      "title": "Do not tell Jeff Hafley it's best for Dolphins to lose to Chargers (Dec 21)",
      "url": "https://sports.yahoo.com/nfl/articles/not-tell-jeff-hafley-best-185936408.html",
      "kind": "news"
     },
     {
-     "n": 13,
-     "outlet": "Heavy",
-     "title": "Dolphins HC Jeff Hafley Raises Questions Over QB Malik Willis (Dec 22)",
-     "url": "https://heavy.com/sports/nfl/miami-dolphins/hafley-malik-willis-status-questions-news/",
-     "kind": "news"
-    },
-    {
-     "n": 14,
+     "n": 12,
      "outlet": "DraftKings Network",
      "title": "NFL Injury Report for Week 16: Latest Player Updates (Dec 22)",
      "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/",
      "kind": "news"
+    },
+    {
+     "outlet": "RotoWire (citing MiamiDolphins.com)",
+     "title": "Malik Willis News: Set to start Sunday's game (Dec 23)",
+     "url": "https://www.rotowire.com/football/headlines/malik-willis-news-set-to-start-sundays-game-654833",
+     "kind": "news",
+     "n": 13
+    },
+    {
+     "outlet": "Athlon Sports",
+     "title": "Dolphins' Offensive Line Takes Another Hit Ahead of Chargers Showdown (Dec 23)",
+     "url": "https://athlonsports.com/nfl/miami-dolphins/dolphins-offensive-line-takes-another-hit-ahead-of-chargers-showdown",
+     "kind": "news",
+     "n": 14
     }
    ],
    "roster": {
@@ -5122,7 +5355,7 @@
         "note": "Lead back; left ankle, inactive the past two games, status for Sunday to be determined",
         "status": "out",
         "refs": [
-         14
+         12
         ]
        },
        {
@@ -5130,7 +5363,7 @@
         "name": "Jaylen Wright",
         "note": "Next man up at running back and top kick returner; shoulder, day-to-day; led the team with 11 carries at Green Bay",
         "refs": [
-         14
+         12
         ],
         "status": "dtd"
        },
@@ -5178,7 +5411,7 @@
         "note": "Ankle injury at Green Bay; highly questionable for the Chargers, Jarrett Kingston would start",
         "refs": [
          4,
-         12
+         11
         ],
         "status": "q"
        },
@@ -5294,7 +5527,7 @@
    }
   },
   "mets": {
-   "headline": "No Mets moves as the lockout nears three weeks with talks paused until January; House Democrats' deadline for MLB's team financial data is today.",
+   "headline": "No Mets moves as the lockout nears three weeks with talks paused until January; no MLB answer to House Democrats' Dec 23 deadline for team financial data had been reported by midday.",
    "read_min": 2,
    "figures": [
     {
@@ -5332,9 +5565,8 @@
    ],
    "whats_new": [
     {
-     "text": "No Mets transactions or lockout news overnight; the House Democrats' Dec 23 deadline for MLB team financial data arrives today, and no MLB response had been reported by morning.",
+     "text": "No Mets transactions or lockout news since the morning; no MLB response to the House Democrats' Dec 23 deadline had been reported by midday.",
      "refs": [
-      4,
       5
      ]
     }
@@ -5732,13 +5964,7 @@
    ],
    "whats_new": [
     {
-     "text": "Detroit won 127-117 at Oklahoma City on Tuesday with a season-high 20 threes, moving to 17-12, a half game behind Atlanta before tonight's game.",
-     "refs": [
-      15
-     ]
-    },
-    {
-     "text": "Atlanta lists Johnson, McCollum, Wiggins, Gueye, Newell and Veesaar as out tonight; Detroit is without Cunningham, and center Jalen Duren (hamstring) is day-to-day after sitting Tuesday.",
+     "text": "No new injury news since the morning; both teams remain short-handed for the 7 pm ET tip.",
      "refs": [
       14
      ]
@@ -5764,7 +5990,7 @@
         12,
         15
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -5786,7 +6012,7 @@
         14,
         13
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Detroit tonight, 7 pm ET",
@@ -5796,7 +6022,7 @@
         14,
         3
        ],
-       "new": true
+       "new": false
       }
      ]
     },

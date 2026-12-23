@@ -1,6 +1,15 @@
 {
  "top": [
   {
+   "date": "2026-12-23",
+   "notes": [
+    "Trump hedges on S. 6088 (\"We'll see\"; WSJ text: restrict only Blackwell, warns trade war); Reuters: China weighing broader rare earth curbs; Taiwan -3.6%",
+    "Russia ballistic barrage on Kyiv (2 dead, 330k without power), Zaporizhzhia 7 dead, before first holiday pause 4:01 pm ET Dec 23; RU MoD claims 852 drones downed",
+    "Trump: no immediate plan to attack Iran after meeting Israeli PM Eisenkot; Brent -0.8% to 93.12 in Asia",
+    "Into PCE: 10y 5.03% Asia, Jan hike ~85%; Brighthouse annuity sales paused at Merrill, Wells; farm bill signing 4 pm Dec 23"
+   ]
+  },
+  {
    "date": "2026-12-22",
    "notes": [
     "Chip curbs (S. 6088) await Trump; Asian chipmakers slid (Kospi -2.2%, SK Hynix -5.2%); China vows countermeasures, EU regrets; Commerce finalising remote-compute rule",
@@ -71,21 +80,19 @@
     "Micron beat, guided $68B, -4% after hours on demand outlook",
     "All 27 EU states agreed to open Ukraine's last clusters; IGC Dec 18"
    ]
-  },
-  {
-   "date": "2026-12-16",
-   "notes": [
-    "Fed at 4.00-4.25% after Dec 9 hike; Jan hike ~80-83% priced",
-    "Nov payrolls -6k, CPI 3.7% y/y, core PPI +0.4%",
-    "Iran claims six tankers hit mines in Hormuz Dec 14; CENTCOM disputes",
-    "Largest Ukraine-Russia POW swap began Dec 15; holiday truces agreed",
-    "Trump-Xi Doral dinner: no tariff truce extension announced; truce expires Jan 10",
-    "Dec 16 close: S&P 500 ~+1.2% on chips, 10y 4.90%, Brent $86.45 (+3.6%)",
-    "Nov industrial production -0.1%, manufacturing -0.2%"
-   ]
   }
  ],
  "markets": [
+  {
+   "date": "2026-12-23",
+   "notes": [
+    "Wed Asia: 10y 5.03% (+1bp), JGB 10y 2.720% (+1.5bp), EURUSD 1.0679, USDJPY 161.65, DXY 106.16; Tue close 2y 4.85%, 10y ~5.01-5.02%, 30y ~5.41%, 2s10s ~17bp",
+    "Trump: no immediate plan to attack Iran; Brent -0.8% to 93.12, WTI 83.82 in Asia (Tue settles 93.90/84.34); gold 3,584",
+    "Trump noncommittal on chip bill ('We'll see', could harm US chips); Taiwan -3.6%, Nikkei -1%, Hang Seng +1.6%, NQ fut -0.4%",
+    "HY OAS 357bp latest print (newsletter; 365 Dec 18), IG 97bp Dec 18 FRED; FRED and treasury.gov blocked this run; Merrill/Wells pause Brighthouse annuity sales after Moody's Ba1, S&P BBB-",
+    "PCE 8:30 today: core +0.2% m/m, 3.4% y/y (Reuters), headline 3.7%; 2y FRN $28bn, 5y TIPS $24bn; Thu bonds close 2pm, stocks 1pm"
+   ]
+  },
   {
    "date": "2026-12-22",
    "notes": [
@@ -158,22 +165,18 @@
     "Japan Nov CPI 2.5%, core 2.6% in line; BoJ overnight",
     "WTI $81.18, Brent $89.13 Dec 17"
    ]
-  },
-  {
-   "date": "2026-12-16",
-   "notes": [
-    "10y ~4.84%, 2y ~4.69% late Dec 15; 10y down ~17 bp since Dec 8",
-    "HY OAS 385 bp (Dec 14), +25 bp w/w; IG 101 bp",
-    "WTI $76.08, four-month low",
-    "BoE, ECB hikes expected Dec 17; BoJ to 1.5% Dec 17-18 (Kyodo)",
-    "S&P 500 -1.3% to 6,893 Dec 15 on AI and hike fears",
-    "Dec 16: 2y 4.72%, 10y 4.90%, 2s10s +18 bp",
-    "EIA crude draw 2.07M bbl, first in six weeks; WTI $78.74",
-    "Nov IP -0.1%, capacity use 76.7%; Micron earnings Dec 17"
-   ]
   }
  ],
  "good": [
+  {
+   "date": "2026-12-23",
+   "notes": [
+    "Spain: solar 21.3% of 2026 generation, first time top source ahead of wind 20.5% (Red Electrica estimate to Dec 17)",
+    "Liberia: girls 50.5% of 1.3M learners in 2025/26, near enrolment parity at all levels (MoE report Dec 9)",
+    "North Menorca Marine Reserve: deep-water fish biomass in fished zone +64% vs 2023 (Balearic govt survey, Dec 20)",
+    "Venezuela: no Foro Penal update since Dec 21 (245 freed since pardon, 94 held); dropped Gavi malaria vaccine review and RaDaR (aged out); WHO water item ages out tomorrow"
+   ]
+  },
   {
    "date": "2026-12-22",
    "notes": [
@@ -225,18 +228,18 @@
     "Nova Scotia 15% protected",
     "Zamfara out-of-school children -45%"
    ]
-  },
-  {
-   "date": "2026-12-16",
-   "notes": [
-    "Bhutan certified malaria-free (WHO, Dec 16)",
-    "Uzbekistan ends extreme poverty, 3.7M lifted (World Bank)",
-    "CEA WEST holds plasma 39 min (Dec 10)",
-    "Kenya elephants +16% to 42,072"
-   ]
   }
  ],
  "local": [
+  {
+   "date": "2026-12-23",
+   "notes": [
+    "Stitch highway-cap park: leaders target 2027 construction start (streetscape first, cap once funded); ~$54M secured, ARC added $3M (Urbanize Dec 22)",
+    "Acworth approved Roberts School (1953, former segregated Black school) as local historic landmark Dec 17",
+    "MARTA quiet: CQ400 count still 4 of 56, Rapid A-Line permanent Jan 1 unchanged; Holly Springs data center vote still undated",
+    "No new votes found in Woodstock, Cherokee or Cobb; Urbanize front page fetch blocked again, page 2 used"
+   ]
+  },
   {
    "date": "2026-12-22",
    "notes": [
@@ -286,20 +289,18 @@
    "notes": [
     "Quiet: no new votes or MARTA changes"
    ]
-  },
-  {
-   "date": "2026-12-16",
-   "notes": [
-    "Atlanta draft zoning code released Dec 8: 221 districts to 32, council vote 2027",
-    "Cobb approved $169M Town Center TAD Dec 8, effective Dec 31",
-    "Holly Springs P&Z approved 6 MW Rabbit Hill Rd data center; council vote late Dec",
-    "O4W condo tower rezoning filed 11-2 by Atlanta council Dec 7",
-    "GDOT lists Ridgewalk DDI construction in 2028",
-    "MARTA CQ400 trains entered service Dec 15 (4 of 56, manual mode); fare locks and inspections from mid-Dec; Five Points rebuild now 2031"
-   ]
   }
  ],
  "home": [
+  {
+   "date": "2026-12-23",
+   "notes": [
+    "MND daily 30y 7.41% Tue Dec 22 (+1 bp), 15y 6.92%; 10y closed Mon at 5.016%, Jan hike ~83% priced; Nov PCE due Wed Dec 23",
+    "MBA survey for week ending Dec 18 not yet published at morning build; latest (Dec 11 week) 30y 7.32%, purchase apps -0.2%",
+    "PMMS Dec 17 (30y 7.15%, 15y 6.55%) still latest; next Thu Dec 24",
+    "Courier still has not posted Oct or Nov 2026 North Cobb zone sales; no new FHFA buyer rule, Z8/D7500 firmware, Lightroom, Godox or FAA drone action"
+   ]
+  },
   {
    "date": "2026-12-22",
    "notes": [
@@ -351,18 +352,18 @@
     "PMMS Dec 17: 30y 7.15% (-8 bp), 15y 6.55% (+4 bp)",
     "Nov existing-home sales slowest in 16+ years (AP); permits lowest since Apr 2020"
    ]
-  },
-  {
-   "date": "2026-12-16",
-   "notes": [
-    "Freddie Mac 30y 7.23% (Dec 10), 15y 6.51%; 4th week in narrow range",
-    "Cobb listings 3,533 in Nov; Zillow value $421.6K, -1.9% y/y (Aug)",
-    "Lightroom 10.0 adds tethering, light effects, AI blemish removal",
-    "MLS AI-photo disclosure rules spreading (ARMLS 8.23, CA AB 723)"
-   ]
   }
  ],
  "ai": [
+  {
+   "date": "2026-12-23",
+   "notes": [
+    "Trump on S. 6088: \"We'll see, I just got it\" (Dec 22); told WSJ it could sink chip stocks; 2 am Dec 23 text: shield only Blackwell and future elite chips, warns of trade war; still unsigned",
+    "China Commerce Ministry threatens countermeasures; Reuters: Beijing weighing broader rare earth curbs, possible ban; rare earth suspension expires Jan 10",
+    "White House Super Intelligence task force memo (Dec 22) tells agencies to enforce existing laws on AI harms, no new rules",
+    "Meeks: Democrats would re-pass chip bill if vetoed; current Congress could override before noon Jan 3; tenth day Jan 2 if presented Dec 22 (Tech Times count)"
+   ]
+  },
   {
    "date": "2026-12-22",
    "notes": [
@@ -426,20 +427,18 @@
     "Lutnick: Huang texted about $40B lost sales; will share Huang comms",
     "Senate Intel seeking ~7 yrs of chip-diversion intel; State cable cited $1.2B smuggled"
    ]
-  },
-  {
-   "date": "2026-12-16",
-   "notes": [
-    "Obernolte (Nov 22) says Great American AI Act could pass in lame duck; 3-yr preemption of state model-development laws",
-    "Democratic negotiators: no preemption, or only a floor letting states go further (BGov Nov 30)",
-    "NGA bipartisan principles ask Congress to preserve state authority",
-    "EU AI Act marking obligations applied Dec 2, 2026; high-risk rules Dec 2027",
-    "Lutnick Senate Banking hearing Dec 17, 9 am, Hart 216, open",
-    "Kennedy floated moving export controls to Treasury/State; Tillis says Lutnick should go"
-   ]
   }
  ],
  "policy": [
+  {
+   "date": "2026-12-23",
+   "notes": [
+    "Farm bill signing still set for 4 pm Dec 23 at Mar-a-Lago; other five bills unsigned as of Dec 23 morning; Trump noncommittal on chip bill",
+    "IRS final rule TD 10064 published Dec 23: refunded portions of CTC, EITC, AOTC, adoption credit barred for non-qualified aliens; Schedule 3-A status declaration; effective in 60 days",
+    "Reps. Rogers, Bacon, Calvert urge Dec 28 return to pass NDAA; no session scheduled; Smith: no defense bill this year",
+    "No GA gas tax extension past Dec 30 announced; no new SCOTUS or Cobb/Cherokee county-wide actions; China weighs rare earth curbs ahead of Jan 10 truce expiry"
+   ]
+  },
   {
    "date": "2026-12-22",
    "notes": [
@@ -481,6 +480,15 @@
   }
  ],
  "ukraine": [
+  {
+   "date": "2026-12-23",
+   "notes": [
+    "Pre-truce barrage: ~30 ballistic missiles (Zelensky) on Kyiv just before midnight Dec 22, 2 killed, up to 20 injured, 330,000+ without power; Zaporizhzhia 7 killed in 3-hr attack; 14+ killed nationwide overnight",
+    "RU MoD claims 852 UA drones downed over 18 regions and Crimea overnight Dec 23; Sobyanin: 581 toward Moscow region, Moscow airports restricted; no damage confirmed",
+    "ISW Dec 22: no confirmed RU advances; UA advance in NW Kostiantynivka (geolocated); Kerch Bridge roadway destroyed, trains resumed Dec 21 at slow speed; DeepState Dec 23: 116,212 km2 (19.3%), 7d UA +85.9 vs RU +10.0, 30d UA +263.7 vs RU +87.6",
+    "Peskov: holiday pauses confirmed (first from 00:01 Dec 24 Moscow), three separate periods; next trilateral round hoped for after New Year; Zelensky: next interceptor step in coming days, Gripens early 2027"
+   ]
+  },
   {
    "date": "2026-12-22",
    "notes": [
@@ -553,22 +561,19 @@
     "Zaporizhzhia 4 killed/34 injured, Kharkiv 4 killed/36 injured in 24 hrs",
     "Kremlin rejected online three-way talks"
    ]
-  },
-  {
-   "date": "2026-12-16",
-   "notes": [
-    "ISW: Russia gained ~83 sq km in 2026 vs Putin claim 8,100",
-    "POW swap day 1: 500 for 500 on Dec 15; 3,404 total planned",
-    "Holiday ceasefires Dec 31-Jan 2 and Jan 6-8 agreed",
-    "EU 2027 Ukraine funding deferred to late January; Patriot deliveries stalled",
-    "Ukraine advanced in NE Kostyantynivka (geolocated Dec 12)",
-    "Russia MoD (Dec 14) published three 48-hr strike pauses incl Dec 24-26 Kyiv time (corrects 'two truces')",
-    "Gryzlov: 700 more per side by year end, total 1,702 each",
-    "DeepState Dec 16: 7d RU +16 km2, UA +1; 30d UA +184 vs RU +102"
-   ]
   }
  ],
  "italia": [
+  {
+   "date": "2026-12-23",
+   "notes": [
+    "Camera final vote on 2027 budget Tuesday night: 210 yes, 139 no; Senate must pass by Dec 31 (exam expected Dec 28-30)",
+    "Calabria regional council passes 2027-2029 budget (over 7bn, two thirds health) by majority; statute change reintroducing sottosegretari cancelled unanimously, referendum revoked",
+    "FCC clears sale of Tim's Sparkle to MEF-Retelit vehicle BoostBidco",
+    "Cabiate (Como) care-home fire: at least three elderly women dead",
+    "Missile strike on Kyiv hours before first holiday truce; Trump after meeting Eisenkot: no immediate Iran action, Israel likely to lose US military aid"
+   ]
+  },
   {
    "date": "2026-12-22",
    "notes": [
@@ -628,18 +633,18 @@
     "Tre peacekeeper ONU uccisi in Siria",
     "Venezuela: 225 prigionieri politici liberati"
    ]
-  },
-  {
-   "date": "2026-12-16",
-   "notes": [
-    "G20 Miami: dichiarazione finale senza Ucraina",
-    "Attacco missilistico su Kyiv, 7 morti",
-    "Scambio di prigionieri da oltre 3.000 persone",
-    "Testamento di Buffett: patrimonio quasi tutto in beneficenza"
-   ]
   }
  ],
  "concerts": [
+  {
+   "date": "2026-12-23",
+   "notes": [
+    "No Atlanta-area dates for Muse, Last Dinosaurs or Marshmello; 0 watchlist alerts",
+    "JamBase and Live Nation: Marshmello schedule unchanged (Minneapolis Dec 30 through Frequency Aug 19, nearest Ultra Miami Mar 26); JamBase: Last Dinosaurs not on tour",
+    "No new big Atlanta rock announcements; Skillet Apr 18 Atlanta (venue unnamed) seen, not added",
+    "No notable Atlanta on-sales before Jan 6; Bon Jovi on-sale Jan 29"
+   ]
+  },
   {
    "date": "2026-12-22",
    "notes": [
@@ -691,17 +696,19 @@
     "No watchlist dates (Muse, Last Dinosaurs)",
     "No watchlist dates; Foo Fighters on general sale since Dec 10"
    ]
-  },
-  {
-   "date": "2026-12-16",
-   "notes": [
-    "No watchlist dates in Atlanta area",
-    "Foo Fighters Truist Park May 24 2027; Bon Jovi Truist Park Jul 24 2027 (on-sale Jan 29)",
-    "Muse tour ended Dec 8 in Zurich; still no watchlist dates"
-   ]
   }
  ],
  "dv": [
+  {
+   "date": "2026-12-23",
+   "notes": [
+    "Morning Dec 23: NPS conditions page not fetchable (permission timeout); roads carried from NPS Dec 17, 5:05 pm PT; no road status changes vs previous roads object",
+    "NWS forecast Dec 21 3 pm PST (via forecast.weather.gov; tgftp blocked): dry through Mon Dec 28; Furnace Creek ~56 Wed-Thu, low ~33 Wed night, 62-65 Christmas-Mon",
+    "Lake Manly: no measurement newer than Dec 16; ranger to WBUR Dec 21: lake gradually evaporating; no bloom report",
+    "ABC7 LA Dec 22: SoCal storm systems night of Dec 28 and Dec 30-31, no amounts; no major storm forecast for the park",
+    "Full moon Dec 23 5:28 pm PST, moonrise 4:15 pm before 4:37 pm sunset; new moon Jan 7"
+   ]
+  },
   {
    "date": "2026-12-22",
    "notes": [
@@ -760,19 +767,19 @@
     "Ursids peak Dec 22 under 95% moon; solstice Dec 21",
     "Evening Dec 17: NPS roads unchanged (dated Dec 10, 8:05 am PT); no alerts"
    ]
-  },
-  {
-   "date": "2026-12-16",
-   "notes": [
-    "Lake Manly present Dec 16, a few inches deep",
-    "Badwater Road open to 1 mi past lot; Ubehebe, Scotty's, Artist's Drive closed",
-    "NWS: dry, calm, highs ~70 through Dec 21",
-    "NOAA El Nino Advisory, strong to very strong through Jan-Mar (>81%)",
-    "Evening Dec 16: NPS road statuses unchanged (dated Dec 10, 8:05 am PT)"
-   ]
   }
  ],
  "sports": [
+  {
+   "date": "2026-12-23",
+   "notes": [
+    "Washington 41-23 Arizona State in Independence Bowl Dec 22 (Williams 275 yds); UW 9-4, ASU 6-7",
+    "Bowls Dec 23: New Orleans, Armed Forces, Poinsettia, Frisco; Dec 24: New Mexico, Hawaii (SDSU vs UNLV 7 pm ET)",
+    "College sports bill still unsigned; moved to On deck",
+    "Arsenal +6 (37) into Boxing Day; Newcastle v Man City Dec 26 3 pm ET, Palace v Arsenal Dec 27 2 pm ET",
+    "Golf (PNC) and La Liga items dropped as stale; La Liga figure kept"
+   ]
+  },
   {
    "date": "2026-12-22",
    "notes": [
@@ -827,20 +834,18 @@
     "Arsenal v Man United Dec 19",
     "Thune filed cloture on college sports bill; vote expected Fri-Sun, needs 60"
    ]
-  },
-  {
-   "date": "2026-12-16",
-   "notes": [
-    "Tab added. CFP first round Dec 18-19; Georgia, Utah, Notre Dame, Wake Forest have byes; title game Jan 25",
-    "Heisman: Jeremiah Smith (Ohio State WR)",
-    "Joshua beat Fury by MD Dec 11; Lopes KO Oliveira at UFC 335 Dec 12",
-    "Arsenal +6 in EPL; Barcelona leads La Liga; LIV in Chapter 11, stars to DP World Tour 2027",
-    "Larson 2026 Cup champion; Daytona 500 Feb 21; France won Nations Championship",
-    "House passed Protect College Sports Act 218-205 Dec 15; back to Senate, which adjourns Dec 18"
-   ]
   }
  ],
  "soccer": [
+  {
+   "date": "2026-12-23",
+   "notes": [
+    "FIGC council Dec 23 2 pm Rome: Marani and Ortolano favored, Simonelli (Serie A) entered for vicar VP, Calcagno also running; result after this update",
+    "Atlanta United: no new moves since Dec 21 hires (Gonzalez, Olguin, Bennett); Spector and Efstathiou left in November",
+    "Atlanta United sprint opener Feb 20 7 pm ET vs Toronto, ends May 8 vs Philadelphia",
+    "Catanzaro item dropped as stale; Serie A, Ukraine NT and UPL quiet over winter break"
+   ]
+  },
   {
    "date": "2026-12-22",
    "notes": [
@@ -892,17 +897,19 @@
     "No change; Serie A round resumes Dec 18",
     "Evening: no change"
    ]
-  },
-  {
-   "date": "2026-12-16",
-   "notes": [
-    "Tab added. Lazio lead Serie A by 5; Atlanta United missed 2026 playoffs, 14-game sprint season starts Feb",
-    "Italy: Mancini coach since July after WC miss; Ukraine: Maldera coach since May, stayed in Nations League B",
-    "Polissya top of UPL at winter break"
-   ]
   }
  ],
  "hockey": [
+  {
+   "date": "2026-12-23",
+   "notes": [
+    "No Gladiators or Rock Lobsters games Dec 22; Gladiators 11-16-1-1, 24 pts, 5th in South (Stats Crew Dec 23)",
+    "Rock Lobsters at Pensacola Dec 23, 26, 27; record 4-11-3 as of Dec 19 (unconfirmed)",
+    "No NHL announcement on Atlanta: no process, application, vote or award",
+    "Preds lost 3-2 SO to Winnipeg Dec 22 (Scheifele 1,000th game), 19-10-8; Carolina lost 4-1 at Vegas Dec 21, 27-6-3; Edmonton leads 58",
+    "Winter Classic Utah vs Colorado Dec 31 in Salt Lake City"
+   ]
+  },
   {
    "date": "2026-12-22",
    "notes": [
@@ -958,19 +965,18 @@
     "Background: Alpharetta 4-3 rezoning (Aug); Daly: Texas deal possibly December",
     "Evening: no change"
    ]
-  },
-  {
-   "date": "2026-12-16",
-   "notes": [
-    "Tab added. NHL expansion fee up to $3.5B; Forsyth arena development approved Nov 18; Texas team targeted for 2029-30",
-    "Gladiators 2-7-1 start; Rock Lobsters in first SPHL season",
-    "Carolina No. 1, reigning champion",
-    "Gladiators 8-15-1-1 (ECHL standings Dec 16) after two shutout losses",
-    "Rock Lobsters 0-5 in December"
-   ]
   }
  ],
  "dolphins": [
+  {
+   "date": "2026-12-23",
+   "notes": [
+    "No new injury news overnight; Hafley's next Willis update due Wednesday",
+    "Savaiinaea (ankle) highly questionable for Chargers; Willis said he was 75-80% at Green Bay",
+    "Chargers injuries: Vidal, Tre' Harris, Henley, Donte Jackson, Mickens all TBD for Sunday",
+    "Sunday 1 pm ET vs Chargers (2-12): loser likely gets No. 1 pick"
+   ]
+  },
   {
    "date": "2026-12-22",
    "notes": [
@@ -1025,18 +1031,17 @@
     "No starter named; Willis reps not increasing",
     "Gordon day-to-day, not practicing; Austin Jackson back at practice"
    ]
-  },
-  {
-   "date": "2026-12-16",
-   "notes": [
-    "Lost 29-23 to Bears; 1-12, seven straight losses",
-    "Hold No. 1 in 2027 draft order",
-    "Willis back at practice, did not play; McCord 5th start",
-    "Next: at Green Bay Dec 20, 1 pm ET"
-   ]
   }
  ],
  "mets": [
+  {
+   "date": "2026-12-23",
+   "notes": [
+    "No Mets transactions or lockout news overnight; talks resume after New Year's, no date set",
+    "House Democrats' Dec 23 deadline for MLB team financial data is today; no MLB response reported by morning",
+    "Spring training Feb 9, Opening Day Mar 24"
+   ]
+  },
   {
    "date": "2026-12-22",
    "notes": [
@@ -1090,18 +1095,18 @@
     "Final 2026 bargaining session opened Dec 17 on non-core issues; cap talks in 2027",
     "No outcome reported from Dec 17 session by evening"
    ]
-  },
-  {
-   "date": "2026-12-16",
-   "notes": [
-    "Lockout since Dec 2; talks resumed Dec 10, cap standoff",
-    "Skubal 9y/$450M official, introduced Dec 1",
-    "Goldschmidt 1y/$8M and Hernandez 3y/$12M reported pre-lockout",
-    "One more bargaining session expected this week before holiday break"
-   ]
   }
  ],
  "hawks": [
+  {
+   "date": "2026-12-23",
+   "notes": [
+    "Detroit won 127-117 at OKC Tue, now 17-12, half game behind Hawks (17-11)",
+    "Vs Detroit tonight 7 pm ET; Johnson, McCollum, Wiggins, Gueye, Newell, Veesaar out",
+    "Pistons without Cunningham; Duren (hamstring) day-to-day, Detroit on back-to-back",
+    "Johnson reevaluation due late this week or early next"
+   ]
+  },
   {
    "date": "2026-12-22",
    "notes": [
@@ -1155,15 +1160,6 @@
     "At Denver Dec 17 9 pm ET; Johnson, McCollum, Gueye, Newell, Veesaar out",
     "Dort off injury report for Denver; Nuggets 14-10",
     "No changes; at Denver 9 pm ET Dec 17"
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "notes": [
-    "15-10, 4th in East; lost 124-106 at Phoenix Dec 14",
-    "Jalen Johnson out with left ankle sprain",
-    "Out of NBA Cup after semifinal loss to Boston",
-    "Next: at Denver Dec 17"
    ]
   }
  ]

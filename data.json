@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-24T06:40:39-05:00",
- "run": "Morning",
+ "updated": "2026-12-24T12:40:30-05:00",
+ "run": "Midday",
  "tabs": {
   "top": {
-   "headline": "Ukraine's 48-hour holiday truce held through its first night with no Russian launches reported, Asian stocks rose on the extended US-China trade truce while Trump has until Jan 1 to act on the chip bill, and Brent held above 90 dollars with the 10y near 5.02% ahead of an early US close.",
+   "headline": "Ukraine's first holiday truce has stopped Russian missile and long-range drone attacks but not front-line fighting, with Kyiv and Moscow trading violation claims; US stocks rose into the 1 pm close on the extended China truce, the 10y sat near 5.03% and Freddie Mac's 30-year rate rose to 7.21%.",
    "read_min": 4,
    "figures": [
     {
      "label": "UST 10y",
-     "value": "5.02%",
-     "change": "about flat d/d; 4.98% a week ago (Thu Asia)",
-     "ref": 1,
+     "value": "5.03%",
+     "change": "midday Thu, per AP; about 5.02% Wed close",
+     "ref": 20,
      "icon": "chart",
      "accent": "neutral"
     },
@@ -23,18 +23,18 @@
      "accent": "neutral"
     },
     {
-     "label": "USD/JPY",
-     "value": "161.94",
-     "change": "from 161.82; Ueda ties hike timing to AI",
-     "ref": 1,
-     "icon": "globe",
-     "accent": "alert"
+     "label": "S&P 500",
+     "value": "7,419.90",
+     "change": "+0.56% around 10 am Thu; all 11 sectors up",
+     "ref": 19,
+     "icon": "trend_up",
+     "accent": "up"
     },
     {
      "label": "Core PCE (Nov)",
      "value": "3.4% y/y",
      "change": "+0.2% m/m; highest since Nov 2023",
-     "ref": 10,
+     "ref": 9,
      "icon": "chart",
      "accent": "alert"
     },
@@ -49,44 +49,31 @@
    ],
    "whats_new": [
     {
-     "text": "Ukraine's Air Force reported no Russian missile or drone launches after the truce began at 11:01 pm Kyiv time; Russia's MoD claims 346 Ukrainian violations, unverified.",
+     "text": "Zelensky says Russia broke the truce with FPV drones, artillery and small arms along the front, killing and wounding people, but launched no missiles, long-range drones or glide bombs; Kramatorsk officials say an attack left the city without power. Russia's MoD again accuses Ukraine of attacks. Neither side's claims are verified.",
      "refs": [
-      7,
-      9
+      18
      ]
     },
     {
-     "text": "Asian stocks rose on the extended China truce, Taiwan up 2.1%; US futures up 0.2% before an early close and a Christmas shutdown.",
+     "text": "US stocks rose in the shortened session: the S&P 500 was up 0.56% at 7,419.90 around 10 am, all 11 sectors higher, the VIX at 15.28, and rare earth miners down about 7% as the China truce eased supply worries.",
      "refs": [
-      1
+      19
      ]
     },
     {
-     "text": "Reuters says Trump has until Jan 1 to sign or veto the chip export bill, or it becomes law; the Senate plans brief sessions to block a pocket veto.",
+     "text": "Freddie Mac's 30-year average rose to 7.21% from 7.15%, its 14th straight week above 7%; the 10y was about 5.03% at midday.",
      "refs": [
-      3
-     ]
-    },
-    {
-     "text": "BoJ Governor Ueda said AI will be among the important factors in the timing and pace of further hikes; the yen sits near 162.",
-     "refs": [
-      6,
-      1
-     ]
-    },
-    {
-     "text": "Oil steadied above 90 dollars for Brent after Wednesday's 3.5% drop as tanker attacks near Basra and in Hormuz continued.",
-     "refs": [
-      4
+      21,
+      20
      ]
     }
    ],
    "context": {
     "text": "The week ran on tightening abroad and sticky inflation at home: the BoJ's hike to 1.5% followed the Fed and ECB, the 10y climbed back above 5% and November core PCE hit 3.4%, keeping a January Fed hike near 85% priced. Attacks on shipping from Hormuz to Basra lifted Brent to a three-week high before Wednesday's drop. Congress closed its year by sending Trump the China chip curbs; he signed the farm bill and extended the China truce to July 10, and the first of three holiday pauses in Ukraine began Wednesday after a deadly barrage.",
     "refs": [
-     11,
+     10,
      2,
-     8
+     7
     ]
    },
    "sections": [
@@ -94,12 +81,12 @@
      "heading": "World",
      "items": [
       {
-       "lead": "Ukraine truce holds its first night after a deadly barrage",
-       "text": "The first 48-hour holiday pause began at 11:01 pm Kyiv time Wednesday (4:01 pm ET) and runs through Friday; Ukraine's Air Force reported no new missile or drone launches through Thursday morning, after 52 drones in the five hours before it. Russia's Defense Ministry claims Ukraine committed 346 violations but reports reduced combat along the front (unverified, no Ukrainian comment yet). The barrage before the pause killed at least 17 to 20 people depending on the count; the next pauses are Dec 30 to Jan 1 and Jan 5 to 7, and Zelensky proposed extending the halt.",
+       "lead": "Ukraine truce halts long-range strikes, not front-line fire",
+       "text": "The first 48-hour pause began at 11:01 pm Kyiv time Wednesday (4:01 pm ET) and runs to the same time Christmas Day. Zelensky says Russia has launched no missiles, long-range drones or glide bombs since, but has fired FPV drones, artillery and small arms along the line of contact, killing and wounding people; Kramatorsk officials say an attack on infrastructure left the city without power. Russia's Defense Ministry claims 346 Ukrainian violations and promises an appropriate response to breaches; AP could verify neither side. The barrage before the pause killed 17 to 20 people depending on the count; the next pauses run Dec 30 to Jan 1 and Jan 5 to 7, and Europe backs Zelensky's call to make the halt continuous.",
        "refs": [
-        7,
+        18,
         8,
-        9
+        7
        ],
        "new": true
       },
@@ -110,7 +97,7 @@
         2,
         1
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Chip bill becomes law Jan 1 unless Trump vetoes it",
@@ -118,7 +105,7 @@
        "refs": [
         3
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Oil steadies above 90 dollars; tanker attacks continue",
@@ -127,7 +114,7 @@
         4,
         5
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Ueda ties next BoJ hikes to AI; yen near 162",
@@ -135,9 +122,9 @@
        "refs": [
         6,
         1,
-        19
+        17
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -148,28 +135,27 @@
        "lead": "Core PCE 3.4%, highest since 2023; January hike about 85%",
        "text": "November core PCE rose 0.2% m/m and 3.4% y/y, up from 3.3%, while headline rose 0.1% m/m and 3.8% y/y; the Q3 GDP third estimate confirmed 4.3% growth. Futures price about an 85% chance of a 25 bp hike on Jan 27; fed funds are 4.00 to 4.25%.",
        "refs": [
-        10,
-        11
+        9,
+        10
        ],
        "new": false
       },
       {
-       "lead": "10y holds near 5.02% before the holiday; new home sales slump",
-       "text": "The 10y sat near 5.02% in Asian trading after ending Wednesday near that level, with the 2y near 4.87%; US markets close early today and are shut Friday. November new home sales fell to a 562,000 annual rate, the lowest in more than four years.",
+       "lead": "10y near 5.03%; Freddie Mac's 30-year rises to 7.21%",
+       "text": "The 10y was about 5.03% at midday Thursday per AP, with the 2y near 4.87% at Wednesday's close; bond trading ends at 2 pm ET. Freddie Mac's 30-year average rose to 7.21% from 7.15%, its 14th straight week above 7% and a point above a year ago, after November new home sales fell to a 562,000 rate, the lowest in more than four years.",
        "refs": [
-        1,
-        11,
-        12
+        20,
+        21,
+        11
        ],
        "new": true
       },
       {
-       "lead": "Stocks rose 0.8% Wednesday; futures edge up",
-       "text": "The S&P 500 rose about 0.8%, the Nasdaq 1.1% and the Dow 0.7% as chip stocks recovered and lower oil lifted airlines; Nvidia closed up 4.4% a day after S&P cut it to AA- with a negative outlook over oversight failures and export-control probes. S&P 500 futures were up 0.2% Thursday.",
+       "lead": "Stocks extend gains into the 1 pm close",
+       "text": "The S&P 500 was up 0.56% at 7,419.90, the Dow 0.53% at 50,370.68 and the Nasdaq 0.70% around 10 am Thursday, with all 11 sectors higher and the VIX at 15.28, briefly its lowest in more than two months. Rare earth miners fell about 7% (MP Materials -7.1%) as the China truce eased supply worries. That followed Wednesday's 0.8% S&P gain; markets close at 1 pm and are shut Friday.",
        "refs": [
-        13,
-        14,
-        1
+        19,
+        12
        ],
        "new": true
       },
@@ -177,9 +163,9 @@
        "lead": "Farm bill law, with a SNAP audit order",
        "text": "Trump signed the five-year farm bill (H.R. 11270) on Dec 23, permanently allowing year-round E15 sales, delaying for two years SNAP cost-sharing for states with error rates of 6% or more, and restoring country-of-origin labels for beef; CBS puts its cost at about 1.4 trillion dollars over 10 years. An executive order signed the same day requires states to audit eligibility for up to 10% of SNAP rolls.",
        "refs": [
-        16,
-        17,
-        18
+        14,
+        15,
+        16
        ],
        "new": false
       },
@@ -187,7 +173,7 @@
        "lead": "Brokers pause Brighthouse annuity sales",
        "text": "Merrill Lynch and Wells Fargo paused new sales of Brighthouse annuities after Moody's cut its senior debt to Ba1 (junk) and S&P cut it to BBB-, following the collapse of Aquarian's 4.1 billion dollar takeover; the shares fell 6.4% Tuesday. It is a test of distribution for a large annuity writer.",
        "refs": [
-        15
+        13
        ],
        "new": false
       }
@@ -239,99 +225,113 @@
     },
     {
      "n": 7,
-     "outlet": "Kyiv Post",
-     "title": "Russia Sends 52 Drones at Ukraine Before Christmas Ceasefire Takes Hold (Dec 24)",
-     "url": "https://www.kyivpost.com/post/93832",
-     "kind": "news"
-    },
-    {
-     "n": 8,
      "outlet": "Al Jazeera",
      "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes (Dec 24)",
      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes",
      "kind": "news"
     },
     {
-     "n": 9,
+     "n": 8,
      "outlet": "Democrata",
      "title": "Russia denounces 346 violations of the Christmas truce (Dec 24)",
      "url": "https://www.democrata.es/en/international/russia-accuses-ukraine-of-346-ceasefire-violations-during-the-christmas-truce/",
      "kind": "news"
     },
     {
-     "n": 10,
+     "n": 9,
      "outlet": "Unusual Whales (citing BEA)",
      "title": "November PCE prices rose 0.1%, slowing from 0.3%, as core annual rate hit 3.4% (Dec 23)",
      "url": "https://unusualwhales.com/news/november-pce-prices-slow-core-annual-rate-rises-2026-12-23",
      "kind": "news"
     },
     {
-     "n": 11,
+     "n": 10,
      "outlet": "Trading Economics",
      "title": "US 10-Year Treasury Yield Little Changed Above 5% (Dec 23)",
      "url": "https://tradingeconomics.com/united-states/government-bond-yield",
      "kind": "analysis"
     },
     {
-     "n": 12,
+     "n": 11,
      "outlet": "StockTitan",
      "title": "Stock Market Today Live, December 23, 2026: US and China agree to extend trade truce",
      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026",
      "kind": "news"
     },
     {
-     "n": 13,
+     "n": 12,
      "outlet": "AP (via BNN Bloomberg)",
      "title": "US stocks rise in their last full day of trading for the week (Dec 23)",
      "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/23/us-stocks-rise-in-their-last-full-day-of-trading-for-the-week/",
      "kind": "wire"
     },
     {
-     "n": 14,
-     "outlet": "Reuters (via Korea Times)",
-     "title": "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny (Dec 22)",
-     "url": "https://www.koreatimes.co.kr/world/20261223/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny",
-     "kind": "wire"
-    },
-    {
-     "n": 15,
+     "n": 13,
      "outlet": "InsuranceNewsNet",
      "title": "Merrill Lynch, Wells Fargo pause Brighthouse sales due to ratings change",
      "url": "https://insurancenewsnet.com/innarticle/merrill-lynch-wells-fargo-pause-brighthouse-sales-due-to-ratings-change",
      "kind": "news"
     },
     {
-     "n": 16,
+     "n": 14,
      "outlet": "The White House",
      "title": "Congressional Bill H.R. 11270 Signed into Law (Dec 23)",
      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-11270-signed-into-law/",
      "kind": "primary"
     },
     {
-     "n": 17,
+     "n": 15,
      "outlet": "AP (via Butler Eagle)",
      "title": "A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law (Dec 23)",
      "url": "https://www.butlereagle.com/20261223/a-5-year-farm-bill-to-expand-ethanol-in-gasoline-and-delay-snap-changes-becomes-law/",
      "kind": "wire"
     },
     {
-     "n": 18,
+     "n": 16,
      "outlet": "CBS News",
      "title": "Trump signs sweeping farm bill at Mar-a-Lago (Dec 23)",
      "url": "https://www.cbsnews.com/news/trump-signs-farm-bill/",
      "kind": "news"
     },
     {
-     "n": 19,
+     "n": 17,
      "outlet": "1Trader",
      "title": "Forex News 24 Dec 2026: Core PCE 3.4%, DXY 106.35, Gold",
      "url": "https://1trader.com/en/forex-news-2026-12-24/",
      "kind": "news"
+    },
+    {
+     "outlet": "AP (via PBS NewsHour)",
+     "title": "Russia and Ukraine accuse each other of violating 2-day Christmas ceasefire (Dec 24)",
+     "url": "https://pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire",
+     "kind": "wire",
+     "n": 18
+    },
+    {
+     "outlet": "Reuters (via Business Recorder)",
+     "title": "Wall Street rises on trade optimism, megacap gains ahead of Christmas (Dec 24)",
+     "url": "https://www.brecorder.com/news/40455183/wall-street-rises-on-trade-optimism-megacap-gains-ahead-of-christmas",
+     "kind": "wire",
+     "n": 19
+    },
+    {
+     "outlet": "AP (via ABC News)",
+     "title": "Average US 30-year mortgage rate inches up to 7.21% this week (Dec 24)",
+     "url": "https://abcnews.com/Business/wireStory/average-us-30-year-mortgage-rate-inches-721-139170029",
+     "kind": "wire",
+     "n": 20
+    },
+    {
+     "outlet": "Freddie Mac",
+     "title": "Mortgage Rates Average 7.21% (Dec 24)",
+     "url": "https://globenewswire.com/news-release/2026/12/24/3427322/0/en/mortgage-rates-average-7-21.html",
+     "kind": "primary",
+     "n": 21
     }
    ]
   },
   "markets": {
-   "headline": "Treasuries are steady in thin Christmas Eve trade, with the 10y little changed at 5.01% in Asia after Wednesday's 3.4% core PCE left a January hike about 85% priced and swaps near 38.5 bp of hikes by March; Bund yields rose 3 bp to 3.26%, Brent slipped 1% to $89.72, and US bond trading ends at 2 pm ET.",
+   "headline": "Treasuries are steady in thin Christmas Eve trade, with the 10y near 5.03% at midday ahead of the 2 pm bond close and a January hike still largely priced; stocks rose with the VIX near 15, Freddie Mac's 30-year mortgage rate rose to 7.21%, and Ueda said AI will help set the timing of further BoJ hikes.",
    "read_min": 4,
    "figures": [
     {
@@ -344,9 +344,9 @@
     },
     {
      "label": "UST 10y",
-     "value": "5.01%",
-     "change": "little changed, Thu Asia; Wed close about 5.02%",
-     "ref": 1,
+     "value": "5.03%",
+     "change": "about +1 bp, midday Thu per AP; Wed close about 5.02%",
+     "ref": 18,
      "icon": "chart",
      "accent": "neutral"
     },
@@ -425,35 +425,27 @@
    ],
    "whats_new": [
     {
-     "text": "The 10y was little changed at 5.01% in Asia trading Thursday after a flat Wednesday close near 5.02%; Bund yields rose 3 bp to 3.26% and gilts 2 bp to 5.05%.",
+     "text": "The 10y was about 5.03% at midday Thursday, little changed from Wednesday; bond trading ends at 2 pm ET and markets are shut Friday.",
      "refs": [
-      1,
-      2
+      18
      ]
     },
     {
-     "text": "Swaps price about 38.5 bp of hikes by March and 57.5 bp by June on top of an 85% January hike, above the 50 bp the Fed's median dot implies for all of 2027.",
+     "text": "BoJ Governor Ueda told Keidanren AI will be among the important factors in the timing and pace of further hikes, citing AI-driven chip and PC price rises and the weak yen.",
      "refs": [
-      4
+      20
      ]
     },
     {
-     "text": "Wednesday's other data: jobless claims 181,000 (188,000 expected), November durable goods -1.6%; the 5-year TIPS reopening stopped through by 1.3 bp.",
+     "text": "Stocks rose about 0.6% by mid-morning with all 11 S&P sectors up and the VIX at 15.28; rare earth miners fell about 7% on the China truce extension. CME FedWatch still largely prices a January hike.",
      "refs": [
-      2,
-      3
+      19
      ]
     },
     {
-     "text": "Brent fell another 1% to $89.72 in Asia and gold rose 0.9% to $3,657; Asian stocks gained about 0.8% on the US-China truce extension.",
+     "text": "Freddie Mac's 30-year average rose 6 bp to 7.21%, the 14th straight week above 7%.",
      "refs": [
-      1
-     ]
-    },
-    {
-     "text": "Brighthouse's 2030 bond spread jumped 82 bp to about 404 bp at Tuesday's close; the HY OAS edged up 1 bp to 358.",
-     "refs": [
-      3
+      21
      ]
     }
    ],
@@ -471,10 +463,11 @@
      "items": [
       {
        "lead": "10y steady near 5% into the holiday",
-       "text": "The 10y was little changed at 5.01% in Asia trading Thursday after ending Wednesday about flat near 5.02%, with the 2y near 4.87% and 2s10s around +15 bp.",
+       "text": "The 10y was about 5.03% at midday Thursday per AP, after ending Wednesday about flat near 5.02%, with the 2y near 4.87% and 2s10s around +15 bp at Wednesday's close. Freddie Mac's 30-year mortgage average rose to 7.21% from 7.15%, its 14th straight week above 7%.",
        "refs": [
-        1,
-        7
+        18,
+        7,
+        21
        ],
        "new": true
       },
@@ -489,10 +482,11 @@
       },
       {
        "lead": "Futures: January hike about 85%, March better than even",
-       "text": "Rate futures kept about an 85% chance of a 25 bp hike at the Jan 26-27 meeting before and after PCE, and swaps price about 38.5 bp of tightening by March and 57.5 bp by June, more than the 50 bp the Fed's median projects for all of 2027 (median end-2027 rate 4.6%). Kalshi's January odds were 87%.",
+       "text": "Rate futures kept about an 85% chance of a 25 bp hike at the Jan 26-27 meeting before and after PCE, and swaps price about 38.5 bp of tightening by March and 57.5 bp by June, more than the 50 bp the Fed's median projects for all of 2027 (median end-2027 rate 4.6%). Kalshi's January odds were 87%. CME FedWatch still showed a January hike largely priced on Thursday, per Reuters.",
        "refs": [
         4,
-        3
+        3,
+        19
        ],
        "new": true
       },
@@ -502,7 +496,7 @@
        "refs": [
         2
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "5-year TIPS reopening stopped through",
@@ -510,7 +504,7 @@
        "refs": [
         3
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -524,7 +518,7 @@
         3,
         5
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Brighthouse bond spread jumps past 400 bp",
@@ -533,7 +527,7 @@
         3,
         13
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "S&P cut Nvidia to AA-",
@@ -554,15 +548,15 @@
        "refs": [
         1
        ],
-       "new": true
+       "new": false
       },
       {
-       "lead": "Ueda speaks today; Tokyo CPI comes tonight ET",
-       "text": "BoJ Governor Ueda addresses Keidanren in Tokyo Thursday; his remarks were not available at build time. December Tokyo core CPI is due at 6:30 pm ET Thursday (Friday morning Tokyo), expected 3.2% y/y from 2.9%. The JGB 10y was last at 2.720% Wednesday and dollar-yen was little changed at 161.90.",
+       "lead": "Ueda ties next BoJ hikes to AI; Tokyo CPI tonight ET",
+       "text": "BoJ Governor Ueda told Keidanren that AI developments will be among the important factors in judging the timing and pace of further hikes, citing AI-driven rises in chip and PC prices and the weak yen, and flagged the risk that AI firms fail to earn back their investment. December Tokyo core CPI is due at 6:30 pm ET Thursday, expected 3.2% y/y from 2.9%; the next BoJ meeting is Jan 21-22. The JGB 10y was last at 2.720% Wednesday and dollar-yen near 161.9.",
        "refs": [
+        20,
         10,
-        12,
-        1
+        12
        ],
        "new": true
       }
@@ -578,16 +572,16 @@
         1,
         8
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "US-China truce extended to July 10",
-       "text": "Treasury Secretary Bessent and USTR Greer said the trade truce due to expire Jan 10 is extended six months to July 10, 2027, keeping tariffs low and easing export restrictions, including China's rare earth curbs. Asian stocks rose Thursday, with Taiwan up 2% and the Nikkei and Kospi about 0.5%.",
+       "text": "Treasury Secretary Bessent and USTR Greer said the trade truce due to expire Jan 10 is extended six months to July 10, 2027, keeping tariffs low and easing export restrictions, including China's rare earth curbs. US stocks rose about 0.6% by mid-morning Thursday with all 11 S&P sectors higher and the VIX at 15.28, briefly a two-month low, while rare earth miners such as MP Materials (-7.1%) fell as supply worries eased.",
        "refs": [
         9,
-        17
+        19
        ],
-       "new": false
+       "new": true
       },
       {
        "lead": "Gold up, dollar firm",
@@ -597,7 +591,7 @@
         2,
         17
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -605,8 +599,8 @@
      "heading": "On deck",
      "items": [
       {
-       "lead": "Thu Dec 24 / Fri Dec 25",
-       "text": "US stocks close at 1 pm and bond trading ends at 2 pm ET Thursday; markets are shut Friday for Christmas. Tokyo's December core CPI is due at 6:30 pm ET Thursday.",
+       "lead": "Thu Dec 24 to Mon Dec 28",
+       "text": "Stocks close at 1 pm and bond trading at 2 pm ET Thursday; markets are shut Friday for Christmas and reopen Monday Dec 28. Tokyo's December core CPI is due at 6:30 pm ET Thursday.",
        "refs": [
         15,
         16,
@@ -736,6 +730,34 @@
      "title": "US, China trade truce lends Christmas lift to stocks (Dec 24)",
      "url": "https://finance.yahoo.com/markets/stocks/articles/us-china-trade-truce-lends-044137650.html",
      "kind": "wire"
+    },
+    {
+     "outlet": "AP (via ABC News)",
+     "title": "Average US 30-year mortgage rate inches up to 7.21% this week (Dec 24)",
+     "url": "https://abcnews.com/Business/wireStory/average-us-30-year-mortgage-rate-inches-721-139170029",
+     "kind": "wire",
+     "n": 18
+    },
+    {
+     "outlet": "Reuters (via Business Recorder)",
+     "title": "Wall Street rises on trade optimism, megacap gains ahead of Christmas (Dec 24)",
+     "url": "https://www.brecorder.com/news/40455183/wall-street-rises-on-trade-optimism-megacap-gains-ahead-of-christmas",
+     "kind": "wire",
+     "n": 19
+    },
+    {
+     "outlet": "Reuters (via Investing.com)",
+     "title": "Bank of Japan highlights AI as key factor affecting rate-hike schedule (Dec 24)",
+     "url": "https://ca.investing.com/news/economy-news/bank-of-japan-highlights-ai-as-key-factor-affecting-ratehike-schedule-5028858",
+     "kind": "wire",
+     "n": 20
+    },
+    {
+     "outlet": "Freddie Mac",
+     "title": "Mortgage Rates Average 7.21% (Dec 24)",
+     "url": "https://globenewswire.com/news-release/2026/12/24/3427322/0/en/mortgage-rates-average-7-21.html",
+     "kind": "primary",
+     "n": 21
     }
    ]
   },
@@ -1286,21 +1308,21 @@
    ]
   },
   "home": {
-   "headline": "Daily mortgage quotes held at 7.42% Wednesday, inside a 0.02% range all week even after core PCE hit 3.4% and kept a January Fed hike about 85% priced; Freddie Mac's Christmas Eve survey (last 7.15%) posts at noon ET today, and Cobb's November numbers still favor buyers.",
+   "headline": "Freddie Mac's 30-year rate rose to 7.21% on Christmas Eve, its 14th straight week above 7% and about a point above a year ago, with daily quotes near 7.42% and the 10-year near 5.03%; Cobb's November numbers still favor buyers.",
    "read_min": 3,
    "figures": [
     {
      "label": "30-yr fixed (Freddie Mac)",
-     "value": "7.15%",
-     "change": "-8 bp w/w; 6.21% a year ago (Dec 17; next survey noon ET today)",
+     "value": "7.21%",
+     "change": "+6 bp w/w; 6.18% a year ago (Dec 24)",
      "ref": 1,
-     "icon": "trend_down",
-     "accent": "down"
+     "icon": "trend_up",
+     "accent": "alert"
     },
     {
      "label": "15-yr fixed",
-     "value": "6.55%",
-     "change": "+4 bp w/w; 5.47% a year ago (Dec 17)",
+     "value": "6.59%",
+     "change": "+4 bp w/w; 5.50% a year ago (Dec 24)",
      "ref": 1,
      "icon": "trend_up",
      "accent": "alert"
@@ -1324,35 +1346,20 @@
    ],
    "whats_new": [
     {
-     "text": "Mortgage News Daily's 30-year index rose 1 bp Wednesday to 7.42% (15-year 6.93%); every day this week has fallen inside a 0.02% range.",
+     "text": "Freddie Mac: 30-year 7.21% (7.15% a week ago, 6.18% a year ago), 15-year 6.59% (6.55%, 5.50%); Freddie Mac's Sam Khater says the rate remains within a narrow range.",
      "refs": [
-      3
+      1
      ]
     },
     {
-     "text": "November core PCE rose 3.4% y/y, the 10-year ended near 5.02%, and futures kept about an 85% chance of a January Fed hike; November new home sales fell to a 562,000 annual rate.",
+     "text": "AP: the 30-year has been above 7% for 14 straight weeks; the 10-year was about 5.03% at midday Thursday, and builder confidence is at a 15-year low.",
      "refs": [
-      5,
-      6
-     ]
-    },
-    {
-     "text": "Freddie Mac had not posted a new survey as of Wednesday evening; this week's release is due at noon ET today, after this update.",
-     "refs": [
-      1,
-      4
-     ]
-    },
-    {
-     "text": "MBA's survey for the week ending Dec 18 was not found; no October or November North Cobb zone sales report, Nikon Z8 or D7500 firmware, Lightroom release, Godox gear or FAA drone action turned up.",
-     "refs": [
-      3,
       13
      ]
     }
    ],
    "context": {
-    "text": "Freddie Mac's rate sat near 7.2% for four weeks before the Dec 17 dip to 7.15%, but daily lender quotes have climbed since to about 7.40% to 7.42% this week as the 10-year returned to 5% and markets price a January Fed hike. In Cobb the picture favors buyers: November prices were a little lower than a year ago, listings were up by about a fifth and sales were down, which means more choice and more room to negotiate.",
+    "text": "Freddie Mac's rate has stayed in a narrow band near 7.2% for five weeks, dipping to 7.15% on Dec 17 and returning to 7.21% on Dec 24, while daily lender quotes sat at about 7.40% to 7.42% all week as the 10-year held near 5% and markets priced a January Fed hike. In Cobb the picture favors buyers: November prices were a little lower than a year ago, listings were up by about a fifth and sales were down, which means more choice and more room to negotiate.",
     "refs": [
      1,
      3,
@@ -1370,13 +1377,14 @@
         3,
         6
        ],
-       "new": true
+       "new": false
       },
       {
-       "lead": "Freddie Mac: 7.15% latest, new survey at noon today",
-       "text": "Freddie Mac's Dec 17 survey put the 30-year fixed at 7.15%, down from 7.23% a week earlier but about a point above the 6.21% of a year ago; the 15-year rose to 6.55% from 6.51%. It did not publish early this holiday week: its calendar lists surveys on Thursday Dec 24 and Thursday Dec 31, released at noon ET.",
+       "lead": "Freddie Mac: 7.21%, 14th week above 7%",
+       "text": "Freddie Mac's Dec 24 survey put the 30-year fixed at 7.21%, up from 7.15% a week earlier and about a point above the 6.18% of a year ago; the 15-year rose to 6.59% from 6.55% (5.50% a year ago). Chief economist Sam Khater said the rate remains within a narrow range heading into the holiday. Per AP, the 30-year has been above 7% for 14 straight weeks; the next survey is Thursday Dec 31.",
        "refs": [
         1,
+        13,
         4
        ],
        "new": true
@@ -1390,10 +1398,11 @@
        "new": false
       },
       {
-       "lead": "New home sales drop to 562,000",
-       "text": "November new home sales fell to a 562,000 annual rate from a downwardly revised 632,000, well below the roughly 660,000 expected, a sign that 7%-plus mortgage rates are biting on new construction demand.",
+       "lead": "New home sales, starts and builder mood all weak",
+       "text": "November new home sales fell to a 562,000 annual rate from a downwardly revised 632,000, well below the roughly 660,000 expected. Per AP, single-family starts fell 6.5% last month to a 786,000 rate, the lowest since May 2020, and NAHB builder confidence fell to a 15-year low, with builders citing 7%-plus rates and construction costs: less new supply coming for buyers.",
        "refs": [
-        5
+        5,
+        13
        ],
        "new": true
       }
@@ -1456,8 +1465,8 @@
     {
      "n": 1,
      "outlet": "Freddie Mac",
-     "title": "Primary Mortgage Market Survey (PMMS), results as of Dec 17, 2026",
-     "url": "https://www.freddiemac.com/pmms",
+     "title": "Mortgage Rates Average 7.21% (PMMS, Dec 24)",
+     "url": "https://globenewswire.com/news-release/2026/12/24/3427322/0/en/mortgage-rates-average-7-21.html",
      "kind": "primary"
     },
     {
@@ -1538,16 +1547,16 @@
      "kind": "news"
     },
     {
-     "n": 13,
-     "outlet": "Cobb County Courier",
-     "title": "North Cobb High School attendance zone (monthly home sales reports)",
-     "url": "https://cobbcountycourier.com/tag/north-cobb-high-school-attendance-zone/",
-     "kind": "news"
+     "outlet": "AP (via ABC News)",
+     "title": "Average US 30-year mortgage rate inches up to 7.21% this week, remaining a hurdle for homebuyers (Dec 24)",
+     "url": "https://abcnews.com/Business/wireStory/average-us-30-year-mortgage-rate-inches-721-139170029",
+     "kind": "wire",
+     "n": 13
     }
    ]
   },
   "ai": {
-   "headline": "No step change this week: OpenAI's claimed proof of the rank half of a Millennium Prize problem passed an outside Lean check but awaits human review, Claude Opus 5.6 leads ARC-AGI-3 at about half GPT-6.3 Astra's cost, and the China chip bill is still unsigned with its deadline around Jan 1 or 2.",
+   "headline": "No step change this week and no new releases since Monday: OpenAI's claimed proof of the rank half of a Millennium Prize problem passed an outside Lean check but awaits human review, Claude Opus 5.6 leads ARC-AGI-3 at about half GPT-6.3 Astra's cost, and the China chip bill was still unsigned Thursday, with its deadline between Jan 1 and Jan 4.",
    "read_min": 6,
    "figures": [
     {
@@ -1569,7 +1578,7 @@
     {
      "label": "Chip export package (S. 6088)",
      "value": "Unsigned",
-     "change": "In coverage through Dec 23; deadline Jan 1 or 2",
+     "change": "No action as of Dec 24; deadline Jan 1 to Jan 4 depending on presentment",
      "ref": 2,
      "icon": "contract",
      "accent": "primary"
@@ -1585,23 +1594,13 @@
    ],
    "whats_new": [
     {
-     "text": "Hype check now covers OpenAI's claimed proof of the rank part of the Birch and Swinnerton-Dyer conjecture (posted Dec 19): it passed an outside Lean replay by MIT's Andrew Sutherland but has no peer review.",
+     "text": "No new model releases found for Dec 23 or 24; still no step change this week.",
      "refs": [
-      31,
-      32
+      25
      ]
     },
     {
-     "text": "Added from the past week: ARC-AGI-3 results (Claude Opus 5.6 86.6%, GPT-6.3 Astra 83.0%), Meta's open-weight Muse Glimmer 1.5, Moonshot's Kimi K3.2 Flash and OpenAI's finance update; still no step change this week.",
-     "refs": [
-      26,
-      24,
-      25,
-      22
-     ]
-    },
-    {
-     "text": "S. 6088 still unsigned in coverage through Dec 23, with reported deadlines of Jan 1 or Jan 2 depending on the presentment date; no new federal preemption action found.",
+     "text": "S. 6088 still unsigned as of Dec 24. Tech Times says the deadline is Jan 2 or Jan 4 because the presentment date is unconfirmed (Radar Digital counts Jan 1 from a Dec 21 presentment); Rep. Greg Meeks says Democrats would bring the bill back almost immediately after a veto, and Hakeem Jeffries urged Trump to sign it.",
      "refs": [
       2,
       3
@@ -1645,7 +1644,7 @@
         24,
         23
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Too early to call: Kimi K3.2 Flash (Moonshot)",
@@ -1653,7 +1652,7 @@
        "refs": [
         25
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Too early to call: GPT-6.2 Cyber, GPT-Ada and a finance update (OpenAI)",
@@ -1662,7 +1661,7 @@
         21,
         22
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -1675,7 +1674,7 @@
        "refs": [
         26
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "METR: Anthropic's internal monitoring would likely miss a determined rogue agent",
@@ -1707,7 +1706,7 @@
         26,
         24
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -1721,7 +1720,7 @@
         17,
         26
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "OpenAI: GPT-6.3 Astra (Dec 11)",
@@ -1731,7 +1730,7 @@
         26,
         31
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Google: Gemini 4 Neon (Nov 18)",
@@ -1758,7 +1757,7 @@
         18,
         30
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -1772,7 +1771,7 @@
         31,
         32
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -1780,8 +1779,8 @@
      "heading": "Washington",
      "items": [
       {
-       "lead": "Chip bill still unsigned; deadline Jan 1 or 2",
-       "text": "No signing or veto of S. 6088 had been reported in coverage through Dec 23; Trump told the Wall Street Journal the US should restrict only Nvidia's Blackwell and future elite chips and that the bill would likely cause a large-scale trade war, and has not threatened a veto. The president has 10 days, Sundays excepted, after presentment: IntelliNews reports he has until Jan 2, while Radar Digital, counting from a Dec 21 presentment, gets Jan 1; Congress adjourns Jan 3. Whether leaving it unsigned would be a pocket veto is disputed: a 2016 CRS report says one occurs only after final adjournment, while Politico reported Trump could still attempt one.",
+       "lead": "Chip bill still unsigned; deadline Jan 1 to 4",
+       "text": "No signing or veto of S. 6088 had been reported as of Dec 24; Trump told the Wall Street Journal in a Dec 23 text that the US should restrict only Nvidia's Blackwell and future elite chips and 'sell them everything else', said the bill would likely cause a large-scale trade war, and has not ruled out a veto. The president has 10 days, Sundays excepted, after presentment, which has not been confirmed: Radar Digital, counting from Dec 21, gets Jan 1, and Tech Times gives Jan 2 or Jan 4; this Congress ends Jan 3. Whether leaving it unsigned would be a pocket veto is disputed: a 2016 CRS report says one occurs only after final adjournment, while Politico reported Trump could still attempt one. Rep. Greg Meeks (D-N.Y.) says Democrats would bring the bill back almost immediately after a veto.",
        "refs": [
         2,
         3
@@ -1923,9 +1922,9 @@
      "n": 1
     },
     {
-     "outlet": "IntelliNews",
-     "title": "Trump warns China chip curbs bill risks trade war (Dec 24)",
-     "url": "https://www.intellinews.com/trump-warns-china-chip-curbs-bill-risks-trade-war/",
+     "outlet": "Tech Times",
+     "title": "Trump says shield only Nvidia Blackwell; chip export bill would bar China licenses, add tracking (Dec 24)",
+     "url": "https://www.techtimes.com/articles/332970/20261224/trump-says-shield-only-nvidia-blackwell-chip-export-bill-would-bar-china-licenses-add-tracking.htm",
      "kind": "news",
      "n": 2
     },
@@ -2477,7 +2476,7 @@
    ]
   },
   "ukraine": {
-   "headline": "The first 48-hour holiday truce appears to be holding after a pre-truce barrage that killed at least 20; Russia claims 346 Ukrainian violations (unverified), European leaders back Kyiv's call to stretch the pause to Jan 8, and ISW's last pre-truce read shows a failed Russian armored push at Orikhiv and no Russian gains.",
+   "headline": "The first 48-hour holiday truce has stopped Russian missile and long-range drone strikes, but Zelensky says front-line fire with FPV drones and artillery continues and has killed people, Kramatorsk lost power, and Moscow accuses Kyiv of attacks; Europe backs stretching the pause to Jan 8, and ISW's last pre-truce read shows no Russian gains.",
    "read_min": 4,
    "figures": [
     {
@@ -2555,41 +2554,27 @@
    ],
    "whats_new": [
     {
-     "text": "The first truce appears to be holding, per Reuters: Ukraine's Air Force reported no Russian missile or drone launches after it began at 11:01 pm Kyiv time (4:01 pm ET).",
-     "refs": [
-      6,
-      9
-     ]
-    },
-    {
-     "text": "Russia's MoD claims 346 Ukrainian violations, mostly drone launches, and says its own forces have strictly complied; Rostov officials say a drone killed 1 around the start time. None of it is independently verified.",
-     "refs": [
-      8,
-      7
-     ]
-    },
-    {
-     "text": "Kyiv says the US is monitoring the truce through European Command, with Ukrainian and Russian military intelligence in the group; Peskov says Moscow is not aware of the mechanism.",
+     "text": "Zelensky says Russia violated the truce with FPV drones, artillery and small arms, killing and wounding people, almost all in front-line communities and along the line of contact; no missiles, long-range drones or glide bombs were launched. He gave no count and said Ukraine will respond in kind.",
      "refs": [
       7
      ]
     },
     {
-     "text": "Leaders of France, Germany, Italy, Poland, the UK and the EU called for a continuous ceasefire from Dec 24 to Jan 8 and said they are ready to join talks.",
+     "text": "Kramatorsk officials say a Russian attack on critical infrastructure left the city without power; Ukraine's Air Force reported a few Russian drones over Zaporizhzhia region after the truce began.",
      "refs": [
       7
      ]
     },
     {
-     "text": "ISW Dec 23: a battalion-sized Russian assault with about 30 tanks hit Orikhiv before the truce; no Russian advances confirmed elsewhere.",
+     "text": "Russia's Defense Ministry says Ukraine kept attacking Russian positions and promises an appropriate response to breaches; AP could not verify either side's claims.",
      "refs": [
-      3
+      7
      ]
     },
     {
-     "text": "DeepState: occupied area up 5 km2 to 116,217 km2; Russia's 7-day gain revised to 15.4 km2.",
+     "text": "Zelensky says teams are working on another prisoner swap in the near future, after the mid-December exchange of 1,002 for 1,002.",
      "refs": [
-      1
+      7
      ]
     }
    ],
@@ -2606,18 +2591,18 @@
      "heading": "Truce and talks",
      "items": [
       {
-       "lead": "First holiday truce holding, with unverified Russian claims",
-       "text": "The 48-hour pause began at 11:01 pm Kyiv time Wednesday (4:01 pm ET) and runs to the same time Christmas Day; Reuters says it appeared to be holding Thursday, and Ukraine's Air Force reported no launches after 11 pm. Russia's Defense Ministry claims 346 Ukrainian violations, mostly drone launches, and says its forces strictly complied; Rostov officials say a Ukrainian drone killed 1 shortly after the start, timing unclear (AP). Kyiv says a US monitoring group under European Command, with Ukrainian and Russian military intelligence, reports several times a day; Peskov says Moscow is not aware of it.",
+       "lead": "Truce stops long-range strikes; front-line fire continues, both sides say",
+       "text": "The 48-hour pause began at 11:01 pm Kyiv time Wednesday (4:01 pm ET) and runs to the same time Christmas Day. Zelensky says Russia has launched no missiles, long-range drones or glide bombs since, but has violated it with FPV drones, artillery and small arms along the line of contact, killing and wounding people (no count given); Kramatorsk officials say an attack on infrastructure left the city without power, and the Air Force reported a few drones over Zaporizhzhia region. Russia's Defense Ministry claims 346 Ukrainian violations, mostly drone launches, and promises an appropriate response; Rostov officials say a Ukrainian drone killed 1, timing unclear. AP could verify neither side. A US monitoring group under European Command, with Ukrainian and Russian military intelligence, reports several times a day, per Kyiv; Peskov says Moscow is not aware of it.",
        "refs": [
-        6,
         7,
-        8
+        8,
+        6
        ],
        "new": true
       },
       {
        "lead": "Europe joins Kyiv's push to extend; Moscow commits to nothing more",
-       "text": "Zelensky has proposed turning the three 48-hour pauses into one unbroken truce through Orthodox Christmas and said it would be better not to return to war after. Leaders of France, Germany, Italy, Poland and the UK, with the European Council and Commission, called for a continuous ceasefire Dec 24 to Jan 8, possibly longer, and said they are ready to join US-Ukraine-Russia talks. The Kremlin says only the three pauses were agreed (next: Dec 30 to Jan 1 and Jan 5 to 7, 11:01 pm Kyiv time); Kyiv proposes Abu Dhabi talks after New Year and Peskov has said only that a round could follow the holidays.",
+       "text": "Zelensky has proposed turning the three 48-hour pauses into one unbroken truce through Orthodox Christmas and said it would be better not to return to war after. Leaders of France, Germany, Italy, Poland and the UK, with the European Council and Commission, called for a continuous ceasefire Dec 24 to Jan 8, possibly longer, and said they are ready to join US-Ukraine-Russia talks. The Kremlin says only the three pauses were agreed (next: Dec 30 to Jan 1 and Jan 5 to 7, 11:01 pm Kyiv time); Kyiv proposes Abu Dhabi talks after New Year and Peskov has said only that a round could follow the holidays; Zelensky says another prisoner swap is being prepared after the mid-December 1,002-for-1,002 exchange.",
        "refs": [
         7,
         9,
@@ -2636,7 +2621,7 @@
        "refs": [
         3
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "ISW: no confirmed Russian gains on other axes",
@@ -2644,7 +2629,7 @@
        "refs": [
         3
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Lyman: Ukraine holds the initiative",
@@ -2661,7 +2646,7 @@
        "refs": [
         3
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "DeepState: Ukraine out-gaining Russia",
@@ -2669,7 +2654,7 @@
        "refs": [
         1
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Kostiantynivka, Kramatorsk and Sloviansk",
@@ -2693,7 +2678,7 @@
         3,
         10
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Last hours: 52 drones, then quiet",
@@ -2701,7 +2686,7 @@
        "refs": [
         9
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Hundreds of Ukrainian drones toward Moscow before the pause",
@@ -2726,7 +2711,7 @@
        "refs": [
         3
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -2822,10 +2807,10 @@
     },
     {
      "n": 7,
-     "outlet": "CBS News / AP",
-     "title": "U.S.-brokered holiday truce begins between Ukraine and Russia (Dec 24)",
-     "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
-     "kind": "news"
+     "outlet": "AP (via PBS NewsHour)",
+     "title": "Russia and Ukraine accuse each other of violating 2-day Christmas ceasefire (Dec 24)",
+     "url": "https://pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire",
+     "kind": "wire"
     },
     {
      "n": 8,
@@ -2941,7 +2926,7 @@
     }
    ],
    "map": {
-    "as_of": "per ISW Dec 23 (via Mezha); DeepState Dec 24; Reuters, AP and Kyiv Post Dec 24",
+    "as_of": "per ISW Dec 23 (via Mezha); DeepState Dec 24; AP Dec 24 midday",
     "hotspots": [
      {
       "name": "Orikhiv",
@@ -2953,7 +2938,7 @@
       "refs": [
        3
       ],
-      "new": true
+      "new": false
      },
      {
       "name": "Lyman",
@@ -2987,12 +2972,13 @@
       "lon": 35.14,
       "level": 2,
       "type": "strike",
-      "note": "Pre-truce attacks killed 9 per local authorities; a strike on a high-rise at 9:44 pm Dec 23, just before the truce, injured a man and two children. No launches reported since 11 pm.",
+      "note": "Pre-truce attacks killed 9 per local authorities; a strike on a high-rise at 9:44 pm Dec 23 injured a man and two children. Ukraine's Air Force reported a few Russian drones over the region after the truce began.",
       "refs": [
        10,
-       9
+       9,
+       7
       ],
-      "new": false
+      "new": true
      },
      {
       "name": "Kostiantynivka",
@@ -3013,13 +2999,13 @@
       "lon": 37.58,
       "level": 2,
       "type": "strike",
-      "note": "Per DeepState both cities are under 10 km from fighting and 658 children are being evacuated; ISW says Russia is hitting bridges and supply routes, and a Russian milblogger claimed fighting east of Sloviansk on Dec 23.",
+      "note": "Kramatorsk officials say a Russian attack on critical infrastructure during the truce left the city without power (AP Dec 24). Per DeepState both cities are under 10 km from fighting and 658 children are being evacuated; ISW says Russia is hitting bridges and supply routes around them.",
       "refs": [
+       7,
        15,
-       16,
-       3
+       16
       ],
-      "new": false
+      "new": true
      },
      {
       "name": "Kupiansk",
@@ -3031,7 +3017,7 @@
       "refs": [
        3
       ],
-      "new": true
+      "new": false
      },
      {
       "name": "Henichesk and Syvash bridges",
@@ -4919,21 +4905,7 @@
      "accent": "primary"
     }
    ],
-   "whats_new": [
-    {
-     "text": "Wednesday report: Willis full; Savaiinaea, Brents, Reagor and S Zayne Anderson did not practice; Gordon, Wright and Trader limited; Trey Moore full.",
-     "refs": [
-      10,
-      11
-     ]
-    },
-    {
-     "text": "If Miami beats the Chargers, both teams sit at 2-13 and the Chargers would hold the No. 1 pick on the current strength-of-schedule tiebreaker.",
-     "refs": [
-      12
-     ]
-    }
-   ],
+   "whats_new": [],
    "context": {
     "text": "Willis came off injured reserve for a 28-7 loss at Green Bay on Sunday, Miami's eighth straight defeat, and is now back at full practice for the Chargers. At 1-13 the Dolphins hold the No. 1 pick by one game over Los Angeles, so Sunday's head-to-head game likely settles the top pick. The week's worries are on the offensive line and in the backfield, where Savaiinaea is unlikely to play and both lead backs are limited.",
     "refs": [
@@ -4975,7 +4947,7 @@
         10,
         11
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Backfield banged up",
@@ -4984,7 +4956,7 @@
         13,
         11
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -4998,7 +4970,7 @@
         12,
         8
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Chargers in flux",
@@ -5007,7 +4979,7 @@
         12,
         10
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Willis or McCord in 2027?",
@@ -5030,7 +5002,7 @@
        "refs": [
         12
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Rookie receivers",
@@ -5804,28 +5776,7 @@
      "accent": "primary"
     }
    ],
-   "whats_new": [
-    {
-     "text": "Beat Detroit 129-102: Dort 27, Okongwu 21, Alexander-Walker 19, Kispert 16; season highs of 59.5% from the field and 48.3% from three.",
-     "refs": [
-      1,
-      2
-     ]
-    },
-    {
-     "text": "Flemings was ejected with 2:35 left in the third after an altercation with Detroit's Elijah Harkless and Paul Reed.",
-     "refs": [
-      3
-     ]
-    },
-    {
-     "text": "Atlanta now owns the season series and tiebreaker over Detroit and leads the Pistons by 1.5 games for fourth.",
-     "refs": [
-      2,
-      6
-     ]
-    }
-   ],
+   "whats_new": [],
    "context": {
     "text": "Playing without Jalen Johnson, Atlanta went 3-1 over the past week: a comeback win at Denver, a home win over Orlando, a 120-110 loss to Oklahoma City on Sunday and Wednesday's rout of Detroit. The Detroit result turned a half-game edge for fourth in the East into 1.5 games plus the head-to-head tiebreaker.",
     "refs": [
@@ -5844,7 +5795,7 @@
        "refs": [
         4
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -5858,7 +5809,7 @@
         1,
         2
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Flemings ejected",
@@ -5866,7 +5817,7 @@
        "refs": [
         3
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Injuries: Johnson, McCollum, Wiggins still out",
@@ -5898,7 +5849,7 @@
         6,
         1
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "The rookie point guard",
@@ -5907,7 +5858,7 @@
         9,
         3
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -5920,7 +5871,7 @@
        "refs": [
         1
        ],
-       "new": true
+       "new": false
       }
      ]
     }

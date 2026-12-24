@@ -450,7 +450,7 @@ nav button{position:relative}
 .mapsvg .in-occ{fill:light-dark(rgba(213,43,30,.45),rgba(255,107,96,.5))}
 .mapsvg .in-box{fill:light-dark(rgba(0,87,183,.18),rgba(110,168,255,.25));stroke:light-dark(#0057B7,#6EA8FF);stroke-width:1.6;vector-effect:non-scaling-stroke}
 .mapsvg .in-bdr{fill:none;stroke:light-dark(rgba(0,0,0,.4),rgba(255,255,255,.4));stroke-width:.8;vector-effect:non-scaling-stroke}
-.appfoot{margin:28px 0 8px}
+.appfoot{margin:28px 0 8px;padding-bottom:64px}body[data-topic=front] .appfoot{padding-bottom:0}
 .appfoot .fin{position:relative;overflow:hidden;background:light-dark(#FFFFFF,var(--card));color:var(--ink2);border:1px solid var(--line);border-radius:var(--r-card);box-shadow:var(--shadow);padding:22px 20px 16px;display:grid;gap:14px}
 .appfoot .fin::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,var(--p),var(--s))}
 .fbrand{display:flex;align-items:center;gap:10px}
@@ -462,6 +462,11 @@ nav button{position:relative}
 .fnav button:active{background:var(--badge-bg);color:var(--badge-ink)}
 .fmeta{font-size:12.5px;color:var(--label)}
 .fsmall{font-size:12px;color:var(--mute);border-top:1px solid var(--line);padding-top:12px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.homebtn{position:fixed;right:calc(16px + env(safe-area-inset-right));bottom:calc(16px + env(safe-area-inset-bottom));z-index:50;display:flex;align-items:center;gap:7px;border:0;border-radius:999px;padding:11px 15px 11px 12px;background:var(--deep);color:#fff;font:600 14px -apple-system,BlinkMacSystemFont,sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.28);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.homebtn svg{width:18px;height:18px;flex:none}
+.homebtn:active{transform:scale(.96)}
+body[data-topic=front] .homebtn{display:none}
+@media print{.homebtn{display:none}}
 </style>
 </head>
 <body data-topic="top">
@@ -471,6 +476,7 @@ nav button{position:relative}
 </div></header>
 <div class="tabsbar"><div class="wrap"><nav id="tabs" role="tablist" aria-label="Topics"></nav></div></div>
 <main><div class="wrap" id="view"></div></main>
+<button class="homebtn" id="homebtn" type="button" aria-label="Back to the front page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2" fill="currentColor"/><rect x="13" y="3" width="8" height="8" rx="2" fill="currentColor" opacity=".6"/><rect x="3" y="13" width="8" height="8" rx="2" fill="currentColor" opacity=".6"/><rect x="13" y="13" width="8" height="8" rx="2" fill="currentColor"/></svg>Front page</button>
 <footer class="appfoot"><div class="wrap"><div class="fin">
  <div><div class="fbrand"><img src="icons/apple-touch-icon.png" alt=""><b>The Daily Brief</b></div><p class="ftag">Signal, not noise.</p></div>
  <div class="fnav" id="fnav"><button data-go="front">Front page</button><button data-go="top">Top 10</button><button data-go="markets">Markets</button><button data-go="ukraine">Ukraine-Russia</button><button data-go="dv">Death Valley</button></div>
@@ -831,6 +837,7 @@ view.addEventListener("click",e=>{const fg=e.target.closest("[data-go]");if(fg){
 view.addEventListener("click",e=>{const b=e.target.closest("[data-fn]");if(!b)return;const li=document.getElementById("fn-"+b.dataset.fn);if(li){document.querySelectorAll(".hl").forEach(x=>x.classList.remove("hl"));li.classList.add("hl");li.scrollIntoView({behavior:"smooth",block:"center"})}});
 function go(id){if(!TABS.some(t=>t[0]===id))id="front";cur=id;if(location.hash!=="#"+id)history.replaceState(null,"","#"+id);render();window.scrollTo(0,0);try{localStorage.setItem("brief-tab",id)}catch(e){}}
 document.getElementById("fnav").addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(b)go(b.dataset.go)});
+document.getElementById("homebtn").addEventListener("click",()=>go("front"));
 window.addEventListener("hashchange",()=>go(location.hash.slice(1)));
 function stamp(){
  if(!data||!data.updated){meta.textContent="Awaiting first brief";return}

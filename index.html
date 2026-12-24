@@ -306,6 +306,32 @@ details.wx>summary:focus-visible{outline:2px solid #fff;outline-offset:4px;borde
 .wx-more{font-size:12px;font-weight:600;opacity:.75;margin-top:6px}
 details.wx[open] .wx-more{display:none}
 
+/* Lake Manly satellite strip and collapsible road map (Death Valley tab) */
+details.lm>summary,details.dvroads>summary{list-style:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+details.lm>summary::-webkit-details-marker,details.dvroads>summary::-webkit-details-marker{display:none}
+details.lm>summary .chev,details.dvroads>summary .chev{width:20px;height:20px;flex:none;color:var(--p-text);transition:transform .2s}
+details.lm[open]>summary .chev,details.dvroads[open]>summary .chev{transform:rotate(90deg)}
+details.lm>summary:focus-visible,details.dvroads>summary:focus-visible{outline:2px solid var(--p);outline-offset:-2px;border-radius:12px}
+.lm{padding:0}
+.lm>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px;min-height:52px}
+.lm-t{display:flex;flex-direction:column;gap:2px}
+.lm-t b{font-size:17px;letter-spacing:-.01em}
+.lm-sub{font-size:12px;color:var(--mute)}
+.lm-body{padding:0 12px 14px}
+.lm-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.lm-f{display:flex;flex-direction:column;gap:2px;color:inherit;text-decoration:none}
+.lm-im{position:relative;display:block;aspect-ratio:810/945;border-radius:10px;overflow:hidden;background:var(--soft)}
+.lm-im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.lm-lot{position:absolute;left:73.8%;top:41.4%;width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border:2px solid #fff;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.55)}
+.lm-sb{position:absolute;left:6%;bottom:6%;width:12.4%;height:3px;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.45)}
+.lm-f b{font-size:13px;margin-top:4px}
+.lm-f span.d{font-size:11.5px;color:var(--mute);line-height:1.3}
+.lm-cap{font-size:11.5px;line-height:1.45;color:var(--mute);margin:10px 2px 0}
+.lm-cap a{color:inherit}
+.dvroads>summary{cursor:pointer}
+.dvroads .rsum{font-size:12px;color:var(--label);margin-top:3px}
+.dvroads .mseg{padding:0 16px;margin:2px 0 8px}
+
 /* Sources: dark footer in the topic's deepest color */
 .fn{background:var(--deep);color:rgba(255,255,255,.88);border-radius:20px;padding:18px 16px 14px;margin:16px 0 0;box-shadow:0 6px 20px rgba(0,0,0,.12)}
 .fn h2{font-size:17px;font-weight:700;margin-bottom:10px;color:#fff;display:flex;align-items:center;gap:8px}
@@ -504,7 +530,7 @@ const tabsEl=document.getElementById("tabs"),view=document.getElementById("view"
 let data=null,cur="top";const rosOpen={};
 tabsEl.innerHTML=TABS.map(([id,n])=>`<button role="tab" id="t-${id}" data-id="${id}">${n}</button>`).join("");
 tabsEl.addEventListener("click",e=>{const b=e.target.closest("button");if(b)go(b.dataset.id)});
-document.addEventListener("toggle",e=>{const d=e.target;if(d.classList&&d.classList.contains("ros"))rosOpen[d.id.slice(4)]=d.open;if(d.id==="dvwx"){wxOpen=d.open;try{localStorage.setItem("brief-dvwx-open",wxOpen?"1":"0")}catch(_){}}},true);
+document.addEventListener("toggle",e=>{const d=e.target;if(d.classList&&d.classList.contains("ros"))rosOpen[d.id.slice(4)]=d.open;if(d.id==="dvwx"){wxOpen=d.open;try{localStorage.setItem("brief-dvwx-open",wxOpen?"1":"0")}catch(_){}}if(d.id==="dvlm"){lmOpen=d.open;try{localStorage.setItem("brief-lm-open",lmOpen?"1":"0")}catch(_){}}if(d.id==="dvroads"){roadsOpen=d.open;try{localStorage.setItem("brief-dvroads-open",roadsOpen?"1":"0")}catch(_){}}},true);
 const refs=(r,id)=>(r&&r.length)?`<sup>${r.map(n=>`<button data-fn="${id}-${esc(n)}">[${esc(n)}]</button>`).join("")}</sup>`:"";
 function figIcon(f){if(f.icon&&(ICON[f.icon]||f.icon==="swap"))return f.icon;const l=String(f.label||"").toLowerCase(),c=String(f.change||"").trim();
  if(/next/.test(l))return"calendar";if(/last|swap/.test(l))return"swap";if(/draft|order|seed|standing|rank|division|southeast/.test(l))return"rank";
@@ -618,6 +644,7 @@ function renderFront(){
  view.innerHTML=h;
 }
 let DVB=null,dvView="central",dvSel=null;
+let roadsOpen=true;try{roadsOpen=localStorage.getItem("brief-dvroads-open")!=="0"}catch(e){}
 try{dvView=localStorage.getItem("brief-dvview")||"central"}catch(e){}
 const DVVB={central:[250,260,250,255],all:[0,0,630,740]};
 const RST={open:["Open","light-dark(#15803D,#4ADE80)"],closed:["Closed","light-dark(#DC2626,#F87171)"],caution:["Caution","light-dark(#D97706,#FBBF24)"],unlisted:["Not listed","light-dark(#6B7280,#9CA3AF)"]};
@@ -645,7 +672,8 @@ function dvMapCard(t,id){
  g+=`</svg>`;
  const cnt={};for(const it of R.items)cnt[it.status]=(cnt[it.status]||0)+1;
  const selIt=dvSel&&st[dvSel];
- let h=`<div class="card mapc"><div class="mh"><div><h2>Road status</h2><div class="asof">Park update ${esc(R.updated||"")}</div></div><div class="seg" role="group" aria-label="Map view"><button data-dvv="central" aria-pressed="${dvView==="central"}">Central</button><button data-dvv="all" aria-pressed="${dvView==="all"}">Whole park</button></div></div>`;
+ const rs=[["open","Open"],["closed","Closed"],["caution","Caution"]].filter(([k])=>cnt[k]).map(([k,l])=>`${l} ${cnt[k]}`).join(" · ");
+ let h=`<details class="card mapc dvroads" id="dvroads"${roadsOpen?" open":""}><summary class="mh"><div><h2>Road status</h2><div class="asof">Park update ${esc(R.updated||"")}</div>${rs?`<div class="rsum">${rs}</div>`:""}</div>${svg(ICON.chev,"i chev")}</summary><div class="mseg"><div class="seg" role="group" aria-label="Map view"><button data-dvv="central" aria-pressed="${dvView==="central"}">Central</button><button data-dvv="all" aria-pressed="${dvView==="all"}">Whole park</button></div></div>`;
  if(R.alert)h+=`<p class="dvalert">${esc(R.alert)}${R.ref?refs([R.ref],id):""}</p>`;
  h+=`<div class="mapbox dvbox">${g}</div>`;
  h+=`<p class="dvcap">${selIt?`<b>${esc(selIt.name)}</b> <span style="color:${(RST[selIt.status]||RST.unlisted)[1]}">${(RST[selIt.status]||RST.unlisted)[0]}</span>. ${esc(selIt.note||"")}`:"Tap a road or dot for its status."}</p>`;
@@ -653,8 +681,56 @@ function dvMapCard(t,id){
  const grp=[["closed","Closed"],["open","Open"],["caution","Caution: dirt roads not listed individually"],["unlisted","Not on the park's list"]];
  for(const [k,lab] of grp){const its=R.items.filter(i=>i.status===k);if(!its.length)continue;
   h+=`<h3 class="dvh">${lab}</h3><ul class="dvl">${its.map(i=>`<li data-rd="${i.id}"${dvSel===i.id?' class="sel"':""}><span class="dvd" style="background:${RST[k][1]}"></span><span class="t"><b>${esc(i.name)}</b>${i.type==="unpaved"?'<span class="dvk">dirt</span>':""}<br>${esc(i.note||"")}</span></li>`).join("")}</ul>`}
- h+=`<p class="mcap">Statuses mirror the National Park Service's Current Conditions page${R.ref?refs([R.ref],id):""}. Road lines are drawn for orientation and are approximate; dots mark short spur roads. Not for navigation.</p></div>`;
+ h+=`<p class="mcap">Statuses mirror the National Park Service's Current Conditions page${R.ref?refs([R.ref],id):""}. Road lines are drawn for orientation and are approximate; dots mark short spur roads. Not for navigation.</p></details>`;
  return h}
+// Lake Manly from space: NASA HLS (Landsat + Sentinel-2) true color, found live in the browser.
+// Finds the newest clear image of Badwater Basin, then the clear images closest to 1 and 2 weeks before it.
+const LMB="-116.90,36.13,-116.72,36.30",LMW=810,LMH=945;
+let LMS=null,LMC={},lmBusy=false;
+try{LMS=JSON.parse(localStorage.getItem("brief-lm")||"null");LMC=JSON.parse(localStorage.getItem("brief-lm-c")||"{}")||{}}catch(e){}
+let lmOpen=true;try{lmOpen=localStorage.getItem("brief-lm-open")!=="0"}catch(e){}
+const lmUrl=(L,d,w,h)=>`https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=HLS_${L}_Nadir_BRDF_Adjusted_Reflectance&SRS=EPSG:4326&BBOX=${LMB}&WIDTH=${w}&HEIGHT=${h}&FORMAT=image/png&TRANSPARENT=TRUE&TIME=${d}`;
+const lmAdd=(d,n)=>{const t=new Date(d+"T12:00:00Z");t.setUTCDate(t.getUTCDate()+n);return t.toISOString().slice(0,10)};
+const lmFmt=d=>new Date(d+"T12:00:00Z").toLocaleDateString("en-US",{month:"short",day:"numeric",timeZone:"UTC"});
+function lmTest(L,d,today){
+ const k=d+"|"+L,c=LMC[k];
+ // A verdict is final once the date is 7+ days old; newer dates are rechecked after 12 hours (images arrive late).
+ if(c&&(d<=lmAdd(today,-7)||Date.now()-c.t<12*36e5))return Promise.resolve(c);
+ return fetch(lmUrl(L,d,40,46)).then(r=>r.ok?r.blob():null).then(b=>new Promise(res=>{
+  if(!b||!/image/.test(b.type))return res(null);
+  const u=URL.createObjectURL(b),im=new Image();
+  im.onload=()=>{try{const cv=document.createElement("canvas");cv.width=40;cv.height=46;const x=cv.getContext("2d");x.drawImage(im,0,0,40,46);
+   const p=x.getImageData(0,0,40,46).data;let v=0,mn=0,mc=0;
+   for(let i=0;i<p.length;i+=4){const ok=p[i+3]>0&&p[i]+p[i+1]+p[i+2]>45;if(ok)v++;const col=(i/4)%40;if(ok&&col>=31){mn+=(p[i]+p[i+1]+p[i+2])/3;mc++}}
+   res({v:v/(40*46),m:mc?mn/mc:-1,t:Date.now()})}catch(e){res(null)}finally{URL.revokeObjectURL(u)}};
+  im.onerror=()=>{URL.revokeObjectURL(u);res(null)};im.src=u}))
+ .then(r=>{if(r){LMC[k]=r}return r}).catch(()=>null)}
+// Clear = nearly the whole frame has data, and the Black Mountains along the right edge are not washed out by cloud.
+const lmClear=r=>r&&r.v>=0.95&&r.m>=0&&r.m<130;
+async function lmGood(d,today){for(const L of["S30","L30"]){if(lmClear(await lmTest(L,d,today)))return L}return null}
+async function loadLm(){
+ if(lmBusy||(LMS&&Date.now()-LMS.got<6*36e5))return;lmBusy=true;
+ try{
+  const today=new Date().toLocaleString("sv-SE",{timeZone:"America/Los_Angeles"}).slice(0,10);
+  let first=null;
+  for(let i=1;i<=35&&!first;i++){const d=lmAdd(today,-i),L=await lmGood(d,today);if(L)first={d,L}}
+  if(!first)return;
+  const frames=[first];
+  for(const off of[7,14]){const tgt=lmAdd(first.d,-off),last=frames[frames.length-1].d;
+   for(const k of[0,-1,1,-2,2,-3,3,-4,4]){const d=lmAdd(tgt,k);if(d>=last)continue;const L=await lmGood(d,today);if(L){frames.push({d,L});break}}}
+  LMS={got:Date.now(),frames};
+  for(const k of Object.keys(LMC))if(k.slice(0,10)<lmAdd(today,-60))delete LMC[k];
+  try{localStorage.setItem("brief-lm",JSON.stringify(LMS));localStorage.setItem("brief-lm-c",JSON.stringify(LMC))}catch(e){}
+  if(cur==="dv"){const y=window.scrollY;render();window.scrollTo(0,y)}
+ }finally{lmBusy=false}}
+function lmCard(){
+ const F=LMS&&LMS.frames,days=d=>Math.round((new Date(F[0].d+"T12:00:00Z")-new Date(d+"T12:00:00Z"))/864e5);
+ const sat=L=>L==="L30"?"Landsat":"Sentinel-2";
+ let body;
+ if(!F||!F.length)body=`<p class="lm-cap">Finding the newest clear satellite images of Badwater Basin. This needs a connection the first time.</p>`;
+ else body=`<div class="lm-grid">${F.map((f,i)=>`<a class="lm-f" href="${lmUrl(f.L,f.d,LMW,LMH)}" target="_blank" rel="noopener"><span class="lm-im"><img src="${lmUrl(f.L,f.d,405,473)}" alt="Badwater Basin from space on ${lmFmt(f.d)}" loading="lazy"><i class="lm-lot"></i><i class="lm-sb"></i></span><b>${lmFmt(f.d)}</b><span class="d">${i===0?"Latest clear image":`${days(f.d)} days earlier`} · ${sat(f.L)}</span></a>`).join("")}</div>
+<p class="lm-cap">Same area and scale in every frame, north up. White ring: Badwater parking lot. White bar: 2 km. Tap a frame for full size. True color from NASA's Harmonized Landsat Sentinel-2 imagery (30 m), which posts 2 to 4 days after the satellite passes; cloudy days are skipped, and Landsat and Sentinel-2 colors differ slightly. Imagery: <a href="https://worldview.earthdata.nasa.gov/" target="_blank" rel="noopener">NASA GIBS / Worldview</a>.</p>`;
+ return `<details class="card lm" id="dvlm"${lmOpen?" open":""}><summary><span class="lm-t"><b>Lake Manly from space</b><span class="lm-sub">${F&&F.length?`${lmFmt(F[F.length-1].d)} to ${lmFmt(F[0].d)}`:"Satellite view of Badwater Basin"}</span></span>${svg(ICON.chev,"i chev")}</summary><div class="lm-body">${body}</div></details>`}
 // Death Valley forecast: fetched live in the browser, saved on the phone for offline use.
 let WX=null;try{WX=JSON.parse(localStorage.getItem("brief-dvwx")||"null")}catch(e){}
 let wxOpen=true;try{wxOpen=localStorage.getItem("brief-dvwx-open")!=="0"}catch(e){}
@@ -727,6 +803,7 @@ function render(){
  if(!t){view.innerHTML=`<p class="empty">No brief here yet. The next scheduled update will fill this tab.</p>`;return}
  const id=cur,L=LBL[LANG[id]||"en"];let h="";
  if(t.headline||t.read_min)h+=`<div class="hero"><p>${esc(t.headline)}</p>${t.read_min?`<span class="rpill">${svg(ICON.clock)}${esc(t.read_min)} ${L.read}</span>`:""}</div>`;
+ if(id==="dv")h+=lmCard();
  if(t.figures&&t.figures.length)h+=`<div class="figs">${t.figures.map(f=>fig(f,id)).join("")}</div>`;
  if(id==="ukraine")h+=mapCard(t,id);
  if(id==="dv")h+=dvWxCard()+dvMapCard(t,id);
@@ -766,7 +843,7 @@ async function load(){
  const get=(u,nc)=>fetch(u+(nc?"?t="+Date.now():""),nc?{cache:"no-store"}:{}).then(r=>r.ok?r.json():null).catch(()=>null);
  const [d,b,f,v]=await Promise.all([get("data.json",1),BASE?Promise.resolve(BASE):get("map/base.json",0),get("map/front.json",1),DVB?Promise.resolve(DVB):get("map/dv.json",0)]);
  data=d||data;BASE=b||BASE;FRONT=f||FRONT;DVB=v||DVB;
- loadWx();
+ loadWx();loadLm();
  stamp();render();
 }
 let start=location.hash.slice(1);

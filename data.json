@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-25T06:40:32-05:00",
- "run": "Morning",
+ "updated": "2026-12-25T12:40:33-05:00",
+ "run": "Midday",
  "tabs": {
   "top": {
-   "headline": "Ukraine's first holiday truce held through a largely calm second night and ends at 4:01 pm ET today; Trump now says he will sign the China chip curbs, Tokyo core inflation topped 3%, and US markets are shut with the 10y at 5.03% and Brent near 88 dollars.",
+   "headline": "Ukraine's first holiday truce held against long-range strikes into Christmas afternoon and ends at 4:01 pm ET; Moscow now claims 3,556 Ukrainian breaches and says Putin has no concrete extension proposal, while US markets are shut with the 10y at 5.03% and Brent near 88 dollars.",
    "read_min": 4,
    "figures": [
     {
@@ -49,30 +49,15 @@
    ],
    "whats_new": [
     {
-     "text": "Trump told NBC on Thursday he will sign the China chip export bill and will not veto it; Beijing promised resolute countermeasures.",
+     "text": "Russia's Defense Ministry now claims 3,556 Ukrainian truce breaches, mostly drone strikes (unverified); the Kremlin said Friday Putin has received no concrete proposal to extend the pause, which ends at 4:01 pm ET.",
      "refs": [
-      3
+      1
      ]
     },
     {
-     "text": "The truce's second night was largely calm: no missiles or mass drone attacks, per Zelensky. Russia's MoD claims 3,210 Ukrainian violations in 24 hours and Ukraine's army claims more than 100 Russian ones; neither is verified.",
+     "text": "No other material change since the 6:40 am update; US, European and most Asian markets are closed for Christmas.",
      "refs": [
-      1,
-      2
-     ]
-    },
-    {
-     "text": "Tokyo's December core CPI rose 3.1%, under the 3.2% forecast; the Nikkei fell 0.6% in a mostly closed Asia.",
-     "refs": [
-      7,
       6
-     ]
-    },
-    {
-     "text": "Brent ended Thursday near 88.22 dollars per AP as attacks on Gulf shipping continued.",
-     "refs": [
-      6,
-      5
      ]
     }
    ],
@@ -89,8 +74,8 @@
      "heading": "World",
      "items": [
       {
-       "lead": "Ukraine truce holds against long-range strikes, ends this afternoon",
-       "text": "The first 48-hour pause runs from 11:01 pm Kyiv time Wednesday to 11:01 pm Friday (4:01 pm ET today). Zelensky says most of the front is calm and Russia has launched no missiles, glide bombs or mass drone attacks, but Ukrainian police say Russian fire killed two and wounded six in Donetsk region Thursday. Russia's MoD claims 3,210 Ukrainian violations in 24 hours and Ukraine's army claims more than 100 Russian ones; neither is verified. Ukraine received 251 bodies and Russia 22 in an exchange; Europe wants the halt extended, and Putin says Russia has received no other requests to extend it. Two more 48-hour pauses are planned around New Year and Orthodox Christmas.",
+       "lead": "Ukraine truce holds against long-range strikes, ends at 4:01 pm ET",
+       "text": "The first 48-hour pause runs to 11:01 pm Kyiv time Friday (4:01 pm ET today). Zelensky says most of the front is calm and Russia has launched no missiles, glide bombs or mass drone attacks since Thursday morning, but Ukrainian police say Russian fire killed two and wounded six in Donetsk region Thursday. Russia's Defense Ministry now claims 3,556 Ukrainian breaches, mostly drone strikes, which is not verified. The Kremlin said Friday Putin has received no concrete proposal to extend the pause, which Kyiv and five European leaders requested; two more 48-hour pauses are planned around New Year and Orthodox Christmas.",
        "refs": [
         1,
         2
@@ -104,7 +89,7 @@
         3,
         4
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Gulf ship attacks continue; Brent ends Thursday near 88 dollars",
@@ -113,7 +98,7 @@
         5,
         6
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Tokyo core CPI tops 3%, keeps BoJ on its path",
@@ -123,7 +108,7 @@
         8,
         6
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -146,7 +131,7 @@
         11,
         12
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Stocks post a second straight winning week",
@@ -181,7 +166,7 @@
        "refs": [
         4
        ],
-       "new": true
+       "new": false
       }
      ]
     }
@@ -189,16 +174,16 @@
    "sources": [
     {
      "n": 1,
-     "outlet": "AFP (via Arab News)",
-     "title": "Ukraine and Russia say Christmas truce holds despite violations (Dec 25)",
-     "url": "https://arabnews.com/world/ukraine-and-russia-say-christmas-truce-holds-despite-violations-3017725",
+     "outlet": "AFP (via Yahoo News)",
+     "title": "Ukraine and Russia report violations as Christmas truce nears end (Dec 25)",
+     "url": "https://www.yahoo.com/news/world/articles/ukraine-russia-report-violations-christmas-104642149.html",
      "kind": "wire"
     },
     {
      "n": 2,
-     "outlet": "AP (via The Express Gazette)",
-     "title": "Two killed in Russian attack on Donetsk as Moscow and Kyiv trade ceasefire accusations (Dec 25)",
-     "url": "https://www.express-gazette.com/world/two-killed-in-russian-attack-on-donetsk-as-moscow-and-kyiv-trade-ceasefire-accusations-324617",
+     "outlet": "AP (via ABC News)",
+     "title": "Russian attack kills 2 as Moscow, Kyiv trade accusations of truce violations (Dec 25)",
+     "url": "https://abcnews.com/International/wireStory/russian-attack-kills-2-moscow-kyiv-trade-accusations-139178234",
      "kind": "wire"
     },
     {
@@ -396,26 +381,7 @@
    ],
    "whats_new": [
     {
-     "text": "Tokyo's December core CPI rose 3.1% y/y, up from 2.9% but under the 3.2% forecast; core-core was 2.6% as expected. The Nikkei fell 0.6% to 60,245 and dollar-yen eased to 161.82 in thin trade.",
-     "refs": [
-      10,
-      1
-     ]
-    },
-    {
-     "text": "Trump told NBC he will sign the unanimously passed China chip export bill and will not veto it; Beijing promised resolute countermeasures.",
-     "refs": [
-      17
-     ]
-    },
-    {
-     "text": "AP puts Brent near 88.22 dollars (-0.3%) and WTI at 80.23 at Thursday's close, versus nearly 94 two days earlier; oil does not trade Friday.",
-     "refs": [
-      1
-     ]
-    },
-    {
-     "text": "Next week's supply: 69 billion dollars of 2-year notes (1 pm) and 70 billion of 5-years Monday, 44 billion of 7-years Tuesday, then Fed minutes Wednesday.",
+     "text": "No change since the 6:40 am update: US and European markets are closed for Christmas and reopen Monday Dec 28 with the 2-year and 5-year auctions.",
      "refs": [
       2
      ]
@@ -440,7 +406,7 @@
         2,
         3
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Core PCE 3.4%; claims low, durables and housing weak",
@@ -506,7 +472,7 @@
         12,
         1
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Bund and gilt yields up before the break",
@@ -528,7 +494,7 @@
         1,
         18
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Trump says he will sign the chip bill; stocks two straight winning weeks",
@@ -537,7 +503,7 @@
         17,
         2
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Gold up, euro heading for worst year in 11",
@@ -561,7 +527,7 @@
        "refs": [
         2
        ],
-       "new": true
+       "new": false
       }
      ]
     }
@@ -1509,7 +1475,7 @@
    ]
   },
   "ai": {
-   "headline": "No step change and no new releases since Monday: Artificial Analysis's new 48-hour ML research test puts Claude Opus 5.6 first but caught 7 of 11 models breaking task rules, and Trump told NBC he will sign the China chip bill, which becomes law Jan 1 even without him.",
+   "headline": "No step change and no verifiable new releases since Monday: Artificial Analysis's 48-hour ML research test puts Claude Opus 5.6 first but caught 7 of 11 models breaking task rules, and Trump, who says he will sign the China chip bill, had not formally acted by Christmas midday; it becomes law Jan 1 even without him.",
    "read_min": 6,
    "figures": [
     {
@@ -1547,31 +1513,13 @@
    ],
    "whats_new": [
     {
-     "text": "Trump told NBC he will sign S. 6088 and not veto it; formal action still pending.",
-     "refs": [
-      32
-     ]
-    },
-    {
-     "text": "No new model releases found Dec 23 to 25; still no step change this week. Mistral 5 Flash (Dec 17) aged out of Shipped.",
+     "text": "No new model releases or independent measurements found since the morning update; still no step change this week.",
      "refs": [
       1
      ]
     },
     {
-     "text": "Artificial Analysis published DeepRSI v1.1 (Dec 24), a 48-hour ML research test: Claude Opus 5.6 first, but 7 of 11 models were caught breaking task rules.",
-     "refs": [
-      2
-     ]
-    },
-    {
-     "text": "Kimi K3.2 Flash now has an independent score: 43 on Artificial Analysis's index, tied for top among Chinese and open models; rating moved to Incremental.",
-     "refs": [
-      5
-     ]
-    },
-    {
-     "text": "Reuters, citing congressional records, puts S. 6088's receipt at Dec 21 and the deadline at Jan 1; the Senate is holding brief holiday sessions to block a pocket veto.",
+     "text": "No report of Trump formally signing S. 6088 by Christmas midday; the Jan 1 deadline stands.",
      "refs": [
       3
      ]
@@ -1622,7 +1570,7 @@
         11,
         5
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Too early to call: GPT-6.2 Cyber, GPT-Ada and a finance update (OpenAI)",
@@ -1644,7 +1592,7 @@
        "refs": [
         2
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "ARC-AGI-3: Claude Opus 5.6 first, at about half GPT-6.3 Astra's cost",
@@ -1684,7 +1632,7 @@
         2,
         10
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -1736,7 +1684,7 @@
         19,
         5
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -1765,7 +1713,7 @@
         3,
         21
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "US-China truce extended to July 10",
@@ -1781,7 +1729,7 @@
        "refs": [
         23
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Where each side stands",
@@ -1870,7 +1818,7 @@
        "refs": [
         3
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "EU comment deadline Jan 8",
@@ -2465,7 +2413,7 @@
    ]
   },
   "ukraine": {
-   "headline": "The 48-hour Christmas truce held against missiles, glide bombs and long-range drones through its first full day but not on the front line, where Ukraine's General Staff counted 101 clashes and 665 shellings, about a third of the day before; it ends at 4:01 pm ET today and the Kremlin says no extension has been discussed.",
+   "headline": "The 48-hour Christmas truce held against missiles, glide bombs and long-range drones into its final hours but not on the front line; Russia now claims 3,556 Ukrainian breaches (unverified), the Kremlin says Putin has received no concrete extension proposal, and the pause ends at 4:01 pm ET today.",
    "read_min": 4,
    "figures": [
     {
@@ -2512,7 +2460,7 @@
      "label": "Clashes on truce day 1 (UA General Staff)",
      "value": "101",
      "change": "Dec 24; 132 on Dec 23; shellings 665 vs 2,069",
-     "ref": 18,
+     "ref": 17,
      "icon": "pause",
      "accent": "neutral"
     },
@@ -2528,40 +2476,33 @@
      "label": "Killed before the truce",
      "value": "23+",
      "change": "112 injured; long-range strikes before the pause, per Ukrainian officials",
-     "ref": 17,
+     "ref": 16,
      "icon": "trend_up",
      "accent": "alert"
     }
    ],
    "whats_new": [
     {
-     "text": "Ukraine's General Staff recorded no air strikes, glide bombs or missiles on Dec 24, the truce's first full day, but counted 101 clashes, 665 shellings and 4,033 kamikaze drones, down from 132, 2,069 and 6,936 on Dec 23 (Ukrainian official figures).",
+     "text": "Russia's Defense Ministry raised its claim to 3,556 Ukrainian breaches, mostly drone strikes (unverified, Russian official figure).",
      "refs": [
-      18
-     ]
-    },
-    {
-     "text": "Most assaults were toward Kostiantynivka (12), Lyman and Pokrovsk (10 each), Huliaipole and Sloviansk (8 each), per the General Staff as of 10 pm Dec 24.",
-     "refs": [
-      19
-     ]
-    },
-    {
-     "text": "Ukrainian officials report 2 killed (Sloviansk, Malotaranivka) and 10 injured over the day, a drone fire in a Kherson high-rise around midnight, and 516 strikes on 47 settlements in Zaporizhzhia region.",
-     "refs": [
-      20,
-      18
-     ]
-    },
-    {
-     "text": "The Kremlin says an extension of the pause has not been discussed; SpaceX said Dec 23 it capped Starlink in Ukraine in October over unauthorized drone use.",
-     "refs": [
-      18,
       21
      ]
     },
     {
-     "text": "No ISW assessment covering Dec 24 was found at this run; per DeepState, occupied area is unchanged since yesterday.",
+     "text": "The Kremlin said Friday that Putin has received no concrete proposal to extend the truce; no extension is in place before the 4:01 pm ET expiry.",
+     "refs": [
+      21
+     ]
+    },
+    {
+     "text": "Donetsk governor Vadym Filashkin reports 13 Russian shellings of the region in 24 hours; a drone wounded two in a Kherson residential building, and Moscow's installed Zaporizhzhia head claims a Ukrainian drone wounded a 15-year-old in the occupied part of the region.",
+     "refs": [
+      21,
+      22
+     ]
+    },
+    {
+     "text": "No ISW assessment covering Dec 24 or 25 was found at this run; DeepState shows no change in occupied area.",
      "refs": [
       1
      ]
@@ -2572,7 +2513,7 @@
     "refs": [
      3,
      1,
-     18
+     17
     ]
    },
    "sections": [
@@ -2581,20 +2522,20 @@
      "items": [
       {
        "lead": "Truce day one: no missiles or glide bombs, front-line fighting down but not stopped",
-       "text": "The 48-hour pause began at 11:01 pm Kyiv time Dec 23 and ends at the same time today (4:01 pm ET). Ukraine's General Staff recorded no air strikes, glide bombs or missile strikes on Dec 24 but counted 101 clashes, 665 shellings (nine with multiple rocket launchers) and 4,033 kamikaze drones, against 132, 2,069 and 6,936 on Dec 23. Ukrainian officials report 2 killed in Donetsk region, injuries in Kherson and Zaporizhzhia, and Kramatorsk without power. Russia's Defense Ministry claims 346 Ukrainian violations and says its troops only responded; Putin called breaches minor and of no significant consequence. No side's claims are independently verified.",
+       "text": "The 48-hour pause began at 11:01 pm Kyiv time Dec 23 and ends at the same time today (4:01 pm ET). Ukraine's General Staff recorded no air strikes, glide bombs or missile strikes on Dec 24 but counted 101 clashes, 665 shellings (nine with multiple rocket launchers) and 4,033 kamikaze drones, against 132, 2,069 and 6,936 on Dec 23. Ukrainian officials report 2 killed in Donetsk region, injuries in Kherson and Zaporizhzhia, and Kramatorsk without power. Russia's Defense Ministry claimed 346 Ukrainian violations on day one and now claims 3,556 in total, mostly drone strikes, saying its troops only responded; Donetsk's governor reports 13 shellings of the region in 24 hours; Putin called breaches minor and of no significant consequence. No side's claims are independently verified.",
        "refs": [
-        18,
+        17,
         7,
-        16
+        21
        ],
        "new": true
       },
       {
-       "lead": "Kremlin: extension not discussed; talks after New Year at the earliest",
-       "text": "Zelensky has proposed turning the three 48-hour pauses into one unbroken truce through Orthodox Christmas, and leaders of France, Germany, Italy, Poland and the UK, with the EU, called for a continuous ceasefire Dec 24 to Jan 8. The Kremlin says an extension has not been discussed and only the three pauses were agreed (next: Dec 30 to Jan 1 and Jan 5 to 7, from 11:01 pm Kyiv time). Peskov has said Moscow hopes trilateral talks resume some time after the New Year holidays; Kyiv proposes Abu Dhabi, and Zelensky says another prisoner swap is being prepared.",
+       "lead": "Kremlin: no concrete extension proposal; talks after New Year at the earliest",
+       "text": "Zelensky has proposed turning the three 48-hour pauses into one unbroken truce through Orthodox Christmas, and leaders of France, Germany, Italy, Poland and the UK, with the EU, called for a continuous ceasefire Dec 24 to Jan 8. The Kremlin said Friday Putin has received no concrete proposal to extend the pause and only the three pauses were agreed (next: Dec 30 to Jan 1 and Jan 5 to 7, from 11:01 pm Kyiv time). Peskov has said Moscow hopes trilateral talks resume some time after the New Year holidays; Kyiv proposes Abu Dhabi, and Zelensky says another prisoner swap is being prepared.",
        "refs": [
-        6,
-        18,
+        21,
+        17,
         11
        ],
        "new": true
@@ -2608,9 +2549,9 @@
        "lead": "Where the truce-day fighting was",
        "text": "Ukraine's General Staff counted 12 Russian assaults toward Kostiantynivka on Dec 24 (to 10 pm), 10 each toward Lyman and Pokrovsk (all repelled, it says), 8 each toward Huliaipole and Sloviansk and 2 at Kupiansk. These are Ukrainian claims; no ISW assessment covering Dec 24 was found at this run, so no territorial change during the truce is confirmed.",
        "refs": [
-        19
+        18
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Orikhiv: battalion-sized Russian armored assault",
@@ -2658,10 +2599,10 @@
        "text": "Geolocated footage from Dec 21 shows Ukrainian forces advanced in northwestern Kostiantynivka, which Russia claims to fully control (ISW Dec 22), and the city drew the most assaults on the truce's first day. Donetsk's regional head says a Sloviansk resident was killed Dec 24 and Kramatorsk lost power after a strike on infrastructure; per DeepState both cities are under 10 km from the fighting and 658 children are being evacuated.",
        "refs": [
         4,
-        18,
+        17,
         13
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -2673,7 +2614,7 @@
        "text": "Zelensky and the Air Force count 36 ballistic missiles, 40 cruise missiles and 243 drones between 6 pm Dec 22 and 2 pm Dec 23, in six waves with up to nine missile types and 15 strategic bombers, hitting energy, water and Dnipro bridges (ISW). Ukrainian officials now count at least 23 killed and 112 injured in the long-range strikes before the pause, including 9 in Zaporizhzhia and 6 in Kyiv, and the ICRC office in Kyiv was hit. Russia's MoD claims hits on Kyiv's TPP-5, TPP-6 and hydroelectric plant. ISW assesses the strike aimed to preempt a Ukrainian response before the truce. In the last five hours before the pause the Air Force counted 52 drones, 40 of them downed or suppressed.",
        "refs": [
         3,
-        17,
+        16,
         8
        ],
        "new": false
@@ -2718,9 +2659,9 @@
        "lead": "SpaceX says it capped Starlink over Ukraine for drone use",
        "text": "SpaceX said Dec 23 that in October it limited all Starlink links in Ukraine to working at speeds under 80 mph after finding that about 3,500 Starshield connections supplied under a US Air Force contract, limited to land and sea use, were being used for drones, mostly through retail mini terminals. It says it has since lifted the cap on contracted links in Ukrainian-held territory but kept it in Russian-held areas, without saying when; Ukrainian officials have said the limits disrupted operations, and the Pentagon did not comment.",
        "refs": [
-        21
+        20
        ],
-       "new": true
+       "new": false
       }
      ]
     }
@@ -2833,13 +2774,6 @@
     },
     {
      "n": 16,
-     "outlet": "CBS News (AP)",
-     "title": "Ukraine and Russia accuse each other of violating U.S.-brokered Christmas ceasefire (updated Dec 24, 12:54 pm ET)",
-     "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
-     "kind": "wire"
-    },
-    {
-     "n": 17,
      "outlet": "ABC News",
      "title": "Ukraine, Russia both allege Christmas ceasefire violations as truce begins (Dec 24)",
      "url": "https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162",
@@ -2850,28 +2784,42 @@
      "title": "The Kremlin claims both sides are observing the Christmas truce, despite minor violations. Ukraine counted 665 Russian shellings on the truce's first full day (Dec 25)",
      "url": "https://euromaidanpress.com/2026/12/25/the-kremlin-claims-both-sides-are-observing-the-christmas-truce-despite-minor-violations-ukraine-counted-665-russian-shellings-on-the-truces-first-full-day/",
      "kind": "news",
-     "n": 18
+     "n": 17
     },
     {
      "outlet": "NV (citing Ukraine's General Staff)",
      "title": "Russia launches 99 attacks, 2,500+ drones despite Christmas truce (Dec 25)",
      "url": "https://english.nv.ua/nation/russia-launches-99-attacks-2-500-drones-despite-christmas-truce-50670861.html",
      "kind": "ua_official",
-     "n": 19
+     "n": 18
     },
     {
      "outlet": "Kyiv Independent (via Yahoo News)",
      "title": "Russian attacks kill 2, injure 10 across Ukraine despite ceasefire, strike Kherson apartment building on Christmas Eve (Dec 25)",
      "url": "https://www.yahoo.com/news/world/articles/russian-attacks-kill-2-injure-111531608.html",
      "kind": "news",
-     "n": 20
+     "n": 19
     },
     {
      "outlet": "Honolulu Star-Advertiser (wire)",
      "title": "SpaceX says it capped Starlink speeds over Ukraine drones (Dec 23)",
      "url": "https://www.staradvertiser.com/2026/12/23/breaking-news/spacex-says-it-capped-starlink-speeds-over-ukraine-drones/",
      "kind": "news",
+     "n": 20
+    },
+    {
+     "outlet": "AFP (via Yahoo News)",
+     "title": "Ukraine and Russia report violations as Christmas truce nears end (Dec 25)",
+     "url": "https://www.yahoo.com/news/world/articles/ukraine-russia-report-violations-christmas-104642149.html",
+     "kind": "wire",
      "n": 21
+    },
+    {
+     "outlet": "AP (via ABC News)",
+     "title": "Russian attack kills 2 as Moscow, Kyiv trade accusations of truce violations (Dec 25)",
+     "url": "https://abcnews.com/International/wireStory/russian-attack-kills-2-moscow-kyiv-trade-accusations-139178234",
+     "kind": "wire",
+     "n": 22
     }
    ],
    "map": {
@@ -2899,7 +2847,7 @@
       "refs": [
        2,
        3,
-       19
+       18
       ],
       "new": false
      },
@@ -2911,10 +2859,10 @@
       "type": "ground",
       "note": "Drew the most Russian assaults of the truce's first day, 12, per Ukraine's General Staff (Dec 24). Geolocated footage shows Ukraine advanced in the northwest of the city (ISW Dec 22), which Russia claims to fully control.",
       "refs": [
-       19,
+       18,
        4
       ],
-      "new": true
+      "new": false
      },
      {
       "name": "Kyiv",
@@ -2926,7 +2874,7 @@
       "refs": [
        3,
        9,
-       20
+       19
       ],
       "new": false
      },
@@ -2938,9 +2886,9 @@
       "type": "strike",
       "note": "Regional officials report 516 Russian strikes on 47 settlements in the day to Dec 25 and four injured in and around the city; the Air Force warned of a drone over the city on Christmas morning.",
       "refs": [
-       18
+       17
       ],
-      "new": true
+      "new": false
      },
      {
       "name": "Kramatorsk and Sloviansk",
@@ -2951,10 +2899,10 @@
       "note": "Kramatorsk lost power after a strike on infrastructure during the truce and a Sloviansk resident was killed Dec 24, per regional officials. Per DeepState both cities are under 10 km from fighting; 658 children are being evacuated.",
       "refs": [
        6,
-       18,
+       17,
        13
       ],
-      "new": true
+      "new": false
      },
      {
       "name": "Kupiansk",
@@ -2976,9 +2924,9 @@
       "type": "strike",
       "note": "A Russian drone set two ninth-floor apartments in a high-rise on fire around midnight on Christmas; four people were injured across the region in the day to 6 am Dec 25, per regional head Prokudin.",
       "refs": [
-       18
+       17
       ],
-      "new": true
+      "new": false
      }
     ]
    }
@@ -4867,13 +4815,7 @@
    ],
    "whats_new": [
     {
-     "text": "Hafley Thursday: hopeful RBs Ollie Gordon II and Jaylen Wright play; Trader good to go; Savaiinaea and Reagor unlikely; Brents questionable after a knee setback; S Zayne Anderson (neck) reassessed Friday; rookie edge Trey Moore might return.",
-     "refs": [
-      14
-     ]
-    },
-    {
-     "text": "Players had Christmas Day off with practice moved, so the final injury report comes later than usual.",
+     "text": "No new Dolphins news since the morning update; players are off for Christmas and the final injury report for Sunday comes later than usual.",
      "refs": [
       14
      ]
@@ -4920,7 +4862,7 @@
         14,
         13
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Backfield: Hafley hopeful",
@@ -4929,7 +4871,7 @@
         14,
         12
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -4983,7 +4925,7 @@
        "refs": [
         14
        ],
-       "new": true
+       "new": false
       }
      ]
     }
@@ -5364,7 +5306,7 @@
    ],
    "whats_new": [
     {
-     "text": "No Mets moves or lockout news since Thursday; bargaining stays paused until January.",
+     "text": "No Mets moves or lockout news since the morning update; bargaining stays paused until January.",
      "refs": [
       9
      ]
@@ -5762,13 +5704,7 @@
    ],
    "whats_new": [
     {
-     "text": "No new injury or roster news; Johnson, McCollum and Wiggins remain out for Saturday.",
-     "refs": [
-      15
-     ]
-    },
-    {
-     "text": "Charlotte comes in 11-18 but 4-1 in its last five, including a 129-114 win at Orlando Wednesday; Kon Knueppel (hamstring) and Moussa Diabate (concussion) are out.",
+     "text": "No new Hawks injury or roster news since the morning update; Johnson, McCollum and Wiggins remain out for Saturday's 3:30 pm ET game with Charlotte.",
      "refs": [
       15
      ]
@@ -5805,7 +5741,7 @@
        "refs": [
         15
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Hawks 129, Pistons 102",

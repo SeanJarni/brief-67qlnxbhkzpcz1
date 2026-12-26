@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-26T12:40:36-05:00",
- "run": "Midday",
+ "updated": "2026-12-26T18:40:31-05:00",
+ "run": "Evening",
  "tabs": {
   "top": {
-   "headline": "Russia resumed missile strikes on Kyiv within an hour of the Christmas truce ending and Zelensky warns of a bigger year-end barrage, Japan's cabinet approved a record budget with 39.5 trillion yen of new bonds, and US markets reopen Monday with the 10y at 5.03% and a January Fed hike about 85% priced.",
+   "headline": "Russia followed its post-truce missile strike on Kyiv with a daytime wave of 187 drones Saturday and Zelensky warns of a bigger year-end barrage, Japan's cabinet approved a record budget with 39.5 trillion yen of new bonds, and US markets reopen Monday with the 10y at 5.03% and a January Fed hike about 85% priced.",
    "read_min": 4,
    "figures": [
     {
@@ -49,19 +49,14 @@
    ],
    "whats_new": [
     {
-     "text": "Kyiv toll now 1 killed and 14 injured, 7 seriously, per Mayor Klitschko; a Zaporizhzhia apartment strike killed one man. Zelensky claims Russia is stockpiling missiles for a massive strike before year-end.",
+     "text": "Russia sent 187 attack drones at Ukraine in daylight Saturday after the overnight strike on Kyiv; Ukraine's Air Force claims 146 downed or jammed, and aerial bombs killed two in Sloviansk.",
      "refs": [
+      17,
       2
      ]
     },
     {
-     "text": "Japan's cabinet approved the record 151.7 trillion yen budget Friday, with 39.5 trillion yen of new JGBs and defense up 44%.",
-     "refs": [
-      8
-     ]
-    },
-    {
-     "text": "Chip bill S. 6088 still not reported signed as of Saturday midday; no US trading since Thursday.",
+     "text": "Chip bill S. 6088 still not reported signed as of Saturday evening; no market has traded since Thursday.",
      "refs": [
       4
      ]
@@ -80,11 +75,12 @@
      "heading": "World",
      "items": [
       {
-       "lead": "Russia strikes Kyiv as truce ends; Zelensky warns of a year-end barrage",
-       "text": "Missiles hit Kyiv from about 12:05 am Saturday, an hour after the 48-hour pause expired, killing 1 and injuring 13 to 14, and cutting water to the left bank and part of the right bank; a strike on a Zaporizhzhia apartment block killed another man. Russia's Defense Ministry says it hit a heat and power plant serving the military and that the ceasefire was overall observed (unverified). Zelensky claims Russia is stockpiling missiles for a massive strike in the last days of the year; the next 48-hour pause is planned around New Year, with AP dating it Dec 31 to Jan 2.",
+       "lead": "Russia strikes Kyiv as truce ends, then sends 187 drones by day",
+       "text": "Missiles hit Kyiv from about 12:05 am Saturday, an hour after the 48-hour pause expired, killing 1 and injuring 13 to 14 and cutting water to the left bank and part of the right bank; strikes also killed a man in Zaporizhzhia and, with aerial bombs, two people in Sloviansk. Ukraine's Air Force says Russia then launched 187 attack drones between 7 am and 6:30 pm and claims 146 downed or jammed, with hits at 22 locations. Russia's Defense Ministry says the ceasefire was overall observed (unverified); Zelensky claims Russia is stockpiling missiles for a massive strike in the last days of the year, and the next 48-hour pause is planned for Dec 31 to Jan 2, per AP.",
        "refs": [
         1,
-        2
+        2,
+        17
        ],
        "new": true
       },
@@ -122,7 +118,7 @@
         9,
         7
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -186,9 +182,9 @@
     },
     {
      "n": 2,
-     "outlet": "AP (via NewsChannel 5)",
-     "title": "Russian strikes leave much of Kyiv without water, power after Christmas truce (Dec 26)",
-     "url": "https://www.newschannel5.com/politics/russia/russian-strikes-leave-much-of-kyiv-without-water-power-after-christmas-truce",
+     "outlet": "AP (via PBS NewsHour)",
+     "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1 (Dec 26)",
+     "url": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1",
      "kind": "wire"
     },
     {
@@ -288,6 +284,13 @@
      "title": "AP News Summary at 3:08 a.m. EST (Dec 25)",
      "url": "https://www.clintonherald.com/news/national_news/ap-news-summary-at-3-08-a-m-est/article_c6d2a4f4-5742-59cc-8fb1-ba4259c3f054.html",
      "kind": "wire"
+    },
+    {
+     "n": 17,
+     "outlet": "Ukrinform (citing Ukraine's Air Force)",
+     "title": "Air defenses neutralize 146 Russian Shahed drones over Ukraine during the day (Dec 26)",
+     "url": "https://www.ukrinform.net/rubric-ato/4199180-air-defenses-neutralize-146-russian-shahed-drones-over-ukraine-during-the-day.html",
+     "kind": "ua_official"
     }
    ]
   },
@@ -386,21 +389,16 @@
    ],
    "whats_new": [
     {
-     "text": "Japan's cabinet approved the 151.7 trillion yen fiscal 2027 budget Friday, keeping new JGB issuance at 39.5 trillion yen; defense spending rises 44%.",
-     "refs": [
-      8
-     ]
-    },
-    {
-     "text": "No US trading since the last update; levels below are Thursday closes.",
+     "text": "No US, European or Japanese trading since the last update; all levels are Thursday closes.",
      "refs": [
       1
      ]
     },
     {
-     "text": "Weekend risk: Russia resumed strikes on Kyiv after the truce, and Zelensky claims Moscow is stockpiling missiles for a massive strike before year-end.",
+     "text": "Weekend risk: after the post-truce missile strike on Kyiv, Russia sent a daytime wave of 187 drones at Ukraine Saturday, per Ukraine's Air Force, and the China chip bill was still not reported signed by Saturday evening.",
      "refs": [
-      15
+      15,
+      11
      ]
     }
    ],
@@ -463,7 +461,7 @@
         1,
         9
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Bunds 3.26% before the break",
@@ -626,9 +624,9 @@
     },
     {
      "n": 15,
-     "outlet": "AP (via NewsChannel 5)",
-     "title": "Russian strikes leave much of Kyiv without water, power after Christmas truce (Dec 26)",
-     "url": "https://www.newschannel5.com/politics/russia/russian-strikes-leave-much-of-kyiv-without-water-power-after-christmas-truce",
+     "outlet": "AP (via PBS NewsHour)",
+     "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1 (Dec 26)",
+     "url": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1",
      "kind": "wire"
     }
    ]
@@ -1463,13 +1461,13 @@
    ],
    "whats_new": [
     {
-     "text": "No new model releases or independent evaluations found since the morning run; no step change this week.",
+     "text": "No new releases from the major labs and no new independent evaluations found since the midday run; no step change this week.",
      "refs": [
       12
      ]
     },
     {
-     "text": "S. 6088 still not reported signed as of Saturday midday; Trump repeated at Mar-a-Lago on Dec 24 that he would sign it, and it becomes law Jan 1 if he takes no action.",
+     "text": "S. 6088 still not reported signed as of Saturday evening; it becomes law Jan 1 if Trump takes no action.",
      "refs": [
       3,
       21
@@ -1999,13 +1997,7 @@
    ],
    "whats_new": [
     {
-     "text": "Added: a presidential memorandum signed Dec 24 directs studies of white-collar offshoring and whether federal contractors could be barred from it; it imposes no restrictions yet.",
-     "refs": [
-      4
-     ]
-    },
-    {
-     "text": "Otherwise no signings, vetoes or Georgia gas tax extension were reported through Saturday morning.",
+     "text": "No major government actions that affect you since the last update: no signings, vetoes or Georgia gas tax extension reported through Saturday evening.",
      "refs": [
       11,
       14
@@ -2045,7 +2037,7 @@
        "refs": [
         4
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Farm bill and SNAP order signed",
@@ -2087,7 +2079,7 @@
      "items": [
       {
        "lead": "Gas tax returns Dec 31 unless extended",
-       "text": "Gov. Kemp's suspension of the state motor fuel excise tax, in effect since late September under a state of emergency, ends at 11:59 pm Dec 30; the 33.3 cents a gallon gasoline rate returns Dec 31 and the 2027 rates of 34.4 cents on gasoline and 38.5 cents on diesel take effect Jan 1. No further extension had been posted as of Saturday morning. For you: if it lapses, a 15-gallon fill costs about 5 dollars more.",
+       "text": "Gov. Kemp's suspension of the state motor fuel excise tax, in effect since late September under a state of emergency, ends at 11:59 pm Dec 30; the 33.3 cents a gallon gasoline rate returns Dec 31 and the 2027 rates of 34.4 cents on gasoline and 38.5 cents on diesel take effect Jan 1. No further extension had been posted as of Saturday evening. For you: if it lapses, a 15-gallon fill costs about 5 dollars more.",
        "refs": [
         12,
         13,
@@ -2289,7 +2281,7 @@
    ]
   },
   "ukraine": {
-   "headline": "Russia hit Kyiv with missiles about an hour after the Christmas truce expired, killing one and injuring 14, and struck a Zaporizhzhia apartment block; Zelensky claims Moscow is stockpiling missiles for a massive year-end strike, ISW's newest assessment confirms no front-line change during the pause, and the next 48-hour pause is due around New Year.",
+   "headline": "After hitting Kyiv within an hour of the truce's end, Russia sent 187 attack drones at Ukraine in daylight Saturday and aerial bombs killed two in Sloviansk; Zelensky claims Moscow is stockpiling missiles for a massive year-end strike, ISW's newest assessment shows no front-line change during the pause, and the next 48-hour pause is due Dec 31 to Jan 2.",
    "read_min": 4,
    "figures": [
     {
@@ -2333,11 +2325,11 @@
      "accent": "up"
     },
     {
-     "label": "Kyiv strike after truce",
-     "value": "1 killed",
-     "change": "14 injured, 7 seriously, per Mayor Klitschko",
-     "ref": 12,
-     "icon": "trend_up",
+     "label": "Drones by day Dec 26 (UA Air Force)",
+     "value": "187",
+     "change": "146 claimed downed or jammed by 6:30 pm; hits at 22 locations",
+     "ref": 14,
+     "icon": "info",
      "accent": "alert"
     },
     {
@@ -2359,32 +2351,19 @@
    ],
    "whats_new": [
     {
-     "text": "Kyiv toll revised to 1 killed and 14 injured, 7 seriously, per Mayor Klitschko; drone debris injured another woman Saturday.",
+     "text": "Daytime drone wave: Ukraine's Air Force counts 187 Russian attack drones from 7 am to 6:30 pm Saturday and claims 146 downed or jammed; Vinnytsia and Dnipro reported damage.",
      "refs": [
-      12,
-      13
+      14
      ]
     },
     {
-     "text": "Zaporizhzhia: an apartment strike killed one man and injured at least four.",
+     "text": "Aerial bombs killed two people in Sloviansk Saturday, per AP; Russian officials report a civilian killed in occupied Luhansk and a boy wounded in Bryansk by Ukrainian drones.",
      "refs": [
-      13
+      15
      ]
     },
     {
-     "text": "Zelensky claims Russia is stockpiling missiles for a massive strike in the final days of the year; Russia's MoD says the truce was overall observed.",
-     "refs": [
-      13
-     ]
-    },
-    {
-     "text": "Reported drone attack on Perm, possibly at its gunpowder plant, unconfirmed by Russian officials; Ryabkov ties any strategic stability talks with the US to progress in US mediation.",
-     "refs": [
-      12
-     ]
-    },
-    {
-     "text": "No new ISW assessment since Dec 24 and no DeepState change since the morning run.",
+     "text": "No new ISW assessment since Dec 24; DeepState figures unchanged from the morning run.",
      "refs": [
       2,
       1
@@ -2404,6 +2383,15 @@
      "heading": "Strikes and the air war",
      "items": [
       {
+       "lead": "Daytime wave: 187 drones, two killed in Sloviansk",
+       "text": "Ukraine's Air Force says Russia launched 187 attack drones between 7 am and 6:30 pm Saturday and claims 146 downed or jammed, 108 of them jet-powered, with hits at 22 locations and about 20 still airborne at 6:30 pm; Vinnytsia reported damage to apartment buildings, an outpatient clinic, a kindergarten and a library, and a drone set a business on fire in Dnipro. Russian aerial bombs killed two people in Sloviansk, per AP. On the other side, Moscow-installed officials say a Ukrainian drone killed a driver in occupied Luhansk, and Bryansk's governor says a drone wounded a 7-year-old boy.",
+       "refs": [
+        14,
+        15
+       ],
+       "new": true
+      },
+      {
        "lead": "Kyiv hit within an hour of the truce: 1 dead, 14 injured",
        "text": "Explosions began at about 12:05 am Dec 26 and a second wave followed after 2 am. Mayor Klitschko reports 1 dead and 14 injured, 7 seriously, after a strike on a road in the Dniprovskyi district, and a hit on an infrastructure facility cut water to the left bank and parts of the right bank; drone debris injured another woman later Saturday. Russia's MoD claims it struck Kyiv's CHP-4 heat and power plant, which it says supplies the military (unverified). A monitoring channel cited by Kyiv Post claims 4 Tsirkon/Oniks and 8 Iskander-M missiles; not officially confirmed.",
        "refs": [
@@ -2411,7 +2399,7 @@
         13,
         6
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Nationwide: ballistic missiles and 73 drones overnight",
@@ -2421,7 +2409,7 @@
         13,
         12
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Finland: suspected Russian aircraft incursion, after a downed missile",
@@ -2444,7 +2432,7 @@
         2,
         13
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "No extension; Zelensky warns of a year-end barrage",
@@ -2454,7 +2442,7 @@
         12,
         2
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -2621,10 +2609,24 @@
      "title": "Russian strikes leave much of Kyiv without water, power after Christmas truce (Dec 26)",
      "url": "https://www.newschannel5.com/politics/russia/russian-strikes-leave-much-of-kyiv-without-water-power-after-christmas-truce",
      "kind": "wire"
+    },
+    {
+     "n": 14,
+     "outlet": "Ukrinform (citing Ukraine's Air Force)",
+     "title": "Air defenses neutralize 146 Russian Shahed drones over Ukraine during the day (Dec 26)",
+     "url": "https://www.ukrinform.net/rubric-ato/4199180-air-defenses-neutralize-146-russian-shahed-drones-over-ukraine-during-the-day.html",
+     "kind": "ua_official"
+    },
+    {
+     "n": 15,
+     "outlet": "AP (via PBS NewsHour)",
+     "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1 (Dec 26)",
+     "url": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1",
+     "kind": "wire"
     }
    ],
    "map": {
-    "as_of": "per ISW Dec 24 (no Dec 25 edition); DeepState Dec 26; Ukrainian officials and wires Dec 26 midday",
+    "as_of": "per ISW Dec 24 (no newer edition found); DeepState Dec 26; Ukraine's Air Force and AP, Dec 26 evening",
     "hotspots": [
      {
       "name": "Kyiv",
@@ -2637,7 +2639,7 @@
        12,
        13
       ],
-      "new": true
+      "new": false
      },
      {
       "name": "Lyman",
@@ -2671,11 +2673,12 @@
       "lon": 37.58,
       "level": 2,
       "type": "ground",
-      "note": "Russia is pressing east of Sloviansk with 5 to 6 small-group assaults a day before year-end; Kramatorsk lost energy, gas and water to strikes during the truce (ISW Dec 24, citing Ukrainian sources).",
+      "note": "Russian aerial bombs killed two people in Sloviansk on Dec 26 (AP); Russia keeps up 5 to 6 small-group assaults a day east of the city, and Kramatorsk lost energy, gas and water to strikes during the truce (ISW Dec 24, citing Ukrainian sources).",
       "refs": [
+       15,
        2
       ],
-      "new": false
+      "new": true
      },
      {
       "name": "Orikhiv",
@@ -2696,11 +2699,12 @@
       "lon": 28.47,
       "level": 1,
       "type": "strike",
-      "note": "Hit in the first post-truce raid: businesses, apartment buildings and at least 15 cars damaged, per regional authorities.",
+      "note": "Hit in the first post-truce raid, then again in Saturday's daytime drone wave, which damaged apartment buildings, an outpatient clinic, a kindergarten and a library, per Ukrinform citing officials.",
       "refs": [
-       6
+       6,
+       14
       ],
-      "new": false
+      "new": true
      },
      {
       "name": "Vovchansk",
@@ -2737,7 +2741,7 @@
        13,
        12
       ],
-      "new": true
+      "new": false
      }
     ]
    }
@@ -3037,7 +3041,7 @@
    ]
   },
   "concerts": {
-   "headline": "No new Atlanta-area dates for Muse, Last Dinosaurs or Marshmello in Saturday morning's check; Starset at the Tabernacle on Apr 12 is the next notable show, and Foo Fighters at Truist Park on May 24 remains the biggest rock show ahead.",
+   "headline": "No new Atlanta-area dates for Muse, Last Dinosaurs or Marshmello in Saturday evening's check; Starset at the Tabernacle on Apr 12 is the next notable show, and Foo Fighters at Truist Park on May 24 remains the biggest rock show ahead.",
    "read_min": 1,
    "figures": [
     {
@@ -3065,7 +3069,7 @@
    "watch_note": "Tell Claude which artists to add. Seeded from artists you've mentioned before.",
    "whats_new": [
     {
-     "text": "Saturday morning check: no new watchlist dates for Muse, Last Dinosaurs or Marshmello, and no new notable Atlanta rock, alternative or electronic shows since Christmas evening.",
+     "text": "Saturday evening check: no new watchlist dates for Muse, Last Dinosaurs or Marshmello, and no new notable Atlanta rock, alternative or electronic shows.",
      "refs": [
       10,
       4,
@@ -3291,16 +3295,10 @@
    ],
    "whats_new": [
     {
-     "text": "No change in park conditions: the road page still carries its Dec 17, 5:05 pm PT update, and no road status changed. The newest NWS zone forecast retrieved is still the Dec 24, 3 pm issue; later issues could not be fetched.",
+     "text": "No change: the park's road page, in a copy retrieved Dec 26, still carries its Dec 17, 5:05 pm PT update, and no road status changed; the Dec 24, 3 pm NWS forecast is still the newest retrieved.",
      "refs": [
       1,
       3
-     ]
-    },
-    {
-     "text": "KTLA reported Dec 24 that NWS expects multiple storms across Southern California from Monday night Dec 28 through Saturday Jan 2, heaviest Wednesday and Thursday, with 3 to 6 inches forecast for the Los Angeles area and snow levels at or above 8,000 feet.",
-     "refs": [
-      15
      ]
     }
    ],
@@ -3327,7 +3325,7 @@
       },
       {
        "lead": "Roads still on the Dec 17 update",
-       "text": "The park's road page, in a copy retrieved Dec 25, still carries its Dec 17, 5:05 pm PT update, with three paved closures: Artist's Drive, Badwater Road from Badwater to Shoshone, and Bonnie Clare Road and Scotty's Castle, which has no reopening date. Park officials told local TV on Dec 17 that North Highway to the Grapevine area, Dante's View, Emigrant Canyon, Mosaic, Grotto Canyon, Mustard Canyon and Salt Creek roads had reopened, with debris and soft shoulders still throughout the park. Titus Canyon's one-way section and five other canyon and mountain dirt roads stay closed, with caution on all dirt roads; confirm before driving.",
+       "text": "The park's road page, in a copy retrieved Dec 26, still carries its Dec 17, 5:05 pm PT update, with three paved closures: Artist's Drive, Badwater Road from Badwater to Shoshone, and Bonnie Clare Road and Scotty's Castle, which has no reopening date. Park officials told local TV on Dec 17 that North Highway to the Grapevine area, Dante's View, Emigrant Canyon, Mosaic, Grotto Canyon, Mustard Canyon and Salt Creek roads had reopened, with debris and soft shoulders still throughout the park. Titus Canyon's one-way section and five other canyon and mountain dirt roads stay closed, with caution on all dirt roads; confirm before driving.",
        "refs": [
         1,
         12
@@ -3471,7 +3469,7 @@
     {
      "n": 1,
      "outlet": "National Park Service",
-     "title": "Death Valley current conditions (roads updated Dec 17, 5:05 pm PT; copy retrieved Dec 25)",
+     "title": "Death Valley current conditions (roads updated Dec 17, 5:05 pm PT; copy retrieved Dec 26)",
      "url": "https://www.nps.gov/deva/planyourvisit/conditions.htm",
      "kind": "primary"
     },
@@ -3807,16 +3805,16 @@
    }
   },
   "sports": {
-   "headline": "College bowls resume today with five games, from the Pinstripe at noon to the Cactus at 7:30 pm ET, and Arsenal start the Boxing Day weekend six points clear with Newcastle v Man City the late game at 3 pm ET.",
+   "headline": "Manchester City won 2-1 at Newcastle on Boxing Day to cut Arsenal's lead to three before Arsenal visit Crystal Palace Sunday, and Saturday's bowls went to Northwestern, James Madison and Illinois, whose 35-14 rout left Bill Belichick's North Carolina 6-7.",
    "read_min": 3,
    "figures": [
     {
-     "label": "Bowls today",
-     "value": "5 games",
-     "change": "Pinstripe noon to Cactus 7:30 pm ET",
-     "ref": 1,
-     "icon": "calendar",
-     "accent": "primary"
+     "label": "Premier League",
+     "value": "Arsenal +3",
+     "change": "37 pts after 16; City 34, Brighton 33 after 17",
+     "ref": 16,
+     "icon": "rank",
+     "accent": "neutral"
     },
     {
      "label": "Next CFP game",
@@ -3827,43 +3825,44 @@
      "accent": "neutral"
     },
     {
-     "label": "Premier League",
-     "value": "Arsenal +6",
-     "change": "37 pts after 16; City 31, Brighton 30",
-     "ref": 7,
-     "icon": "rank",
-     "accent": "neutral"
+     "label": "Peach Bowl",
+     "value": "Jan 1",
+     "change": "BYU vs No. 1 Georgia, 4 pm ET, Atlanta",
+     "ref": 1,
+     "icon": "calendar",
+     "accent": "primary"
     },
     {
      "label": "La Liga",
      "value": "Barcelona +8",
      "change": "51 pts; Real Madrid 43, Atletico 38 (as of Dec 20)",
-     "ref": 8,
+     "ref": 6,
      "icon": "rank",
      "accent": "neutral"
     }
    ],
    "whats_new": [
     {
-     "text": "Correction: five bowls are on today's slate, not three; the Fenway Bowl (James Madison vs Pitt, 2 pm ET) and 68 Ventures Bowl (Marshall vs Central Michigan, 5:30 pm ET) were missing from earlier versions.",
+     "text": "Bowls: Northwestern 20, Virginia 14; James Madison 31, Pitt 17; Illinois 35, North Carolina 14.",
      "refs": [
-      1,
-      2
+      13,
+      14,
+      15
      ]
     },
     {
-     "text": "No new results overnight in the sports this tab covers; the Premier League's Boxing Day games start at 7:30 am ET.",
+     "text": "Premier League: City won 2-1 at Newcastle and Brighton 4-0 at Fulham, cutting Arsenal's lead to three and four points with Arsenal to play Sunday.",
      "refs": [
-      10
+      16
      ]
     }
    ],
    "context": {
     "text": "The week's biggest college story was off the field: Congress sent the Protect College Sports Act to Trump on Dec 20, and no signing had been reported as of Saturday morning. The playoff's first round left Georgia, Utah, Notre Dame and Texas among the quarterfinalists, and the Group of Five bowls closed with 12-win New Mexico capping the best season in its history. In England, Arsenal held a six-point lead through the last round before Christmas.",
     "refs": [
-     5,
+     4,
      1,
-     6
+     5
     ]
    },
    "sections": [
@@ -3871,11 +3870,12 @@
      "heading": "College football",
      "items": [
       {
-       "lead": "Five bowls today, JMU-Pitt at Fenway",
-       "text": "Saturday (ET): Pinstripe, Virginia vs Northwestern, noon, ABC; Fenway, James Madison (9-3) vs Pitt (6-6), 2 pm, ESPN; Duke's Mayo, Illinois vs North Carolina, 3:30 pm, ABC; 68 Ventures, Marshall vs Central Michigan, 5:30 pm, ESPN; Cactus, Minnesota vs UCF, 7:30 pm, ABC. JMU, a playoff team last season in only its fourth FBS year, meets Pitt for the first time; the Panthers started 5-0 and then lost six of seven.",
+       "lead": "Northwestern, JMU and Illinois win; Belichick's UNC finishes 6-7",
+       "text": "Northwestern beat Virginia 20-14 in the Pinstripe Bowl, breaking up a late fourth-down pass. James Madison beat Pitt 31-17 at Fenway behind three touchdown passes from JC Evans to finish 10-3 before moving to the American next season. Illinois routed North Carolina 35-14 in the Duke's Mayo Bowl as true freshman Dane Eisenmenger threw three touchdowns in his first start, handing Bill Belichick his fourth straight losing season as a head coach. The 68 Ventures (Marshall vs Central Michigan) and Cactus (Minnesota vs UCF) bowls were not final at publication.",
        "refs": [
-        1,
-        2
+        13,
+        14,
+        15
        ],
        "new": true
       },
@@ -3883,8 +3883,8 @@
        "lead": "UNLV rally past San Diego State; Wyoming hold off Tulane",
        "text": "UNLV trailed by 11 late in the second quarter, then scored the last 33 points to beat San Diego State 47-25 in the Hawaii Bowl on Christmas Eve; quarterback Jackson Arnold threw four first-half touchdowns and ran for 119 yards, a bowl record for a quarterback. Earlier, Wyoming (8-5) held on 34-26 against Tulane in the New Mexico Bowl after leading 27-10 at halftime.",
        "refs": [
-        4,
-        3
+        3,
+        2
        ],
        "new": false
       }
@@ -3894,11 +3894,10 @@
      "heading": "Soccer",
      "items": [
       {
-       "lead": "Arsenal six clear; Villa unbeaten in 12",
-       "text": "Arsenal have 37 points after 16 games, six ahead of Manchester City and seven ahead of third-placed Brighton; Manchester United are bottom on 11. City visit Newcastle today, where former Newcastle midfielder Elliot Anderson, sold for 35 million pounds in 2024, now plays for City, and Aston Villa take a 12-game unbeaten league run into their home game with Leeds, a win that would lift them into the top six.",
+       "lead": "City cut Arsenal's lead to three; Villa extend unbeaten run",
+       "text": "Manchester City won 2-1 at Newcastle on Boxing Day to move to 34 points, three behind Arsenal, who have a game in hand at Crystal Palace on Sunday; Brighton won 4-0 at Fulham to sit third on 33. Aston Villa beat Leeds 2-0 to stretch their unbeaten league run to 13 games and climb to fifth, Liverpool drew 1-1 at Hull, and Manchester United remain bottom on 11.",
        "refs": [
-        7,
-        9
+        16
        ],
        "new": true
       }
@@ -3909,17 +3908,18 @@
      "items": [
       {
        "lead": "Premier League holiday games",
-       "text": "Sat Dec 26 (ET): Aston Villa v Leeds 7:30 am, five games at 10 am, Hull v Liverpool 12:30 pm, Newcastle v Man City 3 pm. Sun Dec 27: Coventry v Chelsea 9 am, Man United v Forest 11:30 am, Crystal Palace v Arsenal 2 pm.",
+       "text": "Sun Dec 27 (ET): Coventry v Chelsea 9 am, Man United v Forest 11:30 am, Crystal Palace v Arsenal 2 pm.",
        "refs": [
-        10
+        7
        ],
        "new": false
       },
       {
        "lead": "Bowls next week",
-       "text": "Mon Dec 28: Military (Army vs Virginia Tech, 2 pm) and Holiday (Duke vs No. 16 Arizona, 5 pm). Tue Dec 29: Alamo, No. 18 Houston vs No. 17 Oregon, 9 pm. Wed Dec 30: Gator (Louisville vs No. 23 Auburn, 11:30 am) and Music City (Penn State vs No. 24 Kentucky, 3 pm). All ET.",
+       "text": "Mon Dec 28: Military (Army vs Virginia Tech, 2 pm) and Holiday (Duke vs No. 16 Arizona, 5 pm). Tue Dec 29: Birmingham and Pop-Tarts bowls, then the Alamo, No. 18 Houston vs No. 17 Oregon, 9 pm. Wed Dec 30: Gator (Louisville vs No. 23 Auburn, 11:30 am) and Music City (Penn State vs No. 24 Kentucky, 3 pm). All ET.",
        "refs": [
-        1
+        1,
+        17
        ],
        "new": true
       },
@@ -3935,11 +3935,11 @@
        "lead": "Further out",
        "text": "Champions Cup rugby round 3 Jan 8-10, UFC Dallas Jan 16, and the PGA Tour season opener at the American Express Jan 21-24, Patrick Reed's first Tour start since 2022; there is no Hawaii swing in 2027, and the Sentry moves to Torrey Pines Jan 27-30. The Daytona 500 is Feb 21.",
        "refs": [
-        14,
-        13,
         11,
-        12,
-        15
+        10,
+        8,
+        9,
+        12
        ],
        "new": false
       }
@@ -3956,100 +3956,114 @@
     },
     {
      "n": 2,
-     "outlet": "James Madison University",
-     "title": "JMU earns spot in Wasabi Fenway Bowl vs. Pitt on Dec. 26",
-     "url": "https://www.jmu.edu/news/2026/12/06_jmu_football_bowl_game.shtml",
-     "kind": "team"
-    },
-    {
-     "n": 3,
      "outlet": "Tulane Athletics",
      "title": "Wave fall just short in New Mexico Bowl, 34-26 (Dec 24)",
      "url": "https://tulanegreenwave.com/news/2026/12/24/footballs-late-comeback-falls-short-in-34-26-loss-to-wyoming-in-isleta-new-mexico-bowl",
      "kind": "team"
     },
     {
-     "n": 4,
+     "n": 3,
      "outlet": "San Diego State Athletics",
      "title": "Aztecs fall to UNLV in Hawaii Bowl (Dec 24)",
      "url": "https://goaztecs.com/news/2026/12/24/aztecs-fall-to-unlv-in-hawaii-bowl",
      "kind": "team"
     },
     {
-     "n": 5,
+     "n": 4,
      "outlet": "AP via ABC7",
      "title": "Congress approves sweeping overhaul of college sports, sending it to Trump (Dec 21)",
      "url": "https://abc7.com/story/congress-approves-sweeping-overhaul-college-sports-sending-trump/20181828/",
      "kind": "wire"
     },
     {
-     "n": 6,
+     "n": 5,
      "outlet": "AP via WRAL",
      "title": "No. 25 New Mexico beats Liberty 34-20 in Frisco Bowl for school-record 12th victory (Dec 23)",
      "url": "https://www.wral.com/news/ap/f5bab-no-25-new-mexico-beats-liberty-34-20-in-frisco-bowl-for-school-record-12th-victory/",
      "kind": "wire"
     },
     {
-     "n": 7,
-     "outlet": "My Football Facts",
-     "title": "Premier League 2026-27: table, results, fixtures and top scorers (as of Dec 20)",
-     "url": "https://www.myfootballfacts.com/season/english-premier-league-2026-2027/",
-     "kind": "news"
-    },
-    {
-     "n": 8,
+     "n": 6,
      "outlet": "La Grada",
      "title": "LaLiga 26-27 jornada 17: resultados, clasificacion y cronica (Dec 20)",
      "url": "https://lagrada.org/laliga-26-27-jornada-17-resultados-clasificacion-cronica-resumen-partidos-valencia-espanyol-domingo/",
      "kind": "news"
     },
     {
-     "n": 9,
-     "outlet": "Sky Sports",
-     "title": "Premier League Boxing Day games: talking points (Dec 24)",
-     "url": "https://www.skysports.com/football/news/11671/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points",
-     "kind": "news"
-    },
-    {
-     "n": 10,
+     "n": 7,
      "outlet": "Premier League",
      "title": "Seven Boxing Day matches confirmed as festive fixtures are released",
      "url": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/",
      "kind": "primary"
     },
     {
-     "n": 11,
+     "n": 8,
      "outlet": "Golf Channel",
      "title": "PGA Tour 2027 schedule: 36 events, two at Pebble, more signature spacing",
      "url": "https://www.golfchannel.com/pga-tour/news/pga-tour-2027-schedule-36-events-two-at-pebble-more-signature-spacing",
      "kind": "news"
     },
     {
-     "n": 12,
+     "n": 9,
      "outlet": "Irish Golfer",
      "title": "'Feels like fate': Patrick Reed announces official PGA Tour return date (Dec 18)",
      "url": "https://irishgolfer.ie/latest-golf-news/2026/12/18/feels-like-fate-patrick-reed-announces-official-pga-tour-return-date/",
      "kind": "news"
     },
     {
-     "n": 13,
+     "n": 10,
      "outlet": "Cageside Press",
      "title": "Fights join Rodriguez-Garcia UFC Dallas card",
      "url": "https://cagesidepress.com/2026/11/19/fights-join-rodriguez-garcia-ufc-dallas-card/",
      "kind": "news"
     },
     {
-     "n": 14,
+     "n": 11,
      "outlet": "All.Rugby",
      "title": "Champions Cup fixtures and results 2026-27",
      "url": "https://all.rugby/tournament/champions-cup/fixtures-results",
      "kind": "news"
     },
     {
-     "n": 15,
+     "n": 12,
      "outlet": "NASCAR.com",
      "title": "NASCAR reveals initial on-track schedule for 2027 Daytona Speedweeks",
      "url": "https://www.nascar.com/news-media/2026/12/10/nascar-reveals-initial-on-track-schedule-for-2027-daytona-speedweeks/",
+     "kind": "primary"
+    },
+    {
+     "n": 13,
+     "outlet": "AP (via ABC News)",
+     "title": "Northwestern breaks up fourth down pass in 20-14 victory over Virginia in Pinstripe Bowl (Dec 26)",
+     "url": "https://abcnews.com/Sports/wireStory/northwestern-breaks-fourth-pass-20-14-victory-virginia-139189428",
+     "kind": "wire"
+    },
+    {
+     "n": 14,
+     "outlet": "theScore (AP)",
+     "title": "JC Evans throws for 3 TDs, leading James Madison past Pitt 31-17 in the Fenway Bowl (Dec 26)",
+     "url": "https://www.thescore.com/ncaaf/news/3693385/jc-evans-throw-for-3-t-ds-leading-james-madison-past-pitt-31-17-in-the-fenway-bowl",
+     "kind": "wire"
+    },
+    {
+     "n": 15,
+     "outlet": "NBC Sports (ProFootballTalk)",
+     "title": "Illinois beats North Carolina, Bill Belichick finishes his fourth straight losing season (Dec 26)",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/illinois-beats-north-carolina-bill-belichick-finishes-his-fourth-straight-losing-season",
+     "kind": "news"
+    },
+    {
+     "n": 16,
+     "outlet": "Football Web Pages",
+     "title": "Premier League results and table, 26 December 2026",
+     "url": "https://www.footballwebpages.co.uk/premier-league/20261226",
+     "kind": "news"
+    },
+    {
+     "n": 17,
+     "outlet": "NCAA.com",
+     "title": "2026-27 college football bowl game schedule, scores, TV channels, times",
+     "url": "https://www.ncaa.com/news/football/article/2026-12-26/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times",
      "kind": "primary"
     }
    ]
@@ -4093,13 +4107,7 @@
    ],
    "whats_new": [
     {
-     "text": "Sport.ua notes Polissya would be the first Ukrainian champion other than Dynamo or Shakhtar since Tavriya in 1992; all six previous outside leaders at the winter break failed to finish first.",
-     "refs": [
-      5
-     ]
-    },
-    {
-     "text": "No Atlanta United signing, FIGC decision or Serie A news since Christmas Eve.",
+     "text": "No Atlanta United signing, FIGC decision or Serie A news since the morning run.",
      "refs": [
       6,
       10
@@ -4179,7 +4187,7 @@
        "refs": [
         5
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -4343,17 +4351,11 @@
    ],
    "whats_new": [
     {
-     "text": "No games since Wednesday and nothing new from the NHL on Atlanta; the Gladiators host Savannah and Athens play at Pensacola tonight.",
+     "text": "Nothing new from the NHL on Atlanta; the Gladiators-Savannah and Rock Lobsters-Pensacola games were not final at publication.",
      "refs": [
+      5,
       11,
-      4,
-      5
-     ]
-    },
-    {
-     "text": "NHL.com's Dec 24 power rankings keep Carolina No. 1 ahead of Edmonton, with Connor McDavid leading the scoring race at 82 points.",
-     "refs": [
-      10
+      4
      ]
     }
    ],
@@ -4427,7 +4429,7 @@
         9,
         10
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Predators in a wild-card spot",
@@ -4436,7 +4438,7 @@
         9,
         10
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -4551,7 +4553,7 @@
    ]
   },
   "dolphins": {
-   "headline": "Miami (1-13) hosts the 2-12 Chargers Sunday at 1 pm ET with the No. 1 pick likely at stake; the final injury report rules out guard Jonah Savaiinaea, safety Zayne Anderson and WR Jalen Reagor, lists CB JuJu Brents and edge Trey Moore as questionable, and clears Malik Willis and both lead backs.",
+   "headline": "Miami (1-13) hosts the 2-12 Chargers Sunday at 1 pm ET with the No. 1 pick likely at stake; the Dolphins activated edge Trey Moore off injured reserve Saturday, while guard Jonah Savaiinaea, safety Zayne Anderson and WR Jalen Reagor are out and Malik Willis starts.",
    "read_min": 2,
    "figures": [
     {
@@ -4589,9 +4591,9 @@
    ],
    "whats_new": [
     {
-     "text": "No change since the morning run; Miami's decision on activating Trey Moore from injured reserve had not been reported by midday.",
+     "text": "Trey Moore activated from injured reserve; Junior Tafuna signed to the active roster, Major Burns and AJ Henning elevated for the Chargers game.",
      "refs": [
-      14
+      15
      ]
     }
    ],
@@ -4622,13 +4624,14 @@
      "heading": "Latest",
      "items": [
       {
-       "lead": "Final report: three out, backs cleared",
-       "text": "Savaiinaea, Anderson and Reagor are out, with Kingston set to start at right guard. Brents is questionable after a knee setback and Moore, on injured reserve since August, is questionable pending a Saturday activation decision. Gordon (ankle, 705 rushing yards), Wright (shoulder) and Trader (groin and quad) have no designation, nor do Willis, center Aaron Brewer (illness) or rookie linebacker Jacob Rodriguez (hand).",
+       "lead": "Moore activated; three out for Sunday",
+       "text": "Miami activated edge Trey Moore, on injured reserve since August, signed defensive tackle Junior Tafuna from the practice squad and elevated safety Major Burns and receiver AJ Henning for Sunday. Savaiinaea, Anderson and Reagor are out, with Kingston set to start at right guard, and Brents is questionable after a knee setback; Gordon (705 rushing yards), Wright, Trader, Willis, Brewer and Rodriguez carry no designation.",
        "refs": [
+        15,
         13,
         14
        ],
-       "new": false
+       "new": true
       },
       {
        "lead": "Chargers' injury list",
@@ -4794,15 +4797,23 @@
      "title": "Dolphins need to get Caleb Douglas back into offense; plus Friday injury report (Dec 25)",
      "url": "https://sports.yahoo.com/nfl/articles/dolphins-caleb-douglas-back-offense-172200317.html",
      "kind": "news"
+    },
+    {
+     "n": 15,
+     "outlet": "The Phinsider (SB Nation, via Yahoo Sports)",
+     "title": "Dolphins activate LB Trey Moore amid Saturday roster moves (Dec 26)",
+     "url": "https://sports.yahoo.com/nfl/articles/dolphins-activate-lb-trey-moore-214308381.html",
+     "kind": "news"
     }
    ],
    "roster": {
     "title": "Who's who: starters and key backups",
-    "as_of": "ESPN depth chart, Dec 14; Dec 20 game at Green Bay; final Week 16 injury report (Dec 25)",
+    "as_of": "ESPN depth chart, Dec 14; Dec 20 game at Green Bay; final Week 16 injury report (Dec 25) and Dec 26 roster moves",
     "refs": [
      4,
      1,
-     13
+     13,
+     15
     ],
     "note": "Starters on each side of the ball plus the quarterbacks. Status tags reflect the final injury report for Sunday's Chargers game.",
     "groups": [
@@ -4940,12 +4951,10 @@
        {
         "pos": "EDGE",
         "name": "Trey Moore",
-        "note": "On injured reserve (ankle) since August; questionable, activation decision Saturday",
+        "note": "Activated from injured reserve Dec 26 after missing the season since August (ankle)",
         "refs": [
-         13,
-         14
-        ],
-        "status": "q"
+         15
+        ]
        },
        {
         "pos": "DT",
@@ -5427,13 +5436,13 @@
    }
   },
   "hawks": {
-   "headline": "The Hawks (18-11), fourth in the East, host Charlotte (11-18) at 3:30 pm ET today, still without Jalen Johnson, CJ McCollum and Aaron Wiggins; the Hornets have won four of five but are missing Kon Knueppel, Coby White and Moussa Diabate.",
+   "headline": "Charlotte beat the short-handed Hawks 111-107 Saturday behind 31 points from Naz Reid despite 29 from Onyeka Okongwu, dropping Atlanta to 18-12, still fourth in the East; the Hawks host Chicago Tuesday at 7 pm ET, with Jalen Johnson's ankle the injury update to watch.",
    "read_min": 2,
    "figures": [
     {
      "label": "Record",
-     "value": "18-11",
-     "change": "4th in East, 1.5 games ahead of Detroit",
+     "value": "18-12",
+     "change": "4th in East before the rest of Saturday's games; 1 game ahead of Detroit (17-13)",
      "ref": 4,
      "icon": "scoreboard",
      "accent": "primary"
@@ -5441,33 +5450,38 @@
     {
      "label": "Southeast",
      "value": "2nd",
-     "change": "1 game behind Miami (20-11)",
+     "change": "1.5 games behind Miami (20-11), before Miami's next game",
      "ref": 4,
      "icon": "rank",
      "accent": "neutral"
     },
     {
      "label": "Last game",
-     "value": "W 129-102",
-     "change": "vs Detroit, Wed Dec 23",
-     "ref": 1,
-     "icon": "trend_up",
-     "accent": "up"
+     "value": "L 107-111",
+     "change": "vs Charlotte, Sat Dec 26",
+     "ref": 14,
+     "icon": "trend_down",
+     "accent": "down"
     },
     {
      "label": "Next game",
-     "value": "vs Charlotte",
-     "change": "Today, Sat Dec 26, 3:30 pm ET, State Farm Arena",
-     "ref": 5,
+     "value": "vs Chicago",
+     "change": "Tue Dec 29, 7:00 pm ET, State Farm Arena",
+     "ref": 16,
      "icon": "calendar",
      "accent": "primary"
     }
    ],
    "whats_new": [
     {
-     "text": "No change before today's 3:30 pm ET tip; both teams' injury lists stand as reported this morning.",
+     "text": "Lost 111-107 to Charlotte despite Okongwu's 29 and Daniels' 22 and 14; the Hornets hit 17 threes.",
      "refs": [
-      15,
+      14
+     ]
+    },
+    {
+     "text": "Next: home to Chicago Tuesday, 7 pm ET.",
+     "refs": [
       16
      ]
     }
@@ -5475,8 +5489,8 @@
    "context": {
     "text": "Playing without Jalen Johnson, Atlanta went 3-1 over the past week: a comeback win at Denver, a home win over Orlando, a 120-110 loss to Oklahoma City and Wednesday's rout of Detroit. The Detroit result turned a half-game edge for fourth in the East into 1.5 games plus the head-to-head tiebreaker.",
     "refs": [
+     8,
      9,
-     10,
      1
     ]
    },
@@ -5485,10 +5499,11 @@
      "heading": "Where things stand",
      "items": [
       {
-       "lead": "Fourth in the East, a game off third",
-       "text": "Boston (23-8) leads the East, with Philadelphia and Miami at 20-11 and Atlanta fourth at 18-11, a game behind both and 1.5 games ahead of Detroit (17-13). The top six seeds avoid the play-in; Orlando is sixth at 15-14, three games behind Atlanta, and the Knicks seventh at 15-16.",
+       "lead": "Still fourth in the East, a game clear of Detroit",
+       "text": "At 18-12 Atlanta sits fourth in the East behind Boston (23-8) and Philadelphia and Miami (20-11), 1.5 games back of both and a game ahead of Detroit (17-13), counting games through Christmas plus Saturday's loss. The top six seeds avoid the play-in; Orlando was sixth at 15-14 and the Knicks seventh at 15-16 before Saturday's games.",
        "refs": [
-        4
+        4,
+        14
        ],
        "new": false
       }
@@ -5498,29 +5513,28 @@
      "heading": "Latest",
      "items": [
       {
-       "lead": "Today: Charlotte, short-handed but hot",
-       "text": "The Hornets are 11-18 and 3-9 on the road but have won four of five, beating the Clippers, Thunder, 76ers and, on Wednesday, Orlando 129-114. They will be without rookie Kon Knueppel (hamstring), Coby White (groin) and Moussa Diabate (concussion), with Grayson Allen questionable.",
+       "lead": "Lost to Charlotte 111-107",
+       "text": "Atlanta led 66-62 at halftime, but the Hornets won the third quarter 30-23 and held on through 21 lead changes, hitting 17 of 37 threes to Atlanta's 10 of 37 and outscoring the Hawks' bench 32-13. Okongwu had 29 points and 8 rebounds and Dyson Daniels 22 points, 14 rebounds and 3 steals; for Charlotte, Naz Reid scored 31 with 10 rebounds and Dennis Schroder 20, as the Hornets improved to 12-18 with their fifth win in six games.",
        "refs": [
-        16,
-        14
+        14,
+        15
+       ],
+       "new": true
+      },
+      {
+       "lead": "Same injury list",
+       "text": "Johnson (left ankle, hurt Dec 12 at Portland), McCollum (left calf, last played Nov 15) and Wiggins (Achilles tendinitis) sat again, along with Gueye (foot fracture), Newell (toe surgery) and Veesaar (torn ACL, out for the season). Atlanta is 3-3 since Johnson went down.",
+       "refs": [
+        13,
+        15
        ],
        "new": false
       },
       {
-       "lead": "Same injury list for Atlanta",
-       "text": "Johnson (left ankle, hurt Dec 12 at Portland), McCollum (left calf, last played Nov 15) and Wiggins (Achilles tendinitis) sit again, along with Gueye (foot fracture), Newell (toe surgery) and Veesaar (torn ACL, out for the season). Atlanta is 3-2 since Johnson went down.",
-       "refs": [
-        15,
-        16
-       ],
-       "new": false
-      },
-      {
-       "lead": "Last game: Hawks 129, Pistons 102",
-       "text": "Atlanta led wire to wire on Dec 23, scored a season-high 80 points in the first half and shot season highs of 59.5% overall and 48.3% from three. Lu Dort had 27 points and 9 rebounds, Onyeka Okongwu 21 and Nickeil Alexander-Walker 19; rookie Kingston Flemings was ejected late in the third quarter after a shoving exchange.",
+       "lead": "Before that: Hawks 129, Pistons 102",
+       "text": "Atlanta led wire to wire on Dec 23, scoring a season-high 80 first-half points and shooting 59.5% overall and 48.3% from three; Lu Dort had 27 points, and rookie Kingston Flemings was ejected late in the third quarter after a shoving exchange.",
        "refs": [
         1,
-        2,
         3
        ],
        "new": false
@@ -5534,17 +5548,18 @@
        "lead": "Johnson's ankle",
        "text": "Johnson, a first-time All-Star and All-NBA pick last season, is averaging 20.5 points, 9.3 rebounds and 6.4 assists. This is his third injury to that ankle this season, and his reevaluation, due around now, is the next big injury update.",
        "refs": [
-        7,
-        8
+        6,
+        7
        ],
        "new": false
       },
       {
        "lead": "Holding off Detroit",
-       "text": "Atlanta is 2-0 against the Pistons, which clinches the season series; the last meeting is in Detroit. The Pistons lead the Central and are 7-7 without Cade Cunningham, so the gap matters for home court in a first-round series.",
+       "text": "Atlanta is 2-0 against the Pistons, which clinches the season series; the last meeting is in Detroit. Saturday's loss trimmed the cushion to a game, and the Pistons, who lead the Central, are 7-7 without Cade Cunningham, so the gap matters for home court in a first-round series.",
        "refs": [
-        6,
-        1
+        5,
+        1,
+        14
        ],
        "new": false
       },
@@ -5552,7 +5567,7 @@
        "lead": "The rookie point guard",
        "text": "Lottery pick Kingston Flemings is already running the offense, with 19 points at Denver last week. His ejection against Detroit is a reminder that he is 19 and learning on the job.",
        "refs": [
-        9,
+        8,
         3
        ],
        "new": false
@@ -5604,96 +5619,96 @@
     },
     {
      "n": 5,
-     "outlet": "NBA.com (Hawks)",
-     "title": "Hornets vs Hawks, Atlanta, Dec 26, 2026: game page",
-     "url": "https://www.nba.com/hawks/game/0022600439-hornets-vs-hawks-atlanta-ga-12-26-2026",
-     "kind": "team"
-    },
-    {
-     "n": 6,
      "outlet": "Yahoo Sports",
      "title": "Instant Takeaways From Atlanta's Big 129-102 Home Win Over the Detroit Pistons (Dec 23)",
      "url": "https://sports.yahoo.com/nba/articles/instant-takeaways-atlantas-big-129-024215436.html",
      "kind": "news"
     },
     {
-     "n": 7,
+     "n": 6,
      "outlet": "ESPN",
      "title": "Hawks F Johnson out at least 2 weeks with left ankle sprain",
      "url": "https://www.espn.com/nba/story/_/id/50784061/hawks-f-johnson-lest-2-weeks-left-ankle-sprain",
      "kind": "news"
     },
     {
-     "n": 8,
+     "n": 7,
      "outlet": "NBA.com",
      "title": "2026-27 season preview: Atlanta Hawks",
      "url": "https://www.nba.com/news/2026-27-season-preview-atl",
      "kind": "primary"
     },
     {
-     "n": 9,
+     "n": 8,
      "outlet": "KNUP Sports",
      "title": "Hawks 122 - Nuggets 115 (12/17/2026): Alexander-Walker scores 32 in win",
      "url": "https://knup.com/sports/nba/game-recaps/atlanta-hawks-vs-denver-nuggets-recap-12-17-2026-24260/",
      "kind": "news"
     },
     {
-     "n": 10,
+     "n": 9,
      "outlet": "Yahoo Sports",
      "title": "Hawks fall 120-110 to Thunder despite Okongwu's 28 (Dec 20)",
      "url": "https://sports.yahoo.com/nba/articles/hawks-fall-120-110-thunder-062632099.html",
      "kind": "news"
     },
     {
-     "n": 11,
+     "n": 10,
      "outlet": "ESPN",
      "title": "Atlanta Hawks depth chart and roster",
      "url": "https://www.espn.com/nba/team/depth/_/name/atl",
      "kind": "news"
     },
     {
-     "n": 12,
+     "n": 11,
      "outlet": "ESPN",
      "title": "Atlanta Hawks injury status",
      "url": "https://www.espn.com/nba/team/injuries/_/name/atl/atlanta-hawks",
      "kind": "news"
     },
     {
-     "n": 13,
+     "n": 12,
      "outlet": "Atlanta Journal-Constitution",
      "title": "Atlanta Hawks coverage",
      "url": "https://ajc.com/sports/hawks",
      "kind": "news"
     },
     {
-     "n": 14,
-     "outlet": "StatChasers",
-     "title": "Hornets vs Hawks preview, injuries and stats (Dec 26, 2026)",
-     "url": "https://statchasers.com/nba/atlanta-hawks-vs-charlotte-hornets/2026-12-26/",
-     "kind": "news"
-    },
-    {
-     "n": 15,
+     "n": 13,
      "outlet": "Yahoo Sports",
      "title": "Hawks Rule Out Jalen Johnson, CJ McCollum Again vs. Hornets (Dec 26)",
      "url": "https://sports.yahoo.com/nba/articles/hawks-rule-jalen-johnson-cj-004328355.html",
      "kind": "news"
     },
     {
-     "n": 16,
-     "outlet": "At The Hive (SB Nation)",
-     "title": "Charlotte Hornets vs Atlanta Hawks: Game 30 preview and discussion (Dec 26)",
-     "url": "https://atthehive.com/charlotte-hornets-vs-atlanta-hawks-game-30-preview-and-discussion/",
+     "n": 14,
+     "outlet": "NerdSports",
+     "title": "Hornets defeat Hawks 111-107 behind Naz Reid's 31 points (Dec 26)",
+     "url": "https://nerdsports.com/2026/12/26/hornets-hawks-recap-naz-reid/",
      "kind": "news"
+    },
+    {
+     "n": 15,
+     "outlet": "El Balad",
+     "title": "Naz Reid returns, scores 31 in Hornets win at Hawks (Dec 26)",
+     "url": "https://el-balad.com/17079749",
+     "kind": "news"
+    },
+    {
+     "n": 16,
+     "outlet": "NBA.com (Hawks)",
+     "title": "Bulls vs Hawks, Atlanta, Dec 29, 2026: game page",
+     "url": "https://www.nba.com/hawks/game/0022600462-bulls-vs-hawks-atlanta-ga-12-29-2026",
+     "kind": "team"
     }
    ],
    "roster": {
     "title": "Who's who: starters and rotation",
     "as_of": "ESPN depth chart; injuries per Hawks' Dec 26 report for Charlotte and ESPN injury page",
     "refs": [
-     11,
-     15,
-     12
+     10,
+     13,
+     11
     ],
     "note": "The usual starting five, then the bench players who get minutes. Coach: Quin Snyder.",
     "groups": [
@@ -5705,7 +5720,7 @@
         "name": "Kingston Flemings",
         "note": "19-year-old rookie lottery pick out of Houston; 11 points, 5 assists vs Detroit before a third-quarter ejection",
         "refs": [
-         13,
+         12,
          3
         ]
        },
@@ -5715,33 +5730,34 @@
         "note": "Veteran guard and shooter; 19 points vs Detroit, 32 at Denver",
         "refs": [
          2,
-         9
+         8
         ]
        },
        {
         "pos": "SF",
         "name": "Dyson Daniels",
-        "note": "Elite perimeter defender and turnover forcer",
+        "note": "Elite perimeter defender; 22 points, 14 rebounds, 3 steals vs Charlotte",
         "refs": [
-         8
+         7,
+         14
         ]
        },
        {
         "pos": "PF",
         "name": "Jalen Johnson",
-        "note": "The best player: All-Star and All-NBA last season; 20.5 pts, 9.3 reb, 6.4 ast; left ankle sprain Dec 12, out again vs Charlotte, reevaluation update still pending",
+        "note": "The best player: All-Star and All-NBA last season; 20.5 pts, 9.3 reb, 6.4 ast; left ankle sprain Dec 12, missed a sixth straight game vs Charlotte, reevaluation update still pending",
         "status": "out",
         "refs": [
-         7,
-         15
+         6,
+         13
         ]
        },
        {
         "pos": "C",
         "name": "Onyeka Okongwu",
-        "note": "Starting big man; 21 points on 7 of 11 shooting, 3 of 5 from three vs Detroit",
+        "note": "Starting big man; 29 points and 8 rebounds vs Charlotte",
         "refs": [
-         6
+         14
         ]
        }
       ]
@@ -5754,7 +5770,7 @@
         "name": "Lu Dort",
         "note": "Offseason addition; physical wing defender; season-high 27 points and 9 rebounds vs Detroit",
         "refs": [
-         8,
+         7,
          1
         ]
        },
@@ -5776,7 +5792,7 @@
         "name": "Zuby Ejiofor",
         "note": "Rookie big out of St. John's",
         "refs": [
-         8
+         7
         ]
        },
        {
@@ -5795,7 +5811,7 @@
         "note": "Bench scorer; left Achilles tendinitis, out since Dec 17, out again vs Charlotte",
         "status": "out",
         "refs": [
-         15
+         13
         ]
        },
        {
@@ -5804,8 +5820,8 @@
         "note": "Veteran scorer; left calf strain, last played Nov 15, out again vs Charlotte",
         "status": "out",
         "refs": [
-         15,
-         12
+         13,
+         11
         ]
        },
        {
@@ -5813,7 +5829,7 @@
         "name": "Mouhamed Gueye",
         "status": "out",
         "refs": [
-         15
+         13
         ],
         "note": "Left foot fracture"
        },
@@ -5823,7 +5839,7 @@
         "note": "Second-year big, former Georgia Bulldog; left big toe surgery, reevaluation in about four months",
         "status": "out",
         "refs": [
-         12
+         11
         ]
        },
        {
@@ -5832,7 +5848,7 @@
         "note": "Rookie center; torn ACL, out for the season",
         "status": "out",
         "refs": [
-         12
+         11
         ]
        }
       ]

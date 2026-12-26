@@ -1,6 +1,16 @@
 {
  "top": [
   {
+   "date": "2026-12-26",
+   "notes": [
+    "Russia struck Kyiv with missiles about an hour after truce ended (1 dead, 13+ injured, water cut); Putin rejected extension; next pauses Dec 31 to Jan 2 and Jan 6 to 8",
+    "Stubb: object downed over Finland Dec 23 highly likely a Russian Kh-101 cruise missile; Russian ambassador summoned",
+    "Brent Thu settle confirmed 90.80 (Trading Economics matches The National); 10y Thu close 5.031%",
+    "Japan FY2027 draft budget record 151.7T yen with 39.5T new JGBs; cabinet approval planned Fri, not confirmed",
+    "Dec 24 White House memo orders study of white-collar offshoring curbs incl federal contractors"
+   ]
+  },
+  {
    "date": "2026-12-25",
    "notes": [
     "Trump told NBC Dec 24 he will sign chip export bill, no veto; China vows resolute countermeasures",
@@ -59,19 +69,18 @@
     "Farm bill passed Senate 88-9 Dec 18, Trump says he'll sign; TikTok fine and EU accession items dropped",
     "Midday: Senate passed China chip export package by UC early Dec 20; House vote expected Mon; Midday: IRGC says 4 tankers hit by explosions in eastern Hormuz since early Sat (unverified); Midday: UA General Staff claims Crimean Bridge rail section unusable after 20 hits; Evening: drone hit tanker in Basra STS area, Iraq halted pumping briefly; IRGC claims 2 more tanker blasts Sun; Brent opened ~$88, about -$2 (FX Leaders)"
    ]
-  },
-  {
-   "date": "2026-12-19",
-   "notes": [
-    "Dec 18 close: S&P +1.44% to 7,300 (~+3% w/w), 10y 4.975% (+10 bp w/w), Brent settle $87.80",
-    "Houthis claim strikes on Saudi oil, gas and power sites; Jazan plant hit confirmed",
-    "Drones hit three ships in Romanian waters; 8 FMs in Berlin demand end to shipping attacks",
-    "Japan defense plan 66.3T yen FY27-31 (cabinet adoption unconfirmed); France passed 2027 budget",
-    "Ukraine hit Crimean Bridge rail line again (ISW: limited damage); Commerce reportedly adding 47 entities; Midday: Romanian F-16s downed a drone over the Black Sea Dec 19; markets closed, no other material change; Evening: Houthis claim 3 Jazan power plants hit, urge evacuation of Saudi Red Sea ports; Saudi confirms only a transformer fire; Japan cabinet adopted 66.3T yen FY27-31 defense plan on Dec 18 (confirmed)"
-   ]
   }
  ],
  "markets": [
+  {
+   "date": "2026-12-26",
+   "notes": [
+    "No trading since Thu; TE snapshot confirms Thu closes: 10y 5.031%, Brent 90.80, WTI 80.93, Bund 3.262%, JGB 2.724%, DXY 106.06, EURUSD 1.0700",
+    "Japan FY2027 draft budget 151.7T yen, 39.5T new JGBs; cabinet approval expected Fri (unconfirmed); BoJ Summary of Opinions this week",
+    "Late Wed Dec 23: 2y 4.859%, 30y 5.422%, 2s10s +16.3 bp; FedWatch Jan 85%; LSEG at least two 2027 hikes",
+    "FRED unreachable again; spreads still Dec 22 (IG 97, HY 358)"
+   ]
+  },
   {
    "date": "2026-12-25",
    "notes": [
@@ -131,19 +140,18 @@
     "Latin America section dropped as stale (Banxico/Chile Dec 17)",
     "Midday: IRGC claims 4 tanker blasts in Hormuz; Brent Dec 18 close differs by source (Newsquawk 87.80 vs The National 90.02); Midday: Senate passed chip export curbs incl MATCH Act; House Mon; Evening: Brent opened ~$88 Sun eve, about -$2, implying Fri close >$90; Basra drone strike briefly halted Iraqi pumping; IRGC claims 2 more Hormuz tanker blasts"
    ]
-  },
-  {
-   "date": "2026-12-19",
-   "notes": [
-    "Dec 18 settle: 2y 4.813%, 10y 4.975% (+10 bp w/w), 30y 5.369%; FedWatch Jan 21 bp, Mar 39 bp",
-    "Williams: policy needs to be more restrictive; UMich Dec final 56.4",
-    "Oil settles: WTI $80.69, Brent $87.80 (prior $90.48 was intraday); DXY 106.3, 8th weekly gain",
-    "Japan defense plan 66.3T yen FY27-31; France passed 2027 budget (5% deficit target)",
-    "Chile hiked to 4.75%; Argentina Q3 GDP -1.6% q/q; 20y auction Tue, PCE/GDP Wed; Midday Sat: no change, markets closed; Evening: weekend, no trading; Japan defense plan adoption confirmed"
-   ]
   }
  ],
  "good": [
+  {
+   "date": "2026-12-26",
+   "notes": [
+    "CDC: US life expectancy record 79.3 years in 2025 (from 79.0), age-adjusted death rate -4.5% (data brief Dec 17)",
+    "California: record 8,000+ MW utility-scale clean power connected in 2026; batteries above 23,000 MW (Governor's office, Dec 21)",
+    "Sihek (Guam kingfisher): five released on Palmyra Atoll this year, free-living population about a dozen (Saint Louis Zoo, Dec 23)",
+    "Dropped as two weeks old: Gavi board (Dec 11), Liberia enrolment (Dec 9); Ghana LEAF credits cut for item cap; Venezuela no update since Dec 23 (249)"
+   ]
+  },
   {
    "date": "2026-12-25",
    "notes": [
@@ -194,18 +202,17 @@
     "UK life expectancy record 2023-25: females 83.3, males 79.4 (ONS, Dec 10)",
     "Dropped Kenya elephants and Uzbekistan poverty (no dated primary source)"
    ]
-  },
-  {
-   "date": "2026-12-19",
-   "notes": [
-    "UK renewables record 56.3% of electricity in Q3 2026, fossil 26.6% (DESNZ Energy Trends, Dec 17)",
-    "Brazil homicides Jan-Nov 2026: 25,936, down 10.3%, lowest since series began in 2015; femicides -5.9%",
-    "Venezuela: Foro Penal counts 229 political prisoners freed since Dec 14 pardon",
-    "Dropped Indonesia insurance, Bangladesh garment wages, Zamfara schools"
-   ]
   }
  ],
  "local": [
+  {
+   "date": "2026-12-26",
+   "notes": [
+    "Quiet day after Christmas: no new votes or approvals in Woodstock, Cherokee, Cobb or Atlanta; Urbanize front page and MARTA CQ400 page fetches blocked, searches found nothing newer",
+    "MARTA still 4 of 56 CQ400 trains as of Dec 15 (no newer count found); Rapid A-Line permanent Jan 1 unchanged",
+    "Atlanta $205M housing bond item moved to On deck (closing by year end); Atlanta section skipped; Holly Springs data center vote still undated"
+   ]
+  },
   {
    "date": "2026-12-25",
    "notes": [
@@ -259,18 +266,17 @@
     "Holly Springs data center council vote still undated (late Dec); Town Center TAD effective Dec 31; ATL zoning comments open",
     "Tab regrouped into Closest to home and Atlanta: the big moves; no item content changed"
    ]
-  },
-  {
-   "date": "2026-12-19",
-   "notes": [
-    "Quiet: no new local votes or approvals since Dec 16; Urbanize front page could not be fetched, searches found nothing newer",
-    "MARTA: 4 CQ400 trains in service since Dec 15, 4 more expected next week (WSB); Dickens criticized Cobb and Gwinnett for rejecting MARTA expansion",
-    "Moved to On deck: Holly Springs data center council vote late Dec, Town Center TAD effective Dec 31, Atlanta zoning comments open",
-    "Dropped as stale: O4W tower, warehouse-to-housing, Ridgewalk DDI, Woodstock pipeline, Rowen, office conversions, AI Cities Index"
-   ]
   }
  ],
  "home": [
+  {
+   "date": "2026-12-26",
+   "notes": [
+    "FAA Part 108 BVLOS final rule cleared White House (OIRA) review Dec 22 with changes; no publication date (AVweb Dec 24)",
+    "No new PMMS, MBA or daily-rate data over Christmas; PMMS Dec 24 7.21% still latest, next Thu Dec 31",
+    "Dropped stale new home sales/starts item; no new Cobb data, FMLS rule, Z8/D7500 firmware or Lightroom release"
+   ]
+  },
   {
    "date": "2026-12-25",
    "notes": [
@@ -324,19 +330,18 @@
     "MBA next Dec 23; Cobb Nov data unchanged",
     "No new Z8/D7500 firmware, Lightroom, MLS rule or FAA drone action"
    ]
-  },
-  {
-   "date": "2026-12-19",
-   "notes": [
-    "PMMS Dec 17 stands: 30y 7.15%, 15y 6.55%; next surveys in Christmas week",
-    "10y closed Fri Dec 18 at 4.98%, +9 bp w/w; Jan hike ~85% priced",
-    "Cobb Nov (Georgia Realtors): SF median $429.5K -2.3% y/y, 3.6 months supply, closed sales -17%; townhouse/condo median $320K -12.8%",
-    "FAA missed Dec 7 Part 108 BVLOS deadline; rule still at OIRA, Part 107 unchanged",
-    "No new Z8/D7500 firmware, Godox kit or Lightroom release found"
-   ]
   }
  ],
  "ai": [
+  {
+   "date": "2026-12-26",
+   "notes": [
+    "Dec 26 am: no releases found Dec 23-26; no step change. Shipped ratings: Claude Opus 5.6/Sonnet 5.6 (Dec 21) Incremental; Kimi K3.2 Flash (Dec 22) Incremental (API and weights still pending); GPT-6.2 Cyber, GPT-Ada (Dec 21) and ChatGPT for Financial Services with GPT-6.3 Astra (Dec 22) Too early to call; Gemini Helium and Muse Glimmer 1.5 (Dec 18) aged out",
+    "Measured added: AA-InboxBench (Dec 21) pass^3 GPT-6.3 Astra 60.0%, Opus 5.6 53.3%, Gemini 4 Neon 40.0%; VIALS-AA v2 (Dec 22) Neon 71%, Astra 70%, Fable 5.2 and Sonnet 5.6 69% (20% of Sonnet 5.6 attempts rerouted by safeguards); AA index v5.1 item aged out",
+    "S. 6088 still not formally signed as of Dec 26 am; Trump said Dec 24 he will sign; law Jan 1 without action per Reuters; truce, China rare earth and EU/Dutch items folded into context (no new development since Dec 23)",
+    "Not used: METR internal-model time horizon figures (single secondary source, METR page not reachable); no UK AISI posts since Dec 10; no Grok 4.8 general release found"
+   ]
+  },
   {
    "date": "2026-12-25",
    "notes": [
@@ -396,19 +401,17 @@
     "Georgia law requiring human review of AI insurance denials effective Jan 1; dropped Xi chip claim, Virginia, NY AG, preemption EO, Guthrie-Pallone items (stale)",
     "Midday: Senate passed Export Controls Modernization Act (S. 6088: OVERWATCH, Chip Security, MATCH) by UC early Dec 20; House suspension vote expected Mon; WH position unstated; Evening: no change; House vote on Senate chip package still expected Mon Dec 21"
    ]
-  },
-  {
-   "date": "2026-12-19",
-   "notes": [
-    "Senate discussing skinny NDAA (pay raise, MilCon); chip curbs not mentioned; Wicker wants full bill; no vote set",
-    "Anthropic, OpenAI responded to 4-state D.R.I. suit; no judge or hearing date",
-    "Guthrie and Pallone (Dec 14): national AI law in 2027, no new committee; preemption unaddressed",
-    "EU consultation on AI Act NCII/CSAM ban guidelines closes Jan 8; GA session Jan 11, Bottoms sworn in Jan 12",
-    "Cut tab to 19 sources; dropped Google FTC settlement and White House accord (Dec 16, no new development); CBS: June State Dept cable flagged 12 suspected chip smugglers ($1.2B+ to China); Commerce acted on none per source; Lutnick: fake news; Virginia Gov. Spanberger proposal (Dec 10): emergency power to restrict AI compute, $1M/day fines; frontier safety rules; Evening: Colorado ADMT and chatbot laws effective Jan 1, AG rules Jan 14; AG defers ADMT enforcement 3 months; Nvidia asks neoclouds to report export-rule breaches and vet users (CNBC)"
-   ]
   }
  ],
  "policy": [
+  {
+   "date": "2026-12-26",
+   "notes": [
+    "Dec 24 presidential memo directs CEA/Labor/Commerce study of white-collar offshoring and options to bar it by federal contractors; no restrictions yet",
+    "No signings, vetoes or GA gas tax extension reported Dec 25 through Dec 26 morning; five major bills plus smaller ones still await Trump",
+    "Dropped NDAA from Moving (no new development); kept in On deck for Jan 3"
+   ]
+  },
   {
    "date": "2026-12-25",
    "notes": [
@@ -466,19 +469,19 @@
     "House returns Dec 21 for one day; dropped Courts section (Dec 14-16 actions, no new development), stopgap and Cherokee T-SPLOST items",
     "Evening: no signings or vetoes reported; House last day Mon Dec 21"
    ]
-  },
-  {
-   "date": "2026-12-19",
-   "notes": [
-    "First edition of Policy Desk",
-    "FY27 NDAA failed in House 3 times (last 205-216 Dec 16); Senate discussing skinny NDAA, no vote set; dies Jan 3",
-    "Stopgap signed Dec 12 funds most agencies to Mar 19, 2027; full-year Leg Branch, MilCon-VA",
-    "Epstein Files Transparency Act II enacted over veto Dec 17 (415-5, 98-1); DOJ to challenge parts",
-    "House passed FISA 702 extension to Jun 17, 2027 (333-88); Thune: no path now. GA gas tax suspension ends Dec 30; Evening: Senate in session Saturday; cloture filed on college sports bill, health extenders (House 358-6), FISA 702 extension; Lee vows to block 702; no final votes yet"
-   ]
   }
  ],
  "ukraine": [
+  {
+   "date": "2026-12-26",
+   "notes": [
+    "Kyiv hit from 12:05 am Dec 26 after truce ended: 1 killed, 13 injured, water out on left bank (city officials); RU MoD claims Kyiv CHP-4 hit; UA Air Force: ballistic missiles + 73 drones, 56 downed; outages Volyn, Zhytomyr, Zaporizhzhia",
+    "ISW Dec 24 (no Dec 25 edition): no confirmed advances by either side during truce; separate pauses let Russia regroup; first evidence of RU 25th Unmanned Systems Brigade near Lyman",
+    "Truce claims: UA General Staff 7,383 Russian violations; RU MoD 3,210 in final 24h; Finland probes suspected Russian military aircraft airspace breach off Porvoo Dec 25",
+    "DeepState Dec 26: 116,217 km2 (19.3%); 7d UA +85.9 vs RU +11.3; 30d UA +263.7 vs RU +86.6; YTD RU 1,566 gross, net 834",
+    "Reuters calc: Russian oil and gas revenue 2026 about 7.94 trn rubles, down 6%, lowest since 2020"
+   ]
+  },
   {
    "date": "2026-12-25",
    "notes": [
@@ -538,19 +541,18 @@
     "DeepState Dec 20: occupied 116,298 km2 (19.3%); 7d RU +15.1, UA +1.4; 30d UA +183.6 vs RU +102.2; YTD RU 1,562 gross, net 915",
     "Ukraine draft-deferment reform: max 95% reserved, ~1.4M men deferred; transition for firms ends Dec 20 (DW); Midday: UA General Staff claims 20 hits incl Flamingo missiles left Crimean Bridge rail section unusable; claims Pantsir/S-400 hits; RU silent on damage; Evening: Brovdi claims Russia using forced mobilization, losses could hit 100,000/month in 2027; Kharkiv Oblast 14 injured incl 6 children; ISW Dec 20 not yet out"
    ]
-  },
-  {
-   "date": "2026-12-19",
-   "notes": [
-    "Kerch Bridge: ISW confirms limited damage to rail section from Dec 17-18 strike; second wave reported overnight Dec 19, rail traffic suspended",
-    "Zelensky proposes unbroken Dec 24 to Jan 8 ceasefire incl Black Sea; Kremlin noncommittal; Peskov says unaware of new US proposals",
-    "Putin decree Dec 18: authorized strength 2,443,830 (1,552,700 service members, +2,200)",
-    "Overnight Dec 19: 3 ballistic missiles, 155 drones (126 downed, UA claim); UA reportedly hit Rostvertol, Ilsky refinery; drones hit 3 ships off Romania",
-    "DeepState Dec 19: 7d RU +10.6, UA +1.4; YTD RU 1,556 gross, net 909; UA claims Dobropillia cleared; Zaluzhnyi resigned as UK ambassador; Romanian F-16s shot down a drone in Romanian airspace over the Black Sea Dec 19 (origin unidentified); Evening: General Staff claims hits on Ilsky refinery and Primorsko-Akhtarsk Shahed base (unverified); Kremlin says holiday pauses cover Black Sea if Ukraine stages no attacks; Zelensky to mirror, proposes Abu Dhabi talks after New Year; Zaporizhzhia strike Dec 19: 1 killed, 11 injured"
-   ]
   }
  ],
  "italia": [
+  {
+   "date": "2026-12-26",
+   "notes": [
+    "Fine tregua: missili russi su Kiev un'ora dopo, 1 morto e 13 feriti; Mosca: l'operazione militare continua",
+    "Alpi: quasi 150 cm di neve in alta Valle Aurina, pericolo valanghe 4/5 in Alto Adige, chiusi passi Gardena e Sella",
+    "Nexi: accesso non autorizzato scoperto il 10 dic, circa 42mila transazioni con dati carta (alcuni CVV), comunicato il 21 dic",
+    "Finlandia indaga su sospetto sconfinamento di aereo militare russo (25 dic); nave da guerra USA a 12 km da Cuba; Brasile, 14 morti in casa di riposo"
+   ]
+  },
   {
    "date": "2026-12-25",
    "notes": [
@@ -609,19 +611,17 @@
     "Calabria regional council meets Dec 22 on 2027-2029 budget",
     "Russian drones hit three merchant ships in Romanian waters; Houthis strike Saudi power plants, Saudis hit Ras Isa port"
    ]
-  },
-  {
-   "date": "2026-12-19",
-   "notes": [
-    "Lampedusa shipwreck: at least 15 dead (8 women, 7 children), 32 survivors; Agrigento prosecutors open inquiry",
-    "Budget passes Chamber budget committee; floor Sunday, confidence vote Monday; Quota 64 for 2027; Campania condono amendment withdrawn",
-    "Calabria: Strait bridge funds shifted, 622M cut from 2027 and moved to 2033-2035",
-    "EU summit: sanctions on Russia extended to Dec 2029, 22nd package; Kyiv gets only 3bn bridge loan",
-    "Japan approves biggest rearmament since WWII; US Congress bans Chinese cars to 2042"
-   ]
   }
  ],
  "concerts": [
+  {
+   "date": "2026-12-26",
+   "notes": [
+    "Dec 26 morning: no Atlanta-area dates for Muse, Last Dinosaurs or Marshmello; 0 watchlist alerts",
+    "Live Nation Dec 26: Marshmello only Minneapolis Dec 30 and Ultra Miami Mar 26-28; JamBase: Last Dinosaurs not on tour",
+    "No new big Atlanta rock, alternative or electronic announcements; big-tours list unchanged; no notable on-sales before Jan 9, Bon Jovi Jan 29"
+   ]
+  },
   {
    "date": "2026-12-25",
    "notes": [
@@ -679,18 +679,18 @@
     "No notable Atlanta on-sales found for the next two weeks",
     "Evening: Marshmello (newly on watchlist) has no Atlanta-area dates; nearest Ultra Miami Mar 26; Muse, Last Dinosaurs unchanged"
    ]
-  },
-  {
-   "date": "2026-12-19",
-   "notes": [
-    "No new Atlanta-area dates for Muse or Last Dinosaurs (JamBase: Last Dinosaurs have no upcoming dates)",
-    "No new big rock or alternative Atlanta announcements; Foo Fighters May 24 and Bon Jovi Jul 24 at Truist Park remain",
-    "Harry Styles (Sept announcement) dropped from big-tours list",
-    "Evening: no change"
-   ]
   }
  ],
  "dv": [
+  {
+   "date": "2026-12-26",
+   "notes": [
+    "Morning Dec 26: NPS road page still Dec 17, 5:05 pm PT (copy retrieved Dec 25); no road status changes vs previous roads object",
+    "NWS Dec 24 3 pm still newest retrievable (later issues blocked): dry through Tue Dec 29, showers Tue night-Thu Dec 31, 70% Wed night, accumulations possible, no amounts or watches",
+    "KTLA Dec 24: NWS expects SoCal storms Dec 28-Jan 2, heaviest Wed-Thu, 3-6 in. LA area, snow levels 8,000 ft+; no desert amounts",
+    "Lake Manly: no measurement newer than Dec 16; no bloom report; moon 86% Dec 26, new moon Jan 7"
+   ]
+  },
   {
    "date": "2026-12-25",
    "notes": [
@@ -750,19 +750,19 @@
     "Wind Advisory in effect 4 pm Sun Dec 20 to 10 am Mon Dec 21, gusts to 50 mph; dry, cold week after (NWS Dec 18)",
     "NPS: Dec 1-2 storm 1.73 in at Furnace Creek, about 80% of a normal year (2.15 in); Evening: NPS roads still Dec 17, 5:05 pm PT, no status changes; no Lake Manly update; Wind Advisory until 10 am Mon"
    ]
-  },
-  {
-   "date": "2026-12-19",
-   "notes": [
-    "NPS roads unchanged, still dated Dec 17, 5:05 pm PT: paved closures Artist's Drive, Badwater-Shoshone, Scotty's; no status changes vs previous roads object",
-    "NWS Las Vegas Dec 18: no precip in park through Dec 24; Sun gusts 35 mph, blowing dust; highs ~57 Tue-Thu",
-    "Lake Manly: no report newer than Dec 16 (present, a few inches)",
-    "NOAA Dec 10: historic-strength El Nino odds cut to 25%; 81% strong+ Jan-Mar; neutral likely Apr-Jun",
-    "Evening: NWS Wind Advisory for the park 4 pm Sun Dec 20 to 10 am Mon Dec 21, gusts to 50 mph; road statuses unchanged (NPS Dec 17, 5:05 pm PT)"
-   ]
   }
  ],
  "sports": [
+  {
+   "date": "2026-12-26",
+   "notes": [
+    "Bowls Dec 26: five games, not three (added Fenway JMU-Pitt 2 pm, 68 Ventures Marshall-Central Michigan 5:30 pm)",
+    "College sports bill: still no signing reported as of Dec 26 morning",
+    "Arsenal +6 into Boxing Day; Villa on 12-game unbeaten run host Leeds; Newcastle v Man City 3 pm ET",
+    "PGA Tour 2027 opens Jan 21-24 at AmEx, no Hawaii swing; Sentry moves to Torrey Pines Jan 27-30",
+    "Dec 23 bowl items aged out; CFP semis Jan 14 Orange, Jan 15 Sugar"
+   ]
+  },
   {
    "date": "2026-12-25",
    "notes": [
@@ -821,19 +821,18 @@
     "Miller-Yoka corrected: State House Forecourt, Accra, main card 1 pm ET; Reed returns at AmEx Jan 21-24; McIlroy discussed DP World Tour stake",
     "No Champions Cup this weekend: round 2 was Dec 11-13, round 3 Jan 8-10; Evening: Arsenal 3-2 Man United, Arsenal 37 pts six clear, United bottom (11); Real Madrid 3-0 at Deportivo, 8 behind Barca; Miller KO4 Yoka after first-round knockdown"
    ]
-  },
-  {
-   "date": "2026-12-19",
-   "notes": [
-    "BYU beat Indiana 31-21 in CFP opener Dec 18; BYU vs Georgia in Peach Bowl Jan 1",
-    "No Senate vote on college sports bill as of Dec 19 morning; still expected this weekend",
-    "Arsenal +6 (34 pts); Arsenal v Man United is Sun Dec 20, not Sat; Barcelona +8 in La Liga",
-    "Golf, NASCAR, rugby sections dropped as stale; offseason dates kept in On deck",
-    "Evening: Iowa 25-24 at Tennessee, plays Notre Dame in Cotton Bowl; Texas led Boise State 24-0 at half, Madsen hurt; Texas Tech at Miami tonight; Man City 2-1 Hull (Haaland 2), 3 behind Arsenal; Liverpool 2-1 Spurs, third; Barcelona 3-0 Real Sociedad, 12 straight, +11"
-   ]
   }
  ],
  "soccer": [
+  {
+   "date": "2026-12-26",
+   "notes": [
+    "UPL at break (Sport.ua Dec 24): Polissya 39 (16 GP), Shakhtar and Dynamo 32 with a game in hand, Karpaty 30, LNZ 28",
+    "Polissya would be first champion outside Dynamo/Shakhtar since Tavriya 1992; six previous outside winter leaders all failed",
+    "No Atlanta United signing, FIGC VP vote still January, Serie A idle until Jan 2",
+    "Serie B plays Dec 26-27; Catanzaro fixture not verified, no Calabria line"
+   ]
+  },
   {
    "date": "2026-12-25",
    "notes": [
@@ -890,19 +889,18 @@
     "Italy, Ukraine NT and UPL sections dropped as stale; dates kept in On deck",
     "Evening: Atalanta 2-2 Napoli (Hojlund, McTominay; Kessie pen, Krstovic); Napoli 21"
    ]
-  },
-  {
-   "date": "2026-12-19",
-   "notes": [
-    "Inter won 5-1 at Lecce Dec 18; 37 pts, 5 behind Lazio (Lazio won 6-2 at Frosinone)",
-    "Euro 2028 draw (Dec 6): Italy Group K with Bosnia, Albania, Finland, Andorra; Ukraine Group H with Greece, Hungary, Kazakhstan, Liechtenstein; starts Mar 26, 2027",
-    "Roma-Juventus is Sat Dec 19 2:45 pm ET (corrected); Catanzaro host Arezzo Dec 20",
-    "Polissya +7 at UPL winter break; Atlanta United quiet since Dunbar signing Dec 10",
-    "Evening: Milan 1-1 Como (third, 35); Roma 0-3 Juventus, Roma's third straight loss"
-   ]
   }
  ],
  "hockey": [
+  {
+   "date": "2026-12-26",
+   "notes": [
+    "No Gladiators or Rock Lobsters games Dec 24-25; Gladiators 11-16-1-1, 24 pts, 5th in South (ECHL standings Dec 26); host Savannah Dec 26",
+    "NHL.com Super 16 Dec 24: Carolina No. 1, Edmonton 2nd; Edmonton leads standings 58 pts, McDavid leads scoring with 82",
+    "Predators 19-10-8, 46 pts, wild-card position",
+    "No NHL announcement on Atlanta: no process, application accepted, vote or award"
+   ]
+  },
   {
    "date": "2026-12-25",
    "notes": [
@@ -960,19 +958,18 @@
     "Carolina 27-5-3 (57) leads; Edmonton 56",
     "Evening: Gladiators-Greenville Sunday result not posted; no NHL Atlanta news"
    ]
-  },
-  {
-   "date": "2026-12-19",
-   "notes": [
-    "Gladiators beat Greenville 4-0 Dec 18 (Haider 36-save SO), ended 5-game skid; 9-16-1-1 per ECHL standings Dec 19",
-    "Rock Lobsters won 7-4 at Quad City Dec 18 (Glukharev hat trick), ended 5-game skid; record not confirmed",
-    "No NHL announcement on Atlanta since Dec 18; no application, vote or award",
-    "Carolina 27-5-3 (57 pts) leads NHL; Nashville 18-10-7",
-    "Evening: no change; Gladiators and Rock Lobsters play tonight, NHL silent on Atlanta"
-   ]
   }
  ],
  "dolphins": [
+  {
+   "date": "2026-12-26",
+   "notes": [
+    "Final report: Savaiinaea, Anderson, Reagor out; Brents, Trey Moore questionable; Willis, Gordon, Wright, Trader no designation",
+    "Moore IR activation decision Saturday; Kingston to start at RG",
+    "Chargers out: Tre' Harris, Henley, World; Njoku, Vidal, Mickens questionable",
+    "Titans (3-11) at Raiders Sun 4:05 pm ET; Chargers at Miami 1 pm ET likely decides No. 1 pick"
+   ]
+  },
   {
    "date": "2026-12-25",
    "notes": [
@@ -1030,19 +1027,17 @@
     "Packers out: Brinson, Brooks, Cisse, Oliver",
     "Midday: inactives Gordon, Trader, Cook, Dial, Haynes; Kaytron Allen may lead rushing; Evening: lost 28-7 at Green Bay, 1-13, eighth straight loss; Willis 9/15, 110 yds, TD; still No. 1 in draft order, Titans 3-11; Chargers Dec 27"
    ]
-  },
-  {
-   "date": "2026-12-19",
-   "notes": [
-    "Still 1-12 and No. 1 in draft order; Chargers lost Thursday to fall to 2-12, Titans 2-11",
-    "At Green Bay Sun Dec 20, 1 pm ET; Willis (groin) questionable, not yet activated from IR",
-    "Gordon questionable; Trader Jr. missed Wed and Thu practice; Austin Jackson full",
-    "Week 16 vs Chargers is a draft-order showdown",
-    "Hafley: Willis starts if activated from IR by Sat 4 pm ET deadline, else McCord; Evening: Willis activated from IR Saturday, set to start at Green Bay"
-   ]
   }
  ],
  "mets": [
+  {
+   "date": "2026-12-26",
+   "notes": [
+    "No Mets moves or lockout news; day 25, talks expected in January with no date set",
+    "MLB letter item aged out of Latest; kept in context",
+    "Spring training Feb 9, Opening Day Mar 24"
+   ]
+  },
   {
    "date": "2026-12-25",
    "notes": [
@@ -1099,19 +1094,18 @@
     "Midday: no change",
     "Evening: no change"
    ]
-  },
-  {
-   "date": "2026-12-19",
-   "notes": [
-    "No lockout developments since Friday; talks resume in January, spring training Feb 9, Opening Day Mar 24",
-    "Reported (SBJ via amNY): Mets asking 40M a year for next Citi Field naming rights; Citi pays 20M through 2028",
-    "House Democrats' Dec 23 deadline for MLB team financial data still ahead",
-    "Midday: no change",
-    "Evening: no change"
-   ]
   }
  ],
  "hawks": [
+  {
+   "date": "2026-12-26",
+   "notes": [
+    "Vs Charlotte today 3:30 pm ET; Johnson, McCollum, Wiggins, Gueye, Newell, Veesaar out, Castro questionable; no Johnson reevaluation update",
+    "Hornets (11-18) without Knueppel, White, Diabate; Allen questionable",
+    "Christmas: 76ers 126-104 over Lakers, now 20-11 with Miami; Hawks 4th, 1 GB of both, 1.5 ahead of Detroit",
+    "Flemings ejection item folded into Detroit recap"
+   ]
+  },
   {
    "date": "2026-12-25",
    "notes": [
@@ -1168,16 +1162,6 @@
     "Vs OKC (14-13) Sun Dec 20, 7 pm ET; Thunder without J. Williams, Holmgren, Wallace, Sorber",
     "Seven of next eight at home; Detroit Dec 23",
     "Midday: OKC adds Caruso and Mitchell as out; Jaylin Williams questionable; Evening: vs OKC tip 7 pm ET, no lineup changes before tip"
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "notes": [
-    "Idle Friday; 16-10, 4th in East, 3 GB of Boston, half game ahead of Detroit; 1.5 GB of Miami in Southeast",
-    "Vs Orlando Sat Dec 19, 7 pm ET; Johnson, McCollum, Gueye, Newell, Veesaar out; Wiggins day-to-day",
-    "Orlando without Banchero and Wagner; OKC at home Dec 20, Detroit Dec 23",
-    "Wiggins ruled out vs Orlando; Magic 14-12, also without Isaac, Penda, Nelson",
-    "Evening: no change before tonight's Orlando game; Castro doubtful"
    ]
   }
  ]

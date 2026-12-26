@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-26T06:40:28-05:00",
- "run": "Morning",
+ "updated": "2026-12-26T12:40:36-05:00",
+ "run": "Midday",
  "tabs": {
   "top": {
-   "headline": "Russia hit Kyiv with ballistic missiles about an hour after the Christmas truce ended and Putin rejected an extension, Finland says the object it shot down Wednesday was likely a Russian cruise missile, and US markets reopen Monday with the 10y at 5.03% and a January Fed hike about 85% priced.",
+   "headline": "Russia resumed missile strikes on Kyiv within an hour of the Christmas truce ending and Zelensky warns of a bigger year-end barrage, Japan's cabinet approved a record budget with 39.5 trillion yen of new bonds, and US markets reopen Monday with the 10y at 5.03% and a January Fed hike about 85% priced.",
    "read_min": 4,
    "figures": [
     {
@@ -49,29 +49,21 @@
    ],
    "whats_new": [
     {
-     "text": "Russia fired missiles at Kyiv just after midnight Saturday, killing 1, injuring at least 13 and cutting water to the left bank; Putin rejected calls to extend the truce.",
+     "text": "Kyiv toll now 1 killed and 14 injured, 7 seriously, per Mayor Klitschko; a Zaporizhzhia apartment strike killed one man. Zelensky claims Russia is stockpiling missiles for a massive strike before year-end.",
      "refs": [
-      1,
       2
      ]
     },
     {
-     "text": "Finland's president said the object shot down over central Finland Dec 23 was highly likely a Russian Kh-101 cruise missile carrying explosives; NATO's Rutte expressed solidarity.",
+     "text": "Japan's cabinet approved the record 151.7 trillion yen budget Friday, with 39.5 trillion yen of new JGBs and defense up 44%.",
      "refs": [
-      3
+      8
      ]
     },
     {
-     "text": "Trading Economics' close snapshot matches The National's 90.80 dollar Brent settle for Thursday, settling the earlier conflict with AP's 88.22.",
+     "text": "Chip bill S. 6088 still not reported signed as of Saturday midday; no US trading since Thursday.",
      "refs": [
-      7,
-      6
-     ]
-    },
-    {
-     "text": "Added: a Dec 24 White House memorandum ordering studies of curbs on offshoring white-collar jobs, including by federal contractors.",
-     "refs": [
-      15
+      4
      ]
     }
    ],
@@ -88,8 +80,8 @@
      "heading": "World",
      "items": [
       {
-       "lead": "Russia strikes Kyiv as truce ends; Putin rejects extension",
-       "text": "Explosions hit Kyiv at about 12:05 am Saturday, an hour after the 48-hour pause expired, with a second wave two hours later; city authorities report 1 dead and at least 13 injured, and Mayor Klitschko said water was cut to the left bank and part of the right bank. Russia's Defense Ministry says it targeted Kyiv's CHP-4 power plant, and a monitoring channel counted 4 Tsirkon or Oniks and 8 Iskander-type missiles (not verified). Ukraine's General Staff counts 7,383 Russian violations during the pause and Moscow claims 3,556 Ukrainian ones, both unverified; the next 48-hour pauses are planned for Dec 31 to Jan 2 and Jan 6 to 8.",
+       "lead": "Russia strikes Kyiv as truce ends; Zelensky warns of a year-end barrage",
+       "text": "Missiles hit Kyiv from about 12:05 am Saturday, an hour after the 48-hour pause expired, killing 1 and injuring 13 to 14, and cutting water to the left bank and part of the right bank; a strike on a Zaporizhzhia apartment block killed another man. Russia's Defense Ministry says it hit a heat and power plant serving the military and that the ceasefire was overall observed (unverified). Zelensky claims Russia is stockpiling missiles for a massive strike in the last days of the year; the next 48-hour pause is planned around New Year, with AP dating it Dec 31 to Jan 2.",
        "refs": [
         1,
         2
@@ -102,7 +94,7 @@
        "refs": [
         3
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Trump says he will sign the China chip curbs",
@@ -120,11 +112,11 @@
         6,
         7
        ],
-       "new": true
+       "new": false
       },
       {
-       "lead": "Japan's record budget leans on 39.5 trillion yen of new bonds",
-       "text": "The Takaichi government's fiscal 2027 draft budget totals a record 151.7 trillion yen, funded by nearly 100 trillion yen of tax revenue and 39.5 trillion yen of new JGBs; cabinet approval was expected Friday (adoption not confirmed this run). Tokyo's December core CPI rose 3.1%, a tenth under forecast, keeping further BoJ hikes in view after the Dec 18 move to 1.50%; the 10y JGB ended Thursday at 2.724%.",
+       "lead": "Japan's cabinet approves a record budget with 39.5 trillion yen of new bonds",
+       "text": "The Takaichi cabinet approved Friday a record 151.7 trillion yen fiscal 2027 budget, up 24%, funded by 99.8 trillion yen of tax revenue and 39.5 trillion yen of new JGBs; defense rises 44% to about 12.7 trillion yen, per Bloomberg. Tokyo's December core CPI rose 3.1%, a tenth under forecast, keeping further BoJ hikes in view after the Dec 18 move to 1.50%; the 10y JGB ended Thursday at 2.724%.",
        "refs": [
         8,
         9,
@@ -171,7 +163,7 @@
        "refs": [
         15
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Dutch court bans Meta smart glasses sales",
@@ -194,10 +186,10 @@
     },
     {
      "n": 2,
-     "outlet": "The Telegraph (via Yahoo News)",
-     "title": "Russia bombards Ukraine an hour after Christmas ceasefire ends (Dec 26)",
-     "url": "https://www.yahoo.com/news/world/articles/russia-bombards-ukraine-hour-christmas-070149977.html",
-     "kind": "news"
+     "outlet": "AP (via NewsChannel 5)",
+     "title": "Russian strikes leave much of Kyiv without water, power after Christmas truce (Dec 26)",
+     "url": "https://www.newschannel5.com/politics/russia/russian-strikes-leave-much-of-kyiv-without-water-power-after-christmas-truce",
+     "kind": "wire"
     },
     {
      "n": 3,
@@ -236,9 +228,9 @@
     },
     {
      "n": 8,
-     "outlet": "Anadolu Agency",
-     "title": "Japan unveils record $938.5B initial budget for fiscal 2027 (Dec 23)",
-     "url": "https://aa.com.tr/en/economy/japan-unveils-record-9385b-initial-budget-for-fiscal-2027/4168090",
+     "outlet": "Taipei Times (Bloomberg)",
+     "title": "Japanese Cabinet approves record US$937bn budget (Dec 26)",
+     "url": "https://www.taipeitimes.com/News/front/archives/2026/12/26/2003870113",
      "kind": "news"
     },
     {
@@ -300,7 +292,7 @@
    ]
   },
   "markets": {
-   "headline": "US markets reopen Monday Dec 28 with the 10y at 5.03% (Thursday close) and a January hike about 85% priced, into 183 billion dollars of 2s, 5s and 7s and Wednesday's FOMC minutes; Brent settled at 90.80 dollars Thursday and Japan's record budget adds 39.5 trillion yen of new JGBs.",
+   "headline": "US markets reopen Monday Dec 28 with the 10y at 5.03% (Thursday close) and a January hike about 85% priced, into 183 billion dollars of 2s, 5s and 7s and Wednesday's FOMC minutes; Japan's cabinet approved a record budget with 39.5 trillion yen of new JGBs, and Brent settled at 90.80 dollars Thursday.",
    "read_min": 4,
    "figures": [
     {
@@ -394,23 +386,21 @@
    ],
    "whats_new": [
     {
-     "text": "No US trading since the last update. Trading Economics' Thursday close snapshot (Brent 90.80, WTI 80.93, 10y 5.031%) matches The National's settles, resolving the conflict with AP's lower oil quotes.",
-     "refs": [
-      1,
-      10
-     ]
-    },
-    {
-     "text": "Japan's fiscal 2027 draft budget is a record 151.7 trillion yen with 39.5 trillion yen of new JGBs; cabinet approval was expected Friday but is not confirmed here.",
+     "text": "Japan's cabinet approved the 151.7 trillion yen fiscal 2027 budget Friday, keeping new JGB issuance at 39.5 trillion yen; defense spending rises 44%.",
      "refs": [
       8
      ]
     },
     {
-     "text": "Geopolitics over the weekend: Russia struck Kyiv's grid within an hour of the truce ending, and Finland says it shot down a likely Russian cruise missile Dec 23.",
+     "text": "No US trading since the last update; levels below are Thursday closes.",
      "refs": [
-      15,
-      16
+      1
+     ]
+    },
+    {
+     "text": "Weekend risk: Russia resumed strikes on Kyiv after the truce, and Zelensky claims Moscow is stockpiling missiles for a massive strike before year-end.",
+     "refs": [
+      15
      ]
     }
    ],
@@ -466,8 +456,8 @@
      "heading": "Europe & Japan rates",
      "items": [
       {
-       "lead": "Japan's record budget: 39.5 trillion yen of new JGBs",
-       "text": "The fiscal 2027 draft budget totals a record 151.7 trillion yen, up from 122.3 trillion, funded by nearly 100 trillion yen of tax revenue and 39.5 trillion yen of new bonds; the cabinet was expected to approve it Friday. The 10y JGB ended Thursday at 2.724%. Tokyo's December core CPI rose 3.1% y/y, a tenth under forecast, supporting further hikes after the Dec 18 move to 1.50% without adding urgency; the BoJ's Summary of Opinions from that meeting is due this week.",
+       "lead": "Japan's cabinet approves record budget: 39.5 trillion yen of new JGBs",
+       "text": "The cabinet approved Friday a record 151.7 trillion yen fiscal 2027 budget, up 24%, funded by 99.8 trillion yen of tax revenue and 39.5 trillion yen of new bonds, with defense up 44% to about 12.7 trillion yen, per Bloomberg; it now goes to the Diet. The 10y JGB ended Thursday at 2.724%. Tokyo's December core CPI rose 3.1% y/y, a tenth under forecast, supporting further hikes after the Dec 18 move to 1.50% without adding urgency; the BoJ's Summary of Opinions from that meeting is due this week.",
        "refs": [
         8,
         1,
@@ -495,7 +485,7 @@
         10,
         1
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Chip bill: Trump says he will sign; S&P two winning weeks",
@@ -530,7 +520,7 @@
         4,
         15
        ],
-       "new": true
+       "new": false
       }
      ]
     }
@@ -587,9 +577,9 @@
     },
     {
      "n": 8,
-     "outlet": "Anadolu Agency",
-     "title": "Japan unveils record $938.5B initial budget for fiscal 2027 (Dec 23)",
-     "url": "https://aa.com.tr/en/economy/japan-unveils-record-9385b-initial-budget-for-fiscal-2027/4168090",
+     "outlet": "Taipei Times (Bloomberg)",
+     "title": "Japanese Cabinet approves record US$937bn budget (Dec 26)",
+     "url": "https://www.taipeitimes.com/News/front/archives/2026/12/26/2003870113",
      "kind": "news"
     },
     {
@@ -636,16 +626,9 @@
     },
     {
      "n": 15,
-     "outlet": "Kyiv Post",
-     "title": "Russia Attacks Kyiv Shortly After Ceasefire Ended (Dec 26)",
-     "url": "https://www.kyivpost.com/post/94002",
-     "kind": "news"
-    },
-    {
-     "n": 16,
-     "outlet": "AP (via PBS NewsHour)",
-     "title": "Finnish president says it's 'highly likely' downed object was a Russian cruise missile (Dec 25)",
-     "url": "https://www.pbs.org/newshour/world/finnish-president-says-its-highly-likley-downed-object-was-a-russian-cruise-missile",
+     "outlet": "AP (via NewsChannel 5)",
+     "title": "Russian strikes leave much of Kyiv without water, power after Christmas truce (Dec 26)",
+     "url": "https://www.newschannel5.com/politics/russia/russian-strikes-leave-much-of-kyiv-without-water-power-after-christmas-truce",
      "kind": "wire"
     }
    ]
@@ -1480,20 +1463,13 @@
    ],
    "whats_new": [
     {
-     "text": "No new model releases found Dec 23 to 26 and no step change this week; Gemini Helium and Meta's Muse Glimmer 1.5 (both Dec 18) aged out of Shipped.",
+     "text": "No new model releases or independent evaluations found since the morning run; no step change this week.",
      "refs": [
-      17
+      12
      ]
     },
     {
-     "text": "Added to Measured: Artificial Analysis's AA-InboxBench (Dec 21) and VIALS-AA v2 life sciences test (Dec 22), not covered before; GPT-6.3 Astra leads the inbox test and the top four lab-data scores sit within 2 points.",
-     "refs": [
-      12,
-      13
-     ]
-    },
-    {
-     "text": "No report of Trump formally signing S. 6088 as of Saturday morning; the Jan 1 deadline stands.",
+     "text": "S. 6088 still not reported signed as of Saturday midday; Trump repeated at Mar-a-Lago on Dec 24 that he would sign it, and it becomes law Jan 1 if he takes no action.",
      "refs": [
       3,
       21
@@ -1550,7 +1526,7 @@
        "refs": [
         12
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "VIALS-AA v2: top four within 2 points on reading lab data",
@@ -1558,7 +1534,7 @@
        "refs": [
         13
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "DeepRSI v1.1: Claude Opus 5.6 leads a 48-hour ML research test, with widespread rule-breaking",
@@ -1590,7 +1566,7 @@
         12,
         2
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -2313,7 +2289,7 @@
    ]
   },
   "ukraine": {
-   "headline": "Russia hit Kyiv with missiles about an hour after the Christmas truce expired, killing one, injuring 13 and cutting water to the left bank; Moscow says it struck a heat and power plant, ISW's newest assessment confirms no front-line change during the pause, and the next 48-hour pause is due around New Year.",
+   "headline": "Russia hit Kyiv with missiles about an hour after the Christmas truce expired, killing one and injuring 14, and struck a Zaporizhzhia apartment block; Zelensky claims Moscow is stockpiling missiles for a massive year-end strike, ISW's newest assessment confirms no front-line change during the pause, and the next 48-hour pause is due around New Year.",
    "read_min": 4,
    "figures": [
     {
@@ -2359,8 +2335,8 @@
     {
      "label": "Kyiv strike after truce",
      "value": "1 killed",
-     "change": "13 injured, per Kyiv City Military Administration",
-     "ref": 6,
+     "change": "14 injured, 7 seriously, per Mayor Klitschko",
+     "ref": 12,
      "icon": "trend_up",
      "accent": "alert"
     },
@@ -2376,48 +2352,41 @@
      "label": "Russian dead named (Mediazona/BBC)",
      "value": "300,131",
      "change": "as of Dec 18; ~158,000 at end-2025",
-     "ref": 12,
+     "ref": 11,
      "icon": "person",
      "accent": "alert"
     }
    ],
    "whats_new": [
     {
-     "text": "Kyiv toll from the strikes that began about an hour after the truce: 1 killed, 13 injured; the left bank and parts of the right bank lost water, per Mayor Klitschko.",
+     "text": "Kyiv toll revised to 1 killed and 14 injured, 7 seriously, per Mayor Klitschko; drone debris injured another woman Saturday.",
      "refs": [
-      6,
-      9
+      12,
+      13
      ]
     },
     {
-     "text": "Russia's Defense Ministry claims it hit a Kyiv combined heat and power plant it says supplies the military (unverified); Ukraine's Air Force counts ballistic missiles and 73 drones overnight, 56 downed.",
+     "text": "Zaporizhzhia: an apartment strike killed one man and injured at least four.",
      "refs": [
-      10,
-      8
+      13
      ]
     },
     {
-     "text": "Ukraine's grid operator reports outages in Volyn, Zhytomyr and Zaporizhzhia regions; buildings were damaged in Vinnytsia and Ternopil.",
+     "text": "Zelensky claims Russia is stockpiling missiles for a massive strike in the final days of the year; Russia's MoD says the truce was overall observed.",
      "refs": [
-      7,
-      6
+      13
      ]
     },
     {
-     "text": "ISW's Dec 24 assessment, its last before a one-day break, found no confirmed advance by either side during the truce; there is no Dec 25 edition.",
+     "text": "Reported drone attack on Perm, possibly at its gunpowder plant, unconfirmed by Russian officials; Ryabkov ties any strategic stability talks with the US to progress in US mediation.",
      "refs": [
-      2
+      12
      ]
     },
     {
-     "text": "Finland is investigating a suspected Russian military aircraft violation of its airspace off Porvoo on the evening of Dec 25.",
+     "text": "No new ISW assessment since Dec 24 and no DeepState change since the morning run.",
      "refs": [
-      10
-     ]
-    },
-    {
-     "text": "DeepState Dec 26: occupied area unchanged; Russia's 7-day gain falls to 11.3 km2 against Ukraine's 85.9.",
-     "refs": [
+      2,
       1
      ]
     }
@@ -2435,20 +2404,22 @@
      "heading": "Strikes and the air war",
      "items": [
       {
-       "lead": "Kyiv hit within an hour of the truce: 1 dead, 13 injured",
-       "text": "Explosions began at about 12:05 am Dec 26 and a second wave followed after 2 am. The Kyiv City Military Administration reports 1 killed and at least 13 injured; a five-story apartment building in the Desnianskyi district was damaged, and Mayor Klitschko said a hit on an infrastructure facility cut water to the left bank and parts of the right bank. Russia's MoD claims it struck Kyiv's CHP-4 heat and power plant, which it says supplies the military (unverified). A monitoring channel cited by Kyiv Post claims 4 Tsirkon/Oniks and 8 Iskander-M missiles from Kursk and Bryansk oblasts; not officially confirmed.",
+       "lead": "Kyiv hit within an hour of the truce: 1 dead, 14 injured",
+       "text": "Explosions began at about 12:05 am Dec 26 and a second wave followed after 2 am. Mayor Klitschko reports 1 dead and 14 injured, 7 seriously, after a strike on a road in the Dniprovskyi district, and a hit on an infrastructure facility cut water to the left bank and parts of the right bank; drone debris injured another woman later Saturday. Russia's MoD claims it struck Kyiv's CHP-4 heat and power plant, which it says supplies the military (unverified). A monitoring channel cited by Kyiv Post claims 4 Tsirkon/Oniks and 8 Iskander-M missiles; not officially confirmed.",
        "refs": [
-        6,
-        9
+        12,
+        13,
+        6
        ],
        "new": true
       },
       {
        "lead": "Nationwide: ballistic missiles and 73 drones overnight",
-       "text": "Ukraine's Air Force says Russia fired Iskander-M, S-400 and KN-23 ballistic missiles (no count given) and 73 drones between 11 pm Dec 25 and 8:30 am Dec 26, claiming 56 drones downed or suppressed and hits at 8 locations. The state grid operator reports outages in Volyn, Zhytomyr and Zaporizhzhia regions. Regional officials report buildings and at least 15 cars damaged in Vinnytsia, a woman injured in Ternopil and a fire in Dnipropetrovsk Oblast.",
+       "text": "Ukraine's Air Force says Russia fired Iskander-M, S-400 and KN-23 ballistic missiles (no count given) and 73 drones between 11 pm Dec 25 and 8:30 am Dec 26, claiming 56 drones downed. A strike on a nine-story apartment building in Zaporizhzhia killed one man and injured at least four; outages hit Volyn, Zhytomyr and Zaporizhzhia regions, and Vinnytsia and Ternopil reported damage and an injury. Russia's MoD claims 87 Ukrainian drones downed overnight; Ukrainian media report a drone attack on Perm, possibly at its gunpowder plant, which Russian officials have not confirmed.",
        "refs": [
         8,
-        6
+        13,
+        12
        ],
        "new": true
       },
@@ -2456,9 +2427,9 @@
        "lead": "Finland: suspected Russian aircraft incursion, after a downed missile",
        "text": "Defense Minister Antti Hakkanen says a Russian military aircraft is suspected of violating Finnish airspace over the Gulf of Finland off Porvoo on the evening of Dec 25, and an investigation has begun. It comes two days after a Finnish F-18 shot down an object President Stubb says was highly likely a Russian cruise missile carrying explosives; he said there is no reason so far to think that was deliberate.",
        "refs": [
-        10
+        9
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -2467,18 +2438,20 @@
      "items": [
       {
        "lead": "Truce over, with dueling violation counts",
-       "text": "The 48-hour pause ended at 11:01 pm Kyiv time Dec 25. Ukraine's General Staff claims 7,383 Russian violations over the two days; Russia's MoD claims 3,210 Ukrainian violations in the final 24 hours, including one attack and six attempts to advance. Neither is verified. The US military said both sides halted major long-range strikes during the pause. ISW notes a 20 to 40 km gray zone along a roughly 2,500 km front makes any ceasefire hard to hold.",
+       "text": "The 48-hour pause ended at 11:01 pm Kyiv time Dec 25. Ukraine's General Staff claims 7,383 Russian violations over the two days; Russia's MoD claims 3,210 Ukrainian violations in the final 24 hours, including one attack and six attempts to advance. Neither is verified; Russia's MoD says the ceasefire was overall observed. The US military said both sides halted major long-range strikes during the pause. ISW notes a 20 to 40 km gray zone along a roughly 2,500 km front makes any ceasefire hard to hold.",
        "refs": [
         7,
-        2
+        2,
+        13
        ],
        "new": true
       },
       {
-       "lead": "No extension; two more pauses, then talks after New Year",
-       "text": "The Kremlin rejected Zelensky's call to extend the pause through Jan 8, and Putin said Moscow had received no proposal beyond three two-day pauses; ISW assesses separate pauses give Russia time to regroup. Wire reports date the next two Dec 31 to Jan 2 and Jan 6 to 8, while earlier reports gave a start of 11:01 pm Kyiv time Dec 30, so exact timing is unsettled. Per ISW, Putin repeated demands that Ukraine leave the parts of Donetsk, Luhansk, Zaporizhzhia and Kherson oblasts it holds and that Russia keep a security zone in northern Ukraine.",
+       "lead": "No extension; Zelensky warns of a year-end barrage",
+       "text": "The Kremlin rejected Zelensky's call to extend the pause through Jan 8, and Putin said Moscow had received no proposal beyond three two-day pauses; ISW assesses separate pauses give Russia time to regroup. Zelensky now claims Russia is stockpiling missiles for a massive strike in the last days of the year and asked the US to do more to prevent escalation. AP dates the next pauses Dec 31 to Jan 2 and Jan 6 to 8, ABC Dec 30 to Jan 1 and Jan 5 to 7, so exact timing is unsettled. Russia's Ryabkov said conditions for resuming strategic stability talks with the US do not exist yet and depend on progress in US mediation.",
        "refs": [
-        7,
+        13,
+        12,
         2
        ],
        "new": true
@@ -2494,7 +2467,7 @@
        "refs": [
         2
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "DeepState: Ukraine still out-gaining Russia",
@@ -2503,7 +2476,7 @@
         1,
         2
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Lyman: Ukraine holds the initiative, Russia brings in drone units",
@@ -2512,7 +2485,7 @@
         4,
         2
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "East of Sloviansk: small-group assaults before year-end",
@@ -2520,7 +2493,7 @@
        "refs": [
         2
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Orikhiv: armored assault timed to the truce",
@@ -2549,10 +2522,10 @@
        "lead": "Russia's oil and gas revenue at a six-year low",
        "text": "By Reuters calculations, Russia's oil and gas budget revenue fell 6% in 2026 to about 7.94 trillion rubles (about 96 billion dollars), the lowest since 2020 and nearly 1 trillion short of plan, despite a 29% rise in the tax price of Russian crude. Fuel-damper payments to refiners are expected at a record 2.24 trillion rubles, oil output is forecast down 3% to a 17-year low, and Ukrainian drone strikes have knocked out refining capacity. ISW cites the figures in its Dec 24 assessment.",
        "refs": [
-        11,
+        10,
         2
        ],
-       "new": true
+       "new": false
       }
      ]
     }
@@ -2616,35 +2589,42 @@
     },
     {
      "n": 9,
-     "outlet": "Kyiv Independent",
-     "title": "1 killed, 13 injured in Kyiv after Russia attacks energy infrastructure shortly after Christmas ceasefire ends (Dec 26)",
-     "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
-     "kind": "news"
-    },
-    {
-     "n": 10,
      "outlet": "AP (via Boston Globe)",
      "title": "Russia hits Kyiv after Christmas truce ends. Finland probes suspected Russian airspace breach. (Dec 26)",
      "url": "https://www.bostonglobe.com/2026/12/26/world/russia-ukraine-christmas-truce-ends-airspace-breach-finland/",
      "kind": "wire"
     },
     {
-     "n": 11,
+     "n": 10,
      "outlet": "OilPrice.com (Reuters calculations)",
      "title": "Russia's Oil Revenue Heads for Six-Year Low Despite Price Surge (Dec 23)",
      "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Oil-Revenue-Heads-for-Six-Year-Low-Despite-Price-Surge.html",
      "kind": "news"
     },
     {
-     "n": 12,
+     "n": 11,
      "outlet": "Meduza",
      "title": "Journalists identify more than 300,000 Russian soldiers killed in the war in Ukraine (Dec 18)",
      "url": "https://meduza.io/en/news/2026/12/18/journalists-identify-more-than-300-000-russian-soldiers-killed-in-the-war-in-ukraine",
      "kind": "news"
+    },
+    {
+     "n": 12,
+     "outlet": "ABC News",
+     "title": "Russian strikes kill at least 2, injure 20 in Ukraine after Christmas ceasefire expires (Dec 26)",
+     "url": "https://abcnews.com/International/russian-strikes-kill-2-injure-20-ukraine-after/story?id=139184448",
+     "kind": "news"
+    },
+    {
+     "n": 13,
+     "outlet": "AP (via NewsChannel 5)",
+     "title": "Russian strikes leave much of Kyiv without water, power after Christmas truce (Dec 26)",
+     "url": "https://www.newschannel5.com/politics/russia/russian-strikes-leave-much-of-kyiv-without-water-power-after-christmas-truce",
+     "kind": "wire"
     }
    ],
    "map": {
-    "as_of": "per ISW Dec 24 (no Dec 25 edition); DeepState Dec 26; Ukrainian officials Dec 26",
+    "as_of": "per ISW Dec 24 (no Dec 25 edition); DeepState Dec 26; Ukrainian officials and wires Dec 26 midday",
     "hotspots": [
      {
       "name": "Kyiv",
@@ -2652,10 +2632,10 @@
       "lon": 30.52,
       "level": 3,
       "type": "strike",
-      "note": "Missiles from 12:05 am Dec 26, about an hour after the truce ended: 1 killed, 13 injured, water cut to the left bank and parts of the right bank (city officials). Russia's MoD claims it hit CHP-4, unverified.",
+      "note": "Missiles from 12:05 am Dec 26, about an hour after the truce ended: 1 killed, 14 injured (7 seriously), water cut to the left bank and parts of the right bank (city officials). Russia's MoD claims it hit CHP-4, unverified. Zelensky warns of a larger strike before year-end.",
       "refs": [
-       6,
-       9
+       12,
+       13
       ],
       "new": true
      },
@@ -2695,7 +2675,7 @@
       "refs": [
        2
       ],
-      "new": true
+      "new": false
      },
      {
       "name": "Orikhiv",
@@ -2720,7 +2700,7 @@
       "refs": [
        6
       ],
-      "new": true
+      "new": false
      },
      {
       "name": "Vovchansk",
@@ -2732,7 +2712,7 @@
       "refs": [
        2
       ],
-      "new": true
+      "new": false
      },
      {
       "name": "Kupiansk",
@@ -2745,6 +2725,19 @@
        2
       ],
       "new": false
+     },
+     {
+      "name": "Zaporizhzhia",
+      "lat": 47.84,
+      "lon": 35.14,
+      "level": 1,
+      "type": "strike",
+      "note": "A post-truce strike on a nine-story apartment building killed one man and injured at least four, per the regional governor; regional power outages reported.",
+      "refs": [
+       13,
+       12
+      ],
+      "new": true
      }
     ]
    }
@@ -4596,22 +4589,9 @@
    ],
    "whats_new": [
     {
-     "text": "Final injury report: Savaiinaea (ankle), Anderson (neck) and Reagor (groin) are out; Brents (knee) and Moore (ankle) are questionable; Willis, Ollie Gordon II, Jaylen Wright and Dante Trader Jr. carry no designation.",
-     "refs": [
-      13,
-      14
-     ]
-    },
-    {
-     "text": "Miami decides Saturday whether to activate Moore from injured reserve; Jarrett Kingston is in line to start at right guard.",
+     "text": "No change since the morning run; Miami's decision on activating Trey Moore from injured reserve had not been reported by midday.",
      "refs": [
       14
-     ]
-    },
-    {
-     "text": "Chargers ruled out WR Tre' Harris, LB Daiyan Henley and T Isaiah World; TE David Njoku, RB Kimani Vidal and S RJ Mickens are questionable.",
-     "refs": [
-      10
      ]
     }
    ],
@@ -4648,7 +4628,7 @@
         13,
         14
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Chargers' injury list",
@@ -4656,7 +4636,7 @@
        "refs": [
         10
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Last game: Packers 28, Dolphins 7",
@@ -4679,7 +4659,7 @@
         8,
         9
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Willis or McCord in 2027?",
@@ -4711,7 +4691,7 @@
         14,
         1
        ],
-       "new": true
+       "new": false
       }
      ]
     }
@@ -5101,7 +5081,7 @@
    ],
    "whats_new": [
     {
-     "text": "No Mets moves or lockout news since Christmas Eve; NBC Sports' lockout tracker has no entry after Dec 21.",
+     "text": "No change: no Mets moves or lockout news on day 25.",
      "refs": [
       10
      ]
@@ -5485,22 +5465,10 @@
    ],
    "whats_new": [
     {
-     "text": "Atlanta ruled out Johnson, McCollum, Wiggins, Mouhamed Gueye, Asa Newell and Henri Veesaar for Charlotte; two-way big Rafael Castro is questionable, and there is still no reevaluation update on Johnson.",
-     "refs": [
-      16
-     ]
-    },
-    {
-     "text": "Charlotte added Coby White (groin) to Knueppel and Diabate as out; Grayson Allen (knee) is questionable.",
-     "refs": [
-      17
-     ]
-    },
-    {
-     "text": "Philadelphia beat the Lakers 126-104 on Christmas to reach 20-11, level with Miami and a game ahead of Atlanta.",
+     "text": "No change before today's 3:30 pm ET tip; both teams' injury lists stand as reported this morning.",
      "refs": [
       15,
-      4
+      16
      ]
     }
    ],
@@ -5522,7 +5490,7 @@
        "refs": [
         4
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -5533,19 +5501,19 @@
        "lead": "Today: Charlotte, short-handed but hot",
        "text": "The Hornets are 11-18 and 3-9 on the road but have won four of five, beating the Clippers, Thunder, 76ers and, on Wednesday, Orlando 129-114. They will be without rookie Kon Knueppel (hamstring), Coby White (groin) and Moussa Diabate (concussion), with Grayson Allen questionable.",
        "refs": [
-        17,
+        16,
         14
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Same injury list for Atlanta",
        "text": "Johnson (left ankle, hurt Dec 12 at Portland), McCollum (left calf, last played Nov 15) and Wiggins (Achilles tendinitis) sit again, along with Gueye (foot fracture), Newell (toe surgery) and Veesaar (torn ACL, out for the season). Atlanta is 3-2 since Johnson went down.",
        "refs": [
-        16,
-        17
+        15,
+        16
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Last game: Hawks 129, Pistons 102",
@@ -5706,20 +5674,13 @@
     },
     {
      "n": 15,
-     "outlet": "NBA.com",
-     "title": "NBA Christmas Day 2026 schedule and scores",
-     "url": "https://www.nba.com/christmas?lid=3pqnyqaps9n7",
-     "kind": "primary"
-    },
-    {
-     "n": 16,
      "outlet": "Yahoo Sports",
      "title": "Hawks Rule Out Jalen Johnson, CJ McCollum Again vs. Hornets (Dec 26)",
      "url": "https://sports.yahoo.com/nba/articles/hawks-rule-jalen-johnson-cj-004328355.html",
      "kind": "news"
     },
     {
-     "n": 17,
+     "n": 16,
      "outlet": "At The Hive (SB Nation)",
      "title": "Charlotte Hornets vs Atlanta Hawks: Game 30 preview and discussion (Dec 26)",
      "url": "https://atthehive.com/charlotte-hornets-vs-atlanta-hawks-game-30-preview-and-discussion/",
@@ -5731,7 +5692,7 @@
     "as_of": "ESPN depth chart; injuries per Hawks' Dec 26 report for Charlotte and ESPN injury page",
     "refs": [
      11,
-     16,
+     15,
      12
     ],
     "note": "The usual starting five, then the bench players who get minutes. Coach: Quin Snyder.",
@@ -5772,7 +5733,7 @@
         "status": "out",
         "refs": [
          7,
-         16
+         15
         ]
        },
        {
@@ -5834,7 +5795,7 @@
         "note": "Bench scorer; left Achilles tendinitis, out since Dec 17, out again vs Charlotte",
         "status": "out",
         "refs": [
-         16
+         15
         ]
        },
        {
@@ -5843,7 +5804,7 @@
         "note": "Veteran scorer; left calf strain, last played Nov 15, out again vs Charlotte",
         "status": "out",
         "refs": [
-         16,
+         15,
          12
         ]
        },
@@ -5852,7 +5813,7 @@
         "name": "Mouhamed Gueye",
         "status": "out",
         "refs": [
-         16
+         15
         ],
         "note": "Left foot fracture"
        },

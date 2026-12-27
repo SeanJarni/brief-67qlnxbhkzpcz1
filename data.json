@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-26T18:40:31-05:00",
- "run": "Evening",
+ "updated": "2026-12-27T06:40:33-05:00",
+ "run": "Morning",
  "tabs": {
   "top": {
-   "headline": "Russia followed its post-truce missile strike on Kyiv with a daytime wave of 187 drones Saturday and Zelensky warns of a bigger year-end barrage, Japan's cabinet approved a record budget with 39.5 trillion yen of new bonds, and US markets reopen Monday with the 10y at 5.03% and a January Fed hike about 85% priced.",
+   "headline": "Russia kept striking Ukraine after the truce, killing 4 and injuring 12 overnight per Zelensky, who warns of a massive attack before the next 48-hour pause; US markets reopen Monday with the 10y at 5.03%, a January Fed hike about 85% priced, 183 billion dollars of 2s, 5s and 7s to sell and FOMC minutes Wednesday.",
    "read_min": 4,
    "figures": [
     {
      "label": "UST 10y",
      "value": "5.03%",
      "change": "Thu Dec 24 close (5.031); markets shut Fri",
-     "ref": 7,
+     "ref": 6,
      "icon": "chart",
      "accent": "neutral"
     },
@@ -18,7 +18,7 @@
      "label": "Brent",
      "value": "$90.80",
      "change": "Thu Dec 24 settle; no trade Fri",
-     "ref": 6,
+     "ref": 5,
      "icon": "drop",
      "accent": "neutral"
     },
@@ -26,7 +26,7 @@
      "label": "S&P 500",
      "value": "7,430.93",
      "change": "+0.71% Thu; about 5% below Oct 6 record",
-     "ref": 11,
+     "ref": 10,
      "icon": "trend_up",
      "accent": "up"
     },
@@ -34,40 +34,52 @@
      "label": "Jan Fed hike odds",
      "value": "85%",
      "change": "CME FedWatch, Dec 23; core PCE 3.4% y/y",
-     "ref": 10,
+     "ref": 9,
      "icon": "chart",
      "accent": "alert"
     },
     {
      "label": "Next Ukraine pause",
-     "value": "Dec 31",
-     "change": "48 h, Dec 31 to Jan 2 per Kyiv Post; then Jan 6 to 8",
-     "ref": 1,
+     "value": "Dec 30-31",
+     "change": "48 h; start reported as Dec 30 (Benzinga) or Dec 31 (AP); Orthodox Christmas pause from Jan 5 or 6",
+     "ref": 15,
      "icon": "calendar",
      "accent": "primary"
     }
    ],
    "whats_new": [
     {
-     "text": "Russia sent 187 attack drones at Ukraine in daylight Saturday after the overnight strike on Kyiv; Ukraine's Air Force claims 146 downed or jammed, and aerial bombs killed two in Sloviansk.",
+     "text": "Zelensky says Russian strikes overnight and Sunday morning killed 4 and injured 12, and that Russia fired more than 1,750 drones, nearly 1,000 guided bombs and 87 missiles in the past week.",
      "refs": [
-      17,
-      2
+      14
      ]
     },
     {
-     "text": "Chip bill S. 6088 still not reported signed as of Saturday evening; no market has traded since Thursday.",
+     "text": "Credit: FRED's Dec 23 prints show the US HY OAS at 355 bp, 3 bp tighter on the day, near the year's tights.",
      "refs": [
-      4
+      17
+     ]
+    },
+    {
+     "text": "Added: Anglo American's Los Bronces copper mine in Chile stays shut for 15 business days from Dec 24 after acid spills; LME copper rose 1.2% that day.",
+     "refs": [
+      18,
+      19
+     ]
+    },
+    {
+     "text": "Dropped: the Dutch Meta smart-glasses ban (no new development). Chip bill S. 6088 still not reported signed as of Sunday morning.",
+     "refs": [
+      3
      ]
     }
    ],
    "context": {
-    "text": "The week ran on sticky inflation and supply shocks: November core PCE at 3.4% pushed the 10y back above 5% and kept a January Fed hike near 85% priced. Attacks on shipping from Hormuz to Basra lifted Brent to nearly 94 dollars Tuesday before it settled at 90.80 Thursday. Congress sent Trump the China chip curbs, which he says he will sign, a day after the US-China truce was extended to July 2027, and Ukraine's first 48-hour holiday pause held against long-range strikes until Russia resumed them within an hour of its end.",
+    "text": "The week ran on sticky inflation and supply shocks: November core PCE at 3.4% pushed the 10y back above 5% and kept a January Fed hike near 85% priced, while credit spreads held near the tights. Attacks on shipping from Hormuz to the northern Gulf lifted Brent to nearly 94 dollars Tuesday before it settled at 90.80 Thursday. Congress sent Trump the China chip curbs a day before the US-China truce was extended to July 2027, and Ukraine's first holiday pause held against long-range strikes until Russia resumed them within an hour of its end.",
     "refs": [
-     10,
-     6,
-     4
+     9,
+     5,
+     3
     ]
    },
    "sections": [
@@ -75,48 +87,48 @@
      "heading": "World",
      "items": [
       {
-       "lead": "Russia strikes Kyiv as truce ends, then sends 187 drones by day",
-       "text": "Missiles hit Kyiv from about 12:05 am Saturday, an hour after the 48-hour pause expired, killing 1 and injuring 13 to 14 and cutting water to the left bank and part of the right bank; strikes also killed a man in Zaporizhzhia and, with aerial bombs, two people in Sloviansk. Ukraine's Air Force says Russia then launched 187 attack drones between 7 am and 6:30 pm and claims 146 downed or jammed, with hits at 22 locations. Russia's Defense Ministry says the ceasefire was overall observed (unverified); Zelensky claims Russia is stockpiling missiles for a massive strike in the last days of the year, and the next 48-hour pause is planned for Dec 31 to Jan 2, per AP.",
+       "lead": "Russia keeps striking after the truce; Zelensky warns of a massive New Year attack",
+       "text": "Zelensky says strikes overnight and Sunday morning killed 4 people and injured 12, hitting energy sites and homes in eight regions from Zaporizhzhia to Volyn and partly destroying a Red Cross warehouse in Odesa region; he says Russia fired more than 1,750 attack drones, nearly 1,000 guided bombs and 87 missiles in the past week (Ukrainian figures). He says intelligence shows Moscow preparing a massive strike before New Year, accuses it of using North Korean ballistic missiles on a Kyiv power plant Saturday, and names PAC-2 and PAC-3 Patriot interceptors as the most urgent need. The next 48-hour pause starts Dec 30 per Benzinga or Dec 31 per AP; Krasnodar's governor says Ukrainian drones damaged three apartment buildings in Novorossiysk.",
        "refs": [
-        1,
-        2,
-        17
+        14,
+        15,
+        1
        ],
        "new": true
       },
       {
        "lead": "Finland says it downed a likely Russian cruise missile",
-       "text": "President Stubb said the object Finnish jets shot down over central Finland on Dec 23, after it crossed the eastern border, was highly likely a Kh-101 cruise missile carrying explosives, a type with a warhead of about 450 kg. He said there was no reason so far to see a deliberate act against Finland; Helsinki summoned Russia's ambassador and NATO's Rutte called it another dangerous incident from Russia's war. It is a rare case of a Russian missile shot down over NATO territory.",
+       "text": "President Stubb said the object Finnish jets shot down over central Finland on Dec 23, after it crossed the eastern border, was highly likely a Kh-101 cruise missile carrying explosives, and that there was no reason so far to see a deliberate act; Finland is also probing a suspected Russian military aircraft incursion off Porvoo on Christmas evening. Helsinki summoned Russia's ambassador, and NATO's Rutte called it another dangerous incident from Russia's war; it is a rare case of a Russian missile downed over NATO territory.",
        "refs": [
-        3
+        2
        ],
        "new": false
       },
       {
-       "lead": "Trump says he will sign the China chip curbs",
-       "text": "Trump told NBC Thursday that the unanimously passed bill 'can cause lots of problems' but he will sign it and not veto it; if he does nothing it becomes law Jan 1 without his signature, per Reuters. It requires congressional notice of advanced-chip export licenses and pushes allies not to sell chipmaking tools to China, which has promised resolute countermeasures a day after the trade truce was extended to July 2027.",
+       "lead": "China chip curbs: law by Jan 1 unless vetoed",
+       "text": "Trump told NBC on Dec 24 that the unanimously passed bill 'can cause lots of problems' but he will sign it and not veto it; no signing had been reported by Sunday morning, and if he does nothing it becomes law Jan 1 without his signature, per Reuters. It requires congressional notice of advanced-chip export licenses and pushes allies not to sell chipmaking tools to China, which has promised resolute countermeasures; the US-China tariff truce was extended to July 2027 the day after Congress passed it.",
        "refs": [
-        4,
+        3,
+        4
+       ],
+       "new": false
+      },
+      {
+       "lead": "Gulf: tanker hit off Saudi Arabia, Iran claims mine strikes",
+       "text": "An unknown projectile hit a tanker 66 nautical miles northeast of Jubail, Saudi Arabia, on Dec 25, starting a fire that was put out with the crew safe, per UKMTO; no one claimed it. The same day Iran's IRGC navy said two tankers it accuses of smuggling hit naval mines east of Hormuz, unverified, a day after a projectile struck the Al Tarf off Oman, injuring three crew with two missing. AFP counts more than 200 attacks on ships in and around Hormuz since Feb 28; Brent settled at 90.80 dollars Thursday, below Tuesday's near-94 high.",
+       "refs": [
+        16,
         5
        ],
-       "new": false
-      },
-      {
-       "lead": "Gulf attacks continue; Brent settled 90.80 dollars Thursday",
-       "text": "A projectile hit the tanker Al Tarf at anchor off Shinas, Oman, on Dec 24, injuring three Indian seafarers with two reported missing. The IMO counts 183 incidents in Hormuz since March 1 and Kpler puts flows at 11.9 million barrels a day in the week to Dec 22, about 70% of prewar. Brent settled at 90.80 dollars (+0.9% on the week) and WTI at 80.93, below Tuesday's near-94 high.",
-       "refs": [
-        6,
-        7
-       ],
-       "new": false
+       "new": true
       },
       {
        "lead": "Japan's cabinet approves a record budget with 39.5 trillion yen of new bonds",
        "text": "The Takaichi cabinet approved Friday a record 151.7 trillion yen fiscal 2027 budget, up 24%, funded by 99.8 trillion yen of tax revenue and 39.5 trillion yen of new JGBs; defense rises 44% to about 12.7 trillion yen, per Bloomberg. Tokyo's December core CPI rose 3.1%, a tenth under forecast, keeping further BoJ hikes in view after the Dec 18 move to 1.50%; the 10y JGB ended Thursday at 2.724%.",
        "refs": [
+        7,
         8,
-        9,
-        7
+        6
        ],
        "new": false
       }
@@ -129,8 +141,8 @@
        "lead": "Inflation keeps a January hike about 85% priced",
        "text": "With November core PCE at 3.4% y/y, CME FedWatch put the odds of a hike of at least 25 bp at the Jan 26-27 meeting at 85%, up from 80.4% a week earlier. LSEG data show at least two more quarter-point hikes priced for 2027 after the Fed's December hike; minutes of that meeting are due Wednesday.",
        "refs": [
-        10,
-        11
+        9,
+        10
        ],
        "new": false
       },
@@ -138,36 +150,37 @@
        "lead": "10y at 5.03% into 183 billion dollars of supply",
        "text": "The 10y ended Christmas Eve at 5.031%, and Freddie Mac's 30-year mortgage average rose to 7.21%. Treasury sells 69 billion dollars of 2-year and 70 billion of 5-year notes Monday and 44 billion of 7-years Tuesday.",
        "refs": [
-        7,
-        12,
-        13
+        6,
+        11,
+        12
        ],
        "new": false
       },
       {
-       "lead": "Stocks post a second straight winning week",
-       "text": "The S&P 500 rose 0.71% to 7,430.93 in Thursday's half session, more than 5% below its Oct 6 record after a fourth-quarter slide driven by worries over AI data-center spending; it is on pace for a gain of nearly 8% for 2026. The Dow rose about 0.9% to 50,539; markets reopen Monday Dec 28.",
+       "lead": "Stocks two winning weeks; junk spreads near the tights",
+       "text": "The S&P 500 rose 0.71% to 7,430.93 in Thursday's half session, more than 5% below its Oct 6 record after a fourth-quarter slide on worries over AI data-center spending, and is on pace for a gain of nearly 8% for 2026. Credit has looked through the hike bets: the ICE BofA US HY OAS was 355 bp on Dec 23, down from 365 bp a week earlier. Markets reopen Monday Dec 28.",
        "refs": [
-        11,
-        14
+        10,
+        17
        ],
-       "new": false
+       "new": true
       },
       {
        "lead": "White House orders review of white-collar offshoring",
        "text": "A presidential memorandum signed Dec 24 directs the Council of Economic Advisers, Labor and Commerce to assess job and wage losses from offshoring through overseas units and contractors, and asks whether existing powers could discourage or bar it by federal contractors. It imposes no restrictions yet; the fact sheet cites about 1,800 US-owned overseas capability centers employing about 2 million people.",
        "refs": [
-        15
+        13
        ],
        "new": false
       },
       {
-       "lead": "Dutch court bans Meta smart glasses sales",
-       "text": "A Dutch court ordered an immediate ban on sales of Meta's smart glasses in the Netherlands on privacy grounds; Meta disagrees and plans to appeal. It is an early test of how European courts treat always-on camera wearables.",
+       "lead": "Chile's Los Bronces halt lifts copper",
+       "text": "Anglo American will keep its Los Bronces mine shut for 15 business days from Dec 24 to repair the water system behind acid spills into Santiago's Mapocho River, on top of an open-ended halt ordered by Chile's mining regulator; the mine produced 164,600 tonnes of copper last year. LME three-month copper rose 1.2% to 12,042 dollars a ton on Dec 24, per Reuters, with China's Yangshan import premium at a record-matching 500 dollars.",
        "refs": [
-        16
+        18,
+        19
        ],
-       "new": false
+       "new": true
       }
      ]
     }
@@ -175,127 +188,141 @@
    "sources": [
     {
      "n": 1,
-     "outlet": "Kyiv Post",
-     "title": "Russia Attacks Kyiv Shortly After Ceasefire Ended (Dec 26)",
-     "url": "https://www.kyivpost.com/post/94002",
-     "kind": "news"
-    },
-    {
-     "n": 2,
      "outlet": "AP (via PBS NewsHour)",
      "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1 (Dec 26)",
      "url": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1",
      "kind": "wire"
     },
     {
-     "n": 3,
+     "n": 2,
      "outlet": "AP (via PBS NewsHour)",
      "title": "Finnish president says it's 'highly likely' downed object was a Russian cruise missile (Dec 25)",
      "url": "https://www.pbs.org/newshour/world/finnish-president-says-its-highly-likley-downed-object-was-a-russian-cruise-missile",
      "kind": "wire"
     },
     {
-     "n": 4,
+     "n": 3,
      "outlet": "AP (via ClickOrlando)",
      "title": "Trump says he will sign a bill curbing China's access to advanced US computing chips (Dec 24)",
      "url": "https://www.clickorlando.com/news/politics/2026/12/24/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-us-computing-chips/",
      "kind": "wire"
     },
     {
-     "n": 5,
+     "n": 4,
      "outlet": "Reuters (via Korea Times)",
      "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions (Dec 24)",
      "url": "https://www.koreatimes.co.kr/world/20261224/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions",
      "kind": "wire"
     },
     {
-     "n": 6,
+     "n": 5,
      "outlet": "The National",
      "title": "Oil settles flat for the week even as Iran escalates ship attacks (Dec 25)",
      "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/",
      "kind": "news"
     },
     {
-     "n": 7,
+     "n": 6,
      "outlet": "Trading Economics",
      "title": "Week Ahead - Dec 28th (with Dec 24 market snapshot)",
      "url": "https://tradingeconomics.com/articles/12242026175241.htm",
      "kind": "analysis"
     },
     {
-     "n": 8,
+     "n": 7,
      "outlet": "Taipei Times (Bloomberg)",
      "title": "Japanese Cabinet approves record US$937bn budget (Dec 26)",
      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/26/2003870113",
      "kind": "news"
     },
     {
-     "n": 9,
+     "n": 8,
      "outlet": "investingLive",
      "title": "Tokyo core inflation tops 3% in December but falls just short of forecast (Dec 24)",
      "url": "https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/",
      "kind": "news"
     },
     {
-     "n": 10,
+     "n": 9,
      "outlet": "Zawya",
      "title": "US Treasury yields advance as inflation data keeps hike bets intact (Dec 23)",
      "url": "https://www.zawya.com/en/capital-markets/us-treasury-yields-advance-as-inflation-data-keeps-hike-bets-intact-3185133",
      "kind": "news"
     },
     {
-     "n": 11,
+     "n": 10,
      "outlet": "Reuters (via Devdiscourse)",
      "title": "Wall St Week Ahead: Investors eye Fed minutes to close out volatile US stocks year (Dec 24)",
      "url": "https://www.devdiscourse.com/article/international/4025613-wall-st-week-ahead-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year",
      "kind": "wire"
     },
     {
-     "n": 12,
+     "n": 11,
      "outlet": "Kalkine Media",
      "title": "What Will the Last Four Trading Days of 2026 Look Like for Wall Street? (Dec 24)",
      "url": "https://kalkine.com/news/general-news/what-will-the-last-four-trading-days-of-2026-look-like-for-wall-street",
      "kind": "news"
     },
     {
-     "n": 13,
+     "n": 12,
      "outlet": "Freddie Mac",
      "title": "Mortgage Rates Average 7.21% (Dec 24)",
      "url": "https://globenewswire.com/news-release/2026/12/24/3427322/0/en/mortgage-rates-average-7-21.html",
      "kind": "primary"
     },
     {
-     "n": 14,
-     "outlet": "AP (via KSAT)",
-     "title": "Shares fall in Japan and China after US stocks finish a second straight winning week (Dec 25)",
-     "url": "https://www.ksat.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/",
-     "kind": "wire"
-    },
-    {
-     "n": 15,
+     "n": 13,
      "outlet": "The White House",
      "title": "Fact Sheet: President Donald J. Trump Protects American Workers from the Corporate Offshoring of White-Collar Jobs (Dec 24)",
      "url": "https://whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-american-workers-from-the-corporate-offshoring-of-white-collar-jobs",
      "kind": "primary"
     },
     {
+     "n": 14,
+     "outlet": "Anadolu Agency",
+     "title": "Zelenskyy says 4 killed, 12 injured in Russian strikes on Ukraine (Dec 27)",
+     "url": "https://www.anews.com.tr/world/2026/12/27/zelenskyy-says-4-killed-12-injured-in-russian-strikes-on-ukraine",
+     "kind": "news"
+    },
+    {
+     "n": 15,
+     "outlet": "Benzinga",
+     "title": "Zelenskyy warns of massive Russian attacks before New Year (Dec 27)",
+     "url": "https://www.benzinga.com/news/politics/26/12/64442273/zelenskyy-warns-of-massive-russian-attacks-before-new-year",
+     "kind": "news"
+    },
+    {
      "n": 16,
-     "outlet": "AP (via Clinton Herald)",
-     "title": "AP News Summary at 3:08 a.m. EST (Dec 25)",
-     "url": "https://www.clintonherald.com/news/national_news/ap-news-summary-at-3-08-a-m-est/article_c6d2a4f4-5742-59cc-8fb1-ba4259c3f054.html",
-     "kind": "wire"
+     "outlet": "Eastern Herald (citing UKMTO)",
+     "title": "Tanker hit by projectile off Saudi Arabia's Jubail, UKMTO says (Dec 25)",
+     "url": "https://easternherald.com/2026/12/25/tanker-projectile-jubail-saudi-ukmto/",
+     "kind": "news"
     },
     {
      "n": 17,
-     "outlet": "Ukrinform (citing Ukraine's Air Force)",
-     "title": "Air defenses neutralize 146 Russian Shahed drones over Ukraine during the day (Dec 26)",
-     "url": "https://www.ukrinform.net/rubric-ato/4199180-air-defenses-neutralize-146-russian-shahed-drones-over-ukraine-during-the-day.html",
-     "kind": "ua_official"
+     "outlet": "FRED (ICE BofA)",
+     "title": "ICE BofA US High Yield Index Option-Adjusted Spread (latest print Dec 23)",
+     "url": "https://fred.stlouisfed.org/graph/?g=16RH9",
+     "kind": "primary"
+    },
+    {
+     "n": 18,
+     "outlet": "Business Recorder (Reuters)",
+     "title": "Copper climbs on Chilean mine halt, US-China trade truce (Dec 24)",
+     "url": "https://www.brecorder.com/news/40455180",
+     "kind": "wire"
+    },
+    {
+     "n": 19,
+     "outlet": "The Northern Miner",
+     "title": "Anglo extends Los Bronces halt for 15 business days (Dec 24)",
+     "url": "https://northernminer.com/news/anglo-extends-los-bronces-halt-for-15-business-days/1003903895",
+     "kind": "news"
     }
    ]
   },
   "markets": {
-   "headline": "US markets reopen Monday Dec 28 with the 10y at 5.03% (Thursday close) and a January hike about 85% priced, into 183 billion dollars of 2s, 5s and 7s and Wednesday's FOMC minutes; Japan's cabinet approved a record budget with 39.5 trillion yen of new JGBs, and Brent settled at 90.80 dollars Thursday.",
+   "headline": "US markets reopen Monday Dec 28 with the 10y at 5.03% (Thursday close) and a January hike about 85% priced, into 183 billion dollars of 2s, 5s and 7s and Wednesday's FOMC minutes; credit held near the tights (HY OAS 355 bp Dec 23), and Chile's Los Bronces halt lifted copper to 12,042 dollars.",
    "read_min": 4,
    "figures": [
     {
@@ -324,17 +351,17 @@
     },
     {
      "label": "US IG OAS",
-     "value": "97 bp",
-     "change": "+1 bp, as of Dec 22 (FRED not reachable)",
-     "ref": 5,
+     "value": "96 bp",
+     "change": "-1 bp, Dec 23 (latest print)",
+     "ref": 12,
      "icon": "chart",
      "accent": "neutral"
     },
     {
      "label": "US HY OAS",
-     "value": "358 bp",
-     "change": "+1 bp, as of Dec 22",
-     "ref": 6,
+     "value": "355 bp",
+     "change": "-3 bp, Dec 23 (latest print)",
+     "ref": 13,
      "icon": "chart",
      "accent": "neutral"
     },
@@ -374,7 +401,7 @@
      "label": "Brent",
      "value": "$90.80",
      "change": "Thu Dec 24 settle, +0.9% w/w",
-     "ref": 10,
+     "ref": 7,
      "icon": "drop",
      "accent": "neutral"
     },
@@ -382,31 +409,39 @@
      "label": "WTI",
      "value": "$80.93",
      "change": "Thu Dec 24 settle, -0.44% d/d",
-     "ref": 10,
+     "ref": 7,
      "icon": "drop",
      "accent": "neutral"
     }
    ],
    "whats_new": [
     {
-     "text": "No US, European or Japanese trading since the last update; all levels are Thursday closes.",
+     "text": "Credit: FRED's Dec 23 prints show the IG OAS at 96 bp (-1) and the HY OAS at 355 bp (-3), the first post-PCE readings retrieved.",
      "refs": [
-      1
+      12,
+      13
      ]
     },
     {
-     "text": "Weekend risk: after the post-truce missile strike on Kyiv, Russia sent a daytime wave of 187 drones at Ukraine Saturday, per Ukraine's Air Force, and the China chip bill was still not reported signed by Saturday evening.",
+     "text": "Added: Anglo American keeps Chile's Los Bronces copper mine shut for 15 business days from Dec 24; LME copper rose 1.2% to 12,042 dollars that day.",
      "refs": [
-      15,
-      11
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Weekend risk: Zelensky warns Russia is preparing a massive strike before New Year; a tanker was hit off Jubail on Dec 25. No US, European or Japanese trading since Thursday.",
+     "refs": [
+      16,
+      17
      ]
     }
    ],
    "context": {
-    "text": "The 10y has drifted from 4.975% at the Dec 18 settle to 5.031% at Thursday's close as a 3.4% November core PCE kept January hike odds near 85% and pushed 2027 pricing to at least two more hikes. Credit held up through it: the HY OAS tightened from 365 bp on Dec 18 to 357 bp on Dec 21 even as hike bets firmed. Brent swung from a three-week high near 94 dollars Tuesday to 90.80 by Thursday after Trump ruled out immediate action on Iran and the US-China truce was extended.",
+    "text": "The 10y has drifted from 4.975% at the Dec 18 settle to 5.031% at Thursday's close as a 3.4% November core PCE kept January hike odds near 85% and pushed 2027 pricing to at least two more hikes. Credit held up through it: the HY OAS tightened from 365 bp on Dec 18 to 355 bp on Dec 23 even as hike bets firmed. Brent swung from a three-week high near 94 dollars Tuesday to 90.80 by Thursday after Trump ruled out immediate action on Iran and the US-China truce was extended.",
     "refs": [
-     14,
-     1,
+     11,
+     13,
      7
     ]
    },
@@ -439,14 +474,13 @@
      "heading": "Credit",
      "items": [
       {
-       "lead": "Spreads near the tights (no newer print retrieved)",
-       "text": "The ICE BofA US HY OAS was 358 bp at the Dec 22 close, up 1 bp, after 365 bp on Dec 18; the IG OAS was 97 bp. FRED could not be reached this run and US markets have not traded since Thursday, so these are the latest available prints.",
+       "lead": "Spreads tighten after the PCE print",
+       "text": "The ICE BofA US HY OAS closed Dec 23 at 355 bp, 3 bp tighter on the day and 10 bp inside the 365 bp of Dec 18, and the IG OAS at 96 bp, 1 bp tighter, so the 3.4% core PCE print and firmer hike odds did not dent risk appetite. Those are the latest prints; US markets have not traded since Thursday's half session.",
        "refs": [
-        6,
-        5,
-        7
+        13,
+        12
        ],
-       "new": false
+       "new": true
       }
      ]
     },
@@ -457,9 +491,9 @@
        "lead": "Japan's cabinet approves record budget: 39.5 trillion yen of new JGBs",
        "text": "The cabinet approved Friday a record 151.7 trillion yen fiscal 2027 budget, up 24%, funded by 99.8 trillion yen of tax revenue and 39.5 trillion yen of new bonds, with defense up 44% to about 12.7 trillion yen, per Bloomberg; it now goes to the Diet. The 10y JGB ended Thursday at 2.724%. Tokyo's December core CPI rose 3.1% y/y, a tenth under forecast, supporting further hikes after the Dec 18 move to 1.50% without adding urgency; the BoJ's Summary of Opinions from that meeting is due this week.",
        "refs": [
-        8,
+        5,
         1,
-        9
+        6
        ],
        "new": false
       },
@@ -478,18 +512,28 @@
      "items": [
       {
        "lead": "Oil: Brent settled 90.80 dollars as Gulf attacks continue",
-       "text": "Brent settled up 0.7% at 90.80 dollars Thursday (+0.9% on the week) and WTI at 80.93, below Tuesday's near-94 high; Energy Aspects says prices shed some risk premium after Trump dismissed imminent action against Iran. Kpler puts Hormuz flows at 11.9 million barrels a day in the week to Dec 22, about 70% of the prewar 17.1 million, the IMO counts 183 incidents in the strait since March 1, and a projectile hit the tanker Al Tarf off Oman Dec 24, injuring three crew with two missing.",
+       "text": "Brent settled up 0.7% at 90.80 dollars Thursday (+0.9% on the week) and WTI at 80.93, below Tuesday's near-94 high; Energy Aspects says prices shed some risk premium after Trump dismissed imminent action against Iran. Kpler puts Hormuz flows at 11.9 million barrels a day in the week to Dec 22, about 70% of the prewar 17.1 million. Attacks continued over the holiday: a projectile hit a tanker 66 nautical miles off Jubail on Dec 25 (crew safe, per UKMTO), and Iran claimed two tankers hit mines east of Hormuz, unverified.",
        "refs": [
-        10,
-        1
+        7,
+        1,
+        17
        ],
-       "new": false
+       "new": true
+      },
+      {
+       "lead": "Copper: Los Bronces halt extended",
+       "text": "Anglo American will keep Chile's Los Bronces mine shut for 15 business days from Dec 24 to fix the water system behind acid spills into Santiago's Mapocho River, on top of an open-ended halt by the mining regulator Sernageomin; the mine produced 164,600 tonnes last year. LME three-month copper rose 1.2% to 12,042 dollars a ton on Dec 24, per Reuters, and China's Yangshan import premium matched its record at 500 dollars.",
+       "refs": [
+        14,
+        15
+       ],
+       "new": true
       },
       {
        "lead": "Chip bill: Trump says he will sign; S&P two winning weeks",
        "text": "Trump told NBC Thursday he will sign the bill curbing China's access to advanced chips; Beijing has promised resolute countermeasures. The S&P 500 closed at 7,430.93 (+0.71%), more than 5% below its Oct 6 record after a fourth-quarter slide on AI data-center spending worries, and on pace for a gain of nearly 8% for 2026.",
        "refs": [
-        11,
+        8,
         4
        ],
        "new": false
@@ -499,8 +543,8 @@
        "text": "Late Thursday EURUSD was 1.0700, dollar-yen 161.94, the DXY 106.06 and gold 3,638.64 dollars. The euro is on track for its biggest calendar-year drop against the dollar in 11 years, more than 9%; the Nikkei fell 0.6% to 60,245 Friday.",
        "refs": [
         1,
-        13,
-        12
+        10,
+        9
        ],
        "new": false
       }
@@ -511,12 +555,12 @@
      "items": [
       {
        "lead": "Mon Dec 28 to Fri Jan 1",
-       "text": "Monday: US goods trade balance 8:30 am, Dallas Fed survey 10:30 am, 2-year and 5-year auctions. Tuesday: 7-year auction. Wednesday: FOMC minutes 2 pm. Also this week, without set days in the source: Case-Shiller, Chicago PMI, China's official PMIs (manufacturing 49.4 and non-manufacturing 49.7 expected), Japan industrial production and retail sales, the BoJ Summary of Opinions, Spain's flash December CPI and Brazil unemployment. Thursday is the year-end session and markets are closed Jan 1; Ukraine's next 48-hour pause is planned for Dec 31 to Jan 2.",
+       "text": "Monday: US goods trade balance 8:30 am, Dallas Fed survey 10:30 am, 2-year and 5-year auctions. Tuesday: 7-year auction. Wednesday: FOMC minutes 2 pm. Also this week, without set days in the source: Case-Shiller, Chicago PMI, China's official PMIs (manufacturing 49.4 and non-manufacturing 49.7 expected), Japan industrial production and retail sales, the BoJ Summary of Opinions, Spain's flash December CPI and Brazil unemployment. Thursday is the year-end session and markets are closed Jan 1; Ukraine's next 48-hour pause starts Dec 30 or 31 (reports differ).",
        "refs": [
         3,
         1,
         4,
-        15
+        16
        ],
        "new": false
       }
@@ -554,80 +598,94 @@
     },
     {
      "n": 5,
-     "outlet": "FRED (ICE BofA)",
-     "title": "ICE BofA US Corporate Index Option-Adjusted Spread (latest print Dec 22)",
-     "url": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
-     "kind": "primary"
-    },
-    {
-     "n": 6,
-     "outlet": "The Fed Up Report (newsletter)",
-     "title": "Closing Recap, Wednesday December 23, 2026",
-     "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-wednesday-e8d",
-     "kind": "analysis"
-    },
-    {
-     "n": 7,
-     "outlet": "FRED (ICE BofA)",
-     "title": "ICE BofA US High Yield Index Option-Adjusted Spread (Dec 15 to Dec 21)",
-     "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-     "kind": "primary"
-    },
-    {
-     "n": 8,
      "outlet": "Taipei Times (Bloomberg)",
      "title": "Japanese Cabinet approves record US$937bn budget (Dec 26)",
      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/26/2003870113",
      "kind": "news"
     },
     {
-     "n": 9,
+     "n": 6,
      "outlet": "investingLive",
      "title": "Tokyo core inflation tops 3% in December but falls just short of forecast (Dec 24)",
      "url": "https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/",
      "kind": "news"
     },
     {
-     "n": 10,
+     "n": 7,
      "outlet": "The National",
      "title": "Oil settles flat for the week even as Iran escalates ship attacks (Dec 25)",
      "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/",
      "kind": "news"
     },
     {
-     "n": 11,
+     "n": 8,
      "outlet": "AP (via ClickOrlando)",
      "title": "Trump says he will sign a bill curbing China's access to advanced US computing chips (Dec 24)",
      "url": "https://www.clickorlando.com/news/politics/2026/12/24/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-us-computing-chips/",
      "kind": "wire"
     },
     {
-     "n": 12,
+     "n": 9,
      "outlet": "AP (via KSAT)",
      "title": "Shares fall in Japan and China after US stocks finish a second straight winning week (Dec 25)",
      "url": "https://www.ksat.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/",
      "kind": "wire"
     },
     {
-     "n": 13,
+     "n": 10,
      "outlet": "Reuters (via Yahoo Finance)",
      "title": "US, China trade truce lends Christmas lift to stocks (Dec 24)",
      "url": "https://finance.yahoo.com/markets/stocks/articles/us-china-trade-truce-lends-044137650.html",
      "kind": "wire"
     },
     {
-     "n": 14,
+     "n": 11,
      "outlet": "Newsquawk",
      "title": "Treasury Wrap: T-note futures (H7) settle 1+ tick lower 106-06+ (Dec 18)",
      "url": "https://www.newsquawk.com/headlines/treasury-wrap-t-note-futures-h7-settle-1-tick-lower-106-06",
      "kind": "news"
     },
     {
-     "n": 15,
-     "outlet": "AP (via PBS NewsHour)",
-     "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1 (Dec 26)",
-     "url": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1",
+     "n": 12,
+     "outlet": "FRED (ICE BofA)",
+     "title": "ICE BofA US Corporate Index Option-Adjusted Spread (latest print Dec 23)",
+     "url": "https://fred.stlouisfed.org/series/BAMLC0A0CM?ref=11am.cz",
+     "kind": "primary"
+    },
+    {
+     "n": 13,
+     "outlet": "FRED (ICE BofA)",
+     "title": "ICE BofA US High Yield Index Option-Adjusted Spread (latest print Dec 23)",
+     "url": "https://fred.stlouisfed.org/graph/?g=16RH9",
+     "kind": "primary"
+    },
+    {
+     "n": 14,
+     "outlet": "Business Recorder (Reuters)",
+     "title": "Copper climbs on Chilean mine halt, US-China trade truce (Dec 24)",
+     "url": "https://www.brecorder.com/news/40455180",
      "kind": "wire"
+    },
+    {
+     "n": 15,
+     "outlet": "The Northern Miner",
+     "title": "Anglo extends Los Bronces halt for 15 business days (Dec 24)",
+     "url": "https://northernminer.com/news/anglo-extends-los-bronces-halt-for-15-business-days/1003903895",
+     "kind": "news"
+    },
+    {
+     "n": 16,
+     "outlet": "Benzinga",
+     "title": "Zelenskyy warns of massive Russian attacks before New Year (Dec 27)",
+     "url": "https://www.benzinga.com/news/politics/26/12/64442273/zelenskyy-warns-of-massive-russian-attacks-before-new-year",
+     "kind": "news"
+    },
+    {
+     "n": 17,
+     "outlet": "Eastern Herald (citing UKMTO)",
+     "title": "Tanker hit by projectile off Saudi Arabia's Jubail, UKMTO says (Dec 25)",
+     "url": "https://easternherald.com/2026/12/25/tanker-projectile-jubail-saudi-ukmto/",
+     "kind": "news"
     }
    ]
   },
@@ -670,29 +728,7 @@
    ],
    "whats_new": [
     {
-     "text": "Added: a CDC data brief puts 2025 US life expectancy at a record 79.3 years, with the age-adjusted death rate down 4.5%.",
-     "refs": [
-      3
-     ]
-    },
-    {
-     "text": "Added: California says it connected more than 8,000 MW of utility-scale clean power in 2026, a one-year record, with batteries above 23,000 MW.",
-     "refs": [
-      12
-     ]
-    },
-    {
-     "text": "Added: five zoo-bred Guam kingfishers were released on Palmyra Atoll, bringing the free-living population to about a dozen.",
-     "refs": [
-      15
-     ]
-    },
-    {
-     "text": "Dropped as two weeks old: Gavi's board decisions (Dec 11) and Liberia's enrolment report (Dec 9); Ghana's forest carbon credits cut to stay within the item cap.",
-     "refs": []
-    },
-    {
-     "text": "Venezuela: no new Foro Penal count since Dec 23 (249 freed since the pardon).",
+     "text": "No new items cleared the bar this run; holiday-week sources were thin. Venezuela: still no Foro Penal count newer than Dec 23 (249 freed since the pardon).",
      "refs": [
       7
      ]
@@ -717,7 +753,7 @@
         3,
         4
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "190,000 Africans now on twice-yearly HIV shots",
@@ -784,7 +820,7 @@
        "refs": [
         12
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Solar is now Spain's top power source",
@@ -829,7 +865,7 @@
        "refs": [
         15
        ],
-       "new": true
+       "new": false
       }
      ]
     }
@@ -943,7 +979,7 @@
    ]
   },
   "local": {
-   "headline": "Still quiet after Christmas: no new development votes in Woodstock, Cherokee, Cobb or Atlanta; next week brings Cobb's Town Center tax district taking effect and Atlanta's $205M housing bond closing by Dec 31, then the Rapid A-Line going fully permanent Jan 1.",
+   "headline": "Quiet holiday weekend: no new development votes in Woodstock, Cherokee, Cobb or Atlanta; this week Cobb's Town Center tax district takes effect and Atlanta's $205M housing bonds close by Dec 31, then the Rapid A-Line's permanent stations and fare collection start Jan 1.",
    "read_min": 3,
    "figures": [
     {
@@ -981,15 +1017,10 @@
    ],
    "whats_new": [
     {
-     "text": "No new votes, approvals or MARTA announcements found since Christmas; MARTA's latest posted new-train count is still four as of Dec 15.",
+     "text": "No new votes, approvals or MARTA announcements found since Saturday; MARTA's notice confirms fare collection at the Rapid A-Line's Summerhill platforms starts Jan 1, and its new-train count is still four as of Dec 15.",
      "refs": [
+      2,
       3
-     ]
-    },
-    {
-     "text": "Moved Atlanta's $205M housing bond item to On deck: the deal is due to close by year end.",
-     "refs": [
-      8
      ]
     }
    ],
@@ -1193,7 +1224,7 @@
    ]
   },
   "home": {
-   "headline": "Freddie Mac's 30-year rate is 7.21%, its 14th straight week above 7%, with no new rate data over Christmas; the FAA's Part 108 drone rule cleared White House review Dec 22, and Cobb's November numbers still favor buyers.",
+   "headline": "Freddie Mac's 30-year rate is 7.21%, its 14th straight week above 7%, with no new rate data until Wednesday's MBA survey; the FAA's Part 108 drone rule still has no publication date, and Cobb's November numbers still favor buyers.",
    "read_min": 3,
    "figures": [
     {
@@ -1231,20 +1262,10 @@
    ],
    "whats_new": [
     {
-     "text": "Part 108: the White House finished reviewing the FAA's final beyond-visual-line-of-sight drone rule on Dec 22, with changes not yet public; no publication date.",
-     "refs": [
-      7
-     ]
-    },
-    {
-     "text": "No new Freddie Mac, MBA or daily-rate data since Christmas Eve; the next Freddie Mac survey is Thursday Dec 31. No new Cobb data, FMLS rule, Z8/D7500 firmware or Lightroom release found.",
+     "text": "No new Freddie Mac, MBA or daily-rate data since Christmas Eve; the MBA survey is due Wednesday Dec 30 and Freddie Mac's Thursday Dec 31. No new Cobb data, FMLS rule, Z8/D7500 firmware or Lightroom release found.",
      "refs": [
       4
      ]
-    },
-    {
-     "text": "Dropped as stale: the November new home sales, starts and builder confidence item.",
-     "refs": []
     }
    ],
    "context": {
@@ -1320,7 +1341,7 @@
         7,
         6
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Listing-photo disclosure rules keep spreading",
@@ -1423,7 +1444,7 @@
    ]
   },
   "ai": {
-   "headline": "No new model releases and no step change since Dec 22, while two Artificial Analysis tests added today show the best models still fail a third or more of routine inbox and lab-data tasks on repeat runs; on policy, the China chip export bill still awaits Trump, who says he will sign it, and becomes law Jan 1 if he takes no action.",
+   "headline": "No step change this week: the one new release found, Z.ai's GLM-5.4 open weights (posted about Dec 23 with no benchmark claims), is too early to call, and Artificial Analysis's newest tests still show the best models failing a third or more of routine tasks on repeat runs; on policy, the China chip export bill still awaits Trump and becomes law Jan 1 if he takes no action.",
    "read_min": 6,
    "figures": [
     {
@@ -1461,13 +1482,20 @@
    ],
    "whats_new": [
     {
-     "text": "No new releases from the major labs and no new independent evaluations found since the midday run; no step change this week.",
+     "text": "Added to Shipped: Z.ai posted GLM-5.4 weights on Hugging Face around Dec 23, with no benchmark claims at launch; Epoch's index ranks the API version 36th of 276 models. Rated too early to call.",
+     "refs": [
+      31,
+      32
+     ]
+    },
+    {
+     "text": "No other major-lab releases or new independent evaluations found since Saturday; no step change this week.",
      "refs": [
       12
      ]
     },
     {
-     "text": "S. 6088 still not reported signed as of Saturday evening; it becomes law Jan 1 if Trump takes no action.",
+     "text": "S. 6088 still not reported signed as of Sunday morning; it becomes law Jan 1 if Trump takes no action.",
      "refs": [
       3,
       21
@@ -1475,11 +1503,11 @@
     }
    ],
    "context": {
-    "text": "Over the past week the frontier moved in cost more than in kind: Claude Opus 5.6 (Dec 21) reached the top of Artificial Analysis's index at a much lower cost per task, cheaper models from Google, Meta and Moonshot filled the lower tier, and no release showed independent evidence of a new class of task done reliably. On policy, Congress sent Trump unanimous China chip curbs on Dec 21; his administration extended the US-China trade truce to July 10 on Dec 23, and Reuters reported Beijing is weighing broader rare earth curbs in response to the bill, with no decision reported since.",
+    "text": "Over the past week the frontier moved in cost more than in kind: Claude Opus 5.6 (Dec 21) reached the top of Artificial Analysis's index at a much lower cost per task, cheaper models from Google, Meta and Moonshot filled the lower tier, Z.ai added large open weights, and no release showed independent evidence of a new class of task done reliably. On policy, Congress sent Trump unanimous China chip curbs on Dec 21; his administration extended the US-China trade truce to July 10 on Dec 23, and Reuters reported Beijing is weighing broader rare earth curbs in response to the bill, with no decision reported since.",
     "refs": [
      1,
-     25,
-     26
+     32,
+     25
     ]
    },
    "sections": [
@@ -1512,6 +1540,15 @@
         10
        ],
        "new": false
+      },
+      {
+       "lead": "Too early to call: GLM-5.4 open weights (Z.ai)",
+       "text": "Z.ai, formerly Zhipu, posted the weights of GLM-5.4 on Hugging Face around Dec 23, a model of roughly 750 billion parameters with a 1 million token window that can be served locally through SGLang or vLLM; the API version has been available since late November. Z.ai published no benchmark data at launch and the license was not stated in the reports found. The only independent read so far is Epoch AI's capabilities index for the API version, 158, ranked 36th of 276 models (91% on GPQA Diamond, a graduate-level science quiz close to saturation, and 41% on FrontierMath Tier 4, research-level math); Epoch's page still lists closed weights, so whether the posted weights match the API model is unconfirmed. Running it locally needs multi-GPU server hardware.",
+       "refs": [
+        31,
+        32
+       ],
+       "new": true
       }
      ]
     },
@@ -1610,13 +1647,14 @@
       },
       {
        "lead": "Open weights: Kimi K3.1 Pro and DeepSeek V4.1 Flash",
-       "text": "Moonshot's Kimi K3.1 Pro is the top open-weight model on Artificial Analysis's index at 43, about 20 points below the leaders, with a license that restricts commercial use; the UK AI Security Institute reported Dec 8 that it performs comparably to Claude Mythos 5 on its new cyber ranges. DeepSeek V4.1 Flash at 38 is the top permissively licensed one. Kimi K3.2 Flash also scores 43, but its weights are not out yet.",
+       "text": "Moonshot's Kimi K3.1 Pro is the top open-weight model on Artificial Analysis's index at 43, about 20 points below the leaders, with a license that restricts commercial use; the UK AI Security Institute reported Dec 8 that it performs comparably to Claude Mythos 5 on its new cyber ranges. DeepSeek V4.1 Flash at 38 is the top permissively licensed one. Kimi K3.2 Flash also scores 43, but its weights are not out yet. Z.ai's GLM-5.4 weights (about 750 billion parameters, posted around Dec 23) have no Artificial Analysis score yet; Epoch ranks its API version 36th of 276.",
        "refs": [
         14,
         19,
-        5
+        5,
+        32
        ],
-       "new": false
+       "new": true
       }
      ]
     },
@@ -1639,7 +1677,7 @@
      "items": [
       {
        "lead": "Chip bill still unsigned; Trump says he will sign",
-       "text": "Trump told NBC on Dec 24, \"I think it's a bill that can cause lots of problems but I'm going to sign it,\" and said he would not veto it; no formal signing had been reported by Saturday morning. He received S. 6088 on Dec 21, per congressional records cited by Reuters, so if he does neither it becomes law without his signature on Jan 1, and the Senate is holding brief holiday sessions to prevent a pocket veto.",
+       "text": "Trump told NBC on Dec 24, \"I think it's a bill that can cause lots of problems but I'm going to sign it,\" and said he would not veto it; no formal signing had been reported by Sunday morning. He received S. 6088 on Dec 21, per congressional records cited by Reuters, so if he does neither it becomes law without his signature on Jan 1, and the Senate is holding brief holiday sessions to prevent a pocket veto.",
        "refs": [
         21,
         20,
@@ -1673,9 +1711,9 @@
        "lead": "AI insurance-denial law starts Jan 1; session opens Jan 11",
        "text": "From Jan 1, a law sponsored by state Sen. Kay Kirkpatrick requires a qualified human to conduct medical review before AI can be used to deny health insurance coverage, with fines and certification suspensions for private review agents that do not comply. The General Assembly convenes Jan 11 and Governor-elect Keisha Lance Bottoms is sworn in Jan 12; AI bills filed for the session will post at legis.ga.gov.",
        "refs": [
-        29,
-        27,
-        28
+        28,
+        26,
+        27
        ],
        "new": false
       }
@@ -1688,7 +1726,7 @@
        "lead": "Colorado's AI laws start Jan 1, enforcement on hold",
        "text": "Colorado's automated decision-making (ADMT) law and chatbot safety law take effect Jan 1, and the attorney general's final rules on Jan 14. Attorney General Phil Weiser said he will not enforce the ADMT law for its first three months, then give 60 days to cure violations that are not knowing or repeated, per an Ogletree Deakins analysis.",
        "refs": [
-        30
+        29
        ],
        "new": false
       }
@@ -1701,7 +1739,7 @@
        "lead": "EU AI Act: new bans live, high-risk rules delayed",
        "text": "Under the Digital Omnibus, the AI Act's rules for stand-alone high-risk systems apply from Dec 2, 2027 and for AI in regulated products from Aug 2, 2028, while AI-content marking and two new bans, on AI that generates non-consensual intimate images of identifiable people or child sexual abuse material, have applied since Dec 2, 2026. The Commission is taking comments on draft guidelines for those bans until Jan 8.",
        "refs": [
-        31,
+        30,
         4
        ],
        "new": false
@@ -1731,7 +1769,7 @@
        "lead": "Georgia, from Jan 11",
        "text": "Your state House member and state senator are listed by address at legis.ga.gov, which also posts bills as filed and committee schedules once the session opens Jan 11.",
        "refs": [
-        28
+        27
        ],
        "new": false
       }
@@ -1909,57 +1947,64 @@
     },
     {
      "n": 25,
-     "outlet": "Quartz",
-     "title": "U.S., China extend trade truce as Trump weighs AI chip bill (Dec 23)",
-     "url": "https://qz.com/us-china-extend-trade-truce-trump-ai-chip-bill-122326",
-     "kind": "news"
-    },
-    {
-     "n": 26,
      "outlet": "Reuters (via CP24)",
      "title": "China weighs broader rare earth export curbs in showdown over U.S. chip bill, sources say (Dec 23)",
      "url": "https://www.cp24.com/news/world/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/",
      "kind": "wire"
     },
     {
-     "n": 27,
+     "n": 26,
      "outlet": "Georgia.gov",
      "title": "Georgia's 2027 State Government Transition",
      "url": "https://georgia.gov/node/34381",
      "kind": "primary"
     },
     {
-     "n": 28,
+     "n": 27,
      "outlet": "Georgia General Assembly",
      "title": "legis.ga.gov",
      "url": "https://www.legis.ga.gov/",
      "kind": "primary"
     },
     {
-     "n": 29,
+     "n": 28,
      "outlet": "WTVC NewsChannel 9",
      "title": "Georgia law to require human review before AI-driven insurance coverage denials (Dec 17)",
      "url": "https://newschannel9.com/news/local/georgia-law-requires-human-review-of-ai-health-insurance-decisions-starting-jan-1-kay-kirkpatrick",
      "kind": "news"
     },
     {
-     "n": 30,
+     "n": 29,
      "outlet": "National Law Review (Ogletree Deakins, analysis)",
      "title": "Colorado AI rules take effect January 14, 2027, amid AG concerns (Dec 18)",
      "url": "https://natlawreview.com/article/colorado-ai-rules-take-effect-january-14-2027-amid-ag-concerns",
      "kind": "analysis"
     },
     {
-     "n": 31,
+     "n": 30,
      "outlet": "European Parliament",
      "title": "Legislative Train: Digital Omnibus on AI",
      "url": "https://www.europarl.europa.eu/legislative-train/package-digital-package/file-digital-omnibus-on-ai",
      "kind": "eu_official"
+    },
+    {
+     "n": 31,
+     "outlet": "Crypto Briefing",
+     "title": "Z.ai releases open-source GLM-5.4 weights (Dec 23)",
+     "url": "https://cryptobriefing.com/zai-releases-open-source-glm-5-4-weights",
+     "kind": "news"
+    },
+    {
+     "n": 32,
+     "outlet": "Epoch AI",
+     "title": "GLM-5.4 model page (Epoch Capabilities Index and benchmarks)",
+     "url": "https://epoch.ai/models/glm-5-4",
+     "kind": "independent"
     }
    ]
   },
   "policy": {
-   "headline": "A Dec 24 White House memorandum orders studies of curbs on offshoring white-collar jobs, Trump says he will sign the China chip curbs that become law Jan 1 regardless unless vetoed, and Georgia's gas tax returns Dec 31 with no extension posted.",
+   "headline": "Quiet weekend: no signings or vetoes, so the China chip curbs still become law Jan 1 unless vetoed (Trump says he will sign), five major bills await action before Congress turns over Jan 3, and Georgia's gas tax returns Dec 31 with no extension posted.",
    "read_min": 3,
    "figures": [
     {
@@ -1997,7 +2042,7 @@
    ],
    "whats_new": [
     {
-     "text": "No major government actions that affect you since the last update: no signings, vetoes or Georgia gas tax extension reported through Saturday evening.",
+     "text": "No major government actions that affect you since the last update: no signings, vetoes or Georgia gas tax extension reported through Sunday morning.",
      "refs": [
       11,
       14
@@ -2079,7 +2124,7 @@
      "items": [
       {
        "lead": "Gas tax returns Dec 31 unless extended",
-       "text": "Gov. Kemp's suspension of the state motor fuel excise tax, in effect since late September under a state of emergency, ends at 11:59 pm Dec 30; the 33.3 cents a gallon gasoline rate returns Dec 31 and the 2027 rates of 34.4 cents on gasoline and 38.5 cents on diesel take effect Jan 1. No further extension had been posted as of Saturday evening. For you: if it lapses, a 15-gallon fill costs about 5 dollars more.",
+       "text": "Gov. Kemp's suspension of the state motor fuel excise tax, in effect since late September under a state of emergency, ends at 11:59 pm Dec 30; the 33.3 cents a gallon gasoline rate returns Dec 31 and the 2027 rates of 34.4 cents on gasoline and 38.5 cents on diesel take effect Jan 1. No further extension had been posted as of Sunday morning. For you: if it lapses, a 15-gallon fill costs about 5 dollars more.",
        "refs": [
         12,
         13,
@@ -2281,13 +2326,13 @@
    ]
   },
   "ukraine": {
-   "headline": "After hitting Kyiv within an hour of the truce's end, Russia sent 187 attack drones at Ukraine in daylight Saturday and aerial bombs killed two in Sloviansk; Zelensky claims Moscow is stockpiling missiles for a massive year-end strike, ISW's newest assessment shows no front-line change during the pause, and the next 48-hour pause is due Dec 31 to Jan 2.",
+   "headline": "Russia kept up strikes after the truce: Zelensky says 4 were killed and 12 injured overnight and Sunday morning, after more than 1,750 drones, nearly 1,000 guided bombs and 87 missiles in a week, and warns of a massive attack before the next 48-hour pause; ISW's newest assessment (Dec 24) shows no front-line change, and DeepState still has Ukraine out-gaining Russia over 7 and 30 days.",
    "read_min": 4,
    "figures": [
     {
      "label": "Occupied by Russia (DeepState)",
-     "value": "116,217 km2",
-     "change": "19.3% of Ukraine, as of Dec 26",
+     "value": "116,219 km2",
+     "change": "19.3% of Ukraine, as of Dec 27",
      "ref": 1,
      "icon": "globe",
      "accent": "neutral"
@@ -2295,7 +2340,7 @@
     {
      "label": "Past 7 days (DeepState)",
      "value": "UA +85.9 km2",
-     "change": "RU +11.3 km2; since Dec 19",
+     "change": "RU +7.4 km2; since Dec 20",
      "ref": 1,
      "icon": "bars",
      "accent": "up"
@@ -2303,15 +2348,15 @@
     {
      "label": "Past 30 days (DeepState)",
      "value": "UA +263.7 km2",
-     "change": "RU +86.6 km2; since Nov 26",
+     "change": "RU +80.3 km2; since Nov 27",
      "ref": 1,
      "icon": "trend_down",
      "accent": "up"
     },
     {
      "label": "Russian gains 2026 (DeepState)",
-     "value": "1,566 km2",
-     "change": "gross since Jan 1; net 834 after 732 regained",
+     "value": "1,568 km2",
+     "change": "gross since Jan 1; net 836 after 732 regained",
      "ref": 1,
      "icon": "chart",
      "accent": "neutral"
@@ -2325,57 +2370,64 @@
      "accent": "up"
     },
     {
-     "label": "Drones by day Dec 26 (UA Air Force)",
-     "value": "187",
-     "change": "146 claimed downed or jammed by 6:30 pm; hits at 22 locations",
-     "ref": 14,
+     "label": "Russian weapons past week (Zelensky)",
+     "value": "1,750+ drones",
+     "change": "~1,000 guided bombs, 87 missiles; Ukrainian claim, Dec 27",
+     "ref": 15,
      "icon": "info",
      "accent": "alert"
     },
     {
-     "label": "Drones overnight Dec 26 (UA Air Force)",
-     "value": "73",
-     "change": "56 downed or suppressed, plus ballistic missiles (count not given)",
-     "ref": 8,
-     "icon": "info",
+     "label": "Killed in strikes Dec 27 (Zelensky)",
+     "value": "4",
+     "change": "12 injured, overnight and morning; eight regions hit",
+     "ref": 15,
+     "icon": "person",
      "accent": "alert"
     },
     {
      "label": "Russian dead named (Mediazona/BBC)",
      "value": "300,131",
      "change": "as of Dec 18; ~158,000 at end-2025",
-     "ref": 11,
+     "ref": 10,
      "icon": "person",
      "accent": "alert"
     }
    ],
    "whats_new": [
     {
-     "text": "Daytime drone wave: Ukraine's Air Force counts 187 Russian attack drones from 7 am to 6:30 pm Saturday and claims 146 downed or jammed; Vinnytsia and Dnipro reported damage.",
-     "refs": [
-      14
-     ]
-    },
-    {
-     "text": "Aerial bombs killed two people in Sloviansk Saturday, per AP; Russian officials report a civilian killed in occupied Luhansk and a boy wounded in Bryansk by Ukrainian drones.",
+     "text": "Zelensky says strikes overnight and Sunday morning killed 4 and injured 12, damaging energy sites and homes in eight regions and partly destroying a Red Cross warehouse in Odesa region.",
      "refs": [
       15
      ]
     },
     {
-     "text": "No new ISW assessment since Dec 24; DeepState figures unchanged from the morning run.",
+     "text": "Zelensky claims Russia used more than 1,750 drones, nearly 1,000 guided bombs and 87 missiles in the past week, warns of a massive strike before New Year and asks for PAC-2 and PAC-3 interceptors.",
      "refs": [
-      2,
-      1
+      15,
+      16
+     ]
+    },
+    {
+     "text": "Krasnodar's governor says Ukrainian drones damaged three apartment buildings in Novorossiysk and injured two people in Anapa and Goryachy Klyuch.",
+     "refs": [
+      15
+     ]
+    },
+    {
+     "text": "DeepState Dec 27: Russia's 7-day gain revised to 7.4 km2 against Ukraine's 85.9; still no ISW assessment newer than Dec 24.",
+     "refs": [
+      1,
+      2
      ]
     }
    ],
    "context": {
-    "text": "Ukraine held the ground initiative this week: ISW confirms 383-plus sq km retaken near Lyman since August, and DeepState shows Ukraine regaining 85.9 km2 in seven days to Russia's 11.3 (the two count differently and both sit far below Moscow's claims). Russia bracketed the first holiday pause with air strikes, 76 missiles and 243 drones before it and missiles on Kyiv within an hour of its end. The pause halted long-range strikes for 48 hours while front-line fire continued, and Moscow has agreed to nothing beyond three separate pauses.",
+    "text": "Ukraine held the ground initiative this week: ISW confirms 383-plus sq km retaken near Lyman since August, and DeepState shows Ukraine regaining 85.9 km2 in seven days to Russia's 7.4 (the two count differently and both sit far below Moscow's claims). Russia bracketed the first holiday pause with air strikes, 76 missiles and 243 drones before it, then missiles on Kyiv within an hour of its end and steady drone and bomb raids since. Moscow has agreed to nothing beyond separate two-day pauses, and Kyiv now warns of a large strike before the next one.",
     "refs": [
      4,
      1,
-     6
+     15
     ]
    },
    "sections": [
@@ -2383,39 +2435,37 @@
      "heading": "Strikes and the air war",
      "items": [
       {
-       "lead": "Daytime wave: 187 drones, two killed in Sloviansk",
-       "text": "Ukraine's Air Force says Russia launched 187 attack drones between 7 am and 6:30 pm Saturday and claims 146 downed or jammed, 108 of them jet-powered, with hits at 22 locations and about 20 still airborne at 6:30 pm; Vinnytsia reported damage to apartment buildings, an outpatient clinic, a kindergarten and a library, and a drone set a business on fire in Dnipro. Russian aerial bombs killed two people in Sloviansk, per AP. On the other side, Moscow-installed officials say a Ukrainian drone killed a driver in occupied Luhansk, and Bryansk's governor says a drone wounded a 7-year-old boy.",
+       "lead": "Sunday: 4 killed, 12 injured as raids continue",
+       "text": "Zelensky says Russian strikes overnight and Sunday morning killed 4 people and injured 12, damaging energy infrastructure and homes in Zaporizhzhia, Rivne, Mykolaiv, Khmelnytskyi, Dnipropetrovsk, Cherkasy, Vinnytsia and Volyn regions, and a drone partly destroyed a Red Cross warehouse in Odesa region. He claims Russia used more than 1,750 attack drones, nearly 1,000 guided aerial bombs and 87 missiles in the past week (Ukrainian figures, not independently verified). On the Russian side, Krasnodar's governor says Ukrainian drones injured two people in Anapa and Goryachy Klyuch and damaged three apartment buildings in Novorossiysk.",
        "refs": [
-        14,
         15
        ],
        "new": true
       },
       {
-       "lead": "Kyiv hit within an hour of the truce: 1 dead, 14 injured",
-       "text": "Explosions began at about 12:05 am Dec 26 and a second wave followed after 2 am. Mayor Klitschko reports 1 dead and 14 injured, 7 seriously, after a strike on a road in the Dniprovskyi district, and a hit on an infrastructure facility cut water to the left bank and parts of the right bank; drone debris injured another woman later Saturday. Russia's MoD claims it struck Kyiv's CHP-4 heat and power plant, which it says supplies the military (unverified). A monitoring channel cited by Kyiv Post claims 4 Tsirkon/Oniks and 8 Iskander-M missiles; not officially confirmed.",
+       "lead": "Daytime wave: 187 drones, two killed in Sloviansk",
+       "text": "Ukraine's Air Force says Russia launched 187 attack drones between 7 am and 6:30 pm Saturday and claims 146 downed or jammed, 108 of them jet-powered, with hits at 22 locations and about 20 still airborne at 6:30 pm; Vinnytsia reported damage to apartment buildings, an outpatient clinic, a kindergarten and a library, and a drone set a business on fire in Dnipro. Russian aerial bombs killed two people in Sloviansk, per AP. On the other side, Moscow-installed officials say a Ukrainian drone killed a driver in occupied Luhansk, and Bryansk's governor says a drone wounded a 7-year-old boy.",
        "refs": [
-        12,
         13,
-        6
+        14
        ],
        "new": false
       },
       {
-       "lead": "Nationwide: ballistic missiles and 73 drones overnight",
-       "text": "Ukraine's Air Force says Russia fired Iskander-M, S-400 and KN-23 ballistic missiles (no count given) and 73 drones between 11 pm Dec 25 and 8:30 am Dec 26, claiming 56 drones downed. A strike on a nine-story apartment building in Zaporizhzhia killed one man and injured at least four; outages hit Volyn, Zhytomyr and Zaporizhzhia regions, and Vinnytsia and Ternopil reported damage and an injury. Russia's MoD claims 87 Ukrainian drones downed overnight; Ukrainian media report a drone attack on Perm, possibly at its gunpowder plant, which Russian officials have not confirmed.",
+       "lead": "Kyiv hit within an hour of the truce: 1 dead, 14 injured",
+       "text": "Explosions began at about 12:05 am Dec 26 and a second wave followed after 2 am. Mayor Klitschko reports 1 dead and 14 injured, 7 seriously, after a strike on a road in the Dniprovskyi district, and a hit on an infrastructure facility cut water to the left bank and parts of the right bank; drone debris injured another woman later Saturday. Russia's MoD claims it struck Kyiv's CHP-4 heat and power plant, which it says supplies the military (unverified). A monitoring channel cited by Kyiv Post claims 4 Tsirkon/Oniks and 8 Iskander-M missiles; not officially confirmed. Zelensky says Russia used North Korean ballistic missiles against the Kyiv power plant, and names PAC-2 and PAC-3 Patriot interceptors as Ukraine's most urgent need given shortages of anti-ballistic missiles.",
        "refs": [
-        8,
-        13,
-        12
+        11,
+        12,
+        16
        ],
-       "new": false
+       "new": true
       },
       {
        "lead": "Finland: suspected Russian aircraft incursion, after a downed missile",
        "text": "Defense Minister Antti Hakkanen says a Russian military aircraft is suspected of violating Finnish airspace over the Gulf of Finland off Porvoo on the evening of Dec 25, and an investigation has begun. It comes two days after a Finnish F-18 shot down an object President Stubb says was highly likely a Russian cruise missile carrying explosives; he said there is no reason so far to think that was deliberate.",
        "refs": [
-        9
+        8
        ],
        "new": false
       }
@@ -2430,19 +2480,19 @@
        "refs": [
         7,
         2,
-        13
+        12
        ],
        "new": false
       },
       {
        "lead": "No extension; Zelensky warns of a year-end barrage",
-       "text": "The Kremlin rejected Zelensky's call to extend the pause through Jan 8, and Putin said Moscow had received no proposal beyond three two-day pauses; ISW assesses separate pauses give Russia time to regroup. Zelensky now claims Russia is stockpiling missiles for a massive strike in the last days of the year and asked the US to do more to prevent escalation. AP dates the next pauses Dec 31 to Jan 2 and Jan 6 to 8, ABC Dec 30 to Jan 1 and Jan 5 to 7, so exact timing is unsettled. Russia's Ryabkov said conditions for resuming strategic stability talks with the US do not exist yet and depend on progress in US mediation.",
+       "text": "The Kremlin rejected Zelensky's call to extend the pause through Jan 8, and Putin said Moscow had received no proposal beyond separate two-day pauses; ISW assesses separate pauses give Russia time to regroup. Zelensky said Saturday that Ukrainian intelligence has clear information Russia is preparing new strikes, possibly a massive attack in the days before New Year. Benzinga reports the next 48-hour pause starting Dec 30 and an Orthodox Christmas pause from Jan 5; AP dates them Dec 31 to Jan 2 and Jan 6 to 8, so exact timing is unsettled. Russia's Ryabkov said conditions for resuming strategic stability talks with the US do not exist yet.",
        "refs": [
-        13,
+        16,
         12,
         2
        ],
-       "new": false
+       "new": true
       }
      ]
     },
@@ -2459,12 +2509,12 @@
       },
       {
        "lead": "DeepState: Ukraine still out-gaining Russia",
-       "text": "Per DeepState, Russia occupies 116,217 km2 (19.3% of Ukraine) as of Dec 26, unchanged in a day. Last 7 days (since Dec 19): Ukraine regained 85.9 km2, Russia gained 11.3. Last 30 days (since Nov 26): Ukraine 263.7, Russia 86.6. Since Jan 1 Russia gained 1,566 km2 gross and lost 732, a net 834. ISW confirmed no change during the truce days, so the weekly Ukrainian figure reflects gains before Dec 24.",
+       "text": "Per DeepState, Russia occupies 116,219 km2 (19.3% of Ukraine) as of Dec 27. Last 7 days (since Dec 20): Ukraine regained 85.9 km2, Russia gained 7.4. Last 30 days (since Nov 27): Ukraine 263.7, Russia 80.3. Since Jan 1 Russia gained 1,568 km2 gross and lost 732, a net 836. ISW confirmed no change during the truce days, so the weekly Ukrainian figure reflects gains before Dec 24; ISW publishes no comparable weekly total.",
        "refs": [
         1,
         2
        ],
-       "new": false
+       "new": true
       },
       {
        "lead": "Lyman: Ukraine holds the initiative, Russia brings in drone units",
@@ -2510,7 +2560,7 @@
        "lead": "Russia's oil and gas revenue at a six-year low",
        "text": "By Reuters calculations, Russia's oil and gas budget revenue fell 6% in 2026 to about 7.94 trillion rubles (about 96 billion dollars), the lowest since 2020 and nearly 1 trillion short of plan, despite a 29% rise in the tax price of Russian crude. Fuel-damper payments to refiners are expected at a record 2.24 trillion rubles, oil output is forecast down 3% to a 17-year low, and Ukrainian drone strikes have knocked out refining capacity. ISW cites the figures in its Dec 24 assessment.",
        "refs": [
-        10,
+        9,
         2
        ],
        "new": false
@@ -2570,63 +2620,70 @@
     },
     {
      "n": 8,
-     "outlet": "Ukrinform (citing Ukraine's Air Force)",
-     "title": "Air defenses down 56 Russian drones launched at Ukraine overnight (Dec 26)",
-     "url": "https://www.ukrinform.net/rubric-ato/4199040-air-defenses-down-56-russian-drones-launched-at-ukraine-overnight.html",
-     "kind": "ua_official"
-    },
-    {
-     "n": 9,
      "outlet": "AP (via Boston Globe)",
      "title": "Russia hits Kyiv after Christmas truce ends. Finland probes suspected Russian airspace breach. (Dec 26)",
      "url": "https://www.bostonglobe.com/2026/12/26/world/russia-ukraine-christmas-truce-ends-airspace-breach-finland/",
      "kind": "wire"
     },
     {
-     "n": 10,
+     "n": 9,
      "outlet": "OilPrice.com (Reuters calculations)",
      "title": "Russia's Oil Revenue Heads for Six-Year Low Despite Price Surge (Dec 23)",
      "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Oil-Revenue-Heads-for-Six-Year-Low-Despite-Price-Surge.html",
      "kind": "news"
     },
     {
-     "n": 11,
+     "n": 10,
      "outlet": "Meduza",
      "title": "Journalists identify more than 300,000 Russian soldiers killed in the war in Ukraine (Dec 18)",
      "url": "https://meduza.io/en/news/2026/12/18/journalists-identify-more-than-300-000-russian-soldiers-killed-in-the-war-in-ukraine",
      "kind": "news"
     },
     {
-     "n": 12,
+     "n": 11,
      "outlet": "ABC News",
      "title": "Russian strikes kill at least 2, injure 20 in Ukraine after Christmas ceasefire expires (Dec 26)",
      "url": "https://abcnews.com/International/russian-strikes-kill-2-injure-20-ukraine-after/story?id=139184448",
      "kind": "news"
     },
     {
-     "n": 13,
+     "n": 12,
      "outlet": "AP (via NewsChannel 5)",
      "title": "Russian strikes leave much of Kyiv without water, power after Christmas truce (Dec 26)",
      "url": "https://www.newschannel5.com/politics/russia/russian-strikes-leave-much-of-kyiv-without-water-power-after-christmas-truce",
      "kind": "wire"
     },
     {
-     "n": 14,
+     "n": 13,
      "outlet": "Ukrinform (citing Ukraine's Air Force)",
      "title": "Air defenses neutralize 146 Russian Shahed drones over Ukraine during the day (Dec 26)",
      "url": "https://www.ukrinform.net/rubric-ato/4199180-air-defenses-neutralize-146-russian-shahed-drones-over-ukraine-during-the-day.html",
      "kind": "ua_official"
     },
     {
-     "n": 15,
+     "n": 14,
      "outlet": "AP (via PBS NewsHour)",
      "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1 (Dec 26)",
      "url": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1",
      "kind": "wire"
+    },
+    {
+     "n": 15,
+     "outlet": "Anadolu Agency (citing Zelensky and Krasnodar governor)",
+     "title": "Zelenskyy says 4 killed, 12 injured in Russian strikes on Ukraine (Dec 27)",
+     "url": "https://www.anews.com.tr/world/2026/12/27/zelenskyy-says-4-killed-12-injured-in-russian-strikes-on-ukraine",
+     "kind": "news"
+    },
+    {
+     "n": 16,
+     "outlet": "Benzinga",
+     "title": "Zelenskyy warns of massive Russian attacks before New Year (Dec 27)",
+     "url": "https://www.benzinga.com/news/politics/26/12/64442273/zelenskyy-warns-of-massive-russian-attacks-before-new-year",
+     "kind": "news"
     }
    ],
    "map": {
-    "as_of": "per ISW Dec 24 (no newer edition found); DeepState Dec 26; Ukraine's Air Force and AP, Dec 26 evening",
+    "as_of": "per ISW Dec 24 (no newer edition found); DeepState Dec 27; Zelensky via Anadolu, Dec 27",
     "hotspots": [
      {
       "name": "Kyiv",
@@ -2634,10 +2691,11 @@
       "lon": 30.52,
       "level": 3,
       "type": "strike",
-      "note": "Missiles from 12:05 am Dec 26, about an hour after the truce ended: 1 killed, 14 injured (7 seriously), water cut to the left bank and parts of the right bank (city officials). Russia's MoD claims it hit CHP-4, unverified. Zelensky warns of a larger strike before year-end.",
+      "note": "Missiles from 12:05 am Dec 26, about an hour after the truce ended: 1 killed, 14 injured (7 seriously), water cut to the left bank and parts of the right bank (city officials). Russia's MoD claims it hit CHP-4, unverified; Zelensky says North Korean ballistic missiles were used and warns of a larger strike before New Year.",
       "refs": [
+       11,
        12,
-       13
+       16
       ],
       "new": false
      },
@@ -2675,10 +2733,10 @@
       "type": "ground",
       "note": "Russian aerial bombs killed two people in Sloviansk on Dec 26 (AP); Russia keeps up 5 to 6 small-group assaults a day east of the city, and Kramatorsk lost energy, gas and water to strikes during the truce (ISW Dec 24, citing Ukrainian sources).",
       "refs": [
-       15,
+       14,
        2
       ],
-      "new": true
+      "new": false
      },
      {
       "name": "Orikhiv",
@@ -2702,19 +2760,7 @@
       "note": "Hit in the first post-truce raid, then again in Saturday's daytime drone wave, which damaged apartment buildings, an outpatient clinic, a kindergarten and a library, per Ukrinform citing officials.",
       "refs": [
        6,
-       14
-      ],
-      "new": true
-     },
-     {
-      "name": "Vovchansk",
-      "lat": 50.29,
-      "lon": 36.94,
-      "level": 1,
-      "type": "ground",
-      "note": "Russian milbloggers claim a wider combat zone around Vovchansk and the capture of Bilyi Kolodiaz; ISW has not confirmed either and says Russia barely advances in Kharkiv Oblast.",
-      "refs": [
-       2
+       13
       ],
       "new": false
      },
@@ -2736,65 +2782,77 @@
       "lon": 35.14,
       "level": 1,
       "type": "strike",
-      "note": "A post-truce strike on a nine-story apartment building killed one man and injured at least four, per the regional governor; regional power outages reported.",
+      "note": "A post-truce strike on a nine-story apartment building killed one man Dec 26 (regional governor); Zaporizhzhia region is again on Zelensky's list of areas hit overnight Dec 27.",
       "refs": [
-       13,
-       12
+       12,
+       15
       ],
       "new": false
+     },
+     {
+      "name": "Novorossiysk",
+      "lat": 44.72,
+      "lon": 37.77,
+      "level": 1,
+      "type": "strike",
+      "note": "Russian Black Sea port and oil terminal: Krasnodar's governor says Ukrainian drones damaged three apartment buildings there overnight Dec 27 and set a kindergarten roof on fire (Russian official claim).",
+      "refs": [
+       15
+      ],
+      "new": true
      }
     ]
    }
   },
   "italia": {
-   "headline": "Appena scaduta la tregua di Natale, la Russia ha colpito Kiev con i missili: un morto e 13 feriti. In Italia le Alpi sono sotto la neve, con pericolo valanghe forte in Alto Adige, e Nexi ammette il furto dei dati di circa 42mila pagamenti con carta.",
+   "headline": "La Russia continua a bombardare l'Ucraina dopo la tregua: secondo Zelensky quattro morti e dodici feriti tra la notte e domenica mattina, e Kiev teme un grande attacco prima di Capodanno. In Italia la manovra da 26 miliardi arriva al Senato, che deve approvarla entro il 31, e ai Campi Flegrei lo sciame di dicembre ha superato le 127 scosse.",
    "read_min": 3,
    "figures": [],
    "whats_new": [
     {
-     "text": "Un'ora dopo la fine della tregua, missili russi su Kiev: un morto e 13 feriti. Mosca dice che l'\"operazione militare speciale\" prosegue.",
+     "text": "Ucraina: secondo Zelensky gli attacchi russi della notte hanno ucciso 4 persone e ne hanno ferite 12; in una settimana la Russia avrebbe lanciato oltre 1.750 droni.",
      "refs": [
-      1,
-      2
+      13
      ]
     },
     {
-     "text": "In alta Valle Aurina sono caduti quasi 150 cm di neve: in Alto Adige il pericolo valanghe è al grado 4 su 5, chiusi i passi Gardena e Sella.",
+     "text": "Zelensky avverte che Mosca prepara un attacco massiccio prima di Capodanno e chiede intercettori Patriot.",
      "refs": [
-      3
+      14
      ]
     },
     {
-     "text": "Nexi conferma un attacco informatico: coinvolte circa 42mila transazioni, in alcuni casi anche il codice CVV.",
+     "text": "La manovra passa al Senato tra il 27 e il 28 dicembre: approvazione con la fiducia attesa entro il 31.",
      "refs": [
-      5
+      10
      ]
     },
     {
-     "text": "La Finlandia indaga su un aereo militare russo che avrebbe violato il suo spazio aereo la sera di Natale.",
+     "text": "Campi Flegrei: lo sciame di dicembre supera le 127 scosse e il suolo continua ad alzarsi.",
      "refs": [
-      9
+      11,
+      12
      ]
     },
     {
-     "text": "Una nave da guerra americana è stata avvistata a circa 12 km dalla costa di Cuba.",
+     "text": "Da gennaio le banche di Paesi extra Ue dovranno operare in Italia tramite una succursale.",
      "refs": [
       11
      ]
     },
     {
-     "text": "In Brasile 14 persone sono morte nell'incendio di una casa di riposo la notte di Natale.",
+     "text": "Golfo: una petroliera colpita al largo dell'Arabia Saudita il 25 dicembre, equipaggio salvo.",
      "refs": [
-      13
+      15
      ]
     }
    ],
    "context": {
-    "text": "È stata la settimana della manovra: la Camera l'ha approvata con 210 sì e ora il Senato deve chiuderla entro il 31 dicembre. In Parlamento è passata anche la prima legge sui caregiver familiari. Dall'estero ha dominato l'Ucraina: la Russia ha bombardato Kiev prima della tregua di Natale e l'ha colpita di nuovo appena è finita.",
+    "text": "È stata la settimana della manovra: la Camera l'ha approvata con 210 sì e ora il Senato deve chiuderla entro il 31 dicembre, senza modifiche. In Parlamento è passata anche la prima legge sui caregiver familiari, e a Natale la neve ha chiuso diversi passi alpini. Dall'estero ha dominato l'Ucraina: la Russia ha bombardato Kiev prima della tregua di Natale, l'ha colpita di nuovo appena è finita e ha continuato nei giorni seguenti.",
     "refs": [
-     6,
-     7,
-     1
+     10,
+     5,
+     13
     ]
    },
    "sections": [
@@ -2805,34 +2863,43 @@
        "lead": "Neve sulle Alpi, pericolo valanghe forte",
        "text": "Dopo le forti nevicate di Natale, in alta Valle Aurina, in Alto Adige, si sono accumulati quasi 150 cm di neve. In alcune zone il pericolo valanghe è forte, grado 4 su 5, soprattutto sopra i 2.000 metri e lungo il confine con la Svizzera; su tutto l'arco alpino va da moderato a forte. Per sicurezza sono chiusi i passi Gardena e Sella, dove è già caduta una valanga sulla strada, e il Passo Giovo è chiuso di notte. Gli esperti invitano alla massima prudenza in montagna.",
        "refs": [
-        3,
-        4
+        2,
+        3
+       ],
+       "new": false
+      },
+      {
+       "lead": "Campi Flegrei, oltre 127 scosse a dicembre",
+       "text": "Lo sciame sismico di dicembre ai Campi Flegrei, vicino a Napoli, ha superato le 127 scosse; la più forte, di magnitudo 4.0, è arrivata alle 8:22 del 23 dicembre, a meno di un chilometro di profondità. Non ci sono stati danni né feriti, ma molte persone sono scese in strada. Secondo la direttrice dell'Osservatorio Vesuviano, Lucia Pappalardo, nell'ultimo mese il suolo si è alzato di circa un centimetro e mezzo: è il bradisismo, il fenomeno che da anni solleva la zona di Pozzuoli e provoca i terremoti.",
+       "refs": [
+        11,
+        12
        ],
        "new": true
       },
       {
-       "lead": "Manovra, dal 28 tocca al Senato",
-       "text": "Dopo il sì della Camera (210 voti a favore e 139 contrari), la legge di bilancio da circa 26 miliardi passa al Senato, che dovrebbe approvarla tra il 28 e il 30 dicembre. Va chiusa entro il 31, altrimenti scatta l'esercizio provvisorio, e il testo è blindato: ogni modifica lo rimanderebbe alla Camera. Tra le misure ci sono Quota 64 per le pensioni e un taglio dell'Irpef per alcuni redditi medi.",
+       "lead": "Manovra, ultimo passaggio al Senato",
+       "text": "Dopo il sì della Camera con la fiducia (210 voti a favore e 139 contrari), la legge di bilancio da circa 26 miliardi arriva al Senato, che dovrebbe cominciare a esaminarla tra il 27 e il 28 dicembre e approvarla con un altro voto di fiducia entro il 31, per evitare l'esercizio provvisorio. Tra le misure: il taglio dell'Irpef arriva ai redditi fino a 55.000 euro, con l'aliquota sulla fascia tra 50.000 e 55.000 euro che scende dal 43 al 33 per cento; il tetto del regime forfettario sale da 85.000 a 100.000 euro; e da maggio 2027 parte Quota 64 per chi ha almeno 39 anni di contributi (38 per le donne).",
        "refs": [
-        6
+        10
        ],
-       "new": false
+       "new": true
       },
       {
        "lead": "Caregiver, dal 2 gennaio le domande",
        "text": "La prima legge che riconosce i caregiver familiari, approvata dal Senato il 23 dicembre, prevede un aiuto esentasse fino a 400 euro al mese. Ma solo chi vive con la persona assistita, la cura per più di 91 ore a settimana e ha un ISEE fino a 25.000 euro potrà riceverlo: circa 63.000 persone su circa 7 milioni di caregiver, secondo il governo. Le domande si fanno all'INPS, con la piattaforma che dovrebbe aprire il 2 gennaio.",
        "refs": [
-        7
+        5
        ],
        "new": false
       },
       {
-       "lead": "Emilia-Romagna, una legge per fare figli",
-       "text": "L'Emilia-Romagna ha approvato, senza voti contrari, la prima legge regionale italiana per sostenere la natalità: 38 milioni di euro nuovi per il 2027-2029, più 53 milioni da fondi nazionali ed europei. Tra le misure: un fondo per aiutare le aziende a dare un mese di congedo ai padri e più posti al nido nei piccoli comuni. Nella regione le nascite sono calate del 36% tra il 2009 e il 2025.",
+       "lead": "Banche extra Ue, dal 2027 serve una succursale",
+       "text": "Da gennaio le banche con sede fuori dall'Unione europea che vogliono offrire servizi bancari in Italia dovranno farlo attraverso una succursale autorizzata, e non più direttamente dall'estero. È una regola europea, la direttiva chiamata CRD VI, che la Banca d'Italia sta applicando: l'obiettivo è controllare meglio chi opera nel Paese.",
        "refs": [
-        8
+        11
        ],
-       "new": false
+       "new": true
       }
      ]
     },
@@ -2843,9 +2910,9 @@
        "lead": "Nexi, rubati i dati di 42mila pagamenti",
        "text": "Il 10 dicembre Nexi, il principale gruppo italiano dei pagamenti digitali, ha scoperto un accesso non autorizzato a uno dei suoi sistemi. Sono stati sottratti i dati di circa 42mila transazioni con carta, in alcuni casi anche il codice CVV; Nexi lo aveva comunicato sul suo sito il 21 dicembre, ma la notizia è uscita sui giornali solo a Natale. Secondo l'azienda i dati da soli non bastano per i pagamenti con autenticazione forte. Il consiglio è di controllare i movimenti, diffidare di messaggi che chiedono altri dati e valutare il blocco della carta in via precauzionale.",
        "refs": [
-        5
+        4
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -2853,12 +2920,12 @@
      "heading": "Europa",
      "items": [
       {
-       "lead": "Ucraina, finita la tregua tornano i missili su Kiev",
-       "text": "La tregua di 48 ore è scaduta alle 23:01 ora di Kiev (le 22:01 in Italia) e circa un'ora dopo la Russia ha attaccato la capitale. Il bilancio è di un morto e 13 feriti, secondo il servizio per le emergenze; sono stati danneggiati palazzi e una scuola, e parte della città è rimasta senz'acqua. Il ministero della Difesa russo dice che l'\"operazione militare speciale\" prosegue. Altre due tregue di due giorni sono previste per Capodanno e per il Natale ortodosso.",
+       "lead": "Ucraina, dopo la tregua gli attacchi continuano",
+       "text": "Dopo i missili su Kiev arrivati un'ora dopo la fine della tregua di Natale (un morto e 13 feriti), la Russia ha continuato ad attaccare: secondo il presidente Zelensky, tra la notte e domenica mattina sono morte 4 persone e 12 sono rimaste ferite in otto regioni, e un drone ha distrutto in parte un magazzino della Croce Rossa vicino a Odessa. Zelensky dice che in una settimana la Russia ha lanciato più di 1.750 droni, quasi 1.000 bombe guidate e 87 missili, e avverte che Mosca prepara un attacco massiccio prima di Capodanno; per questo chiede agli alleati altri intercettori per i sistemi Patriot. La prossima tregua di 48 ore dovrebbe cominciare il 30 o il 31 dicembre.",
        "refs": [
-        1,
-        2,
-        9
+        13,
+        14,
+        1
        ],
        "new": true
       },
@@ -2866,10 +2933,10 @@
        "lead": "Finlandia, sospetto sconfinamento di un aereo russo",
        "text": "Il ministro della Difesa finlandese Antti Häkkänen ha detto che un aereo militare russo avrebbe violato lo spazio aereo del Paese sopra il golfo di Finlandia, al largo di Porvoo, la sera del 25 dicembre; è stata aperta subito un'indagine. Due giorni prima un caccia finlandese aveva abbattuto un oggetto che, secondo il presidente Stubb, era quasi certamente un missile da crociera russo con esplosivo. Per ora, ha detto, non ci sono motivi per pensare a un gesto voluto.",
        "refs": [
-        9,
-        10
+        6,
+        7
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -2877,73 +2944,73 @@
      "heading": "Mondo",
      "items": [
       {
-       "lead": "Cuba, una nave da guerra americana vicino alla costa",
-       "text": "La nave della Marina statunitense Hershel \"Woody\" Williams è stata avvistata il 24 dicembre a circa 12 km dalla costa cubana dai passeggeri di una nave da crociera; Reuters ha verificato il video. Né il Comando Sud americano né l'ambasciata di Cuba hanno commentato. La tensione è alta: Trump ha detto che deciderà nelle prossime settimane se attaccare l'isola, e Cuba ha aggiornato i suoi piani di difesa.",
+       "lead": "Golfo, colpita una petroliera vicino all'Arabia Saudita",
+       "text": "Il 25 dicembre un proiettile di origine sconosciuta ha colpito una petroliera a circa 66 miglia nautiche da Jubail, in Arabia Saudita, provocando un incendio poi spento; l'equipaggio è salvo, secondo l'agenzia britannica UKMTO, e nessuno ha rivendicato l'attacco. Lo stesso giorno l'Iran ha detto che due petroliere sono finite su mine navali a est dello stretto di Hormuz. Dall'inizio della guerra, a fine febbraio, gli attacchi alle navi nella zona sono più di 200.",
        "refs": [
-        11,
-        12
+        15
        ],
        "new": true
       },
       {
-       "lead": "Brasile, 14 morti in una casa di riposo",
-       "text": "La notte di Natale un incendio ha distrutto una casa di riposo a Porto Belo, nello stato di Santa Catarina: sono morte 14 persone e altre sette sono state portate in ospedale. Secondo i vigili del fuoco le fiamme si sono propagate molto rapidamente, e la maggior parte degli ospiti si muoveva con difficoltà. Per domare le fiamme è servita più di un'ora; la causa non è ancora nota.",
+       "lead": "Cuba, una nave da guerra americana vicino alla costa",
+       "text": "La nave della Marina statunitense Hershel \"Woody\" Williams è stata avvistata il 24 dicembre a circa 12 km dalla costa cubana dai passeggeri di una nave da crociera; Reuters ha verificato il video. Né il Comando Sud americano né l'ambasciata di Cuba hanno commentato. La tensione è alta: Trump ha detto che deciderà nelle prossime settimane se attaccare l'isola, e Cuba ha aggiornato i suoi piani di difesa.",
        "refs": [
-        13
+        8,
+        9
        ],
-       "new": true
+       "new": false
       }
      ]
     }
    ],
    "glossary": [
     {
-     "it": "scadere (la tregua è scaduta)",
-     "en": "to expire (the truce has expired)"
+     "it": "esaminare un testo",
+     "en": "to examine a bill"
     },
     {
-     "it": "il bilancio (delle vittime)",
-     "en": "the toll (of victims)"
+     "it": "il voto di fiducia",
+     "en": "confidence vote"
     },
     {
-     "it": "proseguire",
-     "en": "to continue, to go on"
+     "it": "l'esercizio provvisorio",
+     "en": "provisional budget (if no budget passes in time)"
     },
     {
-     "it": "accumularsi",
-     "en": "to pile up, to build up"
+     "it": "l'aliquota",
+     "en": "tax rate"
     },
     {
-     "it": "invitare alla prudenza",
-     "en": "to urge caution"
+     "it": "il tetto",
+     "en": "cap, ceiling"
     },
     {
-     "it": "sottrarre (dati sottratti)",
-     "en": "to steal, to take (stolen data)"
+     "it": "lo sciame sismico",
+     "en": "earthquake swarm"
     },
     {
-     "it": "diffidare di",
-     "en": "to be wary of"
+     "it": "scendere in strada",
+     "en": "to go out into the street"
     },
     {
-     "it": "in via precauzionale",
-     "en": "as a precaution"
+     "it": "il bradisismo",
+     "en": "slow rise and fall of the ground (volcanic)"
     },
     {
-     "it": "avvistare",
-     "en": "to sight, to spot"
+     "it": "avvertire",
+     "en": "to warn"
     },
     {
-     "it": "aprire un'indagine",
-     "en": "to open an investigation"
+     "it": "rivendicare",
+     "en": "to claim responsibility for"
     },
     {
-     "it": "propagarsi",
-     "en": "to spread"
+     "it": "la succursale",
+     "en": "branch (of a bank or company)"
     },
     {
-     "it": "domare le fiamme",
-     "en": "to bring a fire under control"
+     "it": "rimanere ferito",
+     "en": "to be injured"
     }
    ],
    "sources": [
@@ -2957,91 +3024,105 @@
     {
      "n": 2,
      "outlet": "ANSA",
-     "title": "Mosca, operazione speciale militare continua dopo la scadenza della tregua (26 dic)",
-     "url": "https://www.ansa.it/sito/notizie/flash/2026/12/26/-mosca-operazione-speciale-militare-continua-dopo-la-scadenza-della-tregua-_ea1b9e71-5a57-42f0-b002-881b1f29a716.html",
-     "kind": "wire"
-    },
-    {
-     "n": 3,
-     "outlet": "ANSA",
      "title": "Pericolo valanghe forte dopo le maxi nevicate in Alto Adige (26 dic)",
      "url": "https://www.ansa.it/trentino/notizie/2026/12/26/pericolo-valanghe-forte-dopo-le-maxi-nevicate-in-alto-adige_c33f65ec-5d4d-4742-a10f-7807a9ce1049.html",
      "kind": "wire"
     },
     {
-     "n": 4,
+     "n": 3,
      "outlet": "ANSA",
      "title": "Meteo, pericolo valanghe su tutto l'arco alpino dopo le intense nevicate (26 dic)",
      "url": "https://www.ansa.it/lombardia/notizie/2026/12/26/meteo-pericolo-valanghe-su-tutto-larco-alpino-dopo-le-intense-nevicate_3c3da4c4-e38e-44e8-8632-5f262a1cbde5.html",
      "kind": "wire"
     },
     {
-     "n": 5,
+     "n": 4,
      "outlet": "Sky TG24",
      "title": "Attacco hacker a Nexi, cosa rischia chi ha usato il sistema di pagamenti digitali (26 dic)",
      "url": "https://tg24.sky.it/cronaca/2026/12/26/attacco-hacker-nexi-rischi-utenti",
      "kind": "news"
     },
     {
-     "n": 6,
-     "outlet": "Il Post",
-     "title": "La Camera ha approvato la legge di bilancio (22 dic)",
-     "url": "https://www.ilpost.it/2026/12/22/approvazione-camera-legge-di-bilancio-2027/",
-     "kind": "news"
-    },
-    {
-     "n": 7,
+     "n": 5,
      "outlet": "Il Post",
      "title": "La prima legge in Italia che riconosce il ruolo dei caregiver familiari (24 dic)",
      "url": "https://www.ilpost.it/2026/12/24/legge-caregiver-approvata",
      "kind": "news"
     },
     {
-     "n": 8,
-     "outlet": "Il Post",
-     "title": "Come l'Emilia-Romagna vuole rendere più facile diventare genitori (25 dic)",
-     "url": "https://www.ilpost.it/2026/12/25/prima-legge-regionale-sostegno-natalita-e-genitorialita",
-     "kind": "news"
-    },
-    {
-     "n": 9,
+     "n": 6,
      "outlet": "AP (via Boston Globe)",
      "title": "Russia hits Kyiv after Christmas truce ends. Finland probes suspected Russian airspace breach. (Dec 26)",
      "url": "https://www.bostonglobe.com/2026/12/26/world/russia-ukraine-christmas-truce-ends-airspace-breach-finland/",
      "kind": "wire"
     },
     {
-     "n": 10,
+     "n": 7,
      "outlet": "Il Post",
      "title": "La Finlandia ha abbattuto per la prima volta un drone o un missile proveniente dalla Russia (23 dic)",
      "url": "https://www.ilpost.it/2026/12/23/finlandia-abbattuto-drone-missile-russia/",
      "kind": "news"
     },
     {
-     "n": 11,
+     "n": 8,
      "outlet": "ANSA (Reuters)",
      "title": "'Nave da guerra degli Usa al largo delle coste di Cuba' (26 dic)",
      "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/reuters-nave-da-guerra-usa-al-largo-delle-coste-di-cuba_3b3bd11b-d9d8-4731-85eb-3b2ccbcb1ec6.html",
      "kind": "wire"
     },
     {
-     "n": 12,
+     "n": 9,
      "outlet": "Il Post",
      "title": "Trump dice che deciderà nelle prossime settimane se attaccare Cuba (24 dic)",
      "url": "https://www.ilpost.it/2026/12/24/trump-decisione-attacco-cuba/",
      "kind": "news"
     },
     {
+     "n": 10,
+     "outlet": "Il Sussidiario",
+     "title": "Manovra 2027, il testo passa al Senato: tutte le misure (23 dic)",
+     "url": "https://www.ilsussidiario.net/news/manovra-2027-testo-passa-al-senato-tutte-le-misure-pensioni-bollo-auto-condono-taglio-irpef-e-flat-tax/3033683/",
+     "kind": "news"
+    },
+    {
+     "n": 11,
+     "outlet": "Euronews Italia",
+     "title": "Italia: ultime notizie (26 dic)",
+     "url": "https://it.euronews.com/location/europa/italia",
+     "kind": "news"
+    },
+    {
+     "n": 12,
+     "outlet": "QN Quotidiano Nazionale",
+     "title": "Terremoto di magnitudo 4 ai Campi Flegrei, il suolo continua ad alzarsi (23 dic)",
+     "url": "https://www.quotidiano.net/cronaca/terremoto-di-magnitudo-4-ai-campi-flegrei-un-altro-sciame-sismico-investe-larea-il-suolo-continua-ad-alzarsi-vsg98x82",
+     "kind": "news"
+    },
+    {
      "n": 13,
-     "outlet": "ANSA",
-     "title": "In Brasile almeno 14 morti nell'incendio di una casa di riposo (26 dic)",
-     "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/in-brasile-almeno-14-morti-nellincendio-di-una-casa-di-riposo_4d040369-292c-4902-bd2b-3cc6cb47bf10.html",
-     "kind": "wire"
+     "outlet": "Anadolu Agency",
+     "title": "Zelenskyy says 4 killed, 12 injured in Russian strikes on Ukraine (Dec 27)",
+     "url": "https://www.anews.com.tr/world/2026/12/27/zelenskyy-says-4-killed-12-injured-in-russian-strikes-on-ukraine",
+     "kind": "news"
+    },
+    {
+     "n": 14,
+     "outlet": "Benzinga",
+     "title": "Zelenskyy warns of massive Russian attacks before New Year (Dec 27)",
+     "url": "https://www.benzinga.com/news/politics/26/12/64442273/zelenskyy-warns-of-massive-russian-attacks-before-new-year",
+     "kind": "news"
+    },
+    {
+     "n": 15,
+     "outlet": "Eastern Herald (citing UKMTO)",
+     "title": "Tanker hit by projectile off Saudi Arabia's Jubail, UKMTO says (Dec 25)",
+     "url": "https://easternherald.com/2026/12/25/tanker-projectile-jubail-saudi-ukmto/",
+     "kind": "news"
     }
    ]
   },
   "concerts": {
-   "headline": "No new Atlanta-area dates for Muse, Last Dinosaurs or Marshmello in Saturday evening's check; Starset at the Tabernacle on Apr 12 is the next notable show, and Foo Fighters at Truist Park on May 24 remains the biggest rock show ahead.",
+   "headline": "No new Atlanta-area dates for Muse, Last Dinosaurs or Marshmello in Sunday morning's check; Starset at the Tabernacle on Apr 12 is the next notable show, and Foo Fighters at Truist Park on May 24 remains the biggest rock date announced.",
    "read_min": 1,
    "figures": [
     {
@@ -3069,12 +3150,8 @@
    "watch_note": "Tell Claude which artists to add. Seeded from artists you've mentioned before.",
    "whats_new": [
     {
-     "text": "Saturday evening check: no new watchlist dates for Muse, Last Dinosaurs or Marshmello, and no new notable Atlanta rock, alternative or electronic shows.",
-     "refs": [
-      10,
-      4,
-      11
-     ]
+     "text": "Sunday morning check: no new Atlanta-area dates for Muse, Last Dinosaurs or Marshmello, and no new big Atlanta rock, alternative or electronic announcements.",
+     "refs": []
     }
    ],
    "context": {
@@ -3246,13 +3323,6 @@
      "title": "Marshmello events (checked Dec 26)",
      "url": "https://www.livenation.com/artist/K8vZ917fCNV/marshmello-events",
      "kind": "primary"
-    },
-    {
-     "n": 11,
-     "outlet": "Discover Atlanta",
-     "title": "Hottest Concerts Coming to Atlanta in 2027 (updated Dec 15)",
-     "url": "https://discoveratlanta.com/stories/things-to-do/hottest-concerts-coming-to-atlanta-in-2027/",
-     "kind": "news"
     }
    ]
   },
@@ -3295,10 +3365,16 @@
    ],
    "whats_new": [
     {
-     "text": "No change: the park's road page, in a copy retrieved Dec 26, still carries its Dec 17, 5:05 pm PT update, and no road status changed; the Dec 24, 3 pm NWS forecast is still the newest retrieved.",
+     "text": "No change: the park's road page, in a copy retrieved Dec 26, still carries its Dec 17, 5:05 pm PT update, and no road status changed; the Dec 24, 3 pm NWS forecast is still the newest retrieved, with showers from Tuesday night Dec 29.",
      "refs": [
       1,
       3
+     ]
+    },
+    {
+     "text": "Sky: the waning moon is about 77% lit at nightfall tonight and rises near 9:15 pm, so the first dark evening hours are back.",
+     "refs": [
+      4
      ]
     }
    ],
@@ -3334,7 +3410,7 @@
       },
       {
        "lead": "Dry through Tuesday, then rain chances",
-       "text": "NWS Las Vegas's Dec 24, 3 pm forecast, the newest retrieved, has Saturday sunny near 63 at Furnace Creek, then sunny to mostly sunny through Tuesday Dec 29 with highs of 64 to 66 and lows in the low to mid 40s. Tuesday night and Wednesday turn breezy and mostly cloudy with a 50% chance of showers, Wednesday night is windy with showers likely (70%) and accumulations possible, and Thursday Dec 31 stays windy with a 50% chance and a high near 67. The forecast gives no rain amounts and lists no watches or advisories.",
+       "text": "NWS Las Vegas's Dec 24, 3 pm forecast, the newest retrieved, has Sunday sunny near 66 at Furnace Creek, then sunny to mostly sunny through Tuesday Dec 29 with highs of 64 to 66 and lows in the low to mid 40s. Tuesday night and Wednesday turn breezy and mostly cloudy with a 50% chance of showers, Wednesday night is windy with showers likely (70%) and accumulations possible, and Thursday Dec 31 stays windy with a 50% chance and a high near 67. The forecast gives no rain amounts and lists no watches or advisories.",
        "refs": [
         3
        ],
@@ -3402,7 +3478,7 @@
         16,
         15
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -3411,7 +3487,7 @@
      "items": [
       {
        "lead": "Waning moon this week; new moon Jan 7",
-       "text": "The moon is about 86% lit tonight, rising at 8:01 pm, more than three hours after the 4:43 pm sunset, and rising about an hour later each night: 11:25 pm Tuesday Dec 29, then after midnight from Wednesday. Next come new moon Jan 7 (12:24 pm), full moon Jan 22 (4:17 am), new moon Feb 6 (7:56 am) and full moon Feb 20 (3:23 pm). Nights within about five days of a new moon are best for stars reflected in the lake; days around a full moon give moonrise and moonset over the water.",
+       "text": "The moon is about 77% lit at nightfall tonight, Dec 27, and rises at about 9:15 pm, more than four hours after sunset, then about an hour later each night: near 11:25 pm Tuesday Dec 29 and after midnight from Wednesday. Next come new moon Jan 7 (12:24 pm), full moon Jan 22 (4:17 am), new moon Feb 6 (7:56 am) and full moon Feb 20 (3:23 pm). Nights within about five days of a new moon are best for stars reflected in the lake; days around a full moon give moonrise and moonset over the water.",
        "refs": [
         4
        ],
@@ -3419,11 +3495,11 @@
       },
       {
        "lead": "Quadrantid meteors",
-       "text": "The Quadrantids usually peak around the night of Jan 3-4. This year the moon is about 10% lit that night and rises at about 4:30 am, so most of the night is dark.",
+       "text": "The Quadrantids usually peak around the night of Jan 3-4. This year the moon is about 11% lit that night and rises at about 4:40 am, so most of the night is dark.",
        "refs": [
         4
        ],
-       "new": false
+       "new": true
       }
      ]
     },
@@ -3843,18 +3919,8 @@
    ],
    "whats_new": [
     {
-     "text": "Bowls: Northwestern 20, Virginia 14; James Madison 31, Pitt 17; Illinois 35, North Carolina 14.",
-     "refs": [
-      13,
-      14,
-      15
-     ]
-    },
-    {
-     "text": "Premier League: City won 2-1 at Newcastle and Brighton 4-0 at Fulham, cutting Arsenal's lead to three and four points with Arsenal to play Sunday.",
-     "refs": [
-      16
-     ]
+     "text": "No new results in covered sports since Saturday's bowls and the Boxing Day Premier League games; Arsenal visit Crystal Palace Sunday with a three-point lead.",
+     "refs": []
     }
    ],
    "context": {
@@ -3877,7 +3943,7 @@
         14,
         15
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "UNLV rally past San Diego State; Wyoming hold off Tulane",
@@ -3899,7 +3965,7 @@
        "refs": [
         16
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -3921,7 +3987,7 @@
         1,
         17
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "CFP quarterfinals, Georgia hosts BYU",
@@ -4107,7 +4173,13 @@
    ],
    "whats_new": [
     {
-     "text": "No Atlanta United signing, FIGC decision or Serie A news since the morning run.",
+     "text": "Added a Calabria line: Catanzaro drew 1-1 with Arezzo on Dec 20 and sit near the bottom of Serie B on 20 points.",
+     "refs": [
+      14
+     ]
+    },
+    {
+     "text": "No Atlanta United signing, FIGC decision or Ukrainian league news since Saturday.",
      "refs": [
       6,
       10
@@ -4162,6 +4234,14 @@
         13
        ],
        "new": false
+      },
+      {
+       "lead": "Calabria: Catanzaro scrapping near the bottom of Serie B",
+       "text": "Catanzaro drew 1-1 at home with Arezzo on Dec 20 (Frosinini equalized in the 65th minute after Gilli's 16th-minute opener), moving to 20 points from 18 games; they had been fourth from bottom before the match. No result from the Dec 26-27 round could be confirmed this run.",
+       "refs": [
+        14
+       ],
+       "new": true
       }
      ]
     },
@@ -4309,18 +4389,25 @@
      "title": "Lazio e Inter, il calendario di gennaio (Dec 23)",
      "url": "https://tuttomercatoweb.com/serie-a/lazio-inter-calendario-allargare-divario-gennaio-gattuso-vantaggio-2306631",
      "kind": "news"
+    },
+    {
+     "n": 14,
+     "outlet": "Corriere dello Sport",
+     "title": "Catanzaro-Arezzo: cronaca, risultato, formazioni (Dec 20)",
+     "url": "https://www.corrieredellosport.it/live/partita/catanzaro-arezzo-2670842",
+     "kind": "news"
     }
    ]
   },
   "hockey": {
-   "headline": "The Gladiators (11-16-1-1) host Savannah tonight a point behind them for fourth in the South, Athens play the second of three at Pensacola, the NHL is on its holiday break with Edmonton on top, and there is still no formal NHL expansion process for Atlanta.",
+   "headline": "Savannah shut out the Gladiators 6-0 Saturday, dropping Atlanta to 11-17-1-1 and further off fourth in the South before Greenville visits Tuesday; the NHL resumes after its holiday break with Edmonton on top, and there is still no formal NHL process for Atlanta.",
    "read_min": 2,
    "figures": [
     {
      "label": "Gladiators",
-     "value": "11-16-1-1",
-     "change": "24 pts, 5th in South, 1 behind Savannah (ECHL, Dec 26)",
-     "ref": 1,
+     "value": "11-17-1-1",
+     "change": "24 pts; ECHL Dec 26 standings plus the 6-0 loss to Savannah that night",
+     "ref": 12,
      "icon": "scoreboard",
      "accent": "neutral"
     },
@@ -4351,10 +4438,15 @@
    ],
    "whats_new": [
     {
-     "text": "Nothing new from the NHL on Atlanta; the Gladiators-Savannah and Rock Lobsters-Pensacola games were not final at publication.",
+     "text": "Gladiators lost 6-0 at home to Savannah on Dec 26; next up Greenville at home Tuesday Dec 29, 7:10 pm.",
+     "refs": [
+      12
+     ]
+    },
+    {
+     "text": "Nothing new from the NHL on Atlanta; the Rock Lobsters' weekend results at Pensacola could not be confirmed.",
      "refs": [
       5,
-      11,
       4
      ]
     }
@@ -4372,13 +4464,14 @@
      "heading": "Atlanta Gladiators (ECHL, Duluth)",
      "items": [
       {
-       "lead": "Fifth in the South, a point off fourth",
-       "text": "The Nashville Predators' ECHL affiliate are 11-16-1-1 with 24 points, fifth in the South Division and a point behind Savannah (11-12-1-2, 25 points), who have three games in hand; Florida lead the division at 23-2-0. Atlanta's last games were a three-game home sweep of Greenville Dec 18-20 (4-0, 4-2, 3-0), with Ethan Haider posting back-to-back shutouts.",
+       "lead": "Shut out by Savannah, now 11-17-1-1",
+       "text": "Savannah won 6-0 at Gas South Arena on Dec 26, so the Nashville Predators' ECHL affiliate are 11-17-1-1 with 24 points; going into that game they were fifth in the South, a point behind Savannah, who also have games in hand, while Florida lead the division at 23-2-0. The loss followed a three-game home sweep of Greenville Dec 18-20 (4-0, 4-2, 3-0) with Ethan Haider's back-to-back shutouts.",
        "refs": [
+        12,
         1,
         2
        ],
-       "new": false
+       "new": true
       }
      ]
     },
@@ -4424,7 +4517,7 @@
      "items": [
       {
        "lead": "Edmonton lead on points, Carolina No. 1 in power rankings",
-       "text": "Edmonton (27-8-4, 58 points in 39 games) lead the league, with Metropolitan leader Carolina (27-6-3, 57 in 36), Central leader Minnesota (55) and New Jersey (54) next; Ottawa lead the Atlantic at Christmas for the first time. NHL.com's Dec 24 Super 16 ranks defending champion Carolina first, and Connor McDavid leads the scoring race with 82 points, the third-fastest to 1,300 career points after Gretzky and Lemieux.",
+       "text": "Edmonton (27-8-4, 58 points in 39 games) lead the league, with Metropolitan leader Carolina (27-6-3, 57 in 36), Central leader Minnesota (55) and New Jersey (54) next; the league resumes Dec 27 after the holiday break, and Ottawa lead the Atlantic at Christmas for the first time. NHL.com's Dec 24 Super 16 ranks defending champion Carolina first, and Connor McDavid leads the scoring race with 82 points, the third-fastest to 1,300 career points after Gretzky and Lemieux.",
        "refs": [
         9,
         10
@@ -4447,18 +4540,18 @@
      "items": [
       {
        "lead": "Next games",
-       "text": "Gladiators host Savannah tonight, Saturday Dec 26, 7:10 pm, and Greenville Dec 29 at Gas South Arena. Rock Lobsters play at Pensacola tonight and Sunday, then host Fayetteville Dec 31 and Roanoke Jan 2.",
+       "text": "Gladiators host Greenville Tuesday Dec 29 at 7:10 pm at Gas South Arena, play at Greenville Dec 31 at 6:05 pm, then host Florida Jan 2 at 7:10 pm. Rock Lobsters finish at Pensacola Sunday, then host Fayetteville Dec 31 and Roanoke Jan 2.",
        "refs": [
-        11,
+        12,
         4
        ],
-       "new": false
+       "new": true
       },
       {
        "lead": "Winter Classic Dec 31",
        "text": "Utah host Colorado at Rice-Eccles Stadium in Salt Lake City on New Year's Eve.",
        "refs": [
-        12
+        11
        ],
        "new": false
       }
@@ -4538,17 +4631,17 @@
     },
     {
      "n": 11,
-     "outlet": "Atlanta Gladiators",
-     "title": "Schedule and results, December 2026",
-     "url": "https://atlantagladiators.com/schedule",
-     "kind": "team"
-    },
-    {
-     "n": 12,
      "outlet": "NHL.com",
      "title": "Utah Mammoth, Colorado Avalanche 2027 Winter Classic set for New Year's Eve",
      "url": "https://www.nhl.com/news/utah-mammoth-colorado-avalanche-2027-winter-classic-set-for-new-years-eve",
      "kind": "primary"
+    },
+    {
+     "n": 12,
+     "outlet": "Atlanta Gladiators",
+     "title": "Schedule and results (Dec 26 result, upcoming games)",
+     "url": "https://atlantagladiators.com/",
+     "kind": "team"
     }
    ]
   },
@@ -4591,10 +4684,8 @@
    ],
    "whats_new": [
     {
-     "text": "Trey Moore activated from injured reserve; Junior Tafuna signed to the active roster, Major Burns and AJ Henning elevated for the Chargers game.",
-     "refs": [
-      15
-     ]
+     "text": "No new roster moves since Saturday's activation of Trey Moore; kickoff against the Chargers is 1 pm ET today.",
+     "refs": []
     }
    ],
    "context": {
@@ -4631,7 +4722,7 @@
         13,
         14
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Chargers' injury list",
@@ -5052,7 +5143,7 @@
    }
   },
   "mets": {
-   "headline": "No Mets moves on day 25 of the lockout; bargaining stays paused until January with no date set, and the salary cap fight that drove MLB's Dec 23 letter to Congress is unresolved with spring training due Feb 9.",
+   "headline": "No Mets moves on day 26 of the lockout; bargaining stays paused until January with no date set, and the salary cap fight that drove MLB's Dec 23 letter to Congress is unresolved with spring training due Feb 9.",
    "read_min": 2,
    "figures": [
     {
@@ -5074,7 +5165,7 @@
     {
      "label": "Lockout",
      "value": "Since Dec 2",
-     "change": "Day 25; talks expected to resume in January",
+     "change": "Day 26; talks expected to resume in January",
      "ref": 9,
      "icon": "pause",
      "accent": "primary"
@@ -5090,10 +5181,8 @@
    ],
    "whats_new": [
     {
-     "text": "No change: no Mets moves or lockout news on day 25.",
-     "refs": [
-      10
-     ]
+     "text": "No Mets moves or lockout news; day 26, with talks expected to resume in January and no date set.",
+     "refs": []
     }
    ],
    "context": {
@@ -5474,16 +5563,8 @@
    ],
    "whats_new": [
     {
-     "text": "Lost 111-107 to Charlotte despite Okongwu's 29 and Daniels' 22 and 14; the Hornets hit 17 threes.",
-     "refs": [
-      14
-     ]
-    },
-    {
-     "text": "Next: home to Chicago Tuesday, 7 pm ET.",
-     "refs": [
-      16
-     ]
+     "text": "No new injury or roster news since Saturday's loss to Charlotte; next game Tuesday vs Chicago.",
+     "refs": []
     }
    ],
    "context": {
@@ -5519,7 +5600,7 @@
         14,
         15
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Same injury list",

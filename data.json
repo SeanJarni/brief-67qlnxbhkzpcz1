@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-27T06:40:33-05:00",
- "run": "Morning",
+ "updated": "2026-12-27T12:40:34-05:00",
+ "run": "Midday",
  "tabs": {
   "top": {
-   "headline": "Russia kept striking Ukraine after the truce, killing 4 and injuring 12 overnight per Zelensky, who warns of a massive attack before the next 48-hour pause; US markets reopen Monday with the 10y at 5.03%, a January Fed hike about 85% priced, 183 billion dollars of 2s, 5s and 7s to sell and FOMC minutes Wednesday.",
+   "headline": "Russian strikes killed 12 across Ukraine on Sunday per AP, while Kyiv says it hit a Bryansk weapons-electronics plant using only Ukrainian-made missiles and warns of a massive pre-New Year attack; US markets reopen Monday with the 10y at 5.03%, a January Fed hike about 85% priced, 183 billion dollars of 2s, 5s and 7s to sell and FOMC minutes Wednesday.",
    "read_min": 4,
    "figures": [
     {
      "label": "UST 10y",
      "value": "5.03%",
      "change": "Thu Dec 24 close (5.031); markets shut Fri",
-     "ref": 6,
+     "ref": 5,
      "icon": "chart",
      "accent": "neutral"
     },
@@ -18,7 +18,7 @@
      "label": "Brent",
      "value": "$90.80",
      "change": "Thu Dec 24 settle; no trade Fri",
-     "ref": 5,
+     "ref": 4,
      "icon": "drop",
      "accent": "neutral"
     },
@@ -26,7 +26,7 @@
      "label": "S&P 500",
      "value": "7,430.93",
      "change": "+0.71% Thu; about 5% below Oct 6 record",
-     "ref": 10,
+     "ref": 9,
      "icon": "trend_up",
      "accent": "up"
     },
@@ -34,7 +34,7 @@
      "label": "Jan Fed hike odds",
      "value": "85%",
      "change": "CME FedWatch, Dec 23; core PCE 3.4% y/y",
-     "ref": 9,
+     "ref": 8,
      "icon": "chart",
      "accent": "alert"
     },
@@ -42,44 +42,38 @@
      "label": "Next Ukraine pause",
      "value": "Dec 30-31",
      "change": "48 h; start reported as Dec 30 (Benzinga) or Dec 31 (AP); Orthodox Christmas pause from Jan 5 or 6",
-     "ref": 15,
+     "ref": 13,
      "icon": "calendar",
      "accent": "primary"
     }
    ],
    "whats_new": [
     {
-     "text": "Zelensky says Russian strikes overnight and Sunday morning killed 4 and injured 12, and that Russia fired more than 1,750 drones, nearly 1,000 guided bombs and 87 missiles in the past week.",
+     "text": "Sunday's toll rose to 12 killed across six Ukrainian regions, per officials cited by AP, including a pregnant woman in Mykolaiv and one person in a Kyiv apartment block.",
      "refs": [
-      14
+      18
      ]
     },
     {
-     "text": "Credit: FRED's Dec 23 prints show the US HY OAS at 355 bp, 3 bp tighter on the day, near the year's tights.",
+     "text": "Zelensky says Ukraine hit Bryansk's Elektrodetal electronics plant using only domestic missiles for the first time; Bryansk's governor reports 4 wounded.",
      "refs": [
-      17
+      18
      ]
     },
     {
-     "text": "Added: Anglo American's Los Bronces copper mine in Chile stays shut for 15 business days from Dec 24 after acid spills; LME copper rose 1.2% that day.",
+     "text": "Drones crashed in Poland (Sat) and Moldova (Sun); Warsaw says the one it tracked was likely Russian and diverted by Ukrainian jamming. Chip bill S. 6088 still not reported signed as of Sunday midday.",
      "refs": [
       18,
-      19
-     ]
-    },
-    {
-     "text": "Dropped: the Dutch Meta smart-glasses ban (no new development). Chip bill S. 6088 still not reported signed as of Sunday morning.",
-     "refs": [
-      3
+      2
      ]
     }
    ],
    "context": {
     "text": "The week ran on sticky inflation and supply shocks: November core PCE at 3.4% pushed the 10y back above 5% and kept a January Fed hike near 85% priced, while credit spreads held near the tights. Attacks on shipping from Hormuz to the northern Gulf lifted Brent to nearly 94 dollars Tuesday before it settled at 90.80 Thursday. Congress sent Trump the China chip curbs a day before the US-China truce was extended to July 2027, and Ukraine's first holiday pause held against long-range strikes until Russia resumed them within an hour of its end.",
     "refs": [
-     9,
-     5,
-     3
+     8,
+     4,
+     2
     ]
    },
    "sections": [
@@ -87,12 +81,11 @@
      "heading": "World",
      "items": [
       {
-       "lead": "Russia keeps striking after the truce; Zelensky warns of a massive New Year attack",
-       "text": "Zelensky says strikes overnight and Sunday morning killed 4 people and injured 12, hitting energy sites and homes in eight regions from Zaporizhzhia to Volyn and partly destroying a Red Cross warehouse in Odesa region; he says Russia fired more than 1,750 attack drones, nearly 1,000 guided bombs and 87 missiles in the past week (Ukrainian figures). He says intelligence shows Moscow preparing a massive strike before New Year, accuses it of using North Korean ballistic missiles on a Kyiv power plant Saturday, and names PAC-2 and PAC-3 Patriot interceptors as the most urgent need. The next 48-hour pause starts Dec 30 per Benzinga or Dec 31 per AP; Krasnodar's governor says Ukrainian drones damaged three apartment buildings in Novorossiysk.",
+       "lead": "Russian strikes kill 12 in Ukraine Sunday; Kyiv hits a Bryansk plant with its own missiles",
+       "text": "Regional officials report 12 killed across Ukraine on Sunday, 4 each in Donetsk and Kharkiv regions and 1 each in Kyiv, Mykolaiv, Zaporizhzhia and Ivano-Frankivsk regions, per AP; Zelensky says Russia fired more than 1,750 attack drones and nearly 1,000 guided bombs in the past week (Ukrainian figures). Zelensky says Ukraine struck the Elektrodetal electronics plant in Russia's Bryansk region with FP-5, Neptune, Sapsan and FP-7 missiles, its first hit on Russia using only domestic ballistic missiles, and warns Moscow is preparing a massive strike before New Year. Drones crashed in Poland on Saturday and Moldova on Sunday; the next 48-hour pause runs Dec 31 to Jan 2 per AP.",
        "refs": [
-        14,
-        15,
-        1
+        18,
+        13
        ],
        "new": true
       },
@@ -100,7 +93,7 @@
        "lead": "Finland says it downed a likely Russian cruise missile",
        "text": "President Stubb said the object Finnish jets shot down over central Finland on Dec 23, after it crossed the eastern border, was highly likely a Kh-101 cruise missile carrying explosives, and that there was no reason so far to see a deliberate act; Finland is also probing a suspected Russian military aircraft incursion off Porvoo on Christmas evening. Helsinki summoned Russia's ambassador, and NATO's Rutte called it another dangerous incident from Russia's war; it is a rare case of a Russian missile downed over NATO territory.",
        "refs": [
-        2
+        1
        ],
        "new": false
       },
@@ -108,8 +101,8 @@
        "lead": "China chip curbs: law by Jan 1 unless vetoed",
        "text": "Trump told NBC on Dec 24 that the unanimously passed bill 'can cause lots of problems' but he will sign it and not veto it; no signing had been reported by Sunday morning, and if he does nothing it becomes law Jan 1 without his signature, per Reuters. It requires congressional notice of advanced-chip export licenses and pushes allies not to sell chipmaking tools to China, which has promised resolute countermeasures; the US-China tariff truce was extended to July 2027 the day after Congress passed it.",
        "refs": [
-        3,
-        4
+        2,
+        3
        ],
        "new": false
       },
@@ -117,18 +110,18 @@
        "lead": "Gulf: tanker hit off Saudi Arabia, Iran claims mine strikes",
        "text": "An unknown projectile hit a tanker 66 nautical miles northeast of Jubail, Saudi Arabia, on Dec 25, starting a fire that was put out with the crew safe, per UKMTO; no one claimed it. The same day Iran's IRGC navy said two tankers it accuses of smuggling hit naval mines east of Hormuz, unverified, a day after a projectile struck the Al Tarf off Oman, injuring three crew with two missing. AFP counts more than 200 attacks on ships in and around Hormuz since Feb 28; Brent settled at 90.80 dollars Thursday, below Tuesday's near-94 high.",
        "refs": [
-        16,
-        5
+        14,
+        4
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Japan's cabinet approves a record budget with 39.5 trillion yen of new bonds",
        "text": "The Takaichi cabinet approved Friday a record 151.7 trillion yen fiscal 2027 budget, up 24%, funded by 99.8 trillion yen of tax revenue and 39.5 trillion yen of new JGBs; defense rises 44% to about 12.7 trillion yen, per Bloomberg. Tokyo's December core CPI rose 3.1%, a tenth under forecast, keeping further BoJ hikes in view after the Dec 18 move to 1.50%; the 10y JGB ended Thursday at 2.724%.",
        "refs": [
+        6,
         7,
-        8,
-        6
+        5
        ],
        "new": false
       }
@@ -141,8 +134,8 @@
        "lead": "Inflation keeps a January hike about 85% priced",
        "text": "With November core PCE at 3.4% y/y, CME FedWatch put the odds of a hike of at least 25 bp at the Jan 26-27 meeting at 85%, up from 80.4% a week earlier. LSEG data show at least two more quarter-point hikes priced for 2027 after the Fed's December hike; minutes of that meeting are due Wednesday.",
        "refs": [
-        9,
-        10
+        8,
+        9
        ],
        "new": false
       },
@@ -150,9 +143,9 @@
        "lead": "10y at 5.03% into 183 billion dollars of supply",
        "text": "The 10y ended Christmas Eve at 5.031%, and Freddie Mac's 30-year mortgage average rose to 7.21%. Treasury sells 69 billion dollars of 2-year and 70 billion of 5-year notes Monday and 44 billion of 7-years Tuesday.",
        "refs": [
-        6,
-        11,
-        12
+        5,
+        10,
+        11
        ],
        "new": false
       },
@@ -160,16 +153,16 @@
        "lead": "Stocks two winning weeks; junk spreads near the tights",
        "text": "The S&P 500 rose 0.71% to 7,430.93 in Thursday's half session, more than 5% below its Oct 6 record after a fourth-quarter slide on worries over AI data-center spending, and is on pace for a gain of nearly 8% for 2026. Credit has looked through the hike bets: the ICE BofA US HY OAS was 355 bp on Dec 23, down from 365 bp a week earlier. Markets reopen Monday Dec 28.",
        "refs": [
-        10,
-        17
+        9,
+        15
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "White House orders review of white-collar offshoring",
        "text": "A presidential memorandum signed Dec 24 directs the Council of Economic Advisers, Labor and Commerce to assess job and wage losses from offshoring through overseas units and contractors, and asks whether existing powers could discourage or bar it by federal contractors. It imposes no restrictions yet; the fact sheet cites about 1,800 US-owned overseas capability centers employing about 2 million people.",
        "refs": [
-        13
+        12
        ],
        "new": false
       },
@@ -177,10 +170,10 @@
        "lead": "Chile's Los Bronces halt lifts copper",
        "text": "Anglo American will keep its Los Bronces mine shut for 15 business days from Dec 24 to repair the water system behind acid spills into Santiago's Mapocho River, on top of an open-ended halt ordered by Chile's mining regulator; the mine produced 164,600 tonnes of copper last year. LME three-month copper rose 1.2% to 12,042 dollars a ton on Dec 24, per Reuters, with China's Yangshan import premium at a record-matching 500 dollars.",
        "refs": [
-        18,
-        19
+        16,
+        17
        ],
-       "new": true
+       "new": false
       }
      ]
     }
@@ -189,135 +182,128 @@
     {
      "n": 1,
      "outlet": "AP (via PBS NewsHour)",
-     "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1 (Dec 26)",
-     "url": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1",
-     "kind": "wire"
-    },
-    {
-     "n": 2,
-     "outlet": "AP (via PBS NewsHour)",
      "title": "Finnish president says it's 'highly likely' downed object was a Russian cruise missile (Dec 25)",
      "url": "https://www.pbs.org/newshour/world/finnish-president-says-its-highly-likley-downed-object-was-a-russian-cruise-missile",
      "kind": "wire"
     },
     {
-     "n": 3,
+     "n": 2,
      "outlet": "AP (via ClickOrlando)",
      "title": "Trump says he will sign a bill curbing China's access to advanced US computing chips (Dec 24)",
      "url": "https://www.clickorlando.com/news/politics/2026/12/24/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-us-computing-chips/",
      "kind": "wire"
     },
     {
-     "n": 4,
+     "n": 3,
      "outlet": "Reuters (via Korea Times)",
      "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions (Dec 24)",
      "url": "https://www.koreatimes.co.kr/world/20261224/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions",
      "kind": "wire"
     },
     {
-     "n": 5,
+     "n": 4,
      "outlet": "The National",
      "title": "Oil settles flat for the week even as Iran escalates ship attacks (Dec 25)",
      "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/",
      "kind": "news"
     },
     {
-     "n": 6,
+     "n": 5,
      "outlet": "Trading Economics",
      "title": "Week Ahead - Dec 28th (with Dec 24 market snapshot)",
      "url": "https://tradingeconomics.com/articles/12242026175241.htm",
      "kind": "analysis"
     },
     {
-     "n": 7,
+     "n": 6,
      "outlet": "Taipei Times (Bloomberg)",
      "title": "Japanese Cabinet approves record US$937bn budget (Dec 26)",
      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/26/2003870113",
      "kind": "news"
     },
     {
-     "n": 8,
+     "n": 7,
      "outlet": "investingLive",
      "title": "Tokyo core inflation tops 3% in December but falls just short of forecast (Dec 24)",
      "url": "https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/",
      "kind": "news"
     },
     {
-     "n": 9,
+     "n": 8,
      "outlet": "Zawya",
      "title": "US Treasury yields advance as inflation data keeps hike bets intact (Dec 23)",
      "url": "https://www.zawya.com/en/capital-markets/us-treasury-yields-advance-as-inflation-data-keeps-hike-bets-intact-3185133",
      "kind": "news"
     },
     {
-     "n": 10,
+     "n": 9,
      "outlet": "Reuters (via Devdiscourse)",
      "title": "Wall St Week Ahead: Investors eye Fed minutes to close out volatile US stocks year (Dec 24)",
      "url": "https://www.devdiscourse.com/article/international/4025613-wall-st-week-ahead-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year",
      "kind": "wire"
     },
     {
-     "n": 11,
+     "n": 10,
      "outlet": "Kalkine Media",
      "title": "What Will the Last Four Trading Days of 2026 Look Like for Wall Street? (Dec 24)",
      "url": "https://kalkine.com/news/general-news/what-will-the-last-four-trading-days-of-2026-look-like-for-wall-street",
      "kind": "news"
     },
     {
-     "n": 12,
+     "n": 11,
      "outlet": "Freddie Mac",
      "title": "Mortgage Rates Average 7.21% (Dec 24)",
      "url": "https://globenewswire.com/news-release/2026/12/24/3427322/0/en/mortgage-rates-average-7-21.html",
      "kind": "primary"
     },
     {
-     "n": 13,
+     "n": 12,
      "outlet": "The White House",
      "title": "Fact Sheet: President Donald J. Trump Protects American Workers from the Corporate Offshoring of White-Collar Jobs (Dec 24)",
      "url": "https://whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-american-workers-from-the-corporate-offshoring-of-white-collar-jobs",
      "kind": "primary"
     },
     {
-     "n": 14,
-     "outlet": "Anadolu Agency",
-     "title": "Zelenskyy says 4 killed, 12 injured in Russian strikes on Ukraine (Dec 27)",
-     "url": "https://www.anews.com.tr/world/2026/12/27/zelenskyy-says-4-killed-12-injured-in-russian-strikes-on-ukraine",
-     "kind": "news"
-    },
-    {
-     "n": 15,
+     "n": 13,
      "outlet": "Benzinga",
      "title": "Zelenskyy warns of massive Russian attacks before New Year (Dec 27)",
      "url": "https://www.benzinga.com/news/politics/26/12/64442273/zelenskyy-warns-of-massive-russian-attacks-before-new-year",
      "kind": "news"
     },
     {
-     "n": 16,
+     "n": 14,
      "outlet": "Eastern Herald (citing UKMTO)",
      "title": "Tanker hit by projectile off Saudi Arabia's Jubail, UKMTO says (Dec 25)",
      "url": "https://easternherald.com/2026/12/25/tanker-projectile-jubail-saudi-ukmto/",
      "kind": "news"
     },
     {
-     "n": 17,
+     "n": 15,
      "outlet": "FRED (ICE BofA)",
      "title": "ICE BofA US High Yield Index Option-Adjusted Spread (latest print Dec 23)",
      "url": "https://fred.stlouisfed.org/graph/?g=16RH9",
      "kind": "primary"
     },
     {
-     "n": 18,
+     "n": 16,
      "outlet": "Business Recorder (Reuters)",
      "title": "Copper climbs on Chilean mine halt, US-China trade truce (Dec 24)",
      "url": "https://www.brecorder.com/news/40455180",
      "kind": "wire"
     },
     {
-     "n": 19,
+     "n": 17,
      "outlet": "The Northern Miner",
      "title": "Anglo extends Los Bronces halt for 15 business days (Dec 24)",
      "url": "https://northernminer.com/news/anglo-extends-los-bronces-halt-for-15-business-days/1003903895",
      "kind": "news"
+    },
+    {
+     "n": 18,
+     "outlet": "AP (via PBS NewsHour)",
+     "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions (Dec 27)",
+     "url": "https://www.pbs.org/newshour/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions",
+     "kind": "wire"
     }
    ]
   },
@@ -416,23 +402,15 @@
    ],
    "whats_new": [
     {
-     "text": "Credit: FRED's Dec 23 prints show the IG OAS at 96 bp (-1) and the HY OAS at 355 bp (-3), the first post-PCE readings retrieved.",
+     "text": "No US, European or Japanese trading since Thursday; levels and the week ahead are unchanged.",
      "refs": [
-      12,
-      13
+      1
      ]
     },
     {
-     "text": "Added: Anglo American keeps Chile's Los Bronces copper mine shut for 15 business days from Dec 24; LME copper rose 1.2% to 12,042 dollars that day.",
+     "text": "Weekend risk: Russian strikes killed 12 in Ukraine Sunday, Ukraine hit a Bryansk weapons-electronics plant with domestic missiles, and stray drones crashed in Poland and Moldova, per AP; no new Gulf shipping attack found since Dec 25.",
      "refs": [
-      14,
-      15
-     ]
-    },
-    {
-     "text": "Weekend risk: Zelensky warns Russia is preparing a massive strike before New Year; a tanker was hit off Jubail on Dec 25. No US, European or Japanese trading since Thursday.",
-     "refs": [
-      16,
+      18,
       17
      ]
     }
@@ -480,7 +458,7 @@
         13,
         12
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -518,7 +496,7 @@
         1,
         17
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Copper: Los Bronces halt extended",
@@ -527,7 +505,7 @@
         14,
         15
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Chip bill: Trump says he will sign; S&P two winning weeks",
@@ -686,6 +664,13 @@
      "title": "Tanker hit by projectile off Saudi Arabia's Jubail, UKMTO says (Dec 25)",
      "url": "https://easternherald.com/2026/12/25/tanker-projectile-jubail-saudi-ukmto/",
      "kind": "news"
+    },
+    {
+     "n": 18,
+     "outlet": "AP (via PBS NewsHour)",
+     "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions (Dec 27)",
+     "url": "https://www.pbs.org/newshour/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions",
+     "kind": "wire"
     }
    ]
   },
@@ -1482,23 +1467,13 @@
    ],
    "whats_new": [
     {
-     "text": "Added to Shipped: Z.ai posted GLM-5.4 weights on Hugging Face around Dec 23, with no benchmark claims at launch; Epoch's index ranks the API version 36th of 276 models. Rated too early to call.",
-     "refs": [
-      31,
-      32
-     ]
+     "text": "No new releases or independent evaluations found since the morning run; no step change this week.",
+     "refs": []
     },
     {
-     "text": "No other major-lab releases or new independent evaluations found since Saturday; no step change this week.",
+     "text": "S. 6088 still not reported signed as of Sunday midday; it becomes law Jan 1 if Trump takes no action.",
      "refs": [
-      12
-     ]
-    },
-    {
-     "text": "S. 6088 still not reported signed as of Sunday morning; it becomes law Jan 1 if Trump takes no action.",
-     "refs": [
-      3,
-      21
+      3
      ]
     }
    ],
@@ -1548,7 +1523,7 @@
         31,
         32
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -1654,7 +1629,7 @@
         5,
         32
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -2326,7 +2301,7 @@
    ]
   },
   "ukraine": {
-   "headline": "Russia kept up strikes after the truce: Zelensky says 4 were killed and 12 injured overnight and Sunday morning, after more than 1,750 drones, nearly 1,000 guided bombs and 87 missiles in a week, and warns of a massive attack before the next 48-hour pause; ISW's newest assessment (Dec 24) shows no front-line change, and DeepState still has Ukraine out-gaining Russia over 7 and 30 days.",
+   "headline": "Russian strikes killed 12 across Ukraine on Sunday per AP, and Zelensky warns of a massive attack before the Dec 31 pause; Ukraine says it hit Bryansk's Elektrodetal plant using only domestic missiles for the first time. ISW's newest assessment (Dec 24) shows no front-line change, and DeepState still has Ukraine out-gaining Russia over 7 and 30 days.",
    "read_min": 4,
    "figures": [
     {
@@ -2378,10 +2353,10 @@
      "accent": "alert"
     },
     {
-     "label": "Killed in strikes Dec 27 (Zelensky)",
-     "value": "4",
-     "change": "12 injured, overnight and morning; eight regions hit",
-     "ref": 15,
+     "label": "Killed in Russian strikes Dec 27",
+     "value": "12",
+     "change": "six regions, per regional officials via AP",
+     "ref": 17,
      "icon": "person",
      "accent": "alert"
     },
@@ -2396,28 +2371,28 @@
    ],
    "whats_new": [
     {
-     "text": "Zelensky says strikes overnight and Sunday morning killed 4 and injured 12, damaging energy sites and homes in eight regions and partly destroying a Red Cross warehouse in Odesa region.",
+     "text": "Sunday's toll: 12 killed in Donetsk, Kharkiv, Kyiv, Mykolaiv, Zaporizhzhia and Ivano-Frankivsk regions, per regional officials cited by AP.",
      "refs": [
-      15
+      17
      ]
     },
     {
-     "text": "Zelensky claims Russia used more than 1,750 drones, nearly 1,000 guided bombs and 87 missiles in the past week, warns of a massive strike before New Year and asks for PAC-2 and PAC-3 interceptors.",
+     "text": "Zelensky says FP-5, Neptune, Sapsan and FP-7 missiles hit the Elektrodetal plant in Bryansk region, Ukraine's first strike on Russia with only domestic ballistic missiles; Bryansk's governor reports wounded.",
      "refs": [
-      15,
-      16
+      17,
+      18
      ]
     },
     {
-     "text": "Krasnodar's governor says Ukrainian drones damaged three apartment buildings in Novorossiysk and injured two people in Anapa and Goryachy Klyuch.",
+     "text": "Russia's MoD claims 153 Ukrainian drones downed overnight; Krasnodar's governor confirms debris damage in Anapa, Krymsk district and Novorossiysk.",
      "refs": [
-      15
+      18
      ]
     },
     {
-     "text": "DeepState Dec 27: Russia's 7-day gain revised to 7.4 km2 against Ukraine's 85.9; still no ISW assessment newer than Dec 24.",
+     "text": "Drones crashed in Poland (Saturday, likely Russian per Warsaw) and Moldova (Sunday). Map: Karachev added, quiet Kupiansk dropped; still no ISW edition newer than Dec 24.",
      "refs": [
-      1,
+      17,
       2
      ]
     }
@@ -2435,10 +2410,20 @@
      "heading": "Strikes and the air war",
      "items": [
       {
-       "lead": "Sunday: 4 killed, 12 injured as raids continue",
-       "text": "Zelensky says Russian strikes overnight and Sunday morning killed 4 people and injured 12, damaging energy infrastructure and homes in Zaporizhzhia, Rivne, Mykolaiv, Khmelnytskyi, Dnipropetrovsk, Cherkasy, Vinnytsia and Volyn regions, and a drone partly destroyed a Red Cross warehouse in Odesa region. He claims Russia used more than 1,750 attack drones, nearly 1,000 guided aerial bombs and 87 missiles in the past week (Ukrainian figures, not independently verified). On the Russian side, Krasnodar's governor says Ukrainian drones injured two people in Anapa and Goryachy Klyuch and damaged three apartment buildings in Novorossiysk.",
+       "lead": "Sunday: 12 killed across six regions",
+       "text": "Regional officials report 12 people killed on Sunday, per AP: 4 in Donetsk region, where two high-rises were partly destroyed and 10 damaged, 4 in Kharkiv region, a pregnant woman in a Mykolaiv airstrike that also hit a tram, one person when a drone struck a five-story building in Kyiv, and one each in Zaporizhzhia and Ivano-Frankivsk regions; a drone partly destroyed a Red Cross warehouse in Odesa region. Zelensky claims Russia used more than 1,750 attack drones, nearly 1,000 guided aerial bombs and 87 missiles in the past week (Ukrainian figures, not independently verified).",
        "refs": [
+        17,
         15
+       ],
+       "new": true
+      },
+      {
+       "lead": "Ukraine hits a Bryansk electronics plant with only its own missiles",
+       "text": "Zelensky says Ukrainian forces struck the Elektrodetal plant in Karachev, Bryansk region, which makes electronic components, with a combination of FP-5, Neptune, Sapsan and FP-7 missiles, the first time Kyiv hit a target in Russia using only domestic ballistic missiles; Bryansk's governor confirms a missile strike on Karachev and reports wounded and damaged civilian buildings, with damage to the plant not independently verified. Overnight, Russia's MoD claims it downed 153 Ukrainian drones; Krasnodar's governor confirms damage from falling debris in Anapa, the Krymsk district and Novorossiysk, while local videos showed explosions near Khanskaya air base in Adygea.",
+       "refs": [
+        17,
+        18
        ],
        "new": true
       },
@@ -2459,15 +2444,16 @@
         12,
         16
        ],
-       "new": true
+       "new": false
       },
       {
-       "lead": "Finland: suspected Russian aircraft incursion, after a downed missile",
-       "text": "Defense Minister Antti Hakkanen says a Russian military aircraft is suspected of violating Finnish airspace over the Gulf of Finland off Porvoo on the evening of Dec 25, and an investigation has begun. It comes two days after a Finnish F-18 shot down an object President Stubb says was highly likely a Russian cruise missile carrying explosives; he said there is no reason so far to think that was deliberate.",
+       "lead": "Drones cross into Poland and Moldova after Finland incidents",
+       "text": "Poland's defense minister says a drone, likely Russian and sent off course by Ukrainian jamming, crashed Saturday at Mietkie-Kolonia near the Ukrainian border after about 2.5 minutes in Polish airspace, tracked throughout; Moldova says three drones violated its airspace Sunday and one resembling a Geran crashed in Mihaileni, without naming who sent them. Finland is probing a suspected Russian military aircraft incursion off Porvoo on Dec 25, two days after its jets downed what President Stubb calls a likely Russian cruise missile.",
        "refs": [
+        17,
         8
        ],
-       "new": false
+       "new": true
       }
      ]
     },
@@ -2486,13 +2472,14 @@
       },
       {
        "lead": "No extension; Zelensky warns of a year-end barrage",
-       "text": "The Kremlin rejected Zelensky's call to extend the pause through Jan 8, and Putin said Moscow had received no proposal beyond separate two-day pauses; ISW assesses separate pauses give Russia time to regroup. Zelensky said Saturday that Ukrainian intelligence has clear information Russia is preparing new strikes, possibly a massive attack in the days before New Year. Benzinga reports the next 48-hour pause starting Dec 30 and an Orthodox Christmas pause from Jan 5; AP dates them Dec 31 to Jan 2 and Jan 6 to 8, so exact timing is unsettled. Russia's Ryabkov said conditions for resuming strategic stability talks with the US do not exist yet.",
+       "text": "The Kremlin rejected Zelensky's call to extend the pause through Jan 8, and Putin said Moscow had received no proposal beyond separate two-day pauses; ISW assesses separate pauses give Russia time to regroup. Zelensky said Saturday that Ukrainian intelligence has clear information Russia is preparing new strikes, possibly a massive attack in the days before New Year. AP on Sunday again dates the next pauses Dec 31 to Jan 2 and Jan 6 to 8 (Orthodox Christmas); Benzinga reported Dec 30 and Jan 5 starts. Russia's Ryabkov said conditions for resuming strategic stability talks with the US do not exist yet.",
        "refs": [
         16,
         12,
-        2
+        2,
+        17
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -2514,7 +2501,7 @@
         1,
         2
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Lyman: Ukraine holds the initiative, Russia brings in drone units",
@@ -2680,10 +2667,24 @@
      "title": "Zelenskyy warns of massive Russian attacks before New Year (Dec 27)",
      "url": "https://www.benzinga.com/news/politics/26/12/64442273/zelenskyy-warns-of-massive-russian-attacks-before-new-year",
      "kind": "news"
+    },
+    {
+     "n": 17,
+     "outlet": "AP (via PBS NewsHour)",
+     "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions (Dec 27)",
+     "url": "https://www.pbs.org/newshour/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions",
+     "kind": "wire"
+    },
+    {
+     "n": 18,
+     "outlet": "h.ua (citing Krasnodar and Bryansk governors, Russian MoD)",
+     "title": "Ukraine strikes Russian airfields and military-linked plants across three regions (Dec 27)",
+     "url": "https://en.h.ua/2026/12/27/ukraine-strikes-russian-airfields-karachev-plant",
+     "kind": "news"
     }
    ],
    "map": {
-    "as_of": "per ISW Dec 24 (no newer edition found); DeepState Dec 27; Zelensky via Anadolu, Dec 27",
+    "as_of": "per ISW Dec 24 (no newer edition found); DeepState Dec 27; AP Dec 27",
     "hotspots": [
      {
       "name": "Kyiv",
@@ -2691,13 +2692,13 @@
       "lon": 30.52,
       "level": 3,
       "type": "strike",
-      "note": "Missiles from 12:05 am Dec 26, about an hour after the truce ended: 1 killed, 14 injured (7 seriously), water cut to the left bank and parts of the right bank (city officials). Russia's MoD claims it hit CHP-4, unverified; Zelensky says North Korean ballistic missiles were used and warns of a larger strike before New Year.",
+      "note": "Missiles from 12:05 am Dec 26, about an hour after the truce ended, killed 1 and injured 14 and cut water to much of the city; a drone hit a five-story apartment block Sunday, killing 1 (Klitschko via AP). Zelensky says North Korean ballistic missiles were used and warns of a larger strike before New Year.",
       "refs": [
-       11,
        12,
+       17,
        16
       ],
-      "new": false
+      "new": true
      },
      {
       "name": "Lyman",
@@ -2765,18 +2766,6 @@
       "new": false
      },
      {
-      "name": "Kupiansk",
-      "lat": 49.71,
-      "lon": 37.61,
-      "level": 1,
-      "type": "ground",
-      "note": "ISW (Dec 24) saw no Russian advance and notes Russian setbacks near Kupiansk.",
-      "refs": [
-       2
-      ],
-      "new": false
-     },
-     {
       "name": "Zaporizhzhia",
       "lat": 47.84,
       "lon": 35.14,
@@ -2795,9 +2784,23 @@
       "lon": 37.77,
       "level": 1,
       "type": "strike",
-      "note": "Russian Black Sea port and oil terminal: Krasnodar's governor says Ukrainian drones damaged three apartment buildings there overnight Dec 27 and set a kindergarten roof on fire (Russian official claim).",
+      "note": "Russian Black Sea Fleet base and oil port: Krasnodar's governor says Ukrainian drones damaged apartment buildings there overnight Dec 27 and blames falling debris for damage in Anapa and the Krymsk district; Russia's MoD claims 153 drones downed overnight (Russian official claims).",
       "refs": [
-       15
+       15,
+       18
+      ],
+      "new": true
+     },
+     {
+      "name": "Karachev",
+      "lat": 53.12,
+      "lon": 34.97,
+      "level": 2,
+      "type": "strike",
+      "note": "Zelensky says FP-5, Neptune, Sapsan and FP-7 missiles hit the Elektrodetal electronic components plant Dec 27, Ukraine's first strike on Russia with only domestic ballistic missiles; Bryansk's governor confirms a missile strike and wounded, plant damage unverified.",
+      "refs": [
+       17,
+       18
       ],
       "new": true
      }
@@ -4646,7 +4649,7 @@
    ]
   },
   "dolphins": {
-   "headline": "Miami (1-13) hosts the 2-12 Chargers Sunday at 1 pm ET with the No. 1 pick likely at stake; the Dolphins activated edge Trey Moore off injured reserve Saturday, while guard Jonah Savaiinaea, safety Zayne Anderson and WR Jalen Reagor are out and Malik Willis starts.",
+   "headline": "Miami (1-13) hosts the 2-12 Chargers at 1 pm ET with the No. 1 pick likely at stake; Malik Willis starts, edge Trey Moore is back from injured reserve, and guard Jonah Savaiinaea, safety Zayne Anderson and WR Jalen Reagor are out, while the Chargers sit Daiyan Henley, Tre' Harris and RJ Mickens.",
    "read_min": 2,
    "figures": [
     {
@@ -4684,16 +4687,18 @@
    ],
    "whats_new": [
     {
-     "text": "No new roster moves since Saturday's activation of Trey Moore; kickoff against the Chargers is 1 pm ET today.",
-     "refs": []
+     "text": "Chargers inactives: Henley, Tre' Harris, Mickens, Desrosiers, Kyu Blu Kelly, Harkey and emergency QB Browning; Miami's inactive list was not yet retrieved. Kickoff 1 pm ET, 69 degrees and partly cloudy.",
+     "refs": [
+      15
+     ]
     }
    ],
    "context": {
     "text": "Willis came off injured reserve for a 28-7 loss at Green Bay last Sunday, Miami's eighth straight defeat, and practiced fully all week for the Chargers. At 1-13 the Dolphins hold the No. 1 pick by one game over Los Angeles, so Sunday's head-to-head game likely settles the top pick. The backfield worries of early in the week eased, while the line and secondary remain thin.",
     "refs": [
      1,
-     11,
-     14
+     10,
+     13
     ]
    },
    "sections": [
@@ -4705,7 +4710,7 @@
        "text": "Miami is 1-13 and holds the No. 1 pick in the 2027 order, ahead of the 2-12 Chargers and the 3-11 Titans. This was a planned teardown year under first-year coach Jeff Hafley, who is developing the NFL's youngest roster.",
        "refs": [
         2,
-        11
+        10
        ],
        "new": false
       }
@@ -4718,19 +4723,19 @@
        "lead": "Moore activated; three out for Sunday",
        "text": "Miami activated edge Trey Moore, on injured reserve since August, signed defensive tackle Junior Tafuna from the practice squad and elevated safety Major Burns and receiver AJ Henning for Sunday. Savaiinaea, Anderson and Reagor are out, with Kingston set to start at right guard, and Brents is questionable after a knee setback; Gordon (705 rushing yards), Wright, Trader, Willis, Brewer and Rodriguez carry no designation.",
        "refs": [
-        15,
-        13,
-        14
+        14,
+        12,
+        13
        ],
        "new": false
       },
       {
-       "lead": "Chargers' injury list",
-       "text": "Los Angeles will be without receiver Tre' Harris, linebacker Daiyan Henley and tackle Isaiah World; tight end David Njoku, running back Kimani Vidal and safety RJ Mickens are questionable, and Khalil Mack practiced fully Thursday and Friday after a rest day.",
+       "lead": "Chargers inactives",
+       "text": "Los Angeles listed linebacker Daiyan Henley, receiver Tre' Harris, safety RJ Mickens, running back Gregory Desrosiers, cornerback Kyu Blu Kelly, guard Alex Harkey and quarterback Jake Browning, the emergency third QB, as inactive. Tight end David Njoku and running back Kimani Vidal, questionable on Friday, are not on the list; Justin Herbert has 13 touchdowns and 14 interceptions this season.",
        "refs": [
-        10
+        15
        ],
-       "new": false
+       "new": true
       },
       {
        "lead": "Last game: Packers 28, Dolphins 7",
@@ -4749,7 +4754,7 @@
        "lead": "Chargers Sunday could decide No. 1",
        "text": "A Dolphins loss leaves them two games clear of the Chargers with two to play; a win would tie both at 2-13 with the Chargers holding the tiebreaker. NFL.com put Miami's chance of the top pick at about 96% with a loss. The 3-11 Titans, the only other team within two games, play at Las Vegas at 4:05 pm ET Sunday.",
        "refs": [
-        11,
+        10,
         8,
         9
        ],
@@ -4774,7 +4779,7 @@
        "lead": "Rodriguez chasing Zach Thomas",
        "text": "Rookie linebacker Jacob Rodriguez has 136 tackles with three games left; the Dolphins rookie record is Zach Thomas's 154, set in 1996.",
        "refs": [
-        11
+        10
        ],
        "new": false
       },
@@ -4782,7 +4787,7 @@
        "lead": "Douglas wants the ball",
        "text": "Rookie Caleb Douglas leads the team in receiving yards but was targeted once at Green Bay, and coaches say they want him more involved, especially on third down; he and fellow rookie Chris Bell are the first Dolphins rookie pair to each pass 250 receiving yards in a season.",
        "refs": [
-        14,
+        13,
         1
        ],
        "new": false
@@ -4856,44 +4861,44 @@
     },
     {
      "n": 10,
-     "outlet": "Los Angeles Chargers",
-     "title": "Chargers vs. Dolphins Injury Report: Week 16 final statuses (Dec 25)",
-     "url": "https://www.chargers.com/news/dolphins-injury-report-week-16-2026",
-     "kind": "team"
-    },
-    {
-     "n": 11,
      "outlet": "Fox Sports Las Vegas",
      "title": "Chargers, Dolphins meet with No. 1 pick implications (Dec 23)",
      "url": "https://www.lvfoxsports.com/2026/12/23/chargers-dolphins-meet-with-no-1-pick-implications/",
      "kind": "news"
     },
     {
-     "n": 12,
+     "n": 11,
      "outlet": "Athlon Sports (via Yahoo Sports)",
      "title": "Dolphins' Running Back Room In Crisis As Injuries Pile Up Before Chargers Clash (Dec 23)",
      "url": "https://sports.yahoo.com/nfl/articles/dolphins-running-back-room-crisis-200122801.html",
      "kind": "news"
     },
     {
-     "n": 13,
+     "n": 12,
      "outlet": "Miami Dolphins",
      "title": "Injury Report: Week 16 Dolphins vs Chargers (Dec 25)",
      "url": "https://www.miamidolphins.com/news/injury-report-week-16-dolphins-vs-chargers",
      "kind": "team"
     },
     {
-     "n": 14,
+     "n": 13,
      "outlet": "South Florida Sun-Sentinel (David Furones, via Yahoo Sports)",
      "title": "Dolphins need to get Caleb Douglas back into offense; plus Friday injury report (Dec 25)",
      "url": "https://sports.yahoo.com/nfl/articles/dolphins-caleb-douglas-back-offense-172200317.html",
      "kind": "news"
     },
     {
-     "n": 15,
+     "n": 14,
      "outlet": "The Phinsider (SB Nation, via Yahoo Sports)",
      "title": "Dolphins activate LB Trey Moore amid Saturday roster moves (Dec 26)",
      "url": "https://sports.yahoo.com/nfl/articles/dolphins-activate-lb-trey-moore-214308381.html",
+     "kind": "news"
+    },
+    {
+     "n": 15,
+     "outlet": "theScore (citing Chargers' inactives post)",
+     "title": "Los Angeles Chargers @ Miami Dolphins, December 27, 2026",
+     "url": "https://www.thescore.com/nfl/event/140806",
      "kind": "news"
     }
    ],
@@ -4903,8 +4908,8 @@
     "refs": [
      4,
      1,
-     13,
-     15
+     12,
+     14
     ],
     "note": "Starters on each side of the ball plus the quarterbacks. Status tags reflect the final injury report for Sunday's Chargers game.",
     "groups": [
@@ -4916,7 +4921,7 @@
         "name": "Malik Willis",
         "note": "Starts Sunday, no injury designation; 9 of 15, 110 yards, TD, four sacks at Green Bay",
         "refs": [
-         13,
+         12,
          1
         ]
        },
@@ -4946,8 +4951,8 @@
         "name": "Ollie Gordon II",
         "note": "Lead back, 705 rushing yards; ankle, missed two games, no designation for Sunday",
         "refs": [
-         13,
-         12
+         12,
+         11
         ]
        },
        {
@@ -4955,7 +4960,7 @@
         "name": "Jaylen Wright",
         "note": "Shoulder; no designation for Sunday",
         "refs": [
-         13
+         12
         ]
        },
        {
@@ -4963,7 +4968,7 @@
         "name": "Caleb Douglas",
         "note": "Rookie; team leader in receiving yards",
         "refs": [
-         14
+         13
         ]
        },
        {
@@ -5001,7 +5006,7 @@
         "name": "Aaron Brewer",
         "note": "Illness; no designation for Sunday",
         "refs": [
-         13
+         12
         ]
        },
        {
@@ -5009,8 +5014,8 @@
         "name": "Jonah Savaiinaea",
         "note": "Ankle; ruled out, Jarrett Kingston in line to start",
         "refs": [
-         13,
-         14
+         12,
+         13
         ],
         "status": "out"
        },
@@ -5044,7 +5049,7 @@
         "name": "Trey Moore",
         "note": "Activated from injured reserve Dec 26 after missing the season since August (ankle)",
         "refs": [
-         15
+         14
         ]
        },
        {
@@ -5052,7 +5057,7 @@
         "name": "Keith Cooper Jr.",
         "note": "Ankle; no designation for Sunday",
         "refs": [
-         13
+         12
         ]
        },
        {
@@ -5078,8 +5083,8 @@
         "name": "Jacob Rodriguez",
         "note": "Rookie; 136 tackles, team rookie record is 154; hand, no designation",
         "refs": [
-         11,
-         13
+         10,
+         12
         ]
        },
        {
@@ -5095,7 +5100,7 @@
         "name": "JuJu Brents",
         "note": "Knee, questionable after a setback",
         "refs": [
-         13
+         12
         ],
         "status": "q"
        },
@@ -5117,7 +5122,7 @@
         "name": "Dante Trader Jr.",
         "note": "Groin and quad; missed Green Bay, no designation for Sunday",
         "refs": [
-         13
+         12
         ]
        },
        {
@@ -5181,7 +5186,7 @@
    ],
    "whats_new": [
     {
-     "text": "No Mets moves or lockout news; day 26, with talks expected to resume in January and no date set.",
+     "text": "No change since the morning run: no Mets moves on day 26 of the lockout, with talks expected to resume in January.",
      "refs": []
     }
    ],
@@ -5563,7 +5568,7 @@
    ],
    "whats_new": [
     {
-     "text": "No new injury or roster news since Saturday's loss to Charlotte; next game Tuesday vs Chicago.",
+     "text": "No change since the morning run: no new update on Jalen Johnson's ankle; next game Tuesday vs Chicago at 7 pm ET.",
      "refs": []
     }
    ],

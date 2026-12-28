@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-28T06:40:38-05:00",
- "run": "Morning",
+ "updated": "2026-12-28T12:40:30-05:00",
+ "run": "Midday",
  "tabs": {
   "top": {
-   "headline": "The US struck a military facility and naval shipyard in Havana overnight and the China chip curbs become law Jan 1 without Trump's signature, sending S&P futures down 0.6% and Nasdaq futures 1.2%, while the 10y sits at 5.02% ahead of 139 billion dollars of 2-year and 5-year notes today.",
+   "headline": "Cuba cut diplomatic ties with the US and ordered American diplomats out after a US F-35 strike on a Havana shipyard that Havana says injured one person; stocks pared losses to S&P -0.4% by late morning on the chip law and the strike, the 10y sat at 5.03%, and the 2-year sale cleared at 4.864% on soft demand.",
    "read_min": 4,
    "figures": [
     {
      "label": "UST 10y",
-     "value": "5.02%",
-     "change": "-1 bp, Mon 7:20 am London",
-     "ref": 11,
+     "value": "5.03%",
+     "change": "Mon 11:47 am ET; 5.04% Thu close",
+     "ref": 12,
      "icon": "chart",
      "accent": "neutral"
     },
     {
-     "label": "S&P futures",
-     "value": "-0.6%",
-     "change": "Mon 7:20 am London; Nasdaq-100 -1.2%",
-     "ref": 11,
+     "label": "S&P 500",
+     "value": "-0.4%",
+     "change": "Mon 11:47 am ET; Nasdaq -0.8%, Dow -0.1%",
+     "ref": 12,
      "icon": "trend_down",
      "accent": "down"
     },
@@ -26,7 +26,7 @@
      "label": "Brent",
      "value": "$91.11",
      "change": "+0.3%, Mon 7:20 am London",
-     "ref": 11,
+     "ref": 8,
      "icon": "drop",
      "accent": "neutral"
     },
@@ -34,7 +34,7 @@
      "label": "USDJPY",
      "value": "162.49",
      "change": "yen weakest since late July",
-     "ref": 11,
+     "ref": 8,
      "icon": "globe",
      "accent": "alert"
     },
@@ -42,59 +42,56 @@
      "label": "Jan Fed hike odds",
      "value": "~85%",
      "change": "futures, Dec 28; minutes Wed 2 pm",
-     "ref": 13,
+     "ref": 9,
      "icon": "chart",
      "accent": "alert"
     },
     {
      "label": "Next Ukraine pause",
-     "value": "Dec 30-31",
-     "change": "48 h; start reported as Dec 30 or Dec 31",
-     "ref": 7,
+     "value": "Dec 30-Jan 1",
+     "change": "48 h from 23:01 Dec 30 Kyiv time",
+     "ref": 16,
      "icon": "calendar",
      "accent": "primary"
     }
    ],
    "whats_new": [
     {
-     "text": "Trump says US forces destroyed a military facility and naval shipyard in the Port of Havana early Monday and warns of a 'much more powerful' attack if Cuba responds.",
+     "text": "Cuba's foreign minister announced the severance of diplomatic relations with the US, ordered US diplomatic staff out and suspended deportation flights; Diaz-Canel says one person was injured.",
      "refs": [
-      1,
-      2
+      13
      ]
     },
     {
-     "text": "US futures fall (S&P -0.6%, Nasdaq-100 -1.2%) and Kospi drops 2.1% on the chip law and the Cuba strike; gold -1.1%, yen at 162.49.",
+     "text": "Trump told the WSJ he is 'not looking for' more strikes unless Cuba retaliates; Hegseth says F-35s flew the mission.",
      "refs": [
-      11,
+      14
+     ]
+    },
+    {
+     "text": "Stocks pared premarket losses: S&P 500 -0.4%, Nasdaq -0.8% at 11:47 am ET; 10y 5.03%.",
+     "refs": [
       12
      ]
     },
     {
-     "text": "Russia sent 197 drones overnight; 10 killed and 66 injured across Ukraine over the past day; the feared mass strike on Kyiv did not come by morning.",
+     "text": "2-year auction: 69 billion dollars at 4.864%, a 0.4 bp tail, bid-to-cover 2.47 vs a 2.63 average.",
      "refs": [
-      5,
-      6
+      15
      ]
     },
     {
-     "text": "A Vance-Bessent letter seeking direct talks with Iran became public; a tanker was hit off Khasab, Oman, Sunday evening.",
+     "text": "Ukraine's military intelligence chief says Russia is preparing another massive strike, around 70 missiles, on energy, water and transport.",
      "refs": [
-      8
-     ]
-    },
-    {
-     "text": "BoJ Summary of Opinions leans toward further hikes without a timetable.",
-     "refs": [
-      10
+      16
      ]
     }
    ],
    "context": {
     "text": "The week ran on sticky inflation and supply shocks: a 3.4% November core PCE kept the 10y around 5% and a January Fed hike near 85% priced, and Gulf ship attacks pushed Brent to a three-week high near 94 dollars on Dec 22 before it eased back to about 91. Congress passed the China chip curbs 331-0 a day before the US-China truce was extended to July 2027, and Trump's decision to let them become law unsigned now comes with his claim that the farm-purchase deal is dead. Ukraine's first holiday pause held against long-range strikes until Russia resumed them within an hour of its end, and Monday adds a US strike on Cuba.",
     "refs": [
-     13,
-     3,
+     9,
+     2,
      1
     ]
    },
@@ -103,11 +100,11 @@
      "heading": "World",
      "items": [
       {
-       "lead": "US strikes Cuba: Trump says Havana port military facility and naval shipyard destroyed",
-       "text": "Trump posted shortly after 2 am ET Monday that US forces destroyed the military facility and naval shipyard in the Port of Havana, where he says Cuba built and tested air and sea attack drones, and warned any Cuban 'offensive moves' would bring 'a much more powerful and severe attack'; Hegseth said Southern Command led the strike. No casualty figures have been reported and Havana had not commented by early morning, though Foreign Minister Rodriguez said hours before that Cuba has a 'legitimate right' to defend itself. It follows weeks of reports that Trump could move to oust Cuba's government; senators of both parties, including Republicans Rand Paul and Jerry Moran, said military action needs congressional authorization or a shown direct threat.",
+       "lead": "Cuba cuts diplomatic ties after US strike on a Havana shipyard",
+       "text": "US F-35s struck the Port of Havana early Monday (Hegseth); Trump says they destroyed a military facility and naval shipyard where Cuba built attack drones and told Fox News 32 precision-guided bombs were dropped, while US officials told CBS four warehouses holding aerial and underwater drones were hit; damage is not independently verified. Diaz-Canel called it a limited strike on a business-arm facility of the armed forces, said one person was injured, denied Cuba has offensive weapons and said its military is ready to respond, and Foreign Minister Rodriguez then announced the severance of diplomatic relations, ordered US diplomatic staff out and suspended deportation flights. Trump told the WSJ he is 'not looking for' more strikes unless Cuba retaliates; the US Embassy told Americans in Cuba to shelter in place, and Sen. Mike Lee asked why no authorization for the use of force was sought.",
        "refs": [
-        1,
-        2
+        13,
+        14
        ],
        "new": true
       },
@@ -115,18 +112,17 @@
        "lead": "China chip curbs become law Jan 1 unsigned; Trump calls the China farm deal 'DEAD'",
        "text": "Trump wrote Sunday he will 'allow this misguided Legislation to move forward, but will not sign it', so the Export Controls Modernization Act (Senate by unanimous consent, House 331-0) takes effect Jan 1: it bars Nvidia Blackwell sales to China, gives Congress review of H200 licenses, requires chip location verification and limits chipmaking-tool sales. He said China's planned doubling of US farm purchases is now 'DEAD', though no cancellations are confirmed, and Axios reported a private message on his behalf to Republican lawmakers calling a Chinese attack on Taiwan 'inevitable'. Beijing has vowed 'resolute countermeasures' and Reuters reports it has weighed rare earth export curbs; Asian chip stocks led Monday's losses.",
        "refs": [
-        3,
-        4
+        2,
+        3
        ],
-       "new": true
+       "new": false
       },
       {
-       "lead": "Russia sends 197 drones overnight, 10 killed in a day; feared mass strike on Kyiv has not come",
-       "text": "Ukraine's Air Force says Russia launched 197 drones overnight, 155 of them jet-powered, and 165 were downed or suppressed; regional officials report 10 killed and 66 injured over the past day, including 4 killed in Zaporizhzhia and 2 in Mykolaiv, with power disrupted in seven oblasts and Kherson city still without power. Drones set fires in two Kyiv districts from about 4:40 am with no casualties, after officials warned Sunday of a large overnight attack. The next 48-hour holiday pause is reported to start Dec 30 or Dec 31.",
+       "lead": "Kyiv warns of a 70-missile strike before the New Year pause; 10 killed in a day",
+       "text": "Ukraine's military intelligence chief Oleh Ivashchenko said Monday Russia is preparing another massive strike of around 70 missiles, likely aimed at energy, water and transport, and Foreign Minister Sybiha said hundreds of drones could come with it; no date was given. Overnight Russia launched 197 drones, 165 downed or suppressed per Ukraine's Air Force, and regional officials report 10 killed and 66 injured over the past day, with power disrupted in seven oblasts. The 48-hour pause runs from 23:01 Dec 30 to 23:01 Jan 1 Kyiv time.",
        "refs": [
-        5,
-        6,
-        7
+        16,
+        4
        ],
        "new": true
       },
@@ -134,20 +130,20 @@
        "lead": "US letter seeks direct Iran talks; tankers still being hit near Hormuz",
        "text": "A Dec 5 letter from Vice President Vance and Treasury Secretary Bessent asking Iran for direct talks, with no upfront relief on sanctions or the naval blockade, became public over the weekend; US officials have not confirmed it, and Iran's Foreign Ministry called it psychological warfare and set conditions including an end to hostilities, lifting the blockade and oil sanctions, and releasing frozen assets. UKMTO says a projectile hit a tanker 18 nautical miles northeast of Khasab, Oman, Sunday evening (crew safe) and reported another tanker struck in the Strait Monday; Iran claims three more tankers caught fire near Hormuz, unverified. The Joint Maritime Information Center counts 16 vessels struck since Dec 1.",
        "refs": [
-        8,
-        9
+        5,
+        6
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "BoJ opinions lean toward more hikes as the yen slides to 162.49",
        "text": "The Summary of Opinions from the Dec 17-18 meeting, where the board voted 7-2 to lift the policy rate to 1.5%, a 31-year high, leans toward further hikes with no timetable; yen weakness was a key argument, and one member said fading momentum could call for lower rates. The yen fell 0.4% to 162.49 per dollar, weakest since late July when Tokyo and Washington intervened jointly, so intervention risk is back in view; the next BoJ meeting is Jan 21-22.",
        "refs": [
-        10,
-        11,
-        4
+        7,
+        8,
+        3
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -155,20 +151,21 @@
      "heading": "US, markets and economy",
      "items": [
       {
-       "lead": "Futures fall on the chip law and Cuba; dollar up, gold and bitcoin down",
-       "text": "As of 7:20 am London, S&P 500 futures were down 0.6%, Nasdaq-100 futures 1.2% and Dow futures 0.3%; the Bloomberg dollar index rose 0.3%, spot gold fell 1.1% to 3,598 dollars and bitcoin 3.9% to about 47,725 dollars. Asia fell first, Kospi -2.1% and Hang Seng -1.4%, while the DAX opened 0.3% higher; London is closed.",
+       "lead": "Stocks pare losses: S&P -0.4%, Nasdaq -0.8% by late morning",
+       "text": "At 11:47 am ET the S&P 500 was down 0.4%, the Nasdaq 0.8% and the Dow 0.1%, smaller losses than futures showed overnight; Micron fell 2.9%, AMD 2.2% and Nvidia 0.9% on the chip law, and airlines and cruise lines fell on the Cuba strike. Earlier, gold fell 1.1% and the dollar firmed, and Asia led the selloff with Kospi -2.1%.",
        "refs": [
-        11,
-        12
+        12,
+        8
        ],
        "new": true
       },
       {
-       "lead": "10y at 5.02% into 139 billion dollars of 2s and 5s today",
-       "text": "The 10y was 5.02%, 1 bp lower, early in London, so the Cuba strike produced little move in Treasuries; Treasury's Dec 24 par curve had the 2y at 4.85% and the 5y at 4.86%. Treasury sells 69 billion dollars of 2-year and 70 billion of 5-year notes today and 44 billion of 7-years Tuesday at 1 pm, all settling Dec 31, into thin year-end liquidity.",
+       "lead": "10y 5.03%; 2-year sale tails on soft demand",
+       "text": "The 10y was 5.03% late Monday morning, from 5.04% Thursday, so the Cuba strike produced little move in Treasuries. Treasury sold 69 billion dollars of 2-year notes at 4.864%, 0.4 bp above the when-issued level, with a bid-to-cover of 2.47 against a 2.63 average and dealers left with 9.9%; 70 billion of 5-years follow at 1 pm and 44 billion of 7-years Tuesday, into thin year-end liquidity.",
        "refs": [
-        13,
-        11
+        12,
+        15,
+        9
        ],
        "new": true
       },
@@ -176,8 +173,8 @@
        "lead": "January hike about 85% priced; FOMC minutes Wednesday",
        "text": "Futures put about 85% odds on a quarter-point hike at the Jan 26-27 meeting, after the Dec 9 hike to 4.00% to 4.25% and a November core PCE of 3.4% y/y, and traders price at least two more hikes in 2027, per Reuters. The December minutes come Wednesday at 2 pm.",
        "refs": [
-        13,
-        4
+        9,
+        3
        ],
        "new": false
       },
@@ -185,18 +182,18 @@
        "lead": "Oil near 91 dollars, on course for a 49% gain in 2026",
        "text": "Brent rose 0.3% to 91.11 dollars by 7:20 am London after dipping toward 90.25 in Asia; Reuters puts it on course for a 49% gain for the year, which keeps energy feeding into headline inflation as the Fed weighs another hike.",
        "refs": [
-        11,
         8,
-        4
+        5,
+        3
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Credit near the tights; ECB March hike about 60% priced",
        "text": "The ICE BofA US HY OAS was 355 bp on Dec 23, the latest print, down from 371 bp on Dec 17 despite the inflation data and hike bets, so Monday's risk-off open is the first test. In Europe the Bund held at 3.26% and money markets price about a 60% chance of another ECB hike in March.",
        "refs": [
-        14,
-        15
+        10,
+        11
        ],
        "new": false
       }
@@ -213,129 +210,136 @@
     },
     {
      "n": 2,
-     "outlet": "Fox News",
-     "title": "Trump announces US 'precision strike' against military facility, naval shipyard in Cuba (live, Dec 28)",
-     "url": "https://www.foxnews.com/live-news/trump-announces-us-precision-strike-against-military-facility-naval-shipyard-in-cuba",
-     "kind": "news"
-    },
-    {
-     "n": 3,
      "outlet": "Yahoo News",
      "title": "Trump says he won't sign China chip bill but will let it become law (Dec 27)",
      "url": "https://www.yahoo.com/news/politics/articles/trump-says-won-t-sign-224604062.html",
      "kind": "news"
     },
     {
-     "n": 4,
+     "n": 3,
      "outlet": "Reuters (via Euronext)",
      "title": "Stocks falter on chip worries; yen hits five-month low (Dec 28)",
      "url": "https://live.euronext.com/en/financial-news/stocks-falter-chip-worries-yen-hits-five-month-low",
      "kind": "wire"
     },
     {
-     "n": 5,
+     "n": 4,
      "outlet": "Kyiv Independent",
      "title": "Russian attacks kill at least 10, injure 66 across Ukraine over past day, power outages in 7 oblasts (Dec 28)",
      "url": "https://kyivindependent.com/russian-attacks-kill-at-least-10-injure-66-across-ukraine-over-past-day-power-outages-in-7-oblasts/",
      "kind": "news"
     },
     {
-     "n": 6,
-     "outlet": "Kyiv Independent",
-     "title": "Russian drones attack Kyiv, setting fires during waves of air raid alerts (Dec 28)",
-     "url": "https://kyivindependent.com/russian-drones-attack-kyiv-setting-fires-during-waves-of-air-raid-alerts/",
-     "kind": "news"
-    },
-    {
-     "n": 7,
-     "outlet": "AP (via PBS NewsHour)",
-     "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions (Dec 27)",
-     "url": "https://www.pbs.org/newshour/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions",
-     "kind": "wire"
-    },
-    {
-     "n": 8,
+     "n": 5,
      "outlet": "FinancialMarkets.com",
      "title": "Washington Asked Iran for Direct Talks in a Letter. A Tanker Was Hit Near Hormuz on Sunday Night (Dec 28)",
      "url": "https://www.financialmarkets.com/article/washington-asked-iran-for-direct-talks-in-a-letter-a-tanker-was-hit-near-hormuz",
      "kind": "news"
     },
     {
-     "n": 9,
+     "n": 6,
      "outlet": "Khaleej Times",
      "title": "Middle East war live updates, December 28, 2026",
      "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-28-2026",
      "kind": "news"
     },
     {
-     "n": 10,
+     "n": 7,
      "outlet": "investingLive",
      "title": "BOJ opinions: weak yen bolstered case for December hike, but one view allows for rate cuts (Dec 28)",
      "url": "https://investinglive.com/central-banks/boj-opinions-weak-yen-bolstered-case-for-december-hike-but-one-view-allows-for-rate-cuts/",
      "kind": "news"
     },
     {
-     "n": 11,
+     "n": 8,
      "outlet": "Bloomberg (via swissinfo.ch)",
      "title": "Dollar Gains as US Announces Cuba Strike: Markets Wrap (Dec 28)",
      "url": "https://www.swissinfo.ch/eng/dollar-gains-as-us-announces-cuba-strike:-markets-wrap/92602665",
      "kind": "wire"
     },
     {
-     "n": 12,
-     "outlet": "AP (via WCVB)",
-     "title": "World shares are mixed and US futures slip after US launches strikes on Cuba (Dec 28)",
-     "url": "https://www.wcvb.com/article/stocks-us-cuba-strike/74801357",
-     "kind": "wire"
-    },
-    {
-     "n": 13,
+     "n": 9,
      "outlet": "FinancialMarkets.com",
      "title": "The Treasury Sells $139 Billion of Two- and Five-Year Notes Today (Dec 28)",
      "url": "https://www.financialmarkets.com/article/the-treasury-sells-139-billion-of-two--and-five-year-notes-today-the-morning-bro",
      "kind": "news"
     },
     {
-     "n": 14,
+     "n": 10,
      "outlet": "ALFRED, St. Louis Fed (ICE BofA)",
      "title": "ICE BofA US High Yield Index Option-Adjusted Spread (latest print Dec 23)",
      "url": "https://alfred.stlouisfed.org/series?seid=BAMLH0A0HYM2",
      "kind": "primary"
     },
     {
-     "n": 15,
+     "n": 11,
      "outlet": "Investing.com",
      "title": "Euro yields ease off 3-week highs as tech friction and softer oil buoy (Dec 28)",
      "url": "https://za.investing.com/news/stock-market-news/euro-yields-ease-off-3week-highs-as-tech-friction-and-softer-oil-buoy-4643930",
+     "kind": "news"
+    },
+    {
+     "n": 12,
+     "outlet": "AP (via WBAL-TV)",
+     "title": "US stocks open lower following strikes on Cuba as investors move assets to safe havens (Dec 28)",
+     "url": "https://www.wbaltv.com/article/stocks-us-cuba-strike/74801357",
+     "kind": "wire"
+    },
+    {
+     "n": 13,
+     "outlet": "Yahoo News Canada",
+     "title": "Cuba severs diplomatic ties with U.S. after military attack (Dec 28)",
+     "url": "https://ca.news.yahoo.com/cuba-severs-diplomatic-ties-u-162046480.html",
+     "kind": "news"
+    },
+    {
+     "n": 14,
+     "outlet": "Military.com",
+     "title": "US bombs Havana shipyard; Trump warns Cuba against retaliation (Dec 28)",
+     "url": "https://www.military.com/trump-orders-f-35-strike-on-havana-shipyard-warns-cuba-against-retaliation",
+     "kind": "news"
+    },
+    {
+     "n": 15,
+     "outlet": "Helious (Treasury auction data)",
+     "title": "2-Year Note Auction, Dec 28, 2026: 4.864% High, In Line",
+     "url": "https://helious.io/news/auc-91282CSC6-2026-12-28/2-year-note-auction-in-line",
+     "kind": "news"
+    },
+    {
+     "n": 16,
+     "outlet": "Kyiv Independent",
+     "title": "Russia preparing 'another massive strike,' Ukraine's military intelligence warns as New Year ceasefire approaches (Dec 28)",
+     "url": "https://kyivindependent.com/russia-preparing-another-massive-strike-ukraines-military-intelligence-warns-as-new-year-ceasefire-approaches/",
      "kind": "news"
     }
    ]
   },
   "markets": {
-   "headline": "Risk-off open on the US strike on Cuba and the China chip law (Nasdaq futures -1.2%, dollar up, gold -1.1%), but Treasuries barely move, 10y 5.02%, ahead of 139 billion dollars of 2s and 5s today, 7s Tuesday and FOMC minutes Wednesday with a January hike about 85% priced.",
+   "headline": "Stocks pared their risk-off open to S&P -0.4% and Nasdaq -0.8% by late morning as Cuba cut diplomatic ties after the US strike, Treasuries barely moved with the 10y at 5.03%, and the 69 billion dollar 2-year sale cleared at 4.864% with a 0.4 bp tail and a weak 2.47 bid-to-cover, ahead of 5s at 1 pm, 7s Tuesday and FOMC minutes Wednesday.",
    "read_min": 4,
    "figures": [
     {
      "label": "UST 2y",
-     "value": "4.85%",
-     "change": "Thu Dec 24 Treasury par curve; Monday level not retrieved",
-     "ref": 3,
+     "value": "4.864%",
+     "change": "2y auction high yield Mon; 4.85% Dec 24 par curve",
+     "ref": 14,
      "icon": "chart",
      "accent": "neutral"
     },
     {
      "label": "UST 10y",
-     "value": "5.02%",
-     "change": "-1 bp, Mon 7:20 am London",
-     "ref": 1,
-     "icon": "trend_down",
-     "accent": "down"
+     "value": "5.03%",
+     "change": "Mon 11:47 am ET; 5.04% Thu close",
+     "ref": 13,
+     "icon": "chart",
+     "accent": "neutral"
     },
     {
      "label": "2s10s",
-     "value": "+18 bp",
-     "change": "Thu Dec 24, computed from 10y 5.031% and 2y 4.85%",
-     "ref": 4,
+     "value": "~+17 bp",
+     "change": "Mon, computed from 10y 5.03% and 2y auction 4.864%",
+     "ref": 13,
      "icon": "bars",
      "accent": "neutral"
     },
@@ -405,64 +409,62 @@
     },
     {
      "label": "WTI",
-     "value": "$80.96",
-     "change": "+0.1%, Mon early (AP)",
-     "ref": 10,
+     "value": "$80.64",
+     "change": "-0.4%, Mon morning (front-month futures)",
+     "ref": 16,
      "icon": "drop",
      "accent": "neutral"
     },
     {
      "label": "Gold",
-     "value": "$3,598",
-     "change": "-1.1%, Mon 7:20 am London",
-     "ref": 1,
+     "value": "$3,608",
+     "change": "-1.1%, Mon morning",
+     "ref": 16,
      "icon": "trend_down",
      "accent": "down"
     },
     {
-     "label": "S&P futures",
-     "value": "-0.6%",
-     "change": "Mon 7:20 am London; Nasdaq-100 -1.2%, Dow -0.3%",
-     "ref": 1,
+     "label": "S&P 500",
+     "value": "-0.4%",
+     "change": "Mon 11:47 am ET; Nasdaq -0.8%, Dow -0.1%",
+     "ref": 13,
      "icon": "trend_down",
      "accent": "down"
+    },
+    {
+     "label": "VIX",
+     "value": "16.86",
+     "change": "+2.04, Mon morning",
+     "ref": 16,
+     "icon": "chart",
+     "accent": "alert"
     }
    ],
    "whats_new": [
     {
-     "text": "The US struck a military facility and naval shipyard in the Port of Havana overnight; the dollar firmed, gold fell 1.1% and bitcoin 3.9%, while the 10y slipped only 1 bp to 5.02%.",
+     "text": "2-year auction: 69 billion dollars at 4.864%, 0.4 bp tail, bid-to-cover 2.47 vs 2.63 average, indirects 56.0%, dealers 9.9%; 5-year result at 1 pm not yet in.",
      "refs": [
+      14
+     ]
+    },
+    {
+     "text": "Cash stocks pared futures losses: S&P 500 -0.4%, Nasdaq -0.8%, Dow -0.1% at 11:47 am ET; Micron -2.9%, AMD -2.2%, Nvidia -0.9%.",
+     "refs": [
+      13
+     ]
+    },
+    {
+     "text": "Cuba severed diplomatic relations with the US and ordered US diplomats out; airlines and cruise lines fell, VIX up about 2 points to 16.86.",
+     "refs": [
+      15,
       13,
-      1
+      16
      ]
     },
     {
-     "text": "Chip curbs become law Jan 1 without Trump's signature; Kospi fell 2.1%, Nasdaq-100 futures 1.2%, and chip names fell more than 2% premarket.",
+     "text": "10y 5.03% late morning vs 5.04% Thursday close; Treasuries still largely ignoring the strike.",
      "refs": [
-      12,
-      10,
-      11
-     ]
-    },
-    {
-     "text": "BoJ Summary of Opinions leans toward more hikes without a timetable; yen at 162.49, weakest since late July.",
-     "refs": [
-      7,
-      1
-     ]
-    },
-    {
-     "text": "Bund 10y steady at 3.26%; money markets price about a 60% chance of an ECB hike in March.",
-     "refs": [
-      9,
-      1
-     ]
-    },
-    {
-     "text": "A Vance-Bessent letter seeking direct talks with Iran became public and a tanker was hit near Khasab Sunday; Brent little changed near 91 dollars.",
-     "refs": [
-      14,
-      1
+      13
      ]
     }
    ],
@@ -471,7 +473,7 @@
     "refs": [
      6,
      2,
-     12
+     10
     ]
    },
    "sections": [
@@ -479,12 +481,12 @@
      "heading": "Treasuries, rates & the Fed",
      "items": [
       {
-       "lead": "10y 5.02% as 139 billion dollars of 2s and 5s price today",
-       "text": "The 10y was 5.02% early in London, 1 bp lower, after ending Thursday at 5.031%; the Dec 24 Treasury par curve had the 2y at 4.85%, the 5y at 4.86% and the 30y at 5.43%, so the curve is nearly flat out to 5 years. Treasury sells 69 billion dollars of 2-year and 70 billion of 5-year notes today plus 95 billion of 13-week and 82 billion of 26-week bills, then 44 billion of 7-years Tuesday at 1 pm, all coupons settling Dec 31. The overnight Cuba strike moved the 10y only 1 bp.",
+       "lead": "2-year sale tails 0.4 bp on soft demand; 10y 5.03%",
+       "text": "Treasury sold 69 billion dollars of 2-year notes at 4.864%, 0.4 bp above the when-issued yield, with a bid-to-cover of 2.47 against a 2.63 average; indirects took 56.0% and directs 34.1%, both a touch above average, leaving dealers 9.9%, so the weak cover came with little left on the Street. The 10y was 5.03% at 11:47 am ET, from 5.04% Thursday, and the Dec 24 par curve had the 5y at 4.86% and the 30y at 5.43%. Still to come: 70 billion of 5-years today at 1 pm and 44 billion of 7-years Tuesday, all settling Dec 31.",
        "refs": [
-        3,
-        1,
-        4
+        14,
+        13,
+        3
        ],
        "new": true
       },
@@ -524,7 +526,7 @@
         1,
         2
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Record Japan budget needs 39.5 trillion yen of new JGBs",
@@ -542,7 +544,7 @@
         9,
         1
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -550,21 +552,22 @@
      "heading": "Other movers",
      "items": [
       {
-       "lead": "Chip law hits tech: Kospi -2.1%, Nasdaq futures -1.2%",
-       "text": "Trump said he will let the Export Controls Modernization Act become law Jan 1 without his signature; it bars Nvidia Blackwell sales to China, gives Congress review of H200 licenses and limits chipmaking-tool sales. He also wrote that China's planned doubling of US farm purchases is 'DEAD', with no cancellations confirmed, which puts soybeans and grains in play; Beijing has vowed countermeasures and Reuters reports it has weighed rare earth curbs. Kospi fell 2.1% and Hang Seng 1.4%, and Micron, Intel, AMD and Nvidia were down more than 2% premarket.",
+       "lead": "Chip law: cash stocks fall less than futures; memory names lead",
+       "text": "Trump said he will let the Export Controls Modernization Act become law Jan 1 without his signature; it bars Nvidia Blackwell sales to China, gives Congress review of H200 licenses and limits chipmaking-tool sales. By 11:47 am ET the Nasdaq was down 0.8% against -1.2% for Nasdaq-100 futures in London, with Micron -2.9%, AMD -2.2% and Nvidia -0.9%. He also wrote that China's planned doubling of US farm purchases is 'DEAD', with no cancellations confirmed, which puts soybeans and grains in play; Beijing has vowed countermeasures.",
        "refs": [
-        12,
+        13,
         10,
-        11
+        1
        ],
        "new": true
       },
       {
-       "lead": "Cuba strike: dollar up, gold and bitcoin down",
-       "text": "Trump said US forces destroyed a military facility and naval shipyard in the Port of Havana early Monday and threatened a 'much more powerful' attack if Cuba responds. The Bloomberg dollar index rose 0.3%, spot gold fell 1.1% to 3,598.36 dollars, and bitcoin fell 3.9% to 47,724.81; oil barely moved.",
+       "lead": "Cuba cuts ties; airlines and cruise lines fall, VIX up",
+       "text": "Cuba's foreign minister announced the severance of diplomatic relations with the US after the strike on a Havana shipyard, ordered US diplomatic staff out and suspended deportation flights; Diaz-Canel says one person was injured, and Trump says he is not looking for more strikes unless Cuba retaliates. Airlines and cruise lines fell, the VIX rose about 2 points to 16.86, gold was down 1.1% near 3,608 dollars and bitcoin 2.6%, while Treasuries barely moved.",
        "refs": [
+        15,
         13,
-        1
+        16
        ],
        "new": true
       },
@@ -573,10 +576,10 @@
        "text": "Brent rose 0.3% to 91.11 dollars by 7:20 am London after trading as low as about 90.25 in Asia, and WTI was near 81; Reuters puts Brent on course for a 49% gain for the year. A Dec 5 letter from Vance and Bessent seeking direct talks with Iran became public, which Iran called psychological warfare, and UKMTO reported a projectile hit a tanker 18 nautical miles northeast of Khasab, Oman, Sunday evening, crew safe.",
        "refs": [
         1,
-        14,
+        11,
         2
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Dollar near 21-month high, set for an 8% gain in 2026",
@@ -585,7 +588,7 @@
         2,
         1
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -594,9 +597,9 @@
      "items": [
       {
        "lead": "Mon Dec 28 to Fri Jan 1",
-       "text": "Monday: November goods trade balance, wholesale inventories and the Dallas Fed survey, plus the 2-year and 5-year auctions. Tuesday: October Case-Shiller and FHFA home prices, 7-year auction 1 pm. Wednesday: December Chicago PMI and FOMC minutes 2 pm. Thursday: jobless claims and the year-end session. Friday Jan 1: markets closed.",
+       "text": "Monday: 5-year auction 1 pm (2-year done). Tuesday: October Case-Shiller and FHFA home prices, 7-year auction 1 pm. Wednesday: December Chicago PMI and FOMC minutes 2 pm. Thursday: jobless claims and the year-end session. Friday Jan 1: markets closed; chip law takes effect.",
        "refs": [
-        15,
+        12,
         3
        ],
        "new": false
@@ -670,45 +673,52 @@
     },
     {
      "n": 10,
-     "outlet": "AP (via WCVB)",
-     "title": "World shares are mixed and US futures slip after US launches strikes on Cuba (Dec 28)",
-     "url": "https://www.wcvb.com/article/stocks-us-cuba-strike/74801357",
-     "kind": "wire"
-    },
-    {
-     "n": 11,
-     "outlet": "TipRanks",
-     "title": "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump's Chip Bill Reversal",
-     "url": "https://tipranks.com/news/stock-market-today-dec-28-markets-weigh-cuba-strike-and-trumps-chip-bill-reversal-as-final-trading-week-begins",
-     "kind": "news"
-    },
-    {
-     "n": 12,
      "outlet": "Yahoo News",
      "title": "Trump says he won't sign China chip bill but will let it become law (Dec 27)",
      "url": "https://www.yahoo.com/news/politics/articles/trump-says-won-t-sign-224604062.html",
      "kind": "news"
     },
     {
-     "n": 13,
-     "outlet": "Euronews",
-     "title": "Trump says US launched 'precision' strike against Cuba (Dec 28)",
-     "url": "https://www.euronews.com/2026/12/28/trump-says-us-launched-precision-strike-against-cuba",
-     "kind": "news"
-    },
-    {
-     "n": 14,
+     "n": 11,
      "outlet": "FinancialMarkets.com",
      "title": "Washington Asked Iran for Direct Talks in a Letter. A Tanker Was Hit Near Hormuz on Sunday Night (Dec 28)",
      "url": "https://www.financialmarkets.com/article/washington-asked-iran-for-direct-talks-in-a-letter-a-tanker-was-hit-near-hormuz",
      "kind": "news"
     },
     {
-     "n": 15,
+     "n": 12,
      "outlet": "TalkMarkets (Peter Morici forecasts)",
      "title": "Economic Data Forecast For The Week Of Dec. 28, 2026",
      "url": "https://talkmarkets.com/article/economic-data-forecast-for-the-week-of-dec-28-2026",
      "kind": "analysis"
+    },
+    {
+     "n": 13,
+     "outlet": "AP (via WBAL-TV)",
+     "title": "US stocks open lower following strikes on Cuba as investors move assets to safe havens (Dec 28)",
+     "url": "https://www.wbaltv.com/article/stocks-us-cuba-strike/74801357",
+     "kind": "wire"
+    },
+    {
+     "n": 14,
+     "outlet": "Helious (Treasury auction data)",
+     "title": "2-Year Note Auction, Dec 28, 2026: 4.864% High, In Line",
+     "url": "https://helious.io/news/auc-91282CSC6-2026-12-28/2-year-note-auction-in-line",
+     "kind": "news"
+    },
+    {
+     "n": 15,
+     "outlet": "Yahoo News Canada",
+     "title": "Cuba severs diplomatic ties with U.S. after military attack (Dec 28)",
+     "url": "https://ca.news.yahoo.com/cuba-severs-diplomatic-ties-u-162046480.html",
+     "kind": "news"
+    },
+    {
+     "n": 16,
+     "outlet": "Yahoo Finance",
+     "title": "Stock market today: Dow, S&P 500, Nasdaq slip following US strike on Cuba (Dec 28)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
+     "kind": "news"
     }
    ]
   },
@@ -1520,26 +1530,10 @@
    ],
    "whats_new": [
     {
-     "text": "Measured: Epoch AI's Capabilities Index (Dec 23) puts GPT-Ada at 177, Claude Opus 5.6 and GPT-6.3 Astra tied at 175, with overlapping uncertainty ranges.",
+     "text": "No new releases, independent evaluations or policy actions found since the morning update; Grok 4.8 is still not released and the chip law still takes effect Jan 1.",
      "refs": [
-      2
+      3
      ]
-    },
-    {
-     "text": "Shipped: added OpenAI's sound generation in ChatGPT and Codex (paid plans, from Dec 23-24), rated too early to call; no step change this week.",
-     "refs": [
-      5
-     ]
-    },
-    {
-     "text": "Other states: five state AI laws start Jan 1, including New York's frontier-model RAISE Act and Illinois's audit requirement for large developers.",
-     "refs": [
-      6
-     ]
-    },
-    {
-     "text": "No new major-lab releases or independent evaluations found since Dec 24; no new action on the chip bill since Trump's Dec 27 statement. Dropped the VIALS-AA lab-data item to keep the tab lean.",
-     "refs": []
     }
    ],
    "context": {
@@ -1587,7 +1581,7 @@
        "refs": [
         5
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Too early to call: GLM-5.4 open weights (Z.ai)",
@@ -1626,7 +1620,7 @@
         2,
         16
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "METR: Anthropic's internal-agent controls missed most red-team attacks",
@@ -1664,7 +1658,7 @@
         18,
         16
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "OpenAI: GPT-6.3 Astra (Dec 11)",
@@ -1674,7 +1668,7 @@
         14,
         2
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Google: Gemini 4 Neon (Nov 18)",
@@ -1776,7 +1770,7 @@
         6,
         30
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -2385,7 +2379,7 @@
    ]
   },
   "ukraine": {
-   "headline": "Russia's MoD claims it took Lyman and Sviatohirsk, but ISW's Dec 27 assessment confirms no Russian advance and says the Lyman flag footage may be manipulated, while Ukraine cleared infiltrations near Kostiantynivka. Overnight Russia sent 197 drones (165 downed, Ukrainian claim), Lavrov ruled out a permanent ceasefire, and Kyiv still expects a mass strike before the New Year pause starts Dec 30.",
+   "headline": "Ukraine's military intelligence chief warns Russia is preparing another massive strike of around 70 missiles on energy, water and transport before the New Year pause starts 23:01 Dec 30, after 197 drones overnight; on the ground ISW's Dec 27 assessment still shows no confirmed Russian advance and calls Russia's claim to Lyman unsupported, and DeepState has Ukraine out-gaining Russia over 7 and 30 days.",
    "read_min": 4,
    "figures": [
     {
@@ -2455,36 +2449,22 @@
    ],
    "whats_new": [
     {
-     "text": "Russia's MoD claims it captured Lyman and Sviatohirsk; ISW's Dec 27 assessment, the first since Dec 24, says the Lyman flag-raising footage may be manipulated and a Ukrainian observer says both towns remain Ukrainian.",
+     "text": "Military intelligence chief Ivashchenko: Russia is preparing another massive strike, around 70 missiles aimed mainly at energy, water and transport; Foreign Minister Sybiha says hundreds of drones may accompany it. No date given.",
      "refs": [
-      2
+      14
      ]
     },
     {
-     "text": "ISW: Ukraine cleared Russian infiltrations near Kostiantynivka and Chasiv Yar; no confirmed Russian advance on any axis.",
+     "text": "The 7th Air Assault Corps reports Starshield satellite links disrupted twice in two days on the Huliaipole front, costing drones near targets; it suspects new Russian electronic warfare, unconfirmed.",
      "refs": [
-      2
+      15
      ]
     },
     {
-     "text": "Overnight: 197 Russian drones, 165 downed (Air Force claim); fires in two Kyiv districts with no casualties; 3 killed in Zaporizhzhia; power disrupted in seven oblasts.",
+     "text": "No new ISW assessment since Dec 27; front-line picture and DeepState figures unchanged since the morning update.",
      "refs": [
-      4,
-      5,
-      7
-     ]
-    },
-    {
-     "text": "Lavrov rules out a permanent ceasefire; Peskov says the Kremlin is preparing the New Year pause, set for 23:01 Dec 30 to 23:01 Jan 1 Kyiv time.",
-     "refs": [
-      9
-     ]
-    },
-    {
-     "text": "DeepState Dec 28: 116,221 km2 occupied; 7-day Russian gains 8.6 km2 vs Ukraine's 85.9. Map: Barvinkove and Huliaipole added, Kremenchuk and Orikhiv dropped.",
-     "refs": [
-      1,
-      2
+      2,
+      1
      ]
     }
    ],
@@ -2507,7 +2487,7 @@
         2,
         3
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Kostiantynivka: Ukraine clears infiltrations",
@@ -2515,7 +2495,7 @@
        "refs": [
         2
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "DeepState: Ukraine still out-gaining Russia",
@@ -2524,7 +2504,7 @@
         1,
         2
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Elsewhere: Russian attacks without gains, Ukrainian counterattacks",
@@ -2532,7 +2512,7 @@
        "refs": [
         2
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -2547,6 +2527,14 @@
         6,
         7
        ],
+       "new": false
+      },
+      {
+       "lead": "Starshield links disrupted on the Huliaipole front",
+       "text": "Ukraine's 7th Air Assault Corps says SpaceX's Starshield satellite service was disrupted twice in two days on the Huliaipole front, with drone pilots losing connection as they close on targets, which can cost the aircraft, and that problems have recurred since October. It suspects improved Russian electronic warfare, including new systems reported to jam satellite terminals; that attribution is the unit's own and unconfirmed.",
+       "refs": [
+        15
+       ],
        "new": true
       },
       {
@@ -2555,7 +2543,7 @@
        "refs": [
         5
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Russia claims strikes on a Kharkiv-region bridge and ports",
@@ -2563,7 +2551,7 @@
        "refs": [
         7
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Ukraine targets Russia's missile and jet supply chain",
@@ -2572,7 +2560,7 @@
         2,
         8
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Drone in Moldova resembled a Russian Geran",
@@ -2595,14 +2583,14 @@
         9,
         10
        ],
-       "new": true
+       "new": false
       },
       {
-       "lead": "Next pause: Dec 30 to Jan 1; Kyiv expects a strike first",
-       "text": "Per a Russian MoD order, the New Year pause runs from 23:01 Dec 30 to 23:01 Jan 1 Kyiv time, and the Orthodox Christmas pause at the same hours Jan 5 to 7; Kyiv had asked for one unbroken truce. Peskov says the Christmas truce 'took place' despite many minor violations; Ukraine's General Staff counted 7,383 Russian violations in 48 hours and Russia's MoD now claims 5,924 Ukrainian ones, neither verified. Zelensky, citing military intelligence, warns Russia may launch a massive strike just before the next pause; as of Monday morning none had come.",
+       "lead": "Next pause Dec 30 to Jan 1; intelligence chief warns of a 70-missile strike first",
+       "text": "Per a Russian MoD order, the New Year pause runs from 23:01 Dec 30 to 23:01 Jan 1 Kyiv time, and the Orthodox Christmas pause at the same hours Jan 5 to 7; Kyiv had asked for one unbroken truce. On Dec 28 Ukraine's military intelligence chief Oleh Ivashchenko said Russia is preparing another massive strike of around 70 missiles, likely aimed mainly at energy, water supply and transport, and Foreign Minister Sybiha said hundreds of drones could come with it; neither gave a date. Peskov says the Christmas truce 'took place'; Ukraine's General Staff counted 7,383 Russian violations in 48 hours and Russia's MoD claims 5,924 Ukrainian ones, neither verified.",
        "refs": [
-        9,
-        4
+        14,
+        9
        ],
        "new": true
       }
@@ -2617,7 +2605,7 @@
        "refs": [
         11
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Italy to extend military aid authority into 2027",
@@ -2625,7 +2613,7 @@
        "refs": [
         12
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -2638,7 +2626,7 @@
        "refs": [
         2
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Mediazona passes 300,000 named Russian dead",
@@ -2652,7 +2640,7 @@
     }
    ],
    "map": {
-    "as_of": "per ISW Dec 27; DeepState Dec 28; Ukrainian officials and Russian MoD claims Dec 28",
+    "as_of": "per ISW Dec 27; DeepState Dec 28; Ukrainian officials Dec 28 midday",
     "hotspots": [
      {
       "name": "Lyman",
@@ -2665,7 +2653,7 @@
        2,
        3
       ],
-      "new": true
+      "new": false
      },
      {
       "name": "Kostiantynivka",
@@ -2677,7 +2665,7 @@
       "refs": [
        2
       ],
-      "new": true
+      "new": false
      },
      {
       "name": "Sloviansk and Kramatorsk",
@@ -2698,13 +2686,12 @@
       "lon": 30.52,
       "level": 2,
       "type": "strike",
-      "note": "Overnight drones caused fires in the Dnipro and Darnytsia districts, no casualties; Dec 27 daytime drones killed 1 and injured 6. Zelensky warns of a mass strike before the Dec 30 pause.",
+      "note": "Overnight drones caused fires in the Dnipro and Darnytsia districts, no casualties. Ukraine's military intelligence warns of a strike of around 70 missiles on energy, water and transport before the Dec 30 pause.",
       "refs": [
        6,
-       5,
-       9
+       14
       ],
-      "new": false
+      "new": true
      },
      {
       "name": "Zaporizhzhia",
@@ -2717,7 +2704,7 @@
        7,
        5
       ],
-      "new": true
+      "new": false
      },
      {
       "name": "Huliaipole",
@@ -2725,9 +2712,10 @@
       "lon": 36.26,
       "level": 1,
       "type": "ground",
-      "note": "Russian attacks without confirmed advances and Ukrainian counterattacks (ISW Dec 27).",
+      "note": "Russian attacks without confirmed advances and Ukrainian counterattacks (ISW Dec 27); a Ukrainian corps reports Starshield links disrupted twice in two days, suspected Russian jamming.",
       "refs": [
-       2
+       2,
+       15
       ],
       "new": true
      },
@@ -2741,7 +2729,7 @@
       "refs": [
        7
       ],
-      "new": true
+      "new": false
      },
      {
       "name": "Karachev",
@@ -2861,6 +2849,20 @@
      "title": "How many Russian soldiers died in the war with Ukraine (Dec 18 update)",
      "url": "https://en.zona.media/article/2026/12/18/casualties_eng-trl",
      "kind": "independent"
+    },
+    {
+     "n": 14,
+     "outlet": "Kyiv Independent (citing Ukraine military intelligence)",
+     "title": "Russia preparing 'another massive strike,' Ukraine's military intelligence warns as New Year ceasefire approaches (Dec 28)",
+     "url": "https://kyivindependent.com/russia-preparing-another-massive-strike-ukraines-military-intelligence-warns-as-new-year-ceasefire-approaches/",
+     "kind": "ua_official"
+    },
+    {
+     "n": 15,
+     "outlet": "Kyiv Independent (citing 7th Air Assault Corps)",
+     "title": "Ukraine reports Starshield disruptions on Zaporizhzhia front, Russian electronic warfare suspected (Dec 28)",
+     "url": "https://kyivindependent.com/ukraine-reports-starshield-disruptions-on-zaporizhzhia-front-russian-electronic-warfare-suspected/",
+     "kind": "ua_official"
     }
    ]
   },
@@ -4720,22 +4722,8 @@
    ],
    "whats_new": [
     {
-     "text": "Clinch math is now simple: a loss in either remaining game, vs Buffalo or at New England, secures the No. 1 pick.",
-     "refs": [
-      13
-     ]
-    },
-    {
-     "text": "Buffalo kicks off Sunday at 1 pm ET on CBS; the season ends at New England on Jan 9 or 10, date and time to be set after Week 17.",
-     "refs": [
-      15
-     ]
-    },
-    {
-     "text": "No update yet on Rodriguez (quad), Burns (concussion), Simpson or Kingston (knees) after Sunday's game.",
-     "refs": [
-      11
-     ]
+     "text": "No change since the morning update: no injury updates yet on Rodriguez, Burns, Simpson or Kingston and no roster moves reported.",
+     "refs": []
     }
    ],
    "context": {
@@ -4758,7 +4746,7 @@
         12,
         15
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -4794,7 +4782,7 @@
         12,
         13
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Who to take first",
@@ -4804,7 +4792,7 @@
         4,
         14
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -5213,7 +5201,7 @@
    ],
    "whats_new": [
     {
-     "text": "No change since the last update: no Mets moves and no bargaining news on day 27 of the lockout.",
+     "text": "No change since the morning update: no Mets moves and no bargaining news on day 27 of the lockout.",
      "refs": []
     }
    ],
@@ -5556,13 +5544,13 @@
    }
   },
   "hawks": {
-   "headline": "The Hawks lost 132-96 at San Antonio Sunday, their most lopsided loss of the season, falling to 18-13 and level with Detroit for fourth in the East (Atlanta holds the tiebreaker); they host Chicago Tuesday at 7 pm ET with no word yet on Jalen Johnson's ankle.",
+   "headline": "The Hawks are 18-13 and fifth in the East after Sunday's 132-96 loss at San Antonio, half a game behind Detroit, which beat Portland Sunday night, though Atlanta holds the tiebreaker; they host Chicago Tuesday at 7 pm ET with no word yet on Jalen Johnson's ankle.",
    "read_min": 2,
    "figures": [
     {
      "label": "Record",
      "value": "18-13",
-     "change": "2 straight losses; 4th in East, level with Detroit (18-13) and holding the tiebreaker",
+     "change": "2 straight losses; 5th in East, half a game behind Detroit (19-13)",
      "ref": 1,
      "icon": "scoreboard",
      "accent": "primary"
@@ -5570,8 +5558,8 @@
     {
      "label": "Southeast",
      "value": "2nd",
-     "change": "behind Miami (20-11 before its Sunday game)",
-     "ref": 3,
+     "change": "behind Miami (20-12 after losing at Charlotte Sunday)",
+     "ref": 17,
      "icon": "rank",
      "accent": "neutral"
     },
@@ -5594,33 +5582,30 @@
    ],
    "whats_new": [
     {
-     "text": "Lost 132-96 at San Antonio Sunday, the most lopsided loss of the season; Atlanta trailed 65-41 at halftime and by 34 in the third quarter.",
+     "text": "Detroit beat Portland 104-97 Sunday night to go 19-13, half a game ahead of Atlanta, so the Hawks slip to fifth; Atlanta still holds the tiebreaker.",
      "refs": [
-      1
+      16
      ]
     },
     {
-     "text": "Now 18-13 with two straight losses, level with Detroit for fourth in the East; Atlanta owns the head-to-head tiebreaker.",
+     "text": "Miami lost 129-123 at Charlotte Sunday, so Atlanta is 1.5 games behind the Heat in the Southeast.",
      "refs": [
-      1,
-      3,
-      9
+      17
      ]
     },
     {
-     "text": "Johnson, McCollum, Wiggins, Gueye and Newell were out again at San Antonio; no reevaluation result announced for Johnson.",
+     "text": "Still no reevaluation result announced for Jalen Johnson before Tuesday vs Chicago.",
      "refs": [
-      2,
-      4
+      13
      ]
     }
    ],
    "context": {
-    "text": "Without Jalen Johnson, Atlanta beat Orlando and routed Detroit 129-102 in the week before Christmas, building a 1.5-game edge for fourth in the East. Since then it has lost 111-107 at home to Charlotte and 132-96 at San Antonio, and that cushion is gone: the Hawks and Pistons are both 18-13, with Atlanta holding the tiebreaker.",
+    "text": "Without Jalen Johnson, Atlanta beat Orlando and routed Detroit 129-102 in the week before Christmas, building a 1.5-game edge for fourth in the East. Since then it has lost 111-107 at home to Charlotte and 132-96 at San Antonio, and Detroit's Sunday win over Portland moved the Pistons (19-13) half a game ahead, though Atlanta owns the tiebreaker.",
     "refs": [
-     15,
      8,
-     1
+     1,
+     16
     ]
    },
    "sections": [
@@ -5628,11 +5613,12 @@
      "heading": "Where things stand",
      "items": [
       {
-       "lead": "Fourth in the East, cushion gone",
-       "text": "At 18-13 Atlanta is level with Detroit (18-13) and stays fourth on the head-to-head tiebreaker, behind Boston (23-8) and Philadelphia and Miami (20-11), per standings before Sunday night's games. The top six avoid the play-in; Orlando was sixth at 16-14.",
+       "lead": "Fifth in the East, half a game out of fourth",
+       "text": "At 18-13 Atlanta is half a game behind Detroit (19-13 after beating Portland 104-97 Sunday night) and still owns the head-to-head tiebreaker; Boston (23-8) leads the East and Miami fell to 20-12 with a loss at Charlotte. The top six avoid the play-in; Orlando beat Milwaukee Sunday to sit sixth.",
        "refs": [
-        3,
-        1
+        16,
+        17,
+        3
        ],
        "new": true
       }
@@ -5648,7 +5634,7 @@
         1,
         2
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Same injury list",
@@ -5658,7 +5644,7 @@
         4,
         13
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Before that: Hornets 111, Hawks 107",
@@ -5680,14 +5666,14 @@
         6,
         15
        ],
-       "new": true
+       "new": false
       },
       {
-       "lead": "Holding off Detroit",
-       "text": "Atlanta is 2-0 against the Pistons, which clinches the season series and the tiebreaker. Detroit leads the Central at 18-13, level with Atlanta, and fourth place means home court in a 4-vs-5 first-round series.",
+       "lead": "Catching Detroit",
+       "text": "Atlanta is 2-0 against the Pistons, which clinches the season series and the tiebreaker, so the Hawks retake fourth the moment they draw level. Detroit leads the Central at 19-13, and fourth place means home court in a 4-vs-5 first-round series.",
        "refs": [
         9,
-        3
+        16
        ],
        "new": true
       },
@@ -5698,7 +5684,7 @@
         15,
         3
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -5711,7 +5697,7 @@
        "refs": [
         1
        ],
-       "new": true
+       "new": false
       }
      ]
     }
@@ -5820,6 +5806,20 @@
      "outlet": "Wikipedia",
      "title": "2026-27 Atlanta Hawks season: schedule and results",
      "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Atlanta_Hawks_season",
+     "kind": "news"
+    },
+    {
+     "n": 16,
+     "outlet": "NBA.com",
+     "title": "Game Recap: Pistons 104, Trail Blazers 97 (Dec 27)",
+     "url": "https://www.nba.com/watch/video/game-recap-pistons-104-trail-blazers-97-dec-27?plsrc=nba&collection=2026-27-game-recaps",
+     "kind": "primary"
+    },
+    {
+     "n": 17,
+     "outlet": "Respect My Region",
+     "title": "NBA December 27 recap: all finals (Dec 28)",
+     "url": "https://respectmyregion.com/nba-december-27-2026-recap/",
      "kind": "news"
     }
    ],

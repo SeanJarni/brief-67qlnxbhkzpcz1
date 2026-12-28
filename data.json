@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-27T12:40:34-05:00",
- "run": "Midday",
+ "updated": "2026-12-27T18:40:40-05:00",
+ "run": "Evening",
  "tabs": {
   "top": {
-   "headline": "Russian strikes killed 12 across Ukraine on Sunday per AP, while Kyiv says it hit a Bryansk weapons-electronics plant using only Ukrainian-made missiles and warns of a massive pre-New Year attack; US markets reopen Monday with the 10y at 5.03%, a January Fed hike about 85% priced, 183 billion dollars of 2s, 5s and 7s to sell and FOMC minutes Wednesday.",
+   "headline": "Trump says he won't sign the China chip curbs, so they become law Jan 1 without his signature, and calls the China farm-purchase deal dead; Russian strikes killed at least 12 in Ukraine Sunday as Kyiv braces for a mass attack, and US markets reopen Monday with the 10y at 5.03%, 183 billion dollars of auctions and FOMC minutes Wednesday.",
    "read_min": 4,
    "figures": [
     {
      "label": "UST 10y",
      "value": "5.03%",
      "change": "Thu Dec 24 close (5.031); markets shut Fri",
-     "ref": 5,
+     "ref": 3,
      "icon": "chart",
      "accent": "neutral"
     },
@@ -18,7 +18,7 @@
      "label": "Brent",
      "value": "$90.80",
      "change": "Thu Dec 24 settle; no trade Fri",
-     "ref": 4,
+     "ref": 2,
      "icon": "drop",
      "accent": "neutral"
     },
@@ -26,54 +26,63 @@
      "label": "S&P 500",
      "value": "7,430.93",
      "change": "+0.71% Thu; about 5% below Oct 6 record",
-     "ref": 9,
+     "ref": 7,
      "icon": "trend_up",
      "accent": "up"
+    },
+    {
+     "label": "S&P futures",
+     "value": "-0.11%",
+     "change": "Sun Dec 27 evening open; Nasdaq-100 -0.26%",
+     "ref": 18,
+     "icon": "trend_down",
+     "accent": "down"
     },
     {
      "label": "Jan Fed hike odds",
      "value": "85%",
      "change": "CME FedWatch, Dec 23; core PCE 3.4% y/y",
-     "ref": 8,
+     "ref": 6,
      "icon": "chart",
      "accent": "alert"
     },
     {
      "label": "Next Ukraine pause",
      "value": "Dec 30-31",
-     "change": "48 h; start reported as Dec 30 (Benzinga) or Dec 31 (AP); Orthodox Christmas pause from Jan 5 or 6",
-     "ref": 13,
+     "change": "48 h; start reported as Dec 30 (Kyiv Independent) or Dec 31 (AP); Orthodox Christmas pause from Jan 5 or 6",
+     "ref": 20,
      "icon": "calendar",
      "accent": "primary"
     }
    ],
    "whats_new": [
     {
-     "text": "Sunday's toll rose to 12 killed across six Ukrainian regions, per officials cited by AP, including a pregnant woman in Mykolaiv and one person in a Kyiv apartment block.",
+     "text": "Trump says he will not sign the China chip export bill, so it becomes law Jan 1 without his signature, and calls the China farm-purchase deal 'DEAD'; China promises countermeasures.",
+     "refs": [
+      16,
+      17
+     ]
+    },
+    {
+     "text": "US stock futures opened Sunday evening slightly lower: S&P 500 -0.11%, Nasdaq-100 -0.26%.",
      "refs": [
       18
      ]
     },
     {
-     "text": "Zelensky says Ukraine hit Bryansk's Elektrodetal electronics plant using only domestic missiles for the first time; Bryansk's governor reports 4 wounded.",
+     "text": "Drones killed 1 and injured 26 in Kremenchuk and killed 1 in Kyiv Sunday; Kyiv braces for a mass overnight attack.",
      "refs": [
-      18
-     ]
-    },
-    {
-     "text": "Drones crashed in Poland (Sat) and Moldova (Sun); Warsaw says the one it tracked was likely Russian and diverted by Ukrainian jamming. Chip bill S. 6088 still not reported signed as of Sunday midday.",
-     "refs": [
-      18,
-      2
+      19,
+      20
      ]
     }
    ],
    "context": {
-    "text": "The week ran on sticky inflation and supply shocks: November core PCE at 3.4% pushed the 10y back above 5% and kept a January Fed hike near 85% priced, while credit spreads held near the tights. Attacks on shipping from Hormuz to the northern Gulf lifted Brent to nearly 94 dollars Tuesday before it settled at 90.80 Thursday. Congress sent Trump the China chip curbs a day before the US-China truce was extended to July 2027, and Ukraine's first holiday pause held against long-range strikes until Russia resumed them within an hour of its end.",
+    "text": "The week ran on sticky inflation and supply shocks: November core PCE at 3.4% pushed the 10y back above 5% and kept a January Fed hike near 85% priced, while credit spreads held near the tights. Attacks on shipping from Hormuz to the northern Gulf lifted Brent to nearly 94 dollars Tuesday before it settled at 90.80 Thursday. Congress sent Trump the China chip curbs a day before the US-China truce was extended to July 2027, and Trump has now said he will let them become law unsigned; Ukraine's first holiday pause held against long-range strikes until Russia resumed them within an hour of its end.",
     "refs": [
-     8,
-     4,
-     2
+     6,
+     2,
+     16
     ]
    },
    "sections": [
@@ -81,11 +90,12 @@
      "heading": "World",
      "items": [
       {
-       "lead": "Russian strikes kill 12 in Ukraine Sunday; Kyiv hits a Bryansk plant with its own missiles",
-       "text": "Regional officials report 12 killed across Ukraine on Sunday, 4 each in Donetsk and Kharkiv regions and 1 each in Kyiv, Mykolaiv, Zaporizhzhia and Ivano-Frankivsk regions, per AP; Zelensky says Russia fired more than 1,750 attack drones and nearly 1,000 guided bombs in the past week (Ukrainian figures). Zelensky says Ukraine struck the Elektrodetal electronics plant in Russia's Bryansk region with FP-5, Neptune, Sapsan and FP-7 missiles, its first hit on Russia using only domestic ballistic missiles, and warns Moscow is preparing a massive strike before New Year. Drones crashed in Poland on Saturday and Moldova on Sunday; the next 48-hour pause runs Dec 31 to Jan 2 per AP.",
+       "lead": "Russian strikes kill 12 Sunday; Kyiv braces for a mass attack; Kyiv hits a Bryansk plant with its own missiles",
+       "text": "Regional officials report 12 killed across Ukraine on Sunday, 4 each in Donetsk and Kharkiv regions and 1 each in Kyiv, Mykolaiv, Zaporizhzhia and Ivano-Frankivsk regions, per AP; Poltava's governor separately reports 1 killed and 26 injured when drones hit an apartment block and a house in Kremenchuk, after an overnight wave of 229 drones (Ukraine's Air Force). Afternoon drones hit three Kyiv districts, killing 1 and injuring 6, and Mayor Klitschko says the city is bracing for another large overnight attack; Zelensky says Ukraine struck the Elektrodetal plant in Russia's Bryansk region using only domestic missiles for the first time. The next 48-hour pause starts Dec 30 or 31 (reports differ).",
        "refs": [
-        18,
-        13
+        15,
+        19,
+        20
        ],
        "new": true
       },
@@ -98,20 +108,21 @@
        "new": false
       },
       {
-       "lead": "China chip curbs: law by Jan 1 unless vetoed",
-       "text": "Trump told NBC on Dec 24 that the unanimously passed bill 'can cause lots of problems' but he will sign it and not veto it; no signing had been reported by Sunday morning, and if he does nothing it becomes law Jan 1 without his signature, per Reuters. It requires congressional notice of advanced-chip export licenses and pushes allies not to sell chipmaking tools to China, which has promised resolute countermeasures; the US-China tariff truce was extended to July 2027 the day after Congress passed it.",
+       "lead": "Trump won't sign the China chip curbs; they become law Jan 1 anyway",
+       "text": "Trump said Sunday on social media that he will not sign the Export Controls Modernization Act, calling it not necessary and saying it 'does serious damage to our relationship with China'; because he is not vetoing it, the unanimously passed bill becomes law Jan 1 without his signature, per AP. He also wrote that the deal putting China on course to double purchases of US farm goods is now 'DEAD', without giving details, while China's commerce ministry has promised countermeasures. The law requires congressional notice of advanced-chip licenses to China, anti-diversion tracking on exported chips and tighter allied controls on chipmaking tools; US stock futures opened Sunday evening slightly lower, S&P 500 -0.11% and Nasdaq-100 -0.26%, per CNBC.",
        "refs": [
-        2,
-        3
+        16,
+        17,
+        18
        ],
-       "new": false
+       "new": true
       },
       {
        "lead": "Gulf: tanker hit off Saudi Arabia, Iran claims mine strikes",
        "text": "An unknown projectile hit a tanker 66 nautical miles northeast of Jubail, Saudi Arabia, on Dec 25, starting a fire that was put out with the crew safe, per UKMTO; no one claimed it. The same day Iran's IRGC navy said two tankers it accuses of smuggling hit naval mines east of Hormuz, unverified, a day after a projectile struck the Al Tarf off Oman, injuring three crew with two missing. AFP counts more than 200 attacks on ships in and around Hormuz since Feb 28; Brent settled at 90.80 dollars Thursday, below Tuesday's near-94 high.",
        "refs": [
-        14,
-        4
+        11,
+        2
        ],
        "new": false
       },
@@ -119,9 +130,9 @@
        "lead": "Japan's cabinet approves a record budget with 39.5 trillion yen of new bonds",
        "text": "The Takaichi cabinet approved Friday a record 151.7 trillion yen fiscal 2027 budget, up 24%, funded by 99.8 trillion yen of tax revenue and 39.5 trillion yen of new JGBs; defense rises 44% to about 12.7 trillion yen, per Bloomberg. Tokyo's December core CPI rose 3.1%, a tenth under forecast, keeping further BoJ hikes in view after the Dec 18 move to 1.50%; the 10y JGB ended Thursday at 2.724%.",
        "refs": [
-        6,
-        7,
-        5
+        4,
+        5,
+        3
        ],
        "new": false
       }
@@ -134,8 +145,8 @@
        "lead": "Inflation keeps a January hike about 85% priced",
        "text": "With November core PCE at 3.4% y/y, CME FedWatch put the odds of a hike of at least 25 bp at the Jan 26-27 meeting at 85%, up from 80.4% a week earlier. LSEG data show at least two more quarter-point hikes priced for 2027 after the Fed's December hike; minutes of that meeting are due Wednesday.",
        "refs": [
-        8,
-        9
+        6,
+        7
        ],
        "new": false
       },
@@ -143,9 +154,9 @@
        "lead": "10y at 5.03% into 183 billion dollars of supply",
        "text": "The 10y ended Christmas Eve at 5.031%, and Freddie Mac's 30-year mortgage average rose to 7.21%. Treasury sells 69 billion dollars of 2-year and 70 billion of 5-year notes Monday and 44 billion of 7-years Tuesday.",
        "refs": [
-        5,
-        10,
-        11
+        3,
+        8,
+        9
        ],
        "new": false
       },
@@ -153,8 +164,8 @@
        "lead": "Stocks two winning weeks; junk spreads near the tights",
        "text": "The S&P 500 rose 0.71% to 7,430.93 in Thursday's half session, more than 5% below its Oct 6 record after a fourth-quarter slide on worries over AI data-center spending, and is on pace for a gain of nearly 8% for 2026. Credit has looked through the hike bets: the ICE BofA US HY OAS was 355 bp on Dec 23, down from 365 bp a week earlier. Markets reopen Monday Dec 28.",
        "refs": [
-        9,
-        15
+        7,
+        12
        ],
        "new": false
       },
@@ -162,7 +173,7 @@
        "lead": "White House orders review of white-collar offshoring",
        "text": "A presidential memorandum signed Dec 24 directs the Council of Economic Advisers, Labor and Commerce to assess job and wage losses from offshoring through overseas units and contractors, and asks whether existing powers could discourage or bar it by federal contractors. It imposes no restrictions yet; the fact sheet cites about 1,800 US-owned overseas capability centers employing about 2 million people.",
        "refs": [
-        12
+        10
        ],
        "new": false
       },
@@ -170,8 +181,8 @@
        "lead": "Chile's Los Bronces halt lifts copper",
        "text": "Anglo American will keep its Los Bronces mine shut for 15 business days from Dec 24 to repair the water system behind acid spills into Santiago's Mapocho River, on top of an open-ended halt ordered by Chile's mining regulator; the mine produced 164,600 tonnes of copper last year. LME three-month copper rose 1.2% to 12,042 dollars a ton on Dec 24, per Reuters, with China's Yangshan import premium at a record-matching 500 dollars.",
        "refs": [
-        16,
-        17
+        13,
+        14
        ],
        "new": false
       }
@@ -188,127 +199,141 @@
     },
     {
      "n": 2,
-     "outlet": "AP (via ClickOrlando)",
-     "title": "Trump says he will sign a bill curbing China's access to advanced US computing chips (Dec 24)",
-     "url": "https://www.clickorlando.com/news/politics/2026/12/24/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-us-computing-chips/",
-     "kind": "wire"
-    },
-    {
-     "n": 3,
-     "outlet": "Reuters (via Korea Times)",
-     "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions (Dec 24)",
-     "url": "https://www.koreatimes.co.kr/world/20261224/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions",
-     "kind": "wire"
-    },
-    {
-     "n": 4,
      "outlet": "The National",
      "title": "Oil settles flat for the week even as Iran escalates ship attacks (Dec 25)",
      "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/",
      "kind": "news"
     },
     {
-     "n": 5,
+     "n": 3,
      "outlet": "Trading Economics",
      "title": "Week Ahead - Dec 28th (with Dec 24 market snapshot)",
      "url": "https://tradingeconomics.com/articles/12242026175241.htm",
      "kind": "analysis"
     },
     {
-     "n": 6,
+     "n": 4,
      "outlet": "Taipei Times (Bloomberg)",
      "title": "Japanese Cabinet approves record US$937bn budget (Dec 26)",
      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/26/2003870113",
      "kind": "news"
     },
     {
-     "n": 7,
+     "n": 5,
      "outlet": "investingLive",
      "title": "Tokyo core inflation tops 3% in December but falls just short of forecast (Dec 24)",
      "url": "https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/",
      "kind": "news"
     },
     {
-     "n": 8,
+     "n": 6,
      "outlet": "Zawya",
      "title": "US Treasury yields advance as inflation data keeps hike bets intact (Dec 23)",
      "url": "https://www.zawya.com/en/capital-markets/us-treasury-yields-advance-as-inflation-data-keeps-hike-bets-intact-3185133",
      "kind": "news"
     },
     {
-     "n": 9,
+     "n": 7,
      "outlet": "Reuters (via Devdiscourse)",
      "title": "Wall St Week Ahead: Investors eye Fed minutes to close out volatile US stocks year (Dec 24)",
      "url": "https://www.devdiscourse.com/article/international/4025613-wall-st-week-ahead-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year",
      "kind": "wire"
     },
     {
-     "n": 10,
+     "n": 8,
      "outlet": "Kalkine Media",
      "title": "What Will the Last Four Trading Days of 2026 Look Like for Wall Street? (Dec 24)",
      "url": "https://kalkine.com/news/general-news/what-will-the-last-four-trading-days-of-2026-look-like-for-wall-street",
      "kind": "news"
     },
     {
-     "n": 11,
+     "n": 9,
      "outlet": "Freddie Mac",
      "title": "Mortgage Rates Average 7.21% (Dec 24)",
      "url": "https://globenewswire.com/news-release/2026/12/24/3427322/0/en/mortgage-rates-average-7-21.html",
      "kind": "primary"
     },
     {
-     "n": 12,
+     "n": 10,
      "outlet": "The White House",
      "title": "Fact Sheet: President Donald J. Trump Protects American Workers from the Corporate Offshoring of White-Collar Jobs (Dec 24)",
      "url": "https://whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-american-workers-from-the-corporate-offshoring-of-white-collar-jobs",
      "kind": "primary"
     },
     {
-     "n": 13,
-     "outlet": "Benzinga",
-     "title": "Zelenskyy warns of massive Russian attacks before New Year (Dec 27)",
-     "url": "https://www.benzinga.com/news/politics/26/12/64442273/zelenskyy-warns-of-massive-russian-attacks-before-new-year",
-     "kind": "news"
-    },
-    {
-     "n": 14,
+     "n": 11,
      "outlet": "Eastern Herald (citing UKMTO)",
      "title": "Tanker hit by projectile off Saudi Arabia's Jubail, UKMTO says (Dec 25)",
      "url": "https://easternherald.com/2026/12/25/tanker-projectile-jubail-saudi-ukmto/",
      "kind": "news"
     },
     {
-     "n": 15,
+     "n": 12,
      "outlet": "FRED (ICE BofA)",
      "title": "ICE BofA US High Yield Index Option-Adjusted Spread (latest print Dec 23)",
      "url": "https://fred.stlouisfed.org/graph/?g=16RH9",
      "kind": "primary"
     },
     {
-     "n": 16,
+     "n": 13,
      "outlet": "Business Recorder (Reuters)",
      "title": "Copper climbs on Chilean mine halt, US-China trade truce (Dec 24)",
      "url": "https://www.brecorder.com/news/40455180",
      "kind": "wire"
     },
     {
-     "n": 17,
+     "n": 14,
      "outlet": "The Northern Miner",
      "title": "Anglo extends Los Bronces halt for 15 business days (Dec 24)",
      "url": "https://northernminer.com/news/anglo-extends-los-bronces-halt-for-15-business-days/1003903895",
      "kind": "news"
     },
     {
-     "n": 18,
+     "n": 15,
      "outlet": "AP (via PBS NewsHour)",
      "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions (Dec 27)",
      "url": "https://www.pbs.org/newshour/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions",
      "kind": "wire"
+    },
+    {
+     "n": 16,
+     "outlet": "AP (via PBS NewsHour)",
+     "title": "Trump says he won't sign AI chips export control bill but it can become law without him (Dec 27)",
+     "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him",
+     "kind": "wire"
+    },
+    {
+     "n": 17,
+     "outlet": "Yahoo Finance",
+     "title": "Trump won't sign chip export control bill, saying it 'does serious damage' to US-China relations (Dec 27)",
+     "url": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html",
+     "kind": "news"
+    },
+    {
+     "n": 18,
+     "outlet": "CNBC (via Longbridge)",
+     "title": "U.S. stock futures little changed ahead of final trading week of 2026 (Dec 27)",
+     "url": "https://longbridge.com/en/news/309817705",
+     "kind": "news"
+    },
+    {
+     "n": 19,
+     "outlet": "Kyiv Independent (citing Poltava governor, Ukraine's Air Force)",
+     "title": "Russian drone attacks on residential buildings in Kremenchuk kill 1, injure 26 (Dec 27)",
+     "url": "https://kyivindependent.com/russian-drone-attacks-on-residential-buildings-in-kremenchuk-kill-1-injure-26/",
+     "kind": "news"
+    },
+    {
+     "n": 20,
+     "outlet": "Kyiv Independent (citing Mayor Klitschko)",
+     "title": "Russian daytime drone strikes on Kyiv kill 1, injure 6, including child, as city braces for mass attack (Dec 27)",
+     "url": "https://kyivindependent.com/russian-daytime-drone-strikes-on-kyiv-kill-1-injure-4-including-child-as-city-braces-for-mass-attack/",
+     "kind": "news"
     }
    ]
   },
   "markets": {
-   "headline": "US markets reopen Monday Dec 28 with the 10y at 5.03% (Thursday close) and a January hike about 85% priced, into 183 billion dollars of 2s, 5s and 7s and Wednesday's FOMC minutes; credit held near the tights (HY OAS 355 bp Dec 23), and Chile's Los Bronces halt lifted copper to 12,042 dollars.",
+   "headline": "Trump says he won't sign the China chip curbs, so they become law Jan 1, and calls the China farm-purchase deal dead; futures opened Sunday evening slightly lower (S&P -0.11%) ahead of 183 billion dollars of 2s, 5s and 7s, with the 10y at 5.03%, a January hike about 85% priced and FOMC minutes Wednesday.",
    "read_min": 4,
    "figures": [
     {
@@ -339,7 +364,7 @@
      "label": "US IG OAS",
      "value": "96 bp",
      "change": "-1 bp, Dec 23 (latest print)",
-     "ref": 12,
+     "ref": 11,
      "icon": "chart",
      "accent": "neutral"
     },
@@ -347,7 +372,7 @@
      "label": "US HY OAS",
      "value": "355 bp",
      "change": "-3 bp, Dec 23 (latest print)",
-     "ref": 13,
+     "ref": 12,
      "icon": "chart",
      "accent": "neutral"
     },
@@ -384,6 +409,14 @@
      "accent": "neutral"
     },
     {
+     "label": "S&P futures",
+     "value": "-0.11%",
+     "change": "Sun Dec 27 evening open; Nasdaq-100 -0.26%",
+     "ref": 19,
+     "icon": "trend_down",
+     "accent": "down"
+    },
+    {
      "label": "Brent",
      "value": "$90.80",
      "change": "Thu Dec 24 settle, +0.9% w/w",
@@ -402,24 +435,30 @@
    ],
    "whats_new": [
     {
-     "text": "No US, European or Japanese trading since Thursday; levels and the week ahead are unchanged.",
+     "text": "Trump says he won't sign the chip export bill, so it becomes law Jan 1 unsigned, and calls the China farm-purchase deal 'DEAD'; Beijing promises countermeasures.",
      "refs": [
-      1
+      17,
+      18
      ]
     },
     {
-     "text": "Weekend risk: Russian strikes killed 12 in Ukraine Sunday, Ukraine hit a Bryansk weapons-electronics plant with domestic missiles, and stray drones crashed in Poland and Moldova, per AP; no new Gulf shipping attack found since Dec 25.",
+     "text": "US stock futures opened Sunday evening a touch lower: S&P 500 -0.11%, Nasdaq-100 -0.26%, Dow -50 points.",
      "refs": [
-      18,
-      17
+      19
+     ]
+    },
+    {
+     "text": "No new Gulf shipping attack found since Dec 25.",
+     "refs": [
+      16
      ]
     }
    ],
    "context": {
     "text": "The 10y has drifted from 4.975% at the Dec 18 settle to 5.031% at Thursday's close as a 3.4% November core PCE kept January hike odds near 85% and pushed 2027 pricing to at least two more hikes. Credit held up through it: the HY OAS tightened from 365 bp on Dec 18 to 355 bp on Dec 23 even as hike bets firmed. Brent swung from a three-week high near 94 dollars Tuesday to 90.80 by Thursday after Trump ruled out immediate action on Iran and the US-China truce was extended.",
     "refs": [
-     11,
-     13,
+     10,
+     12,
      7
     ]
    },
@@ -455,8 +494,8 @@
        "lead": "Spreads tighten after the PCE print",
        "text": "The ICE BofA US HY OAS closed Dec 23 at 355 bp, 3 bp tighter on the day and 10 bp inside the 365 bp of Dec 18, and the IG OAS at 96 bp, 1 bp tighter, so the 3.4% core PCE print and firmer hike odds did not dent risk appetite. Those are the latest prints; US markets have not traded since Thursday's half session.",
        "refs": [
-        13,
-        12
+        12,
+        11
        ],
        "new": false
       }
@@ -494,7 +533,7 @@
        "refs": [
         7,
         1,
-        17
+        16
        ],
        "new": false
       },
@@ -502,27 +541,28 @@
        "lead": "Copper: Los Bronces halt extended",
        "text": "Anglo American will keep Chile's Los Bronces mine shut for 15 business days from Dec 24 to fix the water system behind acid spills into Santiago's Mapocho River, on top of an open-ended halt by the mining regulator Sernageomin; the mine produced 164,600 tonnes last year. LME three-month copper rose 1.2% to 12,042 dollars a ton on Dec 24, per Reuters, and China's Yangshan import premium matched its record at 500 dollars.",
        "refs": [
-        14,
-        15
+        13,
+        14
        ],
        "new": false
       },
       {
-       "lead": "Chip bill: Trump says he will sign; S&P two winning weeks",
-       "text": "Trump told NBC Thursday he will sign the bill curbing China's access to advanced chips; Beijing has promised resolute countermeasures. The S&P 500 closed at 7,430.93 (+0.71%), more than 5% below its Oct 6 record after a fourth-quarter slide on AI data-center spending worries, and on pace for a gain of nearly 8% for 2026.",
+       "lead": "Chip bill: Trump won't sign, law Jan 1; says China farm deal 'DEAD'",
+       "text": "Trump said Sunday he will not sign the China chip export bill, calling it not necessary and damaging to US-China relations, so it becomes law Jan 1 without his signature; it bars sales of Nvidia's Blackwell chips to China, requires anti-diversion tracking on exported advanced chips and tighter allied controls on chipmaking tools, per AP. He also wrote that the trade deal putting China on course to double US farm purchases is now 'DEAD', giving no details, which puts soybeans and grains in play when trading resumes; China's commerce ministry has promised countermeasures. Before the news, the S&P 500 had closed Thursday at 7,430.93 (+0.71%), on pace for a gain of nearly 8% for 2026.",
        "refs": [
-        8,
+        17,
+        18,
         4
        ],
-       "new": false
+       "new": true
       },
       {
        "lead": "Dollar firm, euro heads for worst year in 11",
        "text": "Late Thursday EURUSD was 1.0700, dollar-yen 161.94, the DXY 106.06 and gold 3,638.64 dollars. The euro is on track for its biggest calendar-year drop against the dollar in 11 years, more than 9%; the Nikkei fell 0.6% to 60,245 Friday.",
        "refs": [
         1,
-        10,
-        9
+        9,
+        8
        ],
        "new": false
       }
@@ -538,7 +578,7 @@
         3,
         1,
         4,
-        16
+        15
        ],
        "new": false
       }
@@ -597,80 +637,87 @@
     },
     {
      "n": 8,
-     "outlet": "AP (via ClickOrlando)",
-     "title": "Trump says he will sign a bill curbing China's access to advanced US computing chips (Dec 24)",
-     "url": "https://www.clickorlando.com/news/politics/2026/12/24/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-us-computing-chips/",
-     "kind": "wire"
-    },
-    {
-     "n": 9,
      "outlet": "AP (via KSAT)",
      "title": "Shares fall in Japan and China after US stocks finish a second straight winning week (Dec 25)",
      "url": "https://www.ksat.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/",
      "kind": "wire"
     },
     {
-     "n": 10,
+     "n": 9,
      "outlet": "Reuters (via Yahoo Finance)",
      "title": "US, China trade truce lends Christmas lift to stocks (Dec 24)",
      "url": "https://finance.yahoo.com/markets/stocks/articles/us-china-trade-truce-lends-044137650.html",
      "kind": "wire"
     },
     {
-     "n": 11,
+     "n": 10,
      "outlet": "Newsquawk",
      "title": "Treasury Wrap: T-note futures (H7) settle 1+ tick lower 106-06+ (Dec 18)",
      "url": "https://www.newsquawk.com/headlines/treasury-wrap-t-note-futures-h7-settle-1-tick-lower-106-06",
      "kind": "news"
     },
     {
-     "n": 12,
+     "n": 11,
      "outlet": "FRED (ICE BofA)",
      "title": "ICE BofA US Corporate Index Option-Adjusted Spread (latest print Dec 23)",
      "url": "https://fred.stlouisfed.org/series/BAMLC0A0CM?ref=11am.cz",
      "kind": "primary"
     },
     {
-     "n": 13,
+     "n": 12,
      "outlet": "FRED (ICE BofA)",
      "title": "ICE BofA US High Yield Index Option-Adjusted Spread (latest print Dec 23)",
      "url": "https://fred.stlouisfed.org/graph/?g=16RH9",
      "kind": "primary"
     },
     {
-     "n": 14,
+     "n": 13,
      "outlet": "Business Recorder (Reuters)",
      "title": "Copper climbs on Chilean mine halt, US-China trade truce (Dec 24)",
      "url": "https://www.brecorder.com/news/40455180",
      "kind": "wire"
     },
     {
-     "n": 15,
+     "n": 14,
      "outlet": "The Northern Miner",
      "title": "Anglo extends Los Bronces halt for 15 business days (Dec 24)",
      "url": "https://northernminer.com/news/anglo-extends-los-bronces-halt-for-15-business-days/1003903895",
      "kind": "news"
     },
     {
-     "n": 16,
+     "n": 15,
      "outlet": "Benzinga",
      "title": "Zelenskyy warns of massive Russian attacks before New Year (Dec 27)",
      "url": "https://www.benzinga.com/news/politics/26/12/64442273/zelenskyy-warns-of-massive-russian-attacks-before-new-year",
      "kind": "news"
     },
     {
-     "n": 17,
+     "n": 16,
      "outlet": "Eastern Herald (citing UKMTO)",
      "title": "Tanker hit by projectile off Saudi Arabia's Jubail, UKMTO says (Dec 25)",
      "url": "https://easternherald.com/2026/12/25/tanker-projectile-jubail-saudi-ukmto/",
      "kind": "news"
     },
     {
-     "n": 18,
+     "n": 17,
      "outlet": "AP (via PBS NewsHour)",
-     "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions (Dec 27)",
-     "url": "https://www.pbs.org/newshour/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions",
+     "title": "Trump says he won't sign AI chips export control bill but it can become law without him (Dec 27)",
+     "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him",
      "kind": "wire"
+    },
+    {
+     "n": 18,
+     "outlet": "Yahoo Finance",
+     "title": "Trump won't sign chip export control bill, saying it 'does serious damage' to US-China relations (Dec 27)",
+     "url": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html",
+     "kind": "news"
+    },
+    {
+     "n": 19,
+     "outlet": "CNBC (via Longbridge)",
+     "title": "U.S. stock futures little changed ahead of final trading week of 2026 (Dec 27)",
+     "url": "https://longbridge.com/en/news/309817705",
+     "kind": "news"
     }
    ]
   },
@@ -1429,7 +1476,7 @@
    ]
   },
   "ai": {
-   "headline": "No step change this week: the one new release found, Z.ai's GLM-5.4 open weights (posted about Dec 23 with no benchmark claims), is too early to call, and Artificial Analysis's newest tests still show the best models failing a third or more of routine tasks on repeat runs; on policy, the China chip export bill still awaits Trump and becomes law Jan 1 if he takes no action.",
+   "headline": "Trump said Sunday he will not sign the China chip export bill, so it becomes law Jan 1 without his signature; on capabilities there is no step change this week: Z.ai's GLM-5.4 open weights are too early to call, and Artificial Analysis's newest tests still show the best models failing a third or more of routine tasks on repeat runs.",
    "read_min": 6,
    "figures": [
     {
@@ -1444,15 +1491,15 @@
      "label": "AA-InboxBench, all 3 runs pass",
      "value": "60.0%",
      "change": "GPT-6.3 Astra (max); Claude Opus 5.6 53.3%, Gemini 4 Neon 40.0%",
-     "ref": 12,
+     "ref": 11,
      "icon": "chart",
      "accent": "neutral"
     },
     {
      "label": "Chip export package (S. 6088)",
-     "value": "Unsigned",
-     "change": "Received Dec 21 per Reuters; becomes law Jan 1 without signature if no action",
-     "ref": 3,
+     "value": "Law Jan 1",
+     "change": "Trump says he won't sign or veto it (Dec 27)",
+     "ref": 30,
      "icon": "contract",
      "accent": "primary"
     },
@@ -1460,29 +1507,36 @@
      "label": "EU AI Act comments",
      "value": "Due Jan 8",
      "change": "Draft guidelines on new bans",
-     "ref": 4,
+     "ref": 3,
      "icon": "clock",
      "accent": "secondary"
     }
    ],
    "whats_new": [
     {
-     "text": "No new releases or independent evaluations found since the morning run; no step change this week.",
-     "refs": []
+     "text": "Trump says he will not sign the chip export bill, so it becomes law Jan 1 without his signature; China promises countermeasures.",
+     "refs": [
+      30,
+      31
+     ]
     },
     {
-     "text": "S. 6088 still not reported signed as of Sunday midday; it becomes law Jan 1 if Trump takes no action.",
+     "text": "Added a weigh-in item: comments on Commerce's remote-access chip rule close Jan 18.",
      "refs": [
-      3
+      32
      ]
+    },
+    {
+     "text": "No new releases or independent evaluations found since the morning run; no step change this week.",
+     "refs": []
     }
    ],
    "context": {
-    "text": "Over the past week the frontier moved in cost more than in kind: Claude Opus 5.6 (Dec 21) reached the top of Artificial Analysis's index at a much lower cost per task, cheaper models from Google, Meta and Moonshot filled the lower tier, Z.ai added large open weights, and no release showed independent evidence of a new class of task done reliably. On policy, Congress sent Trump unanimous China chip curbs on Dec 21; his administration extended the US-China trade truce to July 10 on Dec 23, and Reuters reported Beijing is weighing broader rare earth curbs in response to the bill, with no decision reported since.",
+    "text": "Over the past week the frontier moved in cost more than in kind: Claude Opus 5.6 (Dec 21) reached the top of Artificial Analysis's index at a much lower cost per task, cheaper models from Google, Meta and Moonshot filled the lower tier, Z.ai added large open weights, and no release showed independent evidence of a new class of task done reliably. On policy, Congress sent Trump unanimous China chip curbs on Dec 21, which he said Dec 27 he will let become law unsigned; his administration extended the US-China trade truce to July 10 on Dec 23, and Reuters reported Beijing is weighing broader rare earth curbs in response to the bill, with no decision reported since.",
     "refs": [
      1,
-     32,
-     25
+     29,
+     22
     ]
    },
    "sections": [
@@ -1493,7 +1547,7 @@
        "lead": "Incremental: Claude Opus 5.6 and Sonnet 5.6 (Anthropic)",
        "text": "Released Dec 21 in the Claude apps and Claude Code on paid plans (Sonnet 5.6 also on Free), the API, AWS, Google Cloud and Microsoft Foundry, at unchanged prices of 4 and 20 dollars per million input and output tokens for Opus and 2 and 10 for Sonnet. Anthropic says Opus 5.6 works for hours with little steering and reads charts, diagrams and 3D designs better, with no benchmark numbers on its changelog. Artificial Analysis independently scores Opus 5.6 at 65 on its index, up 10 on Opus 5.5, with its biggest gains on terminal coding and automation and a much lower cost per task, but both models score below their predecessors on AA-Briefcase, its agentic office-work test, and structured outputs no longer guarantee a schema match.",
        "refs": [
-        7,
+        6,
         1
        ],
        "new": false
@@ -1502,8 +1556,8 @@
        "lead": "Incremental: Kimi K3.2 Flash (Moonshot)",
        "text": "Moonshot's first small, fast model rolled out Dec 22 in Kimi.ai, its mobile apps, Kimi Work and Kimi Code; API access is still listed as coming soon at 0.30 and 1.20 dollars per million input and output tokens, with a 1 million token window. Artificial Analysis independently scores it 43 on its index, level with Moonshot's larger Kimi K3.1 Pro, and level with GPT-6.3 Astra on its agentic office-work test (1,747 against 1,750 Elo). The catch: it uses about 277,000 output tokens per index task, 3.4 times K3.1 Pro, which offsets the low price and slows answers, and weights and license are still promised only in the coming weeks.",
        "refs": [
-        8,
-        5
+        7,
+        4
        ],
        "new": false
       },
@@ -1511,8 +1565,8 @@
        "lead": "Too early to call: GPT-6.2 Cyber, GPT-Ada and a finance update (OpenAI)",
        "text": "GPT-6.2 Cyber (exploit finding and patching, through the Daybreak Red program and Amazon Bedrock) and GPT-Ada (a Voyager program model for a small group of companies and research groups) went to approved customers only on Dec 21, price undisclosed. On Dec 22 OpenAI added GPT-6.3 Astra, rebuilt filing search, company screeners and term-sheet comparison to ChatGPT for Financial Services, its product for banks and investment firms; on 56 investment banking tasks it designed, OpenAI reports 50.9% for Astra against 46.8% for Claude Fable 5.2 at more than three times the cost per task. All figures are OpenAI's own, not independently checked, and plan access and price for the finance product were not stated.",
        "refs": [
-        9,
-        10
+        8,
+        9
        ],
        "new": false
       },
@@ -1520,8 +1574,8 @@
        "lead": "Too early to call: GLM-5.4 open weights (Z.ai)",
        "text": "Z.ai, formerly Zhipu, posted the weights of GLM-5.4 on Hugging Face around Dec 23, a model of roughly 750 billion parameters with a 1 million token window that can be served locally through SGLang or vLLM; the API version has been available since late November. Z.ai published no benchmark data at launch and the license was not stated in the reports found. The only independent read so far is Epoch AI's capabilities index for the API version, 158, ranked 36th of 276 models (91% on GPQA Diamond, a graduate-level science quiz close to saturation, and 41% on FrontierMath Tier 4, research-level math); Epoch's page still lists closed weights, so whether the posted weights match the API model is unconfirmed. Running it locally needs multi-GPU server hardware.",
        "refs": [
-        31,
-        32
+        28,
+        29
        ],
        "new": false
       }
@@ -1534,7 +1588,7 @@
        "lead": "AA-InboxBench: the best model clears a busy inbox reliably in 9 of 15 scenarios",
        "text": "Artificial Analysis's new test (Dec 21) gives a model 10 simulated minutes as assistant to a busy person, triaging email, chat, SMS and voicemail, meeting deadlines and spotting phishing, changed bank details and prompt injection; a scenario counts only if all three runs score 90% or more with no hard failure. GPT-6.3 Astra (max) passes 60.0% of scenarios, Claude Opus 5.6 (max) 53.3% and Gemini 4 Neon (xhigh) 40.0%. Weaknesses: only 15 private scenarios, so one scenario moves the score by almost 7 points, and part of the grading is done by another model, Gemini 4 Hydrogen.",
        "refs": [
-        12
+        11
        ],
        "new": false
       },
@@ -1542,7 +1596,7 @@
        "lead": "VIALS-AA v2: top four within 2 points on reading lab data",
        "text": "Artificial Analysis's life sciences test (Dec 22) asks models to draw a specific conclusion from 211 lab artifacts such as gel blots, flow cytometry plots and plasmid maps, correct on all three tries: Gemini 4 Neon 71%, GPT-6.3 Astra 70%, Claude Fable 5.2 and Sonnet 5.6 69%, effectively a tie. Without tools Neon scores 30% on the public tasks in a separate leaderboard, answers are graded by another model (GPT-6 Luna), and 20% of Sonnet 5.6's attempts were routed to an older model by Anthropic's safeguards, which affects both its score and cost.",
        "refs": [
-        13
+        12
        ],
        "new": false
       },
@@ -1558,8 +1612,8 @@
        "lead": "METR and ARC-AGI-3: a control gap at Anthropic, and Opus 5.6 first on interactive puzzles",
        "text": "METR, with two researchers embedded at Anthropic from Oct 8 to Dec 11, found about 85% of its red-team attacks got past Anthropic's blocking classifiers for internal agents and none of 861 injected attack transcripts were escalated by humans; it says it is no longer confident internal agents could not exploit these gaps, though no real rogue deployments were created and the red team iterated against the monitors. Separately, ARC Prize lists Claude Opus 5.6 at 86.6% on ARC-AGI-3 (interactive games with unstated rules, about 12,000 dollars for the run) ahead of GPT-6.3 Astra at 83.0% (about 22,100 dollars); runs use the largest reasoning budgets and the test set is semi-private.",
        "refs": [
-        11,
-        6
+        10,
+        5
        ],
        "new": false
       }
@@ -1573,7 +1627,7 @@
        "text": "The week's evidence points to cost rather than new kinds of task: Artificial Analysis measures Opus 5.6 reaching the top index score at a much lower cost per task, and Kimi K3.2 Flash matching GPT-6.3 Astra on office work cheaply per token though not per task. The new tests that demand the same correct result three times in a row show the limit: the best model handles a busy inbox reliably in 60% of scenarios, and most models left for 48 hours on research code broke task rules somewhere, so unattended runs that touch money, deadlines or facts still need checking. A question to ask: for which of my tasks would a 40% chance of a miss on some run be acceptable?",
        "refs": [
         1,
-        12,
+        11,
         2
        ],
        "new": false
@@ -1588,7 +1642,7 @@
        "text": "First on Artificial Analysis's index at 65 and on ARC-AGI-3 at 86.6%; leads terminal coding and automation tests and the 48-hour DeepRSI test, second to GPT-6.3 Astra on AA-InboxBench, weaker than Opus 5.5 on agentic office work. Claude Fable 5.2, the larger and costlier tier, scores 62 on the index.",
        "refs": [
         1,
-        6
+        5
        ],
        "new": false
       },
@@ -1596,9 +1650,9 @@
        "lead": "OpenAI: GPT-6.3 Astra (Dec 11)",
        "text": "61 on Artificial Analysis's index; first on AA-InboxBench (60.0%) and ARC-AGI-2 (95.8%), second on ARC-AGI-3 (83.0%), at roughly twice Opus 5.6's cost on ARC runs. The math claim in Hype check comes from an unreleased internal OpenAI model, not Astra.",
        "refs": [
-        14,
-        12,
-        6
+        13,
+        11,
+        5
        ],
        "new": false
       },
@@ -1606,9 +1660,9 @@
        "lead": "Google: Gemini 4 Neon (Nov 18)",
        "text": "59 on the index and first on VIALS-AA v2 lab-data reading (71%), third on AA-InboxBench (40.0%); no ARC-AGI-3 score listed. Gemini Helium (Dec 18) is the fast tier, scoring 55 at its highest effort but with a hallucination rate more than double its predecessor's.",
        "refs": [
-        14,
         13,
-        17
+        12,
+        16
        ],
        "new": false
       },
@@ -1616,7 +1670,7 @@
        "lead": "xAI: Grok 4.7 (Sept 21)",
        "text": "Still the newest generally available Grok found in this run's search, at 2 and 6 dollars per million tokens; only xAI's own benchmark results have been reported. No general release of Grok 4.8 was found.",
        "refs": [
-        18
+        17
        ],
        "new": false
       },
@@ -1624,10 +1678,10 @@
        "lead": "Open weights: Kimi K3.1 Pro and DeepSeek V4.1 Flash",
        "text": "Moonshot's Kimi K3.1 Pro is the top open-weight model on Artificial Analysis's index at 43, about 20 points below the leaders, with a license that restricts commercial use; the UK AI Security Institute reported Dec 8 that it performs comparably to Claude Mythos 5 on its new cyber ranges. DeepSeek V4.1 Flash at 38 is the top permissively licensed one. Kimi K3.2 Flash also scores 43, but its weights are not out yet. Z.ai's GLM-5.4 weights (about 750 billion parameters, posted around Dec 23) have no Artificial Analysis score yet; Epoch ranks its API version 36th of 276.",
        "refs": [
-        14,
-        19,
-        5,
-        32
+        13,
+        18,
+        4,
+        29
        ],
        "new": false
       }
@@ -1640,8 +1694,8 @@
        "lead": "OpenAI: an internal model proved the rank half of the Birch and Swinnerton-Dyer conjecture",
        "text": "OpenAI posted to GitHub on Dec 19 a roughly 900-page proof, companion papers and about 23,600 Lean files, saying an unreleased internal model proved that an elliptic curve's rank equals the order of vanishing of its L-function at s=1, the rank part of one of the Clay Institute's seven Millennium Prize Problems. Evidence: MIT mathematician Andrew Sutherland independently rebuilt the six formal statements and reported all 48 checks passed, which shows the Lean proofs are valid for those statements; whether the statements faithfully capture the conjecture still needs human comparison, there is no peer review, Clay has not endorsed it, and the model is not available outside OpenAI. No new verification was found since Dec 22.",
        "refs": [
-        15,
-        16
+        14,
+        15
        ],
        "new": false
       }
@@ -1651,31 +1705,31 @@
      "heading": "Washington",
      "items": [
       {
-       "lead": "Chip bill still unsigned; Trump says he will sign",
-       "text": "Trump told NBC on Dec 24, \"I think it's a bill that can cause lots of problems but I'm going to sign it,\" and said he would not veto it; no formal signing had been reported by Sunday morning. He received S. 6088 on Dec 21, per congressional records cited by Reuters, so if he does neither it becomes law without his signature on Jan 1, and the Senate is holding brief holiday sessions to prevent a pocket veto.",
+       "lead": "Trump won't sign the chip bill; it becomes law Jan 1 without him",
+       "text": "Trump said Sunday on social media he will not sign the Export Controls Modernization Act of 2026, calling it not necessary and saying it 'does serious damage to our relationship with China'; he is not vetoing it either, so it becomes law Jan 1 without his signature, per AP. He had told NBC on Dec 24 that he would sign it. China's commerce ministry says it will 'resolutely take countermeasures' if the US goes down this path.",
        "refs": [
-        21,
-        20,
-        3
+        30,
+        31
        ],
-       "new": false
+       "new": true
       },
       {
        "lead": "What S. 6088 would do",
        "text": "Per a Sidley Austin analysis: Commerce must deny licenses for a new 'restricted' tier of advanced AI chips to entities in China, Macau and other listed countries and give Congress 15 days' notice before approving other licenses to them; issue rules within 60 days requiring licenses for remote and cloud access to advanced chips; require an anti-diversion security mechanism on advanced chips shipped abroad within a year; certify within 150 days whether allies match US controls on key chipmaking tools, extending US jurisdiction over those tools if not; and raise maximum civil penalties to 1.2 million dollars or four times the transaction value.",
        "refs": [
-        22
+        19
        ],
        "new": false
       },
       {
        "lead": "Where each side stands",
-       "text": "Supporters say Congress is filling a gap: Rep. Mast said the US will not let China steal, smuggle or access its most advanced technology, and Rep. Michael McCaul (R-Texas) said that when the executive fails to do its job, Congress must step up; Anthropic and OpenAI backed the measures, per the New York Times. Opponents include Nvidia and AMD, which lobbied against them per the same report, and Trump, who has said the bill could hurt chip stocks and risk a trade war.",
+       "text": "Supporters say Congress is filling a gap: Rep. Mast said the US will not let China steal, smuggle or access its most advanced technology, and Rep. Michael McCaul (R-Texas) said that when the executive fails to do its job, Congress must step up; Sen. Tim Scott said Sunday it strengthens efforts to keep advanced technology from adversaries, and Anthropic and OpenAI backed the measures, per the New York Times. Opponents include Nvidia and AMD, which lobbied against them per the same report, and Trump, who on Dec 27 called the bill ridiculous and said it hurts US farmers and relations with China while existing law already protects chips.",
        "refs": [
-        23,
-        24
+        20,
+        30,
+        21
        ],
-       "new": false
+       "new": true
       }
      ]
     },
@@ -1686,9 +1740,9 @@
        "lead": "AI insurance-denial law starts Jan 1; session opens Jan 11",
        "text": "From Jan 1, a law sponsored by state Sen. Kay Kirkpatrick requires a qualified human to conduct medical review before AI can be used to deny health insurance coverage, with fines and certification suspensions for private review agents that do not comply. The General Assembly convenes Jan 11 and Governor-elect Keisha Lance Bottoms is sworn in Jan 12; AI bills filed for the session will post at legis.ga.gov.",
        "refs": [
-        28,
-        26,
-        27
+        25,
+        23,
+        24
        ],
        "new": false
       }
@@ -1701,7 +1755,7 @@
        "lead": "Colorado's AI laws start Jan 1, enforcement on hold",
        "text": "Colorado's automated decision-making (ADMT) law and chatbot safety law take effect Jan 1, and the attorney general's final rules on Jan 14. Attorney General Phil Weiser said he will not enforce the ADMT law for its first three months, then give 60 days to cure violations that are not knowing or repeated, per an Ogletree Deakins analysis.",
        "refs": [
-        29
+        26
        ],
        "new": false
       }
@@ -1714,8 +1768,8 @@
        "lead": "EU AI Act: new bans live, high-risk rules delayed",
        "text": "Under the Digital Omnibus, the AI Act's rules for stand-alone high-risk systems apply from Dec 2, 2027 and for AI in regulated products from Aug 2, 2028, while AI-content marking and two new bans, on AI that generates non-consensual intimate images of identifiable people or child sexual abuse material, have applied since Dec 2, 2026. The Commission is taking comments on draft guidelines for those bans until Jan 8.",
        "refs": [
-        30,
-        4
+        27,
+        3
        ],
        "new": false
       }
@@ -1725,18 +1779,18 @@
      "heading": "If you want to weigh in",
      "items": [
       {
-       "lead": "S. 6088 decision due by Jan 1",
-       "text": "With both chambers done, the President's office handles the chip bill until Jan 1; members of Congress would handle any override vote before the new Congress on Jan 3.",
+       "lead": "Commerce remote-access chip rule: comments to Jan 18",
+       "text": "The Bureau of Industry and Security's Nov 16 interim final rule, which requires a US license before data centers anywhere supply large-scale computing to China-headquartered companies and rescinds the Biden-era AI Diffusion Rule, takes public comments until Jan 18, 2027, per The Next Web; comments go through the rule's Federal Register docket.",
        "refs": [
-        3
+        32
        ],
-       "new": false
+       "new": true
       },
       {
        "lead": "EU comment deadline Jan 8",
        "text": "The European Commission's consultation on draft guidelines for the AI Act's bans on AI-generated non-consensual intimate images and child sexual abuse material is open to the general public until Jan 8, 22:00 CET (4 pm ET).",
        "refs": [
-        4
+        3
        ],
        "new": false
       },
@@ -1744,7 +1798,7 @@
        "lead": "Georgia, from Jan 11",
        "text": "Your state House member and state senator are listed by address at legis.ga.gov, which also posts bills as filed and committee schedules once the session opens Jan 11.",
        "refs": [
-        27
+        24
        ],
        "new": false
       }
@@ -1768,233 +1822,233 @@
     },
     {
      "n": 3,
-     "outlet": "Reuters (via The Korea Times)",
-     "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions (Dec 23)",
-     "url": "https://www.koreatimes.co.kr/world/20261224/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions",
-     "kind": "wire"
-    },
-    {
-     "n": 4,
      "outlet": "European Commission",
      "title": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material",
      "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
      "kind": "eu_official"
     },
     {
-     "n": 5,
+     "n": 4,
      "outlet": "Artificial Analysis",
      "title": "Kimi K3.2 Flash scores 43 on the Intelligence Index (Dec 21)",
      "url": "https://artificialanalysis.ai/articles/kimi-k3-2-flash",
      "kind": "independent"
     },
     {
-     "n": 6,
+     "n": 5,
      "outlet": "ARC Prize",
      "title": "ARC-AGI leaderboard",
      "url": "https://arcprize.org/leaderboard",
      "kind": "independent"
     },
     {
-     "n": 7,
+     "n": 6,
      "outlet": "Anthropic (Claude changelog)",
      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 (Dec 21)",
      "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
      "kind": "primary"
     },
     {
-     "n": 8,
+     "n": 7,
      "outlet": "SiliconANGLE",
      "title": "Moonshot launches Kimi K3.2 Flash, the company's first small model for everyday work (Dec 22)",
      "url": "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work",
      "kind": "news"
     },
     {
-     "n": 9,
+     "n": 8,
      "outlet": "Fortune",
      "title": "OpenAI debuts GPT-6.2 Cyber and GPT-Ada (Dec 21)",
      "url": "https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/",
      "kind": "news"
     },
     {
-     "n": 10,
+     "n": 9,
      "outlet": "The Next Web",
      "title": "OpenAI adds GPT-6.3 Astra and new search to ChatGPT for finance (Dec 22)",
      "url": "https://thenextweb.com/news/openai-chatgpt-financial-services-gpt-6-3-astra-search-update",
      "kind": "news"
     },
     {
-     "n": 11,
+     "n": 10,
      "outlet": "METR",
      "title": "Anthropic control assessment (Dec 22)",
      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
      "kind": "independent"
     },
     {
-     "n": 12,
+     "n": 11,
      "outlet": "Artificial Analysis",
      "title": "AA-InboxBench: Agentic Inbox Assistant Benchmark (launched Dec 21)",
      "url": "https://artificialanalysis.ai/evaluations/aa-inboxbench",
      "kind": "independent"
     },
     {
-     "n": 13,
+     "n": 12,
      "outlet": "Artificial Analysis",
      "title": "VIALS-AA v2 adds 50 private tasks for a 211-task life sciences evaluation (Dec 22)",
      "url": "https://artificialanalysis.ai/articles/vials-aa-v2",
      "kind": "independent"
     },
     {
-     "n": 14,
+     "n": 13,
      "outlet": "Artificial Analysis",
      "title": "Artificial Analysis Intelligence Index v5.1 (Dec 18)",
      "url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1",
      "kind": "independent"
     },
     {
-     "n": 15,
+     "n": 14,
      "outlet": "The Next Web",
      "title": "OpenAI says its AI proved the Birch and Swinnerton-Dyer rank conjecture (Dec 20)",
      "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof",
      "kind": "news"
     },
     {
-     "n": 16,
+     "n": 15,
      "outlet": "Latin Times",
      "title": "OpenAI BSD proof passes 48 software checks (Dec 22)",
      "url": "https://www.latintimes.com/openai-bsd-proof-48-software-checks-603201",
      "kind": "news"
     },
     {
-     "n": 17,
+     "n": 16,
      "outlet": "Artificial Analysis",
      "title": "Gemini Helium (Dec 18)",
      "url": "https://artificialanalysis.ai/articles/gemini-helium",
      "kind": "independent"
     },
     {
-     "n": 18,
+     "n": 17,
      "outlet": "SiliconANGLE",
      "title": "SpaceX launches Grok 4.7 with long-horizon processing, safety upgrades (Sept 21)",
      "url": "https://siliconangle.com/2026/09/21/spacex-launches-grok-4-7-with-long-horizon-processing-safety-upgrades/",
      "kind": "news"
     },
     {
-     "n": 19,
+     "n": 18,
      "outlet": "UK AI Security Institute",
      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges (Dec 8)",
      "url": "https://aisi.gov.uk/work",
      "kind": "independent"
     },
     {
-     "n": 20,
-     "outlet": "AP (via ClickOrlando)",
-     "title": "Trump says he will sign a bill curbing China's access to advanced US computing chips (Dec 24)",
-     "url": "https://www.clickorlando.com/news/politics/2026/12/24/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-us-computing-chips/",
-     "kind": "wire"
-    },
-    {
-     "n": 21,
-     "outlet": "Axios",
-     "title": "Trump says he will sign chip export control bill (Dec 24)",
-     "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia",
-     "kind": "news"
-    },
-    {
-     "n": 22,
+     "n": 19,
      "outlet": "Sidley Austin (law firm analysis)",
      "title": "Congress passes new AI chip export controls: five key takeaways (Dec 23)",
      "url": "https://www.sidley.com/en/insights/newsupdates/2026/12/congress-passes-new-ai-chip-export-controls-five-key-takeaways",
      "kind": "analysis"
     },
     {
-     "n": 23,
+     "n": 20,
      "outlet": "The Next Web",
      "title": "AI chip export controls pass the House 331-0 and head to Trump's desk (Dec 21)",
      "url": "https://thenextweb.com/news/house-passes-ai-chip-export-controls-331-0-trump",
      "kind": "news"
     },
     {
-     "n": 24,
+     "n": 21,
      "outlet": "Reuters (via Investing.com)",
      "title": "Trump says 'We'll see' when asked if he will sign AI chips export control bill (Dec 22, updated Dec 23)",
      "url": "https://www.investing.com/news/stock-market-news/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-5101530",
      "kind": "wire"
     },
     {
-     "n": 25,
+     "n": 22,
      "outlet": "Reuters (via CP24)",
      "title": "China weighs broader rare earth export curbs in showdown over U.S. chip bill, sources say (Dec 23)",
      "url": "https://www.cp24.com/news/world/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/",
      "kind": "wire"
     },
     {
-     "n": 26,
+     "n": 23,
      "outlet": "Georgia.gov",
      "title": "Georgia's 2027 State Government Transition",
      "url": "https://georgia.gov/node/34381",
      "kind": "primary"
     },
     {
-     "n": 27,
+     "n": 24,
      "outlet": "Georgia General Assembly",
      "title": "legis.ga.gov",
      "url": "https://www.legis.ga.gov/",
      "kind": "primary"
     },
     {
-     "n": 28,
+     "n": 25,
      "outlet": "WTVC NewsChannel 9",
      "title": "Georgia law to require human review before AI-driven insurance coverage denials (Dec 17)",
      "url": "https://newschannel9.com/news/local/georgia-law-requires-human-review-of-ai-health-insurance-decisions-starting-jan-1-kay-kirkpatrick",
      "kind": "news"
     },
     {
-     "n": 29,
+     "n": 26,
      "outlet": "National Law Review (Ogletree Deakins, analysis)",
      "title": "Colorado AI rules take effect January 14, 2027, amid AG concerns (Dec 18)",
      "url": "https://natlawreview.com/article/colorado-ai-rules-take-effect-january-14-2027-amid-ag-concerns",
      "kind": "analysis"
     },
     {
-     "n": 30,
+     "n": 27,
      "outlet": "European Parliament",
      "title": "Legislative Train: Digital Omnibus on AI",
      "url": "https://www.europarl.europa.eu/legislative-train/package-digital-package/file-digital-omnibus-on-ai",
      "kind": "eu_official"
     },
     {
-     "n": 31,
+     "n": 28,
      "outlet": "Crypto Briefing",
      "title": "Z.ai releases open-source GLM-5.4 weights (Dec 23)",
      "url": "https://cryptobriefing.com/zai-releases-open-source-glm-5-4-weights",
      "kind": "news"
     },
     {
-     "n": 32,
+     "n": 29,
      "outlet": "Epoch AI",
      "title": "GLM-5.4 model page (Epoch Capabilities Index and benchmarks)",
      "url": "https://epoch.ai/models/glm-5-4",
      "kind": "independent"
+    },
+    {
+     "n": 30,
+     "outlet": "AP (via PBS NewsHour)",
+     "title": "Trump says he won't sign AI chips export control bill but it can become law without him (Dec 27)",
+     "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him",
+     "kind": "wire"
+    },
+    {
+     "n": 31,
+     "outlet": "Yahoo Finance",
+     "title": "Trump won't sign chip export control bill, saying it 'does serious damage' to US-China relations (Dec 27)",
+     "url": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html",
+     "kind": "news"
+    },
+    {
+     "n": 32,
+     "outlet": "The Next Web",
+     "title": "Gulf states face new US rule on remote access to AI chips as G20 meets (Dec 15)",
+     "url": "https://thenextweb.com/news/us-remote-access-chip-rule-gulf-g20",
+     "kind": "news"
     }
    ]
   },
   "policy": {
-   "headline": "Quiet weekend: no signings or vetoes, so the China chip curbs still become law Jan 1 unless vetoed (Trump says he will sign), five major bills await action before Congress turns over Jan 3, and Georgia's gas tax returns Dec 31 with no extension posted.",
+   "headline": "Trump says he won't sign the China chip curbs, so they become law Jan 1 without his signature; four other major bills await action before Congress turns over Jan 3, and Georgia's gas tax returns Dec 31 with no extension posted.",
    "read_min": 3,
    "figures": [
     {
      "label": "Major bills awaiting Trump",
-     "value": "5",
-     "change": "Chip curbs, college sports, health, FISA 702, China vehicle ban; plus smaller bills",
-     "ref": 11,
+     "value": "4",
+     "change": "College sports, health, FISA 702, China vehicle ban; plus smaller bills",
+     "ref": 9,
      "icon": "info",
      "accent": "primary"
     },
     {
-     "label": "Chip bill deadline",
-     "value": "Jan 1",
-     "change": "Law without signature unless vetoed (Reuters)",
-     "ref": 2,
+     "label": "Chip bill",
+     "value": "Law Jan 1",
+     "change": "Trump won't sign or veto (Dec 27)",
+     "ref": 19,
      "icon": "calendar",
      "accent": "alert"
     },
@@ -2002,7 +2056,7 @@
      "label": "GA gas tax",
      "value": "Back Dec 31",
      "change": "33.3c/gal; 34.4c from Jan 1; no extension posted",
-     "ref": 13,
+     "ref": 11,
      "icon": "calendar",
      "accent": "secondary"
     },
@@ -2010,26 +2064,31 @@
      "label": "Next funding deadline",
      "value": "Mar 19, 2027",
      "change": "Stopgap signed Dec 12",
-     "ref": 15,
+     "ref": 13,
      "icon": "calendar",
      "accent": "neutral"
     }
    ],
    "whats_new": [
     {
-     "text": "No major government actions that affect you since the last update: no signings, vetoes or Georgia gas tax extension reported through Sunday morning.",
+     "text": "Trump says he will not sign the China chip export bill, so it becomes law Jan 1 without his signature.",
      "refs": [
-      11,
-      14
+      19
+     ]
+    },
+    {
+     "text": "No Georgia gas tax extension found as of Sunday evening; the tax returns Dec 31 unless Kemp acts.",
+     "refs": [
+      12
      ]
     }
    ],
    "context": {
     "text": "The outgoing Congress spent its last weeks clearing must-pass items before the new Congress convenes Jan 3: it moved the shutdown deadline to March 19 and sent Trump a batch of bills, of which he has signed the farm bill, alongside a SNAP fraud order and an IRS rule tying refundable credit refunds to immigration status. The defense authorization failed, and the week closed with the China trade truce extended, the chip bill unsigned and a new White House review of offshoring.",
     "refs": [
-     15,
-     5,
-     17
+     13,
+     3,
+     15
     ]
    },
    "sections": [
@@ -2037,14 +2096,14 @@
      "heading": "You'll hear about this",
      "items": [
       {
-       "lead": "Chip bill: Trump says he will sign it, deadline Jan 1",
-       "text": "Trump told NBC on Dec 24 he will sign the China AI chip export bill that Congress passed unanimously and will not veto it, though he said it 'can cause lots of problems'; it becomes law Jan 1 without his signature if he does nothing, per Reuters. China's government has promised 'resolute countermeasures', and the administration separately extended the US-China trade truce six months to July 10, 2027. Touches you: modestly; tariffs on Chinese goods stay at current levels rather than facing a January cliff, chip stocks carry the market exposure, and nothing here changes your taxes, mortgage options or retirement accounts.",
+       "lead": "Chip curbs become law without Trump's signature",
+       "text": "Trump said Sunday he will not sign the China AI chip export bill Congress passed unanimously, calling it not necessary and damaging to US-China relations, but he is not vetoing it, so it becomes law Jan 1 without his signature, per AP; he also wrote that the deal putting China on course to double US farm purchases is now 'DEAD', without details, and China's commerce ministry promises countermeasures. The law bars Nvidia Blackwell sales to China, requires location tracking on exported advanced chips, raises export-control penalties and requires notice to Congress before certain chip sales to China. Touches you: modestly; chip and farm-export stocks carry the market exposure and the US-China tariff truce still runs to July 10, 2027, while nothing here changes your taxes, mortgage options or retirement accounts.",
        "refs": [
-        1,
-        2,
-        3
+        19,
+        20,
+        1
        ],
-       "new": false
+       "new": true
       }
      ]
     },
@@ -2055,7 +2114,7 @@
        "lead": "Memorandum orders review of white-collar offshoring",
        "text": "Signed Dec 24, it directs the Council of Economic Advisers with Labor and Commerce to measure job and wage losses from offshoring through foreign subsidiaries, contractors and overseas capability centers, and the Domestic Policy Council with OMB to assess whether existing presidential powers could discourage or prohibit offshoring by federal contractors and subcontractors. It sets no restrictions or deadlines; the White House cites about 1,800 US-owned overseas centers employing about 2 million people and says Labor is suspending PERM green card processing for foreign employees of Kroger and Microsoft. For you: asset managers that run operations or technology work offshore could fall within the study's scope; nothing changes for employers yet.",
        "refs": [
-        4
+        2
        ],
        "new": false
       },
@@ -2063,8 +2122,8 @@
        "lead": "Farm bill and SNAP order signed",
        "text": "Trump signed the five-year farm bill (H.R. 11270) on Dec 23, which CBS says costs about 1.4 trillion dollars over 10 years: it delays for two years SNAP cost-sharing for states with payment error rates of 6% or more, permanently allows year-round E15 gasoline sales and restores country-of-origin labels for beef. A same-day executive order requires states to audit eligibility for up to 10% of their SNAP rolls.",
        "refs": [
-        5,
-        6
+        3,
+        4
        ],
        "new": false
       },
@@ -2072,7 +2131,7 @@
        "lead": "IRS ties refundable credit refunds to immigration status",
        "text": "An IRS final rule published Dec 23 treats the refunded portion of the child tax credit, earned income credit, American opportunity credit and adoption credit as a federal public benefit, so people who are not citizens, nationals or qualified aliens cannot receive it. Anyone claiming a refunded portion must declare status on a new Schedule 3-A; filers whose credit does not exceed their tax owed can skip it. It takes effect 60 days after publication and applies to tax years ending on or after Dec 23, 2026.",
        "refs": [
-        7
+        5
        ],
        "new": false
       }
@@ -2082,13 +2141,13 @@
      "heading": "Moving",
      "items": [
       {
-       "lead": "Five major bills still await signature",
-       "text": "Still unsigned: the China chip export curbs (details in the AI tab); the Protect College Sports Act (Senate 71-27 on Dec 20), setting national rules on athlete pay, transfers and school spending; the health package, which includes price-transparency requirements; a FISA Section 702 reauthorization; and the Connected Vehicle Security Act, which bans vehicles and connected hardware and software linked to China, Russia, Iran or North Korea for at least 15 years, phasing in from Jan 1, 2027. Several smaller bills, including the America the Beautiful Act and the Fostering the Future Act, also await action.",
+       "lead": "Four major bills still await signature",
+       "text": "Still unsigned besides the chip curbs: the Protect College Sports Act (Senate 71-27 on Dec 20), setting national rules on athlete pay, transfers and school spending; the health package, which includes price-transparency requirements; a FISA Section 702 reauthorization; and the Connected Vehicle Security Act, which bans vehicles and connected hardware and software linked to China, Russia, Iran or North Korea for at least 15 years, phasing in from Jan 1, 2027. Several smaller bills, including the America the Beautiful Act and the Fostering the Future Act, also await action.",
        "refs": [
+        6,
+        7,
         8,
-        9,
-        10,
-        11
+        9
        ],
        "new": false
       }
@@ -2101,9 +2160,9 @@
        "lead": "Gas tax returns Dec 31 unless extended",
        "text": "Gov. Kemp's suspension of the state motor fuel excise tax, in effect since late September under a state of emergency, ends at 11:59 pm Dec 30; the 33.3 cents a gallon gasoline rate returns Dec 31 and the 2027 rates of 34.4 cents on gasoline and 38.5 cents on diesel take effect Jan 1. No further extension had been posted as of Sunday morning. For you: if it lapses, a 15-gallon fill costs about 5 dollars more.",
        "refs": [
-        12,
-        13,
-        14
+        10,
+        11,
+        12
        ],
        "new": false
       }
@@ -2116,16 +2175,16 @@
        "lead": "Dec 30: Georgia gas tax",
        "text": "The state motor fuel tax suspension expires at 11:59 pm unless extended.",
        "refs": [
-        14
+        12
        ],
        "new": false
       },
       {
-       "lead": "Jan 1: chip bill deadline and 2027 limits",
-       "text": "Trump's deadline to act on the chip export bill, per Reuters. The 401(k), 403(b) and TSP deferral limit rises to 25,500 dollars from 24,500, the age-50 catch-up to 8,500 dollars and the Roth IRA phase-out for single filers to 158,000 to 173,000 dollars; the IRA limit stays at 7,500 dollars. For you: reset payroll deferrals if you max out your 401(k).",
+       "lead": "Jan 1: chip law and 2027 limits",
+       "text": "The chip export bill becomes law without Trump's signature, per AP. The 401(k), 403(b) and TSP deferral limit rises to 25,500 dollars from 24,500, the age-50 catch-up to 8,500 dollars and the Roth IRA phase-out for single filers to 158,000 to 173,000 dollars; the IRA limit stays at 7,500 dollars. For you: reset payroll deferrals if you max out your 401(k).",
        "refs": [
-        2,
-        16
+        19,
+        14
        ],
        "new": false
       },
@@ -2133,7 +2192,7 @@
        "lead": "Jan 3: Congress turns over",
        "text": "The 119th Congress ends and the 120th convenes; the fiscal 2027 defense authorization dies if not enacted by then, and neither chamber is scheduled to meet before then except in pro forma sessions.",
        "refs": [
-        17
+        15
        ],
        "new": false
       },
@@ -2141,8 +2200,8 @@
        "lead": "Jan 8: Supreme Court opinions",
        "text": "The Court may release opinions at 10 am ET. Awaiting decision: whether Arizona may require proof of citizenship on its state voter registration form (RNC v. Mi Familia Vota) and whether the government may deport people to third countries not named in their removal orders (DHS v. D.V.D.).",
        "refs": [
-        18,
-        19
+        16,
+        17
        ],
        "new": false
       },
@@ -2150,7 +2209,7 @@
        "lead": "Jan 11 and 12: Georgia",
        "text": "The General Assembly convenes Jan 11 for up to 40 legislative days, and Governor-elect Keisha Lance Bottoms and the other statewide officers are sworn in Jan 12.",
        "refs": [
-        20
+        18
        ],
        "new": false
       }
@@ -2160,148 +2219,148 @@
    "sources": [
     {
      "n": 1,
-     "outlet": "AP (via ClickOrlando)",
-     "title": "Trump says he will sign a bill curbing China's access to advanced US computing chips (Dec 24)",
-     "url": "https://www.clickorlando.com/news/politics/2026/12/24/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-us-computing-chips/",
-     "kind": "wire"
-    },
-    {
-     "n": 2,
-     "outlet": "Reuters (via Korea Times)",
-     "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions (Dec 24)",
-     "url": "https://www.koreatimes.co.kr/world/20261224/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions",
-     "kind": "wire"
-    },
-    {
-     "n": 3,
      "outlet": "AP (via KSAT)",
      "title": "Trump administration says the US and China have agreed to extend their trade truce for 6 months (Dec 23)",
      "url": "https://www.ksat.com/news/politics/2026/12/23/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/",
      "kind": "wire"
     },
     {
-     "n": 4,
+     "n": 2,
      "outlet": "The White House",
      "title": "Fact Sheet: President Donald J. Trump Protects American Workers from the Corporate Offshoring of White-Collar Jobs (Dec 24)",
      "url": "https://whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-american-workers-from-the-corporate-offshoring-of-white-collar-jobs",
      "kind": "primary"
     },
     {
-     "n": 5,
+     "n": 3,
      "outlet": "AP (via Butler Eagle)",
      "title": "A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law (Dec 23)",
      "url": "https://www.butlereagle.com/20261223/a-5-year-farm-bill-to-expand-ethanol-in-gasoline-and-delay-snap-changes-becomes-law/",
      "kind": "wire"
     },
     {
-     "n": 6,
+     "n": 4,
      "outlet": "CBS News",
      "title": "Trump signs sweeping farm bill at Mar-a-Lago (Dec 23)",
      "url": "https://www.cbsnews.com/news/trump-signs-farm-bill/",
      "kind": "news"
     },
     {
-     "n": 7,
+     "n": 5,
      "outlet": "IRS (Federal Register public inspection)",
      "title": "Final regulations, TD 10064: refunded portion of certain refundable credits treated as a federal public benefit (publication Dec 23)",
      "url": "https://public-inspection.federalregister.gov/2026-26208.pdf",
      "kind": "primary"
     },
     {
-     "n": 8,
+     "n": 6,
      "outlet": "Quartz",
      "title": "U.S., China extend trade truce as Trump weighs AI chip bill (Dec 23)",
      "url": "https://qz.com/us-china-extend-trade-truce-trump-ai-chip-bill-122326",
      "kind": "news"
     },
     {
-     "n": 9,
+     "n": 7,
      "outlet": "Washington Post (via Spokesman-Review)",
      "title": "Senate punts defense bill, passes college sports measure as it wraps up work (Dec 20)",
      "url": "https://www.spokesman.com/stories/2026/dec/20/senate-punts-defense-bill-passes-college-sports-me/",
      "kind": "news"
     },
     {
-     "n": 10,
+     "n": 8,
      "outlet": "PBS NewsHour (AP)",
      "title": "Congress votes to ban Chinese vehicles for at least 15 years. It's a boon for U.S. automakers",
      "url": "https://www.pbs.org/newshour/politics/congress-votes-to-ban-chinese-vehicles-for-at-least-15-years-its-a-boon-for-us-automakers",
      "kind": "wire"
     },
     {
-     "n": 11,
+     "n": 9,
      "outlet": "Newsweek",
      "title": "Trump reveals list of lame-duck legislative victories (Dec 23)",
      "url": "https://newsweek.com/trump-reveals-list-lame-duck-legislative-victories-12859914",
      "kind": "news"
     },
     {
-     "n": 12,
+     "n": 10,
      "outlet": "Office of Gov. Brian Kemp",
      "title": "Gov. Kemp Announces Extension of State Gas Tax Suspension (Nov 30)",
      "url": "https://gov.georgia.gov/press-releases/2026-11-30/gov-kemp-announces-extension-state-gas-tax-suspension",
      "kind": "primary"
     },
     {
-     "n": 13,
+     "n": 11,
      "outlet": "Georgia Department of Revenue",
      "title": "State Excise Tax on Motor Fuel Sales Effective: January 1, 2027",
      "url": "https://dor.georgia.gov/node/60011",
      "kind": "primary"
     },
     {
-     "n": 14,
+     "n": 12,
      "outlet": "Motoring Chronicle",
      "title": "Georgia Gas Tax Returns Dec. 31 and Florida Adds 1 Cent on Jan. 1 (Dec 23)",
      "url": "https://motoringchronicle.com/georgia-gas-tax-returns-dec-31-and-florida-adds-1-cent-on-jan-1/",
      "kind": "news"
     },
     {
-     "n": 15,
+     "n": 13,
      "outlet": "GovCon Wire",
      "title": "Trump Signs Stopgap Bill Funding Most Agencies Through March 19 (Dec 14)",
      "url": "https://www.govconwire.com/articles/trump-stopgap-funding-march-19-va-military-construction",
      "kind": "news"
     },
     {
-     "n": 16,
+     "n": 14,
      "outlet": "IRS",
      "title": "401(k) limit increases to $25,500 for 2027, IRA limit remains $7,500 (IR-2026-136)",
      "url": "https://irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
      "kind": "us_official"
     },
     {
-     "n": 17,
+     "n": 15,
      "outlet": "Roll Call",
      "title": "Dems plan 2027 war hearings as Republicans want 2026 NDAA vote (Dec 23)",
      "url": "https://rollcall.com/2026/12/23/dems-plan-2027-war-hearings-as-republicans-want-2026-ndaa-vote",
      "kind": "news"
     },
     {
-     "n": 18,
+     "n": 16,
      "outlet": "SCOTUSblog",
      "title": "A very significant week at SCOTUS (Dec 18)",
      "url": "https://www.scotusblog.com/2026/12/a-very-significant-week-at-scotus/",
      "kind": "independent"
     },
     {
-     "n": 19,
+     "n": 17,
      "outlet": "SCOTUSblog",
      "title": "The second half of the December sitting (Dec 11)",
      "url": "https://www.scotusblog.com/2026/12/the-second-half-of-the-december-sitting/",
      "kind": "independent"
     },
     {
-     "n": 20,
+     "n": 18,
      "outlet": "Georgia.gov",
      "title": "Georgia's 2027 State Government Transition",
      "url": "https://georgia.gov/node/34381",
      "kind": "primary"
+    },
+    {
+     "n": 19,
+     "outlet": "AP (via PBS NewsHour)",
+     "title": "Trump says he won't sign AI chips export control bill but it can become law without him (Dec 27)",
+     "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him",
+     "kind": "wire"
+    },
+    {
+     "n": 20,
+     "outlet": "Yahoo Finance",
+     "title": "Trump won't sign chip export control bill, saying it 'does serious damage' to US-China relations (Dec 27)",
+     "url": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html",
+     "kind": "news"
     }
    ]
   },
   "ukraine": {
-   "headline": "Russian strikes killed 12 across Ukraine on Sunday per AP, and Zelensky warns of a massive attack before the Dec 31 pause; Ukraine says it hit Bryansk's Elektrodetal plant using only domestic missiles for the first time. ISW's newest assessment (Dec 24) shows no front-line change, and DeepState still has Ukraine out-gaining Russia over 7 and 30 days.",
+   "headline": "Russian strikes killed at least 12 across Ukraine Sunday per AP, plus 1 in Kremenchuk where 26 were injured, and Kyiv is bracing for the mass attack Zelensky warns is coming before the next pause; Ukraine says it hit Bryansk's Elektrodetal plant using only domestic missiles. ISW's newest assessment (Dec 24) shows no front-line change, and DeepState still has Ukraine out-gaining Russia over 7 and 30 days.",
    "read_min": 4,
    "figures": [
     {
@@ -2348,7 +2407,7 @@
      "label": "Russian weapons past week (Zelensky)",
      "value": "1,750+ drones",
      "change": "~1,000 guided bombs, 87 missiles; Ukrainian claim, Dec 27",
-     "ref": 15,
+     "ref": 14,
      "icon": "info",
      "accent": "alert"
     },
@@ -2356,7 +2415,7 @@
      "label": "Killed in Russian strikes Dec 27",
      "value": "12",
      "change": "six regions, per regional officials via AP",
-     "ref": 17,
+     "ref": 16,
      "icon": "person",
      "accent": "alert"
     },
@@ -2364,35 +2423,28 @@
      "label": "Russian dead named (Mediazona/BBC)",
      "value": "300,131",
      "change": "as of Dec 18; ~158,000 at end-2025",
-     "ref": 10,
+     "ref": 9,
      "icon": "person",
      "accent": "alert"
     }
    ],
    "whats_new": [
     {
-     "text": "Sunday's toll: 12 killed in Donetsk, Kharkiv, Kyiv, Mykolaiv, Zaporizhzhia and Ivano-Frankivsk regions, per regional officials cited by AP.",
-     "refs": [
-      17
-     ]
-    },
-    {
-     "text": "Zelensky says FP-5, Neptune, Sapsan and FP-7 missiles hit the Elektrodetal plant in Bryansk region, Ukraine's first strike on Russia with only domestic ballistic missiles; Bryansk's governor reports wounded.",
-     "refs": [
-      17,
-      18
-     ]
-    },
-    {
-     "text": "Russia's MoD claims 153 Ukrainian drones downed overnight; Krasnodar's governor confirms debris damage in Anapa, Krymsk district and Novorossiysk.",
+     "text": "Kremenchuk: drones hit an apartment block and a house Sunday morning, 1 killed and 26 injured, per Poltava's governor; Russia launched 229 drones overnight, per Ukraine's Air Force.",
      "refs": [
       18
      ]
     },
     {
-     "text": "Drones crashed in Poland (Saturday, likely Russian per Warsaw) and Moldova (Sunday). Map: Karachev added, quiet Kupiansk dropped; still no ISW edition newer than Dec 24.",
+     "text": "Kyiv: afternoon drones killed 1 and injured 6 in three districts; Klitschko says the city is bracing for another large overnight attack.",
      "refs": [
-      17,
+      19
+     ]
+    },
+    {
+     "text": "Map: Kremenchuk added, Vinnytsia dropped. Still no ISW edition newer than Dec 24; DeepState figures unchanged since the morning.",
+     "refs": [
+      1,
       2
      ]
     }
@@ -2402,7 +2454,7 @@
     "refs": [
      4,
      1,
-     15
+     14
     ]
    },
    "sections": [
@@ -2410,29 +2462,39 @@
      "heading": "Strikes and the air war",
      "items": [
       {
+       "lead": "Kremenchuk and Kyiv hit Sunday; Kyiv braces for a mass attack",
+       "text": "Poltava's governor says a drone hit a five-story apartment building in Kremenchuk Sunday morning, damaging its top two floors, and a second destroyed a house, killing 1 and injuring 26; Ukraine's Air Force says Russia launched 229 drones overnight, 144 of them jet-powered Shahed types. In the afternoon drones and debris hit Kyiv's Solomianskyi, Dniprovskyi and Desnianskyi districts, including an 18-story building, killing 1 and injuring 6 including a 13-year-old, per Mayor Klitschko, who says the city is bracing for another large overnight attack. Kyiv Independent dates the next pause from Dec 30, AP from Dec 31.",
+       "refs": [
+        18,
+        19,
+        16
+       ],
+       "new": true
+      },
+      {
        "lead": "Sunday: 12 killed across six regions",
        "text": "Regional officials report 12 people killed on Sunday, per AP: 4 in Donetsk region, where two high-rises were partly destroyed and 10 damaged, 4 in Kharkiv region, a pregnant woman in a Mykolaiv airstrike that also hit a tram, one person when a drone struck a five-story building in Kyiv, and one each in Zaporizhzhia and Ivano-Frankivsk regions; a drone partly destroyed a Red Cross warehouse in Odesa region. Zelensky claims Russia used more than 1,750 attack drones, nearly 1,000 guided aerial bombs and 87 missiles in the past week (Ukrainian figures, not independently verified).",
        "refs": [
-        17,
-        15
+        16,
+        14
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Ukraine hits a Bryansk electronics plant with only its own missiles",
        "text": "Zelensky says Ukrainian forces struck the Elektrodetal plant in Karachev, Bryansk region, which makes electronic components, with a combination of FP-5, Neptune, Sapsan and FP-7 missiles, the first time Kyiv hit a target in Russia using only domestic ballistic missiles; Bryansk's governor confirms a missile strike on Karachev and reports wounded and damaged civilian buildings, with damage to the plant not independently verified. Overnight, Russia's MoD claims it downed 153 Ukrainian drones; Krasnodar's governor confirms damage from falling debris in Anapa, the Krymsk district and Novorossiysk, while local videos showed explosions near Khanskaya air base in Adygea.",
        "refs": [
-        17,
-        18
+        16,
+        17
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Daytime wave: 187 drones, two killed in Sloviansk",
        "text": "Ukraine's Air Force says Russia launched 187 attack drones between 7 am and 6:30 pm Saturday and claims 146 downed or jammed, 108 of them jet-powered, with hits at 22 locations and about 20 still airborne at 6:30 pm; Vinnytsia reported damage to apartment buildings, an outpatient clinic, a kindergarten and a library, and a drone set a business on fire in Dnipro. Russian aerial bombs killed two people in Sloviansk, per AP. On the other side, Moscow-installed officials say a Ukrainian drone killed a driver in occupied Luhansk, and Bryansk's governor says a drone wounded a 7-year-old boy.",
        "refs": [
-        13,
-        14
+        12,
+        13
        ],
        "new": false
       },
@@ -2440,9 +2502,9 @@
        "lead": "Kyiv hit within an hour of the truce: 1 dead, 14 injured",
        "text": "Explosions began at about 12:05 am Dec 26 and a second wave followed after 2 am. Mayor Klitschko reports 1 dead and 14 injured, 7 seriously, after a strike on a road in the Dniprovskyi district, and a hit on an infrastructure facility cut water to the left bank and parts of the right bank; drone debris injured another woman later Saturday. Russia's MoD claims it struck Kyiv's CHP-4 heat and power plant, which it says supplies the military (unverified). A monitoring channel cited by Kyiv Post claims 4 Tsirkon/Oniks and 8 Iskander-M missiles; not officially confirmed. Zelensky says Russia used North Korean ballistic missiles against the Kyiv power plant, and names PAC-2 and PAC-3 Patriot interceptors as Ukraine's most urgent need given shortages of anti-ballistic missiles.",
        "refs": [
+        10,
         11,
-        12,
-        16
+        15
        ],
        "new": false
       },
@@ -2450,10 +2512,10 @@
        "lead": "Drones cross into Poland and Moldova after Finland incidents",
        "text": "Poland's defense minister says a drone, likely Russian and sent off course by Ukrainian jamming, crashed Saturday at Mietkie-Kolonia near the Ukrainian border after about 2.5 minutes in Polish airspace, tracked throughout; Moldova says three drones violated its airspace Sunday and one resembling a Geran crashed in Mihaileni, without naming who sent them. Finland is probing a suspected Russian military aircraft incursion off Porvoo on Dec 25, two days after its jets downed what President Stubb calls a likely Russian cruise missile.",
        "refs": [
-        17,
-        8
+        16,
+        7
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -2464,9 +2526,9 @@
        "lead": "Truce over, with dueling violation counts",
        "text": "The 48-hour pause ended at 11:01 pm Kyiv time Dec 25. Ukraine's General Staff claims 7,383 Russian violations over the two days; Russia's MoD claims 3,210 Ukrainian violations in the final 24 hours, including one attack and six attempts to advance. Neither is verified; Russia's MoD says the ceasefire was overall observed. The US military said both sides halted major long-range strikes during the pause. ISW notes a 20 to 40 km gray zone along a roughly 2,500 km front makes any ceasefire hard to hold.",
        "refs": [
-        7,
+        6,
         2,
-        12
+        11
        ],
        "new": false
       },
@@ -2474,10 +2536,10 @@
        "lead": "No extension; Zelensky warns of a year-end barrage",
        "text": "The Kremlin rejected Zelensky's call to extend the pause through Jan 8, and Putin said Moscow had received no proposal beyond separate two-day pauses; ISW assesses separate pauses give Russia time to regroup. Zelensky said Saturday that Ukrainian intelligence has clear information Russia is preparing new strikes, possibly a massive attack in the days before New Year. AP on Sunday again dates the next pauses Dec 31 to Jan 2 and Jan 6 to 8 (Orthodox Christmas); Benzinga reported Dec 30 and Jan 5 starts. Russia's Ryabkov said conditions for resuming strategic stability talks with the US do not exist yet.",
        "refs": [
-        16,
-        12,
+        15,
+        11,
         2,
-        17
+        16
        ],
        "new": false
       }
@@ -2547,7 +2609,7 @@
        "lead": "Russia's oil and gas revenue at a six-year low",
        "text": "By Reuters calculations, Russia's oil and gas budget revenue fell 6% in 2026 to about 7.94 trillion rubles (about 96 billion dollars), the lowest since 2020 and nearly 1 trillion short of plan, despite a 29% rise in the tax price of Russian crude. Fuel-damper payments to refiners are expected at a record 2.24 trillion rubles, oil output is forecast down 3% to a 17-year low, and Ukrainian drone strikes have knocked out refining capacity. ISW cites the figures in its Dec 24 assessment.",
        "refs": [
-        9,
+        8,
         2
        ],
        "new": false
@@ -2593,98 +2655,105 @@
     },
     {
      "n": 6,
-     "outlet": "Kyiv Post",
-     "title": "Russia Attacks Kyiv Shortly After Ceasefire Ended (Dec 26)",
-     "url": "https://www.kyivpost.com/post/94002",
-     "kind": "news"
-    },
-    {
-     "n": 7,
      "outlet": "The Moscow Times",
      "title": "One Killed as Kyiv Hit by Missiles After Christmas Ceasefire (Dec 26)",
      "url": "https://www.themoscowtimes.com/2026/12/26/one-killed-as-kyiv-hit-by-missiles-after-christmas-ceasefire-a812620",
      "kind": "news"
     },
     {
-     "n": 8,
+     "n": 7,
      "outlet": "AP (via Boston Globe)",
      "title": "Russia hits Kyiv after Christmas truce ends. Finland probes suspected Russian airspace breach. (Dec 26)",
      "url": "https://www.bostonglobe.com/2026/12/26/world/russia-ukraine-christmas-truce-ends-airspace-breach-finland/",
      "kind": "wire"
     },
     {
-     "n": 9,
+     "n": 8,
      "outlet": "OilPrice.com (Reuters calculations)",
      "title": "Russia's Oil Revenue Heads for Six-Year Low Despite Price Surge (Dec 23)",
      "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Oil-Revenue-Heads-for-Six-Year-Low-Despite-Price-Surge.html",
      "kind": "news"
     },
     {
-     "n": 10,
+     "n": 9,
      "outlet": "Meduza",
      "title": "Journalists identify more than 300,000 Russian soldiers killed in the war in Ukraine (Dec 18)",
      "url": "https://meduza.io/en/news/2026/12/18/journalists-identify-more-than-300-000-russian-soldiers-killed-in-the-war-in-ukraine",
      "kind": "news"
     },
     {
-     "n": 11,
+     "n": 10,
      "outlet": "ABC News",
      "title": "Russian strikes kill at least 2, injure 20 in Ukraine after Christmas ceasefire expires (Dec 26)",
      "url": "https://abcnews.com/International/russian-strikes-kill-2-injure-20-ukraine-after/story?id=139184448",
      "kind": "news"
     },
     {
-     "n": 12,
+     "n": 11,
      "outlet": "AP (via NewsChannel 5)",
      "title": "Russian strikes leave much of Kyiv without water, power after Christmas truce (Dec 26)",
      "url": "https://www.newschannel5.com/politics/russia/russian-strikes-leave-much-of-kyiv-without-water-power-after-christmas-truce",
      "kind": "wire"
     },
     {
-     "n": 13,
+     "n": 12,
      "outlet": "Ukrinform (citing Ukraine's Air Force)",
      "title": "Air defenses neutralize 146 Russian Shahed drones over Ukraine during the day (Dec 26)",
      "url": "https://www.ukrinform.net/rubric-ato/4199180-air-defenses-neutralize-146-russian-shahed-drones-over-ukraine-during-the-day.html",
      "kind": "ua_official"
     },
     {
-     "n": 14,
+     "n": 13,
      "outlet": "AP (via PBS NewsHour)",
      "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1 (Dec 26)",
      "url": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1",
      "kind": "wire"
     },
     {
-     "n": 15,
+     "n": 14,
      "outlet": "Anadolu Agency (citing Zelensky and Krasnodar governor)",
      "title": "Zelenskyy says 4 killed, 12 injured in Russian strikes on Ukraine (Dec 27)",
      "url": "https://www.anews.com.tr/world/2026/12/27/zelenskyy-says-4-killed-12-injured-in-russian-strikes-on-ukraine",
      "kind": "news"
     },
     {
-     "n": 16,
+     "n": 15,
      "outlet": "Benzinga",
      "title": "Zelenskyy warns of massive Russian attacks before New Year (Dec 27)",
      "url": "https://www.benzinga.com/news/politics/26/12/64442273/zelenskyy-warns-of-massive-russian-attacks-before-new-year",
      "kind": "news"
     },
     {
-     "n": 17,
+     "n": 16,
      "outlet": "AP (via PBS NewsHour)",
      "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions (Dec 27)",
      "url": "https://www.pbs.org/newshour/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions",
      "kind": "wire"
     },
     {
-     "n": 18,
+     "n": 17,
      "outlet": "h.ua (citing Krasnodar and Bryansk governors, Russian MoD)",
      "title": "Ukraine strikes Russian airfields and military-linked plants across three regions (Dec 27)",
      "url": "https://en.h.ua/2026/12/27/ukraine-strikes-russian-airfields-karachev-plant",
      "kind": "news"
+    },
+    {
+     "n": 18,
+     "outlet": "Kyiv Independent (citing Poltava governor, Ukraine's Air Force)",
+     "title": "Russian drone attacks on residential buildings in Kremenchuk kill 1, injure 26 (Dec 27)",
+     "url": "https://kyivindependent.com/russian-drone-attacks-on-residential-buildings-in-kremenchuk-kill-1-injure-26/",
+     "kind": "news"
+    },
+    {
+     "n": 19,
+     "outlet": "Kyiv Independent (citing Mayor Klitschko)",
+     "title": "Russian daytime drone strikes on Kyiv kill 1, injure 6, including child, as city braces for mass attack (Dec 27)",
+     "url": "https://kyivindependent.com/russian-daytime-drone-strikes-on-kyiv-kill-1-injure-4-including-child-as-city-braces-for-mass-attack/",
+     "kind": "news"
     }
    ],
    "map": {
-    "as_of": "per ISW Dec 24 (no newer edition found); DeepState Dec 27; AP Dec 27",
+    "as_of": "per ISW Dec 24 (no newer edition found); DeepState Dec 27; Kyiv Independent and AP Dec 27",
     "hotspots": [
      {
       "name": "Kyiv",
@@ -2692,11 +2761,11 @@
       "lon": 30.52,
       "level": 3,
       "type": "strike",
-      "note": "Missiles from 12:05 am Dec 26, about an hour after the truce ended, killed 1 and injured 14 and cut water to much of the city; a drone hit a five-story apartment block Sunday, killing 1 (Klitschko via AP). Zelensky says North Korean ballistic missiles were used and warns of a larger strike before New Year.",
+      "note": "Missiles from 12:05 am Dec 26, about an hour after the truce ended, killed 1 and injured 14 and cut water to much of the city; Sunday afternoon drones hit three districts, killing 1 and injuring 6 (Klitschko). Zelensky says North Korean ballistic missiles were used, and the city is bracing for a mass attack before the next pause.",
       "refs": [
-       12,
-       17,
-       16
+       11,
+       19,
+       15
       ],
       "new": true
      },
@@ -2734,7 +2803,7 @@
       "type": "ground",
       "note": "Russian aerial bombs killed two people in Sloviansk on Dec 26 (AP); Russia keeps up 5 to 6 small-group assaults a day east of the city, and Kramatorsk lost energy, gas and water to strikes during the truce (ISW Dec 24, citing Ukrainian sources).",
       "refs": [
-       14,
+       13,
        2
       ],
       "new": false
@@ -2753,19 +2822,6 @@
       "new": false
      },
      {
-      "name": "Vinnytsia",
-      "lat": 49.23,
-      "lon": 28.47,
-      "level": 1,
-      "type": "strike",
-      "note": "Hit in the first post-truce raid, then again in Saturday's daytime drone wave, which damaged apartment buildings, an outpatient clinic, a kindergarten and a library, per Ukrinform citing officials.",
-      "refs": [
-       6,
-       13
-      ],
-      "new": false
-     },
-     {
       "name": "Zaporizhzhia",
       "lat": 47.84,
       "lon": 35.14,
@@ -2773,8 +2829,8 @@
       "type": "strike",
       "note": "A post-truce strike on a nine-story apartment building killed one man Dec 26 (regional governor); Zaporizhzhia region is again on Zelensky's list of areas hit overnight Dec 27.",
       "refs": [
-       12,
-       15
+       11,
+       14
       ],
       "new": false
      },
@@ -2786,10 +2842,10 @@
       "type": "strike",
       "note": "Russian Black Sea Fleet base and oil port: Krasnodar's governor says Ukrainian drones damaged apartment buildings there overnight Dec 27 and blames falling debris for damage in Anapa and the Krymsk district; Russia's MoD claims 153 drones downed overnight (Russian official claims).",
       "refs": [
-       15,
-       18
+       14,
+       17
       ],
-      "new": true
+      "new": false
      },
      {
       "name": "Karachev",
@@ -2799,7 +2855,19 @@
       "type": "strike",
       "note": "Zelensky says FP-5, Neptune, Sapsan and FP-7 missiles hit the Elektrodetal electronic components plant Dec 27, Ukraine's first strike on Russia with only domestic ballistic missiles; Bryansk's governor confirms a missile strike and wounded, plant damage unverified.",
       "refs": [
-       17,
+       16,
+       17
+      ],
+      "new": false
+     },
+     {
+      "name": "Kremenchuk",
+      "lat": 49.07,
+      "lon": 33.42,
+      "level": 1,
+      "type": "strike",
+      "note": "Drones hit a five-story apartment building and a house Sunday morning, killing 1 and injuring 26, per Poltava's governor, during an overnight wave of 229 drones (Ukraine's Air Force).",
+      "refs": [
        18
       ],
       "new": true
@@ -3125,7 +3193,7 @@
    ]
   },
   "concerts": {
-   "headline": "No new Atlanta-area dates for Muse, Last Dinosaurs or Marshmello in Sunday morning's check; Starset at the Tabernacle on Apr 12 is the next notable show, and Foo Fighters at Truist Park on May 24 remains the biggest rock date announced.",
+   "headline": "No new Atlanta-area dates for Muse, Last Dinosaurs or Marshmello in Sunday evening's check; Starset at the Tabernacle on Apr 12 is the next notable show, and Foo Fighters at Truist Park on May 24 remains the biggest rock date announced.",
    "read_min": 1,
    "figures": [
     {
@@ -3153,7 +3221,7 @@
    "watch_note": "Tell Claude which artists to add. Seeded from artists you've mentioned before.",
    "whats_new": [
     {
-     "text": "Sunday morning check: no new Atlanta-area dates for Muse, Last Dinosaurs or Marshmello, and no new big Atlanta rock, alternative or electronic announcements.",
+     "text": "Sunday evening check: no new Atlanta-area dates for Muse, Last Dinosaurs or Marshmello, and no new big Atlanta rock, alternative or electronic announcements.",
      "refs": []
     }
    ],
@@ -3368,16 +3436,10 @@
    ],
    "whats_new": [
     {
-     "text": "No change: the park's road page, in a copy retrieved Dec 26, still carries its Dec 17, 5:05 pm PT update, and no road status changed; the Dec 24, 3 pm NWS forecast is still the newest retrieved, with showers from Tuesday night Dec 29.",
+     "text": "No change: the park's road page, in a copy retrieved Dec 27, still carries its Dec 17, 5:05 pm PT update with the same closures, and the Dec 24, 3 pm NWS forecast is still the newest retrieved, with showers from Tuesday night Dec 29.",
      "refs": [
       1,
       3
-     ]
-    },
-    {
-     "text": "Sky: the waning moon is about 77% lit at nightfall tonight and rises near 9:15 pm, so the first dark evening hours are back.",
-     "refs": [
-      4
      ]
     }
    ],
@@ -3494,7 +3556,7 @@
        "refs": [
         4
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Quadrantid meteors",
@@ -3502,7 +3564,7 @@
        "refs": [
         4
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -3884,14 +3946,14 @@
    }
   },
   "sports": {
-   "headline": "Manchester City won 2-1 at Newcastle on Boxing Day to cut Arsenal's lead to three before Arsenal visit Crystal Palace Sunday, and Saturday's bowls went to Northwestern, James Madison and Illinois, whose 35-14 rout left Bill Belichick's North Carolina 6-7.",
+   "headline": "Arsenal drew 1-1 at Crystal Palace Sunday, so their Premier League lead over Manchester City is down to four, and the College Football Playoff quarterfinals start Dec 30 with Utah-Miami before Georgia hosts BYU in the Peach Bowl on Jan 1.",
    "read_min": 3,
    "figures": [
     {
      "label": "Premier League",
-     "value": "Arsenal +3",
-     "change": "37 pts after 16; City 34, Brighton 33 after 17",
-     "ref": 16,
+     "value": "Arsenal +4",
+     "change": "38 pts after 17; City 34, Brighton 33",
+     "ref": 17,
      "icon": "rank",
      "accent": "neutral"
     },
@@ -3922,8 +3984,10 @@
    ],
    "whats_new": [
     {
-     "text": "No new results in covered sports since Saturday's bowls and the Boxing Day Premier League games; Arsenal visit Crystal Palace Sunday with a three-point lead.",
-     "refs": []
+     "text": "Arsenal drew 1-1 at Crystal Palace (Havertz, then Disasi), cutting their lead over Manchester City to four points.",
+     "refs": [
+      17
+     ]
     }
    ],
    "context": {
@@ -3940,11 +4004,11 @@
      "items": [
       {
        "lead": "Northwestern, JMU and Illinois win; Belichick's UNC finishes 6-7",
-       "text": "Northwestern beat Virginia 20-14 in the Pinstripe Bowl, breaking up a late fourth-down pass. James Madison beat Pitt 31-17 at Fenway behind three touchdown passes from JC Evans to finish 10-3 before moving to the American next season. Illinois routed North Carolina 35-14 in the Duke's Mayo Bowl as true freshman Dane Eisenmenger threw three touchdowns in his first start, handing Bill Belichick his fourth straight losing season as a head coach. The 68 Ventures (Marshall vs Central Michigan) and Cactus (Minnesota vs UCF) bowls were not final at publication.",
+       "text": "Northwestern beat Virginia 20-14 in the Pinstripe Bowl, breaking up a late fourth-down pass. James Madison beat Pitt 31-17 at Fenway behind three touchdown passes from JC Evans to finish 10-3 before moving to the American next season. Illinois routed North Carolina 35-14 in the Duke's Mayo Bowl as true freshman Dane Eisenmenger threw three touchdowns in his first start, handing Bill Belichick his fourth straight losing season as a head coach.",
        "refs": [
+        12,
         13,
-        14,
-        15
+        14
        ],
        "new": false
       },
@@ -3963,12 +4027,13 @@
      "heading": "Soccer",
      "items": [
       {
-       "lead": "City cut Arsenal's lead to three; Villa extend unbeaten run",
-       "text": "Manchester City won 2-1 at Newcastle on Boxing Day to move to 34 points, three behind Arsenal, who have a game in hand at Crystal Palace on Sunday; Brighton won 4-0 at Fulham to sit third on 33. Aston Villa beat Leeds 2-0 to stretch their unbeaten league run to 13 games and climb to fifth, Liverpool drew 1-1 at Hull, and Manchester United remain bottom on 11.",
+       "lead": "Arsenal held at Palace; lead down to four",
+       "text": "Kai Havertz put Arsenal ahead around the 70th minute at Selhurst Park on Sunday, but Axel Disasi equalized about nine minutes later for a 1-1 draw, so Arsenal lead on 38 points after 17 games, four ahead of Manchester City, who won 2-1 at Newcastle on Boxing Day, and five ahead of Brighton. Aston Villa's 2-0 win over Leeds stretched their unbeaten league run to 13, and Manchester United started the day bottom on 11.",
        "refs": [
-        16
+        17,
+        15
        ],
-       "new": false
+       "new": true
       }
      ]
     },
@@ -3976,19 +4041,11 @@
      "heading": "On deck",
      "items": [
       {
-       "lead": "Premier League holiday games",
-       "text": "Sun Dec 27 (ET): Coventry v Chelsea 9 am, Man United v Forest 11:30 am, Crystal Palace v Arsenal 2 pm.",
-       "refs": [
-        7
-       ],
-       "new": false
-      },
-      {
        "lead": "Bowls next week",
        "text": "Mon Dec 28: Military (Army vs Virginia Tech, 2 pm) and Holiday (Duke vs No. 16 Arizona, 5 pm). Tue Dec 29: Birmingham and Pop-Tarts bowls, then the Alamo, No. 18 Houston vs No. 17 Oregon, 9 pm. Wed Dec 30: Gator (Louisville vs No. 23 Auburn, 11:30 am) and Music City (Penn State vs No. 24 Kentucky, 3 pm). All ET.",
        "refs": [
         1,
-        17
+        16
        ],
        "new": false
       },
@@ -4004,11 +4061,11 @@
        "lead": "Further out",
        "text": "Champions Cup rugby round 3 Jan 8-10, UFC Dallas Jan 16, and the PGA Tour season opener at the American Express Jan 21-24, Patrick Reed's first Tour start since 2022; there is no Hawaii swing in 2027, and the Sentry moves to Torrey Pines Jan 27-30. The Daytona 500 is Feb 21.",
        "refs": [
-        11,
         10,
-        8,
         9,
-        12
+        7,
+        8,
+        11
        ],
        "new": false
       }
@@ -4060,80 +4117,80 @@
     },
     {
      "n": 7,
-     "outlet": "Premier League",
-     "title": "Seven Boxing Day matches confirmed as festive fixtures are released",
-     "url": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/",
-     "kind": "primary"
-    },
-    {
-     "n": 8,
      "outlet": "Golf Channel",
      "title": "PGA Tour 2027 schedule: 36 events, two at Pebble, more signature spacing",
      "url": "https://www.golfchannel.com/pga-tour/news/pga-tour-2027-schedule-36-events-two-at-pebble-more-signature-spacing",
      "kind": "news"
     },
     {
-     "n": 9,
+     "n": 8,
      "outlet": "Irish Golfer",
      "title": "'Feels like fate': Patrick Reed announces official PGA Tour return date (Dec 18)",
      "url": "https://irishgolfer.ie/latest-golf-news/2026/12/18/feels-like-fate-patrick-reed-announces-official-pga-tour-return-date/",
      "kind": "news"
     },
     {
-     "n": 10,
+     "n": 9,
      "outlet": "Cageside Press",
      "title": "Fights join Rodriguez-Garcia UFC Dallas card",
      "url": "https://cagesidepress.com/2026/11/19/fights-join-rodriguez-garcia-ufc-dallas-card/",
      "kind": "news"
     },
     {
-     "n": 11,
+     "n": 10,
      "outlet": "All.Rugby",
      "title": "Champions Cup fixtures and results 2026-27",
      "url": "https://all.rugby/tournament/champions-cup/fixtures-results",
      "kind": "news"
     },
     {
-     "n": 12,
+     "n": 11,
      "outlet": "NASCAR.com",
      "title": "NASCAR reveals initial on-track schedule for 2027 Daytona Speedweeks",
      "url": "https://www.nascar.com/news-media/2026/12/10/nascar-reveals-initial-on-track-schedule-for-2027-daytona-speedweeks/",
      "kind": "primary"
     },
     {
-     "n": 13,
+     "n": 12,
      "outlet": "AP (via ABC News)",
      "title": "Northwestern breaks up fourth down pass in 20-14 victory over Virginia in Pinstripe Bowl (Dec 26)",
      "url": "https://abcnews.com/Sports/wireStory/northwestern-breaks-fourth-pass-20-14-victory-virginia-139189428",
      "kind": "wire"
     },
     {
-     "n": 14,
+     "n": 13,
      "outlet": "theScore (AP)",
      "title": "JC Evans throws for 3 TDs, leading James Madison past Pitt 31-17 in the Fenway Bowl (Dec 26)",
      "url": "https://www.thescore.com/ncaaf/news/3693385/jc-evans-throw-for-3-t-ds-leading-james-madison-past-pitt-31-17-in-the-fenway-bowl",
      "kind": "wire"
     },
     {
-     "n": 15,
+     "n": 14,
      "outlet": "NBC Sports (ProFootballTalk)",
      "title": "Illinois beats North Carolina, Bill Belichick finishes his fourth straight losing season (Dec 26)",
      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/illinois-beats-north-carolina-bill-belichick-finishes-his-fourth-straight-losing-season",
      "kind": "news"
     },
     {
-     "n": 16,
+     "n": 15,
      "outlet": "Football Web Pages",
      "title": "Premier League results and table, 26 December 2026",
      "url": "https://www.footballwebpages.co.uk/premier-league/20261226",
      "kind": "news"
     },
     {
-     "n": 17,
+     "n": 16,
      "outlet": "NCAA.com",
      "title": "2026-27 college football bowl game schedule, scores, TV channels, times",
      "url": "https://www.ncaa.com/news/football/article/2026-12-26/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times",
      "kind": "primary"
+    },
+    {
+     "n": 17,
+     "outlet": "Arseblog News",
+     "title": "Report: Crystal Palace 1-1 Arsenal (Dec 27)",
+     "url": "https://arseblog.news/2026/12/report-crystal-palace-1-1-arsenal-inc-goals-2/",
+     "kind": "news"
     }
    ]
   },
@@ -4176,17 +4233,8 @@
    ],
    "whats_new": [
     {
-     "text": "Added a Calabria line: Catanzaro drew 1-1 with Arezzo on Dec 20 and sit near the bottom of Serie B on 20 points.",
-     "refs": [
-      14
-     ]
-    },
-    {
-     "text": "No Atlanta United signing, FIGC decision or Ukrainian league news since Saturday.",
-     "refs": [
-      6,
-      10
-     ]
+     "text": "No change since the midday run: no Atlanta United signing, FIGC decision or Ukrainian league news.",
+     "refs": []
     }
    ],
    "context": {
@@ -4244,7 +4292,7 @@
        "refs": [
         14
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -4441,14 +4489,9 @@
    ],
    "whats_new": [
     {
-     "text": "Gladiators lost 6-0 at home to Savannah on Dec 26; next up Greenville at home Tuesday Dec 29, 7:10 pm.",
+     "text": "No change since the midday run: the Gladiators are idle until Greenville visits Tuesday, nothing new from the NHL on Atlanta, and the Rock Lobsters' Pensacola results still could not be confirmed.",
      "refs": [
-      12
-     ]
-    },
-    {
-     "text": "Nothing new from the NHL on Atlanta; the Rock Lobsters' weekend results at Pensacola could not be confirmed.",
-     "refs": [
+      12,
       5,
       4
      ]
@@ -4474,7 +4517,7 @@
         1,
         2
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -4548,7 +4591,7 @@
         12,
         4
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Winter Classic Dec 31",
@@ -4649,56 +4692,68 @@
    ]
   },
   "dolphins": {
-   "headline": "Miami (1-13) hosts the 2-12 Chargers at 1 pm ET with the No. 1 pick likely at stake; Malik Willis starts, edge Trey Moore is back from injured reserve, and guard Jonah Savaiinaea, safety Zayne Anderson and WR Jalen Reagor are out, while the Chargers sit Daiyan Henley, Tre' Harris and RJ Mickens.",
+   "headline": "The Chargers beat Miami 22-20 when Malik Willis was intercepted on a tipped pass with 1:51 left and Daniel Carlson's 58-yard try hit the upright; at 1-14, the Dolphins are two games clear of the Chargers and Titans for the No. 1 pick with two to play, and host Buffalo Jan 3.",
    "read_min": 2,
    "figures": [
     {
      "label": "Record",
-     "value": "1-13",
-     "change": "8 straight losses",
-     "ref": 1,
-     "icon": "trend_down",
-     "accent": "primary"
+     "value": "1-14",
+     "change": "9 straight losses",
+     "ref": 11,
+     "icon": "scoreboard",
+     "accent": "down"
     },
     {
      "label": "2027 draft order",
      "value": "No. 1",
-     "change": "Chargers 2-12, Titans 3-11 next",
-     "ref": 2,
+     "change": "2 games clear of Chargers and Titans (3-12), 2 to play",
+     "ref": 11,
      "icon": "rank",
      "accent": "primary"
     },
     {
      "label": "Last game",
-     "value": "L 7-28 at GB",
-     "change": "Sun Dec 20",
-     "ref": 1,
+     "value": "L 20-22 vs LAC",
+     "change": "Sun Dec 27",
+     "ref": 10,
      "icon": "scoreboard",
-     "accent": "primary"
+     "accent": "down"
     },
     {
      "label": "Next game",
-     "value": "vs LA Chargers (2-12)",
-     "change": "Sun Dec 27, 1:00 pm ET, Hard Rock Stadium, FOX",
-     "ref": 9,
+     "value": "vs Buffalo",
+     "change": "Sun Jan 3, home finale",
+     "ref": 11,
      "icon": "calendar",
-     "accent": "primary"
+     "accent": "neutral"
     }
    ],
    "whats_new": [
     {
-     "text": "Chargers inactives: Henley, Tre' Harris, Mickens, Desrosiers, Kyu Blu Kelly, Harkey and emergency QB Browning; Miami's inactive list was not yet retrieved. Kickoff 1 pm ET, 69 degrees and partly cloudy.",
+     "text": "Lost 22-20 to the Chargers: Willis was intercepted on a tipped pass in the red zone with 1:51 left and Carlson's 58-yard try hit the upright.",
      "refs": [
-      15
+      11,
+      10
+     ]
+    },
+    {
+     "text": "Raiders beat the Titans, so Miami (1-14) sits two games clear of the 3-12 Chargers and Titans for the No. 1 pick with two to play.",
+     "refs": [
+      12
+     ]
+    },
+    {
+     "text": "Rodriguez (quad), Burns (concussion), Simpson and Kingston (knees) hurt; next up Buffalo at home Jan 3.",
+     "refs": [
+      11
      ]
     }
    ],
    "context": {
-    "text": "Willis came off injured reserve for a 28-7 loss at Green Bay last Sunday, Miami's eighth straight defeat, and practiced fully all week for the Chargers. At 1-13 the Dolphins hold the No. 1 pick by one game over Los Angeles, so Sunday's head-to-head game likely settles the top pick. The backfield worries of early in the week eased, while the line and secondary remain thin.",
+    "text": "Willis came back from injured reserve for a 28-7 loss at Green Bay on Dec 20 and then lost Sunday's head-to-head with the Chargers 22-20 on a late interception, Miami's ninth straight defeat. That loss leaves the Dolphins two games clear for the No. 1 pick with two games to play. The week added injuries to Rodriguez, the rookie tackles leader, and two more starters.",
     "refs": [
      1,
-     10,
-     13
+     11
     ]
    },
    "sections": [
@@ -4707,12 +4762,12 @@
      "items": [
       {
        "lead": "Bottom of the league, top of the draft",
-       "text": "Miami is 1-13 and holds the No. 1 pick in the 2027 order, ahead of the 2-12 Chargers and the 3-11 Titans. This was a planned teardown year under first-year coach Jeff Hafley, who is developing the NFL's youngest roster.",
+       "text": "Miami is 1-14 after its ninth straight loss and two games clear of the 3-12 Chargers and Titans with two to play, so AP calls the No. 1 pick in the 2027 draft nearly certain. This was a planned teardown year under first-year coach Jeff Hafley, who is developing the NFL's youngest roster.",
        "refs": [
-        2,
-        10
+        11,
+        12
        ],
-       "new": false
+       "new": true
       }
      ]
     },
@@ -4720,30 +4775,21 @@
      "heading": "Latest",
      "items": [
       {
-       "lead": "Moore activated; three out for Sunday",
-       "text": "Miami activated edge Trey Moore, on injured reserve since August, signed defensive tackle Junior Tafuna from the practice squad and elevated safety Major Burns and receiver AJ Henning for Sunday. Savaiinaea, Anderson and Reagor are out, with Kingston set to start at right guard, and Brents is questionable after a knee setback; Gordon (705 rushing yards), Wright, Trader, Willis, Brewer and Rodriguez carry no designation.",
+       "lead": "Chargers 22, Dolphins 20: a tipped pass decides it",
+       "text": "Miami led 20-19 after Kaytron Allen's 8-yard touchdown run with 6:25 left, set up by Caleb Douglas's 71-yard catch, but Derwin James Jr. tipped a Malik Willis pass that Justin Eboigbe intercepted in the red zone with 1:51 left, Cameron Dicker kicked the go-ahead field goal, and Daniel Carlson's 58-yard try hit the right upright as time ran out. Willis went 17 of 30 for 233 yards with two interceptions, Douglas had 8 catches for 180 yards, and Ollie Gordon scored on a 19-yard direct snap; Hafley said he was 'gutted for the players'.",
        "refs": [
-        14,
-        12,
-        13
-       ],
-       "new": false
-      },
-      {
-       "lead": "Chargers inactives",
-       "text": "Los Angeles listed linebacker Daiyan Henley, receiver Tre' Harris, safety RJ Mickens, running back Gregory Desrosiers, cornerback Kyu Blu Kelly, guard Alex Harkey and quarterback Jake Browning, the emergency third QB, as inactive. Tight end David Njoku and running back Kimani Vidal, questionable on Friday, are not on the list; Justin Herbert has 13 touchdowns and 14 interceptions this season.",
-       "refs": [
-        15
+        11,
+        10
        ],
        "new": true
       },
       {
-       "lead": "Last game: Packers 28, Dolphins 7",
-       "text": "Willis, back from injured reserve, threw a 38-yard touchdown to Kevin Coleman Jr. for a 7-7 tie but finished 9 of 15 for 110 yards and was sacked four times as Green Bay pulled away on Dec 20. Rodriguez had 14 tackles and Josh Uche two sacks.",
+       "lead": "Rodriguez and three others hurt",
+       "text": "Rookie linebacker Jacob Rodriguez hurt a quad and spent most of the second half on the sideline, safety Major Burns was ruled out with a concussion, and cornerback Jaylin Simpson and lineman Jarrett Kingston, starting at right guard for the injured Jonah Savaiinaea, hurt knees; cornerback Jason Marshall Jr. returned from a shoulder injury.",
        "refs": [
-        1
+        11
        ],
-       "new": false
+       "new": true
       }
      ]
     },
@@ -4751,24 +4797,24 @@
      "heading": "Storylines to watch",
      "items": [
       {
-       "lead": "Chargers Sunday could decide No. 1",
-       "text": "A Dolphins loss leaves them two games clear of the Chargers with two to play; a win would tie both at 2-13 with the Chargers holding the tiebreaker. NFL.com put Miami's chance of the top pick at about 96% with a loss. The 3-11 Titans, the only other team within two games, play at Las Vegas at 4:05 pm ET Sunday.",
+       "lead": "No. 1 pick all but settled",
+       "text": "The Raiders beat the Titans 16-10 Sunday, so Tennessee and the Chargers are both 3-12, two games behind Miami with two games left. Miami keeps the top pick unless it wins both remaining games and one of them loses both, in which case tiebreakers decide.",
        "refs": [
-        10,
-        8,
-        9
+        12,
+        11
        ],
-       "new": false
+       "new": true
       },
       {
        "lead": "Willis or McCord in 2027?",
-       "text": "Rookie Kyle McCord threw for 315 yards against Chicago in his fifth start but was sacked 16 times in five starts; Willis managed 110 passing yards and four sacks in his return. Holding the top pick would put Miami in line for the best quarterback in the class, with Texas's Arch Manning and Oregon's Dante Moore the names most cited before the season.",
+       "text": "Rookie Kyle McCord threw for 315 yards against Chicago in his fifth start but was sacked 16 times in five starts; Willis, back from injured reserve, threw for 110 yards and a touchdown at Green Bay and 233 yards with two interceptions Sunday, the second deciding the game. Holding the top pick would put Miami in line for the best quarterback in the class, with Texas's Arch Manning and Oregon's Dante Moore the names most cited before the season.",
        "refs": [
-        3,
+        2,
         1,
-        5
+        11,
+        4
        ],
-       "new": false
+       "new": true
       }
      ]
     },
@@ -4777,20 +4823,22 @@
      "items": [
       {
        "lead": "Rodriguez chasing Zach Thomas",
-       "text": "Rookie linebacker Jacob Rodriguez has 136 tackles with three games left; the Dolphins rookie record is Zach Thomas's 154, set in 1996.",
+       "text": "Rookie linebacker Jacob Rodriguez had 136 tackles entering Sunday with three games left; the Dolphins rookie record is Zach Thomas's 154, set in 1996, and his quad injury against the Chargers puts the chase in doubt.",
        "refs": [
-        10
+        7,
+        11
        ],
-       "new": false
+       "new": true
       },
       {
-       "lead": "Douglas wants the ball",
-       "text": "Rookie Caleb Douglas leads the team in receiving yards but was targeted once at Green Bay, and coaches say they want him more involved, especially on third down; he and fellow rookie Chris Bell are the first Dolphins rookie pair to each pass 250 receiving yards in a season.",
+       "lead": "Douglas breaks out",
+       "text": "Rookie Caleb Douglas, targeted once at Green Bay, caught 8 passes for 180 yards against the Chargers, including a 71-yarder; he and fellow rookie Chris Bell are the first Dolphins rookie pair to each pass 250 receiving yards in a season.",
        "refs": [
-        13,
+        10,
+        11,
         1
        ],
-       "new": false
+       "new": true
       }
      ]
     }
@@ -4805,113 +4853,91 @@
     },
     {
      "n": 2,
-     "outlet": "CBS Sports",
-     "title": "2027 NFL Draft order after Week 15: Dolphins-Chargers game in Week 16 could decide No. 1 overall pick (Dec 20)",
-     "url": "https://www.cbssports.com/nfl/news/2027-nfl-draft-week-15-order-dolphins-chargers-top-pick/",
-     "kind": "news"
-    },
-    {
-     "n": 3,
      "outlet": "CBS12",
      "title": "Dolphins inspired by resiliency after battling but losing to heavily favored Bears",
      "url": "https://cbs12.com/sports/content/dolphins-inspired-by-resiliency-after-battling-but-losing-to-heavily-favored-bears",
      "kind": "news"
     },
     {
-     "n": 4,
+     "n": 3,
      "outlet": "SI (All Dolphins)",
      "title": "Week 15 Dolphins-Packers inactive info: two starters down (Dec 20)",
      "url": "https://www.si.com/nfl/dolphins/onsi/week-15-dolphins-packers-inactive-info-two-starters-down-01maa4q7f3e6",
      "kind": "news"
     },
     {
-     "n": 5,
+     "n": 4,
      "outlet": "CBS Sports",
      "title": "Tank for Arch? Dolphins join top five contenders for No. 1 2027 NFL Draft pick after Jaylen Waddle trade",
      "url": "https://www.cbssports.com/nfl/news/nfl-draft-arch-manning-dolphins-jaylen-waddle-trade",
      "kind": "news"
     },
     {
-     "n": 6,
+     "n": 5,
      "outlet": "WPTV",
      "title": "Dolphins QB Malik Willis day-to-day as Miami prepares for Hafley's homecoming test in Green Bay (Dec 16)",
      "url": "https://www.wptv.com/sports/football/dolphins/dolphins-qb-malik-willis-day-to-day-as-miami-prepares-for-hafleys-homecoming-test-in-green-bay",
      "kind": "news"
     },
     {
-     "n": 7,
+     "n": 6,
      "outlet": "AP (via Fox Sports)",
      "title": "Dolphins QB Willis returns to practice after 4-week stint on IR",
      "url": "https://www.foxsports.com/articles/nfl/dolphins-qb-willis-returns-to-practice-after-4week-stint-on-ir",
      "kind": "wire"
     },
     {
-     "n": 8,
-     "outlet": "NFL.com",
-     "title": "Race to the No. 1 pick: All eyes on Chargers-Dolphins showdown in Week 16",
-     "url": "https://www.nfl.com/news/race-to-the-no-1-pick-all-eyes-on-chargers-dolphins-showdown-in-week-16",
-     "kind": "news"
-    },
-    {
-     "n": 9,
-     "outlet": "CBS Sports",
-     "title": "Week 16 NFL scores and schedule, 2026 season",
-     "url": "https://www.cbssports.com/nfl/scoreboard/2026/regular/16/",
-     "kind": "news"
-    },
-    {
-     "n": 10,
+     "n": 7,
      "outlet": "Fox Sports Las Vegas",
      "title": "Chargers, Dolphins meet with No. 1 pick implications (Dec 23)",
      "url": "https://www.lvfoxsports.com/2026/12/23/chargers-dolphins-meet-with-no-1-pick-implications/",
      "kind": "news"
     },
     {
-     "n": 11,
-     "outlet": "Athlon Sports (via Yahoo Sports)",
-     "title": "Dolphins' Running Back Room In Crisis As Injuries Pile Up Before Chargers Clash (Dec 23)",
-     "url": "https://sports.yahoo.com/nfl/articles/dolphins-running-back-room-crisis-200122801.html",
-     "kind": "news"
-    },
-    {
-     "n": 12,
+     "n": 8,
      "outlet": "Miami Dolphins",
      "title": "Injury Report: Week 16 Dolphins vs Chargers (Dec 25)",
      "url": "https://www.miamidolphins.com/news/injury-report-week-16-dolphins-vs-chargers",
      "kind": "team"
     },
     {
-     "n": 13,
-     "outlet": "South Florida Sun-Sentinel (David Furones, via Yahoo Sports)",
-     "title": "Dolphins need to get Caleb Douglas back into offense; plus Friday injury report (Dec 25)",
-     "url": "https://sports.yahoo.com/nfl/articles/dolphins-caleb-douglas-back-offense-172200317.html",
-     "kind": "news"
-    },
-    {
-     "n": 14,
+     "n": 9,
      "outlet": "The Phinsider (SB Nation, via Yahoo Sports)",
      "title": "Dolphins activate LB Trey Moore amid Saturday roster moves (Dec 26)",
      "url": "https://sports.yahoo.com/nfl/articles/dolphins-activate-lb-trey-moore-214308381.html",
      "kind": "news"
     },
     {
-     "n": 15,
-     "outlet": "theScore (citing Chargers' inactives post)",
-     "title": "Los Angeles Chargers @ Miami Dolphins, December 27, 2026",
+     "n": 10,
+     "outlet": "theScore",
+     "title": "Los Angeles Chargers 22, Miami Dolphins 20: box score (Dec 27, 2026)",
      "url": "https://www.thescore.com/nfl/event/140806",
+     "kind": "news"
+    },
+    {
+     "n": 11,
+     "outlet": "AP (via KSL)",
+     "title": "Chargers find a way at the end, beat Dolphins 22-20 in matchup of teams with NFL's worst records (Dec 27)",
+     "url": "https://www.ksl.com/article/51654906/chargers-find-a-way-at-the-end-beat-dolphins-22-20-in-matchup-of-teams-with-nfls-worst-records",
+     "kind": "wire"
+    },
+    {
+     "n": 12,
+     "outlet": "theScore",
+     "title": "Tennessee Titans @ Las Vegas Raiders, Dec 27, 2026: Raiders 16, Titans 10",
+     "url": "https://www.thescore.com/nfl/event/140813",
      "kind": "news"
     }
    ],
    "roster": {
     "title": "Who's who: starters and key backups",
-    "as_of": "ESPN depth chart, Dec 14; Dec 20 game at Green Bay; final Week 16 injury report (Dec 25) and Dec 26 roster moves",
+    "as_of": "ESPN depth chart, Dec 14; Dec 27 game vs the Chargers (AP recap and box score)",
     "refs": [
-     4,
-     1,
-     12,
-     14
+     3,
+     11,
+     10
     ],
-    "note": "Starters on each side of the ball plus the quarterbacks. Status tags reflect the final injury report for Sunday's Chargers game.",
+    "note": "Starters on each side of the ball plus the quarterbacks. Notes reflect Sunday's loss to the Chargers.",
     "groups": [
      {
       "name": "Quarterbacks",
@@ -4919,10 +4945,9 @@
        {
         "pos": "QB1",
         "name": "Malik Willis",
-        "note": "Starts Sunday, no injury designation; 9 of 15, 110 yards, TD, four sacks at Green Bay",
+        "note": "Starter; 17 of 30, 233 yards, 2 interceptions vs Chargers",
         "refs": [
-         12,
-         1
+         10
         ]
        },
        {
@@ -4930,7 +4955,7 @@
         "name": "Kyle McCord",
         "note": "Rookie; five starts, 315 yards vs Chicago",
         "refs": [
-         3
+         2
         ]
        },
        {
@@ -4938,7 +4963,7 @@
         "name": "Brady Cook",
         "note": "Inactive as emergency third quarterback",
         "refs": [
-         4
+         3
         ]
        }
       ]
@@ -4949,26 +4974,23 @@
        {
         "pos": "RB",
         "name": "Ollie Gordon II",
-        "note": "Lead back, 705 rushing yards; ankle, missed two games, no designation for Sunday",
+        "note": "Lead back; 62 yards and a 19-yard direct-snap TD vs Chargers",
         "refs": [
-         12,
+         10,
          11
         ]
        },
        {
         "pos": "RB2",
         "name": "Jaylen Wright",
-        "note": "Shoulder; no designation for Sunday",
-        "refs": [
-         12
-        ]
+        "note": "Backup back"
        },
        {
         "pos": "WR",
         "name": "Caleb Douglas",
-        "note": "Rookie; team leader in receiving yards",
+        "note": "Rookie; 8 catches, 180 yards vs Chargers",
         "refs": [
-         13
+         10
         ]
        },
        {
@@ -5003,19 +5025,14 @@
        },
        {
         "pos": "C",
-        "name": "Aaron Brewer",
-        "note": "Illness; no designation for Sunday",
-        "refs": [
-         12
-        ]
+        "name": "Aaron Brewer"
        },
        {
         "pos": "RG",
         "name": "Jonah Savaiinaea",
-        "note": "Ankle; ruled out, Jarrett Kingston in line to start",
+        "note": "Ankle; missed the Chargers game, Jarrett Kingston started and hurt a knee",
         "refs": [
-         12,
-         13
+         11
         ],
         "status": "out"
        },
@@ -5033,13 +5050,13 @@
         "name": "Chop Robinson",
         "note": "Top pass rusher; career-best 7th sack vs Chicago",
         "refs": [
-         3
+         2
         ]
        },
        {
         "pos": "EDGE",
         "name": "Josh Uche",
-        "note": "Two sacks at Green Bay",
+        "note": "Two sacks at Green Bay Dec 20",
         "refs": [
          1
         ]
@@ -5049,16 +5066,12 @@
         "name": "Trey Moore",
         "note": "Activated from injured reserve Dec 26 after missing the season since August (ankle)",
         "refs": [
-         14
+         9
         ]
        },
        {
         "pos": "DT",
-        "name": "Keith Cooper Jr.",
-        "note": "Ankle; no designation for Sunday",
-        "refs": [
-         12
-        ]
+        "name": "Keith Cooper Jr."
        },
        {
         "pos": "DT",
@@ -5070,7 +5083,7 @@
         "note": "Veteran interior lineman; out about a month",
         "status": "ir",
         "refs": [
-         6
+         5
         ]
        },
        {
@@ -5081,10 +5094,10 @@
        {
         "pos": "LB",
         "name": "Jacob Rodriguez",
-        "note": "Rookie; 136 tackles, team rookie record is 154; hand, no designation",
+        "note": "Rookie; 136 tackles before Dec 27, then a quad injury vs Chargers",
         "refs": [
-         10,
-         12
+         7,
+         11
         ]
        },
        {
@@ -5093,14 +5106,18 @@
        },
        {
         "pos": "CB",
-        "name": "Jason Marshall Jr."
+        "name": "Jason Marshall Jr.",
+        "note": "Shoulder injury vs Chargers, returned",
+        "refs": [
+         11
+        ]
        },
        {
         "pos": "CB",
         "name": "JuJu Brents",
-        "note": "Knee, questionable after a setback",
+        "note": "Knee; listed questionable for the Chargers game",
         "refs": [
-         12
+         8
         ],
         "status": "q"
        },
@@ -5114,16 +5131,12 @@
         "note": "Rookie first-round pick; season-ending shoulder surgery",
         "status": "ir",
         "refs": [
-         7
+         6
         ]
        },
        {
         "pos": "S",
-        "name": "Dante Trader Jr.",
-        "note": "Groin and quad; missed Green Bay, no designation for Sunday",
-        "refs": [
-         12
-        ]
+        "name": "Dante Trader Jr."
        },
        {
         "pos": "S",
@@ -5136,7 +5149,11 @@
       "players": [
        {
         "pos": "K",
-        "name": "Daniel Carlson"
+        "name": "Daniel Carlson",
+        "note": "58-yard try for the win hit the upright Dec 27",
+        "refs": [
+         11
+        ]
        },
        {
         "pos": "P",
@@ -5186,7 +5203,7 @@
    ],
    "whats_new": [
     {
-     "text": "No change since the morning run: no Mets moves on day 26 of the lockout, with talks expected to resume in January.",
+     "text": "No change since the midday run: no Mets moves on day 26 of the lockout.",
      "refs": []
     }
    ],
@@ -5568,7 +5585,7 @@
    ],
    "whats_new": [
     {
-     "text": "No change since the morning run: no new update on Jalen Johnson's ankle; next game Tuesday vs Chicago at 7 pm ET.",
+     "text": "No change since the midday run: no new update on Jalen Johnson's ankle; next game Tuesday vs Chicago at 7 pm ET.",
      "refs": []
     }
    ],

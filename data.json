@@ -1,89 +1,90 @@
 {
- "updated": "2026-12-28T12:40:30-05:00",
- "run": "Midday",
+ "updated": "2026-12-28T18:40:36-05:00",
+ "run": "Evening",
  "tabs": {
   "top": {
-   "headline": "Cuba cut diplomatic ties with the US and ordered American diplomats out after a US F-35 strike on a Havana shipyard that Havana says injured one person; stocks pared losses to S&P -0.4% by late morning on the chip law and the strike, the 10y sat at 5.03%, and the 2-year sale cleared at 4.864% on soft demand.",
+   "headline": "Cuba ordered US diplomats out and House Democrats plan a war powers vote after the US strike on Havana, but markets shrugged: the S&P 500 closed down 0.16%, the 10y held 5.03%, and a 70 billion dollar 5-year sale drew below-average demand at 4.888%.",
    "read_min": 4,
    "figures": [
     {
      "label": "UST 10y",
      "value": "5.03%",
-     "change": "Mon 11:47 am ET; 5.04% Thu close",
-     "ref": 12,
-     "icon": "chart",
+     "change": "Mon close, +0.4 bp",
+     "ref": 16,
+     "icon": "trend_up",
      "accent": "neutral"
     },
     {
      "label": "S&P 500",
-     "value": "-0.4%",
-     "change": "Mon 11:47 am ET; Nasdaq -0.8%, Dow -0.1%",
-     "ref": 12,
+     "value": "7,418.97",
+     "change": "-0.16% Mon close; Nasdaq -0.38%, Dow -0.11%",
+     "ref": 16,
      "icon": "trend_down",
      "accent": "down"
     },
     {
-     "label": "Brent",
-     "value": "$91.11",
-     "change": "+0.3%, Mon 7:20 am London",
-     "ref": 8,
-     "icon": "drop",
-     "accent": "neutral"
+     "label": "5y auction",
+     "value": "4.888%",
+     "change": "bid-to-cover 2.26 vs 2.32 average",
+     "ref": 17,
+     "icon": "chart",
+     "accent": "alert"
     },
     {
-     "label": "USDJPY",
-     "value": "162.49",
-     "change": "yen weakest since late July",
-     "ref": 8,
-     "icon": "globe",
-     "accent": "alert"
+     "label": "Brent",
+     "value": "$90.15",
+     "change": "-0.7%, Feb contract settle Mon",
+     "ref": 18,
+     "icon": "trend_down",
+     "accent": "down"
     },
     {
      "label": "Jan Fed hike odds",
      "value": "~85%",
      "change": "futures, Dec 28; minutes Wed 2 pm",
      "ref": 9,
-     "icon": "chart",
+     "icon": "info",
      "accent": "alert"
     },
     {
      "label": "Next Ukraine pause",
      "value": "Dec 30-Jan 1",
      "change": "48 h from 23:01 Dec 30 Kyiv time",
-     "ref": 16,
+     "ref": 14,
      "icon": "calendar",
-     "accent": "primary"
+     "accent": "neutral"
     }
    ],
    "whats_new": [
     {
-     "text": "Cuba's foreign minister announced the severance of diplomatic relations with the US, ordered US diplomatic staff out and suspended deportation flights; Diaz-Canel says one person was injured.",
-     "refs": [
-      13
-     ]
-    },
-    {
-     "text": "Trump told the WSJ he is 'not looking for' more strikes unless Cuba retaliates; Hegseth says F-35s flew the mission.",
-     "refs": [
-      14
-     ]
-    },
-    {
-     "text": "Stocks pared premarket losses: S&P 500 -0.4%, Nasdaq -0.8% at 11:47 am ET; 10y 5.03%.",
-     "refs": [
-      12
-     ]
-    },
-    {
-     "text": "2-year auction: 69 billion dollars at 4.864%, a 0.4 bp tail, bid-to-cover 2.47 vs a 2.63 average.",
+     "text": "Cuba set a deadline for US diplomats to leave and Diaz-Canel led a march past the US Embassy; Cuba's UN ambassador denied any plan to attack the US.",
      "refs": [
       15
      ]
     },
     {
-     "text": "Ukraine's military intelligence chief says Russia is preparing another massive strike, around 70 missiles, on energy, water and transport.",
+     "text": "Hakeem Jeffries said the incoming House will take up a war powers resolution covering Cuba and Iran; Trump warned any Cuban retaliation would bring a much more severe response.",
      "refs": [
-      16
+      15
+     ]
+    },
+    {
+     "text": "Stocks closed slightly lower (S&P 500 -0.16%, Nasdaq -0.38%); 10y 5.03%; Brent settled at 90.15 dollars, down 0.7%.",
+     "refs": [
+      16,
+      18
+     ]
+    },
+    {
+     "text": "5-year auction: 70 billion dollars at 4.888%, bid-to-cover 2.26 vs a 2.32 average, after a soft 2-year; 7-years Tuesday.",
+     "refs": [
+      17
+     ]
+    },
+    {
+     "text": "Zelensky told his ministers to contact the US and Europe for more air defense ahead of the expected Russian strike.",
+     "refs": [
+      19
      ]
     }
    ],
@@ -100,11 +101,12 @@
      "heading": "World",
      "items": [
       {
-       "lead": "Cuba cuts diplomatic ties after US strike on a Havana shipyard",
-       "text": "US F-35s struck the Port of Havana early Monday (Hegseth); Trump says they destroyed a military facility and naval shipyard where Cuba built attack drones and told Fox News 32 precision-guided bombs were dropped, while US officials told CBS four warehouses holding aerial and underwater drones were hit; damage is not independently verified. Diaz-Canel called it a limited strike on a business-arm facility of the armed forces, said one person was injured, denied Cuba has offensive weapons and said its military is ready to respond, and Foreign Minister Rodriguez then announced the severance of diplomatic relations, ordered US diplomatic staff out and suspended deportation flights. Trump told the WSJ he is 'not looking for' more strikes unless Cuba retaliates; the US Embassy told Americans in Cuba to shelter in place, and Sen. Mike Lee asked why no authorization for the use of force was sought.",
+       "lead": "Cuba cuts ties and expels US diplomats; Democrats plan a war powers vote",
+       "text": "US F-35s struck a military facility and naval shipyard at the Port of Havana early Monday; Trump says the strike targeted Cuba's offensive drone and missile program, called it a complete success, said the danger to the homeland was not 'remote or theoretical' and warned any retaliation would bring a much more severe response. Damage is not independently verified; Diaz-Canel says one person was injured, and Cuba's UN ambassador denied any plan to attack the US. Foreign Minister Rodriguez severed diplomatic relations, set a deadline for US diplomats to leave and suspended deportation flights, and Diaz-Canel led a march past the US Embassy. House Democratic leader Hakeem Jeffries said the incoming House will take up a war powers resolution covering Cuba and Iran, and Sen. Mike Lee asked why no authorization for the use of force was sought.",
        "refs": [
-        13,
-        14
+        15,
+        12,
+        13
        ],
        "new": true
       },
@@ -118,22 +120,24 @@
        "new": false
       },
       {
-       "lead": "Kyiv warns of a 70-missile strike before the New Year pause; 10 killed in a day",
-       "text": "Ukraine's military intelligence chief Oleh Ivashchenko said Monday Russia is preparing another massive strike of around 70 missiles, likely aimed at energy, water and transport, and Foreign Minister Sybiha said hundreds of drones could come with it; no date was given. Overnight Russia launched 197 drones, 165 downed or suppressed per Ukraine's Air Force, and regional officials report 10 killed and 66 injured over the past day, with power disrupted in seven oblasts. The 48-hour pause runs from 23:01 Dec 30 to 23:01 Jan 1 Kyiv time.",
+       "lead": "Kyiv warns of a 70-missile strike before the New Year pause; Zelensky seeks air defense",
+       "text": "Ukraine's military intelligence chief Oleh Ivashchenko said Monday Russia is preparing another massive strike of around 70 missiles, likely aimed at energy, water and transport, with no date given; Zelensky then told his foreign and defense ministers and security council secretary to contact US and European officials for more air defense and aid. Overnight Russia launched 197 drones, 165 downed or suppressed per Ukraine's Air Force, and regional officials report 10 killed and 66 injured over the past day. The 48-hour pause runs from 23:01 Dec 30 to 23:01 Jan 1 Kyiv time.",
        "refs": [
-        16,
+        14,
+        19,
         4
        ],
        "new": true
       },
       {
        "lead": "US letter seeks direct Iran talks; tankers still being hit near Hormuz",
-       "text": "A Dec 5 letter from Vice President Vance and Treasury Secretary Bessent asking Iran for direct talks, with no upfront relief on sanctions or the naval blockade, became public over the weekend; US officials have not confirmed it, and Iran's Foreign Ministry called it psychological warfare and set conditions including an end to hostilities, lifting the blockade and oil sanctions, and releasing frozen assets. UKMTO says a projectile hit a tanker 18 nautical miles northeast of Khasab, Oman, Sunday evening (crew safe) and reported another tanker struck in the Strait Monday; Iran claims three more tankers caught fire near Hormuz, unverified. The Joint Maritime Information Center counts 16 vessels struck since Dec 1.",
+       "text": "A Dec 5 letter from Vice President Vance and Treasury Secretary Bessent asking Iran for direct talks, with no upfront relief on sanctions or the naval blockade, became public over the weekend; US officials have not confirmed it, and Iran's Foreign Ministry called it psychological warfare and set conditions including lifting the blockade and oil sanctions. UKMTO says a projectile hit a tanker 18 nautical miles northeast of Khasab, Oman, Sunday evening (crew safe); Iran claims three more tankers caught fire after hitting naval mines near Hormuz, unverified, and Trump said Monday the US has 'total control' of the Strait. The Joint Maritime Information Center counts 16 vessels struck since Dec 1.",
        "refs": [
         5,
-        6
+        6,
+        20
        ],
-       "new": false
+       "new": true
       },
       {
        "lead": "BoJ opinions lean toward more hikes as the yen slides to 162.49",
@@ -151,21 +155,20 @@
      "heading": "US, markets and economy",
      "items": [
       {
-       "lead": "Stocks pare losses: S&P -0.4%, Nasdaq -0.8% by late morning",
-       "text": "At 11:47 am ET the S&P 500 was down 0.4%, the Nasdaq 0.8% and the Dow 0.1%, smaller losses than futures showed overnight; Micron fell 2.9%, AMD 2.2% and Nvidia 0.9% on the chip law, and airlines and cruise lines fell on the Cuba strike. Earlier, gold fell 1.1% and the dollar firmed, and Asia led the selloff with Kospi -2.1%.",
+       "lead": "Stocks end slightly lower; travel and chip stocks lag",
+       "text": "The S&P 500 closed at 7,418.97, down 0.16%, the Nasdaq fell 0.38% and the Dow 0.11%, much smaller losses than futures showed overnight, and the VIX ended at 15.43. Cruise lines and airlines fell on the Cuba strike, chipmakers including Micron slipped on the new chip law, while retailers such as Dollar Tree and Target rose; gold lost 1.2% to about 3,594 dollars and the dollar index rose 0.3% to 106.44.",
        "refs": [
-        12,
-        8
+        16,
+        15
        ],
        "new": true
       },
       {
-       "lead": "10y 5.03%; 2-year sale tails on soft demand",
-       "text": "The 10y was 5.03% late Monday morning, from 5.04% Thursday, so the Cuba strike produced little move in Treasuries. Treasury sold 69 billion dollars of 2-year notes at 4.864%, 0.4 bp above the when-issued level, with a bid-to-cover of 2.47 against a 2.63 average and dealers left with 9.9%; 70 billion of 5-years follow at 1 pm and 44 billion of 7-years Tuesday, into thin year-end liquidity.",
+       "lead": "10y 5.03%; 2-year and 5-year sales both draw below-average demand",
+       "text": "The 10y closed at 5.03%, up less than a basis point, so the Cuba strike barely touched Treasuries. Treasury sold 69 billion dollars of 2-years at 4.864% (bid-to-cover 2.47 against a 2.61 ten-auction average) and 70 billion of 5-years at 4.888% (2.26 against 2.32), both rated below-average demand; 44 billion of 7-years follow Tuesday at 1 pm into thin year-end liquidity.",
        "refs": [
-        12,
-        15,
-        9
+        16,
+        17
        ],
        "new": true
       },
@@ -179,21 +182,21 @@
        "new": false
       },
       {
-       "lead": "Oil near 91 dollars, on course for a 49% gain in 2026",
-       "text": "Brent rose 0.3% to 91.11 dollars by 7:20 am London after dipping toward 90.25 in Asia; Reuters puts it on course for a 49% gain for the year, which keeps energy feeding into headline inflation as the Fed weighs another hike.",
+       "lead": "Oil slips: Brent settles at 90.15 dollars",
+       "text": "Brent's February contract fell 0.7% to settle at 90.15 dollars and WTI 1.3% to 79.89, as a stronger dollar and thin trading outweighed the Cuba strike and new tanker fires near Hormuz. Brent is still on course for about a 49% gain in 2026, per Reuters, which keeps energy feeding into headline inflation as the Fed weighs another hike.",
        "refs": [
-        8,
-        5,
+        18,
         3
        ],
-       "new": false
+       "new": true
       },
       {
        "lead": "Credit near the tights; ECB March hike about 60% priced",
-       "text": "The ICE BofA US HY OAS was 355 bp on Dec 23, the latest print, down from 371 bp on Dec 17 despite the inflation data and hike bets, so Monday's risk-off open is the first test. In Europe the Bund held at 3.26% and money markets price about a 60% chance of another ECB hike in March.",
+       "text": "The ICE BofA US HY OAS was 355 bp on Dec 23, the latest print, down from 371 bp on Dec 17 despite the inflation data and hike bets, and Monday's equity losses ended small, with the VIX closing at 15.43. In Europe the Bund held at 3.26% and money markets price about a 60% chance of another ECB hike in March.",
        "refs": [
         10,
-        11
+        11,
+        16
        ],
        "new": false
       }
@@ -280,66 +283,102 @@
     },
     {
      "n": 12,
-     "outlet": "AP (via WBAL-TV)",
-     "title": "US stocks open lower following strikes on Cuba as investors move assets to safe havens (Dec 28)",
-     "url": "https://www.wbaltv.com/article/stocks-us-cuba-strike/74801357",
-     "kind": "wire"
-    },
-    {
-     "n": 13,
      "outlet": "Yahoo News Canada",
      "title": "Cuba severs diplomatic ties with U.S. after military attack (Dec 28)",
      "url": "https://ca.news.yahoo.com/cuba-severs-diplomatic-ties-u-162046480.html",
      "kind": "news"
     },
     {
-     "n": 14,
+     "n": 13,
      "outlet": "Military.com",
      "title": "US bombs Havana shipyard; Trump warns Cuba against retaliation (Dec 28)",
      "url": "https://www.military.com/trump-orders-f-35-strike-on-havana-shipyard-warns-cuba-against-retaliation",
      "kind": "news"
     },
     {
+     "n": 14,
+     "outlet": "Kyiv Independent",
+     "title": "Russia preparing 'another massive strike,' Ukraine's military intelligence warns as New Year ceasefire approaches (Dec 28)",
+     "url": "https://kyivindependent.com/russia-preparing-another-massive-strike-ukraines-military-intelligence-warns-as-new-year-ceasefire-approaches/",
+     "kind": "news"
+    },
+    {
      "n": 15,
-     "outlet": "Helious (Treasury auction data)",
-     "title": "2-Year Note Auction, Dec 28, 2026: 4.864% High, In Line",
-     "url": "https://helious.io/news/auc-91282CSC6-2026-12-28/2-year-note-auction-in-line",
+     "outlet": "ABC News",
+     "title": "Cuba strike live updates: Trump says danger to homeland was not remote or theoretical (updated Dec 28, 3:33 pm ET)",
+     "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514",
      "kind": "news"
     },
     {
      "n": 16,
-     "outlet": "Kyiv Independent",
-     "title": "Russia preparing 'another massive strike,' Ukraine's military intelligence warns as New Year ceasefire approaches (Dec 28)",
-     "url": "https://kyivindependent.com/russia-preparing-another-massive-strike-ukraines-military-intelligence-warns-as-new-year-ceasefire-approaches/",
+     "outlet": "Finwire",
+     "title": "Financial and Forex Market Recap: Dec. 28, 2026",
+     "url": "https://finwire.io/news/forex-news/financial-forex-market-recap-dec-28-2026",
+     "kind": "news"
+    },
+    {
+     "n": 17,
+     "outlet": "RTTNews",
+     "title": "Two-Year, Five-Year Note Auctions Attract Below Average Demand (Dec 28)",
+     "url": "https://www.rttnews.com/3725718/two-five-five-year-note-auctions-attract-below-average-demand.aspx",
+     "kind": "news"
+    },
+    {
+     "n": 18,
+     "outlet": "Rigzone",
+     "title": "Crude Falls as Stronger Dollar Limits Gains (Dec 28)",
+     "url": "https://www.rigzone.com/news/crude_falls_as_stronger_dollar_limits_gains-28-dec-2026-185416-article",
+     "kind": "news"
+    },
+    {
+     "n": 19,
+     "outlet": "UA.News (citing President Zelensky)",
+     "title": "Zelensky instructed officials to contact the US and Europe over the threat of a new Russian strike and the shortage of air defense (Dec 28)",
+     "url": "https://ua.news/en/war-vs-rf/zelenskii-doruchiv-zviazatisia-zi-ssha-ta-evropoiu-cherez-zagrozu-novogo-udaru-rf-i-nestachu-ppo",
+     "kind": "ua_official"
+    },
+    {
+     "n": 20,
+     "outlet": "Al Jazeera",
+     "title": "Iran war live: Trump says US has total control of Hormuz (Dec 28)",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone",
      "kind": "news"
     }
    ]
   },
   "markets": {
-   "headline": "Stocks pared their risk-off open to S&P -0.4% and Nasdaq -0.8% by late morning as Cuba cut diplomatic ties after the US strike, Treasuries barely moved with the 10y at 5.03%, and the 69 billion dollar 2-year sale cleared at 4.864% with a 0.4 bp tail and a weak 2.47 bid-to-cover, ahead of 5s at 1 pm, 7s Tuesday and FOMC minutes Wednesday.",
+   "headline": "Treasuries shrugged off the Cuba strike and Cuba's break in ties, with the 10y closing at 5.03%, but the 70 billion dollar 5-year sale was soft at 4.888% (bid-to-cover 2.26 vs a 2.32 average) after a weak 2-year; stocks ended a touch lower, Brent settled at 90.15 dollars, and 44 billion of 7-years Tuesday and the FOMC minutes Wednesday are next.",
    "read_min": 4,
    "figures": [
     {
      "label": "UST 2y",
      "value": "4.864%",
      "change": "2y auction high yield Mon; 4.85% Dec 24 par curve",
-     "ref": 14,
+     "ref": 13,
      "icon": "chart",
      "accent": "neutral"
     },
     {
+     "label": "UST 5y",
+     "value": "4.888%",
+     "change": "auction high yield Mon; 0.7 bp above market",
+     "ref": 15,
+     "icon": "chart",
+     "accent": "alert"
+    },
+    {
      "label": "UST 10y",
      "value": "5.03%",
-     "change": "Mon 11:47 am ET; 5.04% Thu close",
-     "ref": 13,
+     "change": "+0.4 bp, Mon close",
+     "ref": 14,
      "icon": "chart",
      "accent": "neutral"
     },
     {
      "label": "2s10s",
      "value": "~+17 bp",
-     "change": "Mon, computed from 10y 5.03% and 2y auction 4.864%",
-     "ref": 13,
+     "change": "Mon close, computed from 10y 5.03% and 2y auction 4.864%",
+     "ref": 14,
      "icon": "bars",
      "accent": "neutral"
     },
@@ -377,99 +416,98 @@
     },
     {
      "label": "DXY",
-     "value": "106.36",
-     "change": "+0.2%, Mon Asia; near 21-month high",
-     "ref": 2,
+     "value": "106.44",
+     "change": "+0.27%, Mon close; near 21-month high",
+     "ref": 14,
      "icon": "trend_up",
      "accent": "up"
     },
     {
      "label": "EURUSD",
-     "value": "1.0680",
-     "change": "-0.3%, Mon 7:20 am London",
-     "ref": 1,
+     "value": "1.0669",
+     "change": "-0.30%, Mon close",
+     "ref": 14,
      "icon": "globe",
      "accent": "down"
     },
     {
      "label": "USDJPY",
-     "value": "162.49",
-     "change": "yen -0.4%, weakest since late July",
-     "ref": 1,
+     "value": "162.71",
+     "change": "+0.50%, Mon close; yen weakest since late July",
+     "ref": 14,
      "icon": "globe",
      "accent": "alert"
     },
     {
      "label": "Brent",
-     "value": "$91.11",
-     "change": "+0.3%, Mon 7:20 am London",
-     "ref": 1,
+     "value": "$90.15",
+     "change": "-0.7%, Feb contract settle Mon; Mar 87.99",
+     "ref": 17,
      "icon": "drop",
      "accent": "neutral"
     },
     {
      "label": "WTI",
-     "value": "$80.64",
-     "change": "-0.4%, Mon morning (front-month futures)",
-     "ref": 16,
+     "value": "$79.89",
+     "change": "-1.3%, Feb contract settle Mon",
+     "ref": 17,
      "icon": "drop",
      "accent": "neutral"
     },
     {
      "label": "Gold",
-     "value": "$3,608",
-     "change": "-1.1%, Mon morning",
-     "ref": 16,
+     "value": "$3,594",
+     "change": "-1.18%, Mon close",
+     "ref": 14,
      "icon": "trend_down",
      "accent": "down"
     },
     {
      "label": "S&P 500",
-     "value": "-0.4%",
-     "change": "Mon 11:47 am ET; Nasdaq -0.8%, Dow -0.1%",
-     "ref": 13,
+     "value": "7,418.97",
+     "change": "-0.16% Mon close; Nasdaq -0.38%, Dow -0.11%",
+     "ref": 14,
      "icon": "trend_down",
      "accent": "down"
     },
     {
      "label": "VIX",
-     "value": "16.86",
-     "change": "+2.04, Mon morning",
-     "ref": 16,
+     "value": "15.43",
+     "change": "+4.1%, Mon close",
+     "ref": 14,
      "icon": "chart",
      "accent": "alert"
     }
    ],
    "whats_new": [
     {
-     "text": "2-year auction: 69 billion dollars at 4.864%, 0.4 bp tail, bid-to-cover 2.47 vs 2.63 average, indirects 56.0%, dealers 9.9%; 5-year result at 1 pm not yet in.",
+     "text": "5-year auction: 70 billion dollars at 4.888%, about 0.7 bp above the market yield at the time, bid-to-cover 2.26 vs a 2.32 ten-auction average; RTTNews rates both Monday sales below-average demand.",
+     "refs": [
+      15,
+      16
+     ]
+    },
+    {
+     "text": "Close: S&P 500 7,418.97 (-0.16%), Nasdaq -0.38%, Dow -0.11%; VIX 15.43; 10y 5.03%.",
      "refs": [
       14
      ]
     },
     {
-     "text": "Cash stocks pared futures losses: S&P 500 -0.4%, Nasdaq -0.8%, Dow -0.1% at 11:47 am ET; Micron -2.9%, AMD -2.2%, Nvidia -0.9%.",
+     "text": "Oil settled lower: Brent February 90.15 dollars (-0.7%), WTI 79.89 (-1.3%), on a firmer dollar and thin trading.",
      "refs": [
-      13
+      17
      ]
     },
     {
-     "text": "Cuba severed diplomatic relations with the US and ordered US diplomats out; airlines and cruise lines fell, VIX up about 2 points to 16.86.",
+     "text": "Dollar index 106.44 (+0.27%), USDJPY 162.71, gold 3,594 dollars (-1.18%).",
      "refs": [
-      15,
-      13,
-      16
-     ]
-    },
-    {
-     "text": "10y 5.03% late morning vs 5.04% Thursday close; Treasuries still largely ignoring the strike.",
-     "refs": [
-      13
+      14
      ]
     }
    ],
    "context": {
-    "text": "The 10y has held between about 5.01% and 5.03% since Dec 21 as a 3.4% November core PCE kept a January hike near 85% priced and pushed 2027 pricing to at least two more hikes, while the HY OAS tightened from 365 bp on Dec 18 to 355 bp on Dec 23. Brent swung from 93.90 dollars on Dec 22 back to about 91 after the US-China truce was extended to July 10, 2027. The chip curbs that passed the House 331-0 on Dec 21 now become law unsigned, and Monday adds a US strike on Cuba to the geopolitical backdrop.",
+    "text": "The 10y has held between about 5.01% and 5.03% since Dec 21 as a 3.4% November core PCE kept a January hike near 85% priced and pushed 2027 pricing to at least two more hikes, while the HY OAS tightened from 365 bp on Dec 18 to 355 bp on Dec 23. Brent swung from 93.90 dollars on Dec 22 back to about 90 after the US-China truce was extended to July 10, 2027. Monday added the chip law becoming law unsigned and a US strike on Cuba, and the market's main reaction came in soft demand at the 2-year and 5-year auctions rather than in yields.",
     "refs": [
      6,
      2,
@@ -481,12 +519,13 @@
      "heading": "Treasuries, rates & the Fed",
      "items": [
       {
-       "lead": "2-year sale tails 0.4 bp on soft demand; 10y 5.03%",
-       "text": "Treasury sold 69 billion dollars of 2-year notes at 4.864%, 0.4 bp above the when-issued yield, with a bid-to-cover of 2.47 against a 2.63 average; indirects took 56.0% and directs 34.1%, both a touch above average, leaving dealers 9.9%, so the weak cover came with little left on the Street. The 10y was 5.03% at 11:47 am ET, from 5.04% Thursday, and the Dec 24 par curve had the 5y at 4.86% and the 30y at 5.43%. Still to come: 70 billion of 5-years today at 1 pm and 44 billion of 7-years Tuesday, all settling Dec 31.",
+       "lead": "Soft demand at both auctions; 10y closes at 5.03%",
+       "text": "Treasury sold 69 billion dollars of 2-years at 4.864% with a 0.4 bp tail and a 2.47 bid-to-cover (2.61 ten-auction average), then 70 billion of 5-years at 4.888%, about 0.7 bp above the market yield at the time, with a 2.26 bid-to-cover against a 2.32 average and 2.37 last month; RTTNews rates both below-average demand. The 10y still closed at 5.03%, up less than a basis point, so the supply was absorbed without a curve move. 44 billion dollars of 7-years come Tuesday at 1 pm, all settling Dec 31.",
        "refs": [
-        14,
+        15,
+        16,
         13,
-        3
+        14
        ],
        "new": true
       },
@@ -505,13 +544,14 @@
      "heading": "Credit",
      "items": [
       {
-       "lead": "HY spreads at 355 bp into a risk-off open",
-       "text": "The ICE BofA US HY OAS closed Dec 23 at 355 bp, down from 371 bp on Dec 17 and 365 bp on Dec 18, and the IG OAS at 96 bp; those are still the latest prints, so Monday's equity selloff on the chip law and the Cuba strike is the first test of spreads near the tights since the inflation data.",
+       "lead": "HY spreads at 355 bp; Monday stress stayed contained",
+       "text": "The ICE BofA US HY OAS closed Dec 23 at 355 bp, down from 371 bp on Dec 17 and 365 bp on Dec 18, and the IG OAS at 96 bp; those are still the latest prints. Monday's test was mild: stocks closed only slightly lower after the chip law and the Cuba strike and the VIX ended at 15.43, so there is little sign yet of pressure on spreads near the tights.",
        "refs": [
         6,
-        5
+        5,
+        14
        ],
-       "new": false
+       "new": true
       }
      ]
     },
@@ -552,43 +592,44 @@
      "heading": "Other movers",
      "items": [
       {
-       "lead": "Chip law: cash stocks fall less than futures; memory names lead",
-       "text": "Trump said he will let the Export Controls Modernization Act become law Jan 1 without his signature; it bars Nvidia Blackwell sales to China, gives Congress review of H200 licenses and limits chipmaking-tool sales. By 11:47 am ET the Nasdaq was down 0.8% against -1.2% for Nasdaq-100 futures in London, with Micron -2.9%, AMD -2.2% and Nvidia -0.9%. He also wrote that China's planned doubling of US farm purchases is 'DEAD', with no cancellations confirmed, which puts soybeans and grains in play; Beijing has vowed countermeasures.",
+       "lead": "Chip law: stocks end slightly lower, chipmakers lag",
+       "text": "Trump said he will let the Export Controls Modernization Act become law Jan 1 without his signature; it bars Nvidia Blackwell sales to China, gives Congress review of H200 licenses and limits chipmaking-tool sales. The S&P 500 closed down 0.16% and the Nasdaq 0.38%, far less than futures signaled overnight, with Micron down about 2% and Nvidia and AMD about 0.5% in afternoon trading, while retailers such as Dollar Tree and Target rose. Trump also wrote that China's planned doubling of US farm purchases is 'DEAD', with no cancellations confirmed; Beijing has vowed countermeasures.",
        "refs": [
-        13,
-        10,
-        1
+        14,
+        18,
+        10
        ],
        "new": true
       },
       {
-       "lead": "Cuba cuts ties; airlines and cruise lines fall, VIX up",
-       "text": "Cuba's foreign minister announced the severance of diplomatic relations with the US after the strike on a Havana shipyard, ordered US diplomatic staff out and suspended deportation flights; Diaz-Canel says one person was injured, and Trump says he is not looking for more strikes unless Cuba retaliates. Airlines and cruise lines fell, the VIX rose about 2 points to 16.86, gold was down 1.1% near 3,608 dollars and bitcoin 2.6%, while Treasuries barely moved.",
+       "lead": "Cuba expels US diplomats; cruise lines and airlines fall, VIX fades",
+       "text": "Cuba severed diplomatic relations and set a deadline for US diplomats to leave after the strike on a Havana shipyard, and Trump warned any retaliation would bring a much more severe response; House Democrats say the new House will take up a war powers resolution. Norwegian Cruise Line fell 3.6% and Carnival and Royal Caribbean 1.9% in afternoon trading, and American Airlines 1.3%, but the VIX closed at 15.43, below its morning high near 16.9, and Treasuries barely moved.",
        "refs": [
-        15,
-        13,
-        16
+        19,
+        18,
+        14
        ],
        "new": true
       },
       {
-       "lead": "Oil: Brent near 91 dollars, on course for a 49% gain in 2026",
-       "text": "Brent rose 0.3% to 91.11 dollars by 7:20 am London after trading as low as about 90.25 in Asia, and WTI was near 81; Reuters puts Brent on course for a 49% gain for the year. A Dec 5 letter from Vance and Bessent seeking direct talks with Iran became public, which Iran called psychological warfare, and UKMTO reported a projectile hit a tanker 18 nautical miles northeast of Khasab, Oman, Sunday evening, crew safe.",
+       "lead": "Oil: Brent settles at 90.15 dollars, WTI under 80",
+       "text": "Brent's February contract fell 0.7% to settle at 90.15 dollars (the more active March at 87.99) and WTI 1.3% to 79.89, as a stronger dollar and thin trading outweighed the Cuba strike and Iranian claims of three more tankers on fire near Hormuz; Reuters puts Brent on course for a 49% gain for 2026. A Dec 5 letter from Vance and Bessent seeking direct talks with Iran became public over the weekend, and Iran called it psychological warfare.",
        "refs": [
-        1,
-        11,
-        2
+        17,
+        2,
+        11
        ],
-       "new": false
+       "new": true
       },
       {
        "lead": "Dollar near 21-month high, set for an 8% gain in 2026",
-       "text": "The dollar index rose 0.2% to 106.36, near its mid-December 21-month high, and is on track for an 8% gain this year, per Reuters; EURUSD fell 0.3% to 1.0680 and the offshore yuan was steady at 6.6877.",
+       "text": "The dollar index rose 0.27% to 106.44, near its mid-December 21-month high and on track for an 8% gain this year, per Reuters, as investors left riskier emerging-market assets; EURUSD fell 0.3% to 1.0669 and USDJPY rose 0.5% to 162.71, keeping Japanese intervention risk in view.",
        "refs": [
+        14,
         2,
-        1
+        17
        ],
-       "new": false
+       "new": true
       }
      ]
     },
@@ -596,8 +637,8 @@
      "heading": "On deck",
      "items": [
       {
-       "lead": "Mon Dec 28 to Fri Jan 1",
-       "text": "Monday: 5-year auction 1 pm (2-year done). Tuesday: October Case-Shiller and FHFA home prices, 7-year auction 1 pm. Wednesday: December Chicago PMI and FOMC minutes 2 pm. Thursday: jobless claims and the year-end session. Friday Jan 1: markets closed; chip law takes effect.",
+       "lead": "Tue Dec 29 to Fri Jan 1",
+       "text": "Tuesday: October Case-Shiller and FHFA home prices, 44 billion dollar 7-year auction at 1 pm. Wednesday: December Chicago PMI and FOMC minutes at 2 pm. Thursday: jobless claims and the year-end session. Friday Jan 1: markets closed; chip law takes effect.",
        "refs": [
         12,
         3
@@ -694,30 +735,51 @@
     },
     {
      "n": 13,
-     "outlet": "AP (via WBAL-TV)",
-     "title": "US stocks open lower following strikes on Cuba as investors move assets to safe havens (Dec 28)",
-     "url": "https://www.wbaltv.com/article/stocks-us-cuba-strike/74801357",
-     "kind": "wire"
-    },
-    {
-     "n": 14,
      "outlet": "Helious (Treasury auction data)",
      "title": "2-Year Note Auction, Dec 28, 2026: 4.864% High, In Line",
      "url": "https://helious.io/news/auc-91282CSC6-2026-12-28/2-year-note-auction-in-line",
      "kind": "news"
     },
     {
+     "n": 14,
+     "outlet": "Finwire",
+     "title": "Financial and Forex Market Recap: Dec. 28, 2026",
+     "url": "https://finwire.io/news/forex-news/financial-forex-market-recap-dec-28-2026",
+     "kind": "news"
+    },
+    {
      "n": 15,
-     "outlet": "Yahoo News Canada",
-     "title": "Cuba severs diplomatic ties with U.S. after military attack (Dec 28)",
-     "url": "https://ca.news.yahoo.com/cuba-severs-diplomatic-ties-u-162046480.html",
+     "outlet": "RTTNews",
+     "title": "Two-Year, Five-Year Note Auctions Attract Below Average Demand (Dec 28)",
+     "url": "https://www.rttnews.com/3725718/two-five-five-year-note-auctions-attract-below-average-demand.aspx",
      "kind": "news"
     },
     {
      "n": 16,
-     "outlet": "Yahoo Finance",
-     "title": "Stock market today: Dow, S&P 500, Nasdaq slip following US strike on Cuba (Dec 28)",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
+     "outlet": "Squawk News",
+     "title": "U.S. Treasury Auction of 5-Year Note Shows Signs of Slightly Weaker Demand (Dec 28)",
+     "url": "https://squawknews.com/news/1166455-u-s-treasury-auction-of-5-year-note-shows-signs-of-slightly-weaker-demand",
+     "kind": "news"
+    },
+    {
+     "n": 17,
+     "outlet": "Rigzone",
+     "title": "Crude Falls as Stronger Dollar Limits Gains (Dec 28)",
+     "url": "https://www.rigzone.com/news/crude_falls_as_stronger_dollar_limits_gains-28-dec-2026-185416-article",
+     "kind": "news"
+    },
+    {
+     "n": 18,
+     "outlet": "AP (via CMG)",
+     "title": "The Closing Bell: US stocks slip following US strikes on Cuba, pullback in big tech stocks (Dec 28)",
+     "url": "https://www.cmg-plus.com/2026/12/28/the-closing-bell-7/",
+     "kind": "wire"
+    },
+    {
+     "n": 19,
+     "outlet": "ABC News",
+     "title": "Cuba strike live updates (updated Dec 28, 3:33 pm ET)",
+     "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514",
      "kind": "news"
     }
    ]
@@ -1530,9 +1592,9 @@
    ],
    "whats_new": [
     {
-     "text": "No new releases, independent evaluations or policy actions found since the morning update; Grok 4.8 is still not released and the chip law still takes effect Jan 1.",
+     "text": "No new releases, independent evaluations or policy actions found since midday; Grok 4.8, which Musk said Dec 24 would get at least a beta shortly after Christmas, is still not released.",
      "refs": [
-      3
+      32
      ]
     }
    ],
@@ -1681,9 +1743,10 @@
       },
       {
        "lead": "xAI: Grok 4.7 (Sept 21)",
-       "text": "Still the newest generally available Grok found in this run's search, at 2 and 6 dollars per million tokens; only xAI's own benchmark results have been reported. No release of Grok 4.8 was found as of Dec 28.",
+       "text": "Still the newest generally available Grok found in this run's search, at 2 and 6 dollars per million tokens; only xAI's own benchmark results have been reported. Musk said Dec 24 that the next model, Grok 4.8, is in reinforcement learning and that at least a beta would follow shortly after Christmas; none was released as of Dec 28 evening.",
        "refs": [
-        20
+        20,
+        32
        ],
        "new": false
       },
@@ -1738,8 +1801,7 @@
        "text": "Supporters say Congress is filling a gap: Rep. Mast said the US will not let China steal, smuggle or access its most advanced technology, and Rep. Michael McCaul (R-Texas) said that when the executive fails to do its job, Congress must step up; Sen. Tim Scott said Sunday it strengthens efforts to keep advanced technology from adversaries, and Anthropic and OpenAI backed the measures, per the New York Times. Opponents include Nvidia and AMD, which lobbied against them per the same report, and Trump, who on Dec 27 called the bill ridiculous and said it hurts US farmers and relations with China while existing law already protects chips.",
        "refs": [
         25,
-        3,
-        26
+        3
        ],
        "new": false
       }
@@ -1752,9 +1814,9 @@
        "lead": "AI insurance-denial law starts Jan 1; session opens Jan 11",
        "text": "From Jan 1, a law sponsored by state Sen. Kay Kirkpatrick requires a qualified human to conduct medical review before AI can be used to deny health insurance coverage, with fines and certification suspensions for private review agents that do not comply. The General Assembly convenes Jan 11 and Governor-elect Keisha Lance Bottoms is sworn in Jan 12; AI bills filed for the session will post at legis.ga.gov.",
        "refs": [
+        26,
         27,
-        28,
-        29
+        28
        ],
        "new": false
       }
@@ -1768,7 +1830,7 @@
        "text": "Per CFO Dive: New York's RAISE Act requires frontier model developers to publish transparency reports and, for large developers, safety frameworks, and to report critical safety incidents to the Department of Financial Services within 72 hours; Illinois's SB 315 requires developers above a computing threshold with over 500 million dollars in revenue to publish safety frameworks and undergo annual third-party audits, with some duties phased in later. Colorado's law on AI in hiring, lending, housing, insurance and health decisions also starts, though Attorney General Phil Weiser said he will not enforce it for three months, per Ogletree Deakins; Washington adds disclosure and crisis-referral rules for companion chatbots, and California requires AI disclosures in layoff notices.",
        "refs": [
         6,
-        30
+        29
        ],
        "new": false
       }
@@ -1781,7 +1843,7 @@
        "lead": "EU AI Act: new bans live, high-risk rules delayed",
        "text": "Under the Digital Omnibus, the AI Act's rules for stand-alone high-risk systems apply from Dec 2, 2027 and for AI in regulated products from Aug 2, 2028, while AI-content marking and two new bans, on AI that generates non-consensual intimate images of identifiable people or child sexual abuse material, have applied since Dec 2, 2026. The Commission is taking comments on draft guidelines for those bans until Jan 8.",
        "refs": [
-        31,
+        30,
         4
        ],
        "new": false
@@ -1795,7 +1857,7 @@
        "lead": "Commerce remote-access chip rule: comments to Jan 18",
        "text": "The Bureau of Industry and Security's Nov 16 interim final rule, which requires a US license before data centers anywhere supply large-scale computing to China-headquartered companies and rescinds the Biden-era AI Diffusion Rule, takes public comments until Jan 18, 2027, per The Next Web; comments go through the rule's Federal Register docket.",
        "refs": [
-        32
+        31
        ],
        "new": false
       },
@@ -1811,7 +1873,7 @@
        "lead": "Georgia, from Jan 11",
        "text": "Your state House member and state senator are listed by address at legis.ga.gov, which also posts bills as filed and committee schedules once the session opens Jan 11.",
        "refs": [
-        29
+        28
        ],
        "new": false
       }
@@ -1996,71 +2058,71 @@
     },
     {
      "n": 26,
-     "outlet": "Reuters (via Investing.com)",
-     "title": "Trump says 'We'll see' when asked if he will sign AI chips export control bill (Dec 22, updated Dec 23)",
-     "url": "https://www.investing.com/news/stock-market-news/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-5101530",
-     "kind": "wire"
-    },
-    {
-     "n": 27,
      "outlet": "WTVC NewsChannel 9",
      "title": "Georgia law to require human review before AI-driven insurance coverage denials (Dec 17)",
      "url": "https://newschannel9.com/news/local/georgia-law-requires-human-review-of-ai-health-insurance-decisions-starting-jan-1-kay-kirkpatrick",
      "kind": "news"
     },
     {
-     "n": 28,
+     "n": 27,
      "outlet": "Georgia.gov",
      "title": "Georgia's 2027 State Government Transition",
      "url": "https://georgia.gov/node/34381",
      "kind": "primary"
     },
     {
-     "n": 29,
+     "n": 28,
      "outlet": "Georgia General Assembly",
      "title": "legis.ga.gov",
      "url": "https://www.legis.ga.gov/",
      "kind": "primary"
     },
     {
-     "n": 30,
+     "n": 29,
      "outlet": "National Law Review (Ogletree Deakins, analysis)",
      "title": "Colorado AI rules take effect January 14, 2027, amid AG concerns (Dec 18)",
      "url": "https://natlawreview.com/article/colorado-ai-rules-take-effect-january-14-2027-amid-ag-concerns",
      "kind": "analysis"
     },
     {
-     "n": 31,
+     "n": 30,
      "outlet": "European Parliament",
      "title": "Legislative Train: Digital Omnibus on AI",
      "url": "https://www.europarl.europa.eu/legislative-train/package-digital-package/file-digital-omnibus-on-ai",
      "kind": "eu_official"
     },
     {
-     "n": 32,
+     "n": 31,
      "outlet": "The Next Web",
      "title": "Gulf states face new US rule on remote access to AI chips as G20 meets (Dec 15)",
      "url": "https://thenextweb.com/news/us-remote-access-chip-rule-gulf-g20",
+     "kind": "news"
+    },
+    {
+     "n": 32,
+     "outlet": "ForkLog",
+     "title": "Musk Revises Grok 4.8 Plans, Announces Beta Version (Dec 25)",
+     "url": "https://forklog.com/en/musk-revises-grok-4-8-plans-announces-beta-version/",
      "kind": "news"
     }
    ]
   },
   "policy": {
-   "headline": "The China chip curbs become law Jan 1 without Trump's signature, his signing of the college sports bill is reportedly set for Jan 4, and Georgia's gas tax returns Dec 31 with no extension posted as of Monday morning.",
+   "headline": "The US strike on Havana and Cuba's break in diplomatic ties dominate, with House Democrats saying the new House will take up a war powers resolution; Trump signed a veterans package ending the retirement-pay offset for about 58,000 combat-injured veterans, the chip curbs still become law Jan 1 unsigned, and Georgia's gas tax returns Dec 31 with no extension posted.",
    "read_min": 3,
    "figures": [
     {
      "label": "Major bills awaiting Trump",
      "value": "4",
      "change": "College sports, health, FISA 702, China vehicle ban; plus smaller bills",
-     "ref": 8,
+     "ref": 6,
      "icon": "info",
      "accent": "primary"
     },
     {
      "label": "Chip bill",
      "value": "Law Jan 1",
-     "change": "Trump won't sign or veto (Dec 27)",
+     "change": "Without Trump's signature (Dec 27)",
      "ref": 1,
      "icon": "calendar",
      "accent": "alert"
@@ -2069,7 +2131,7 @@
      "label": "GA gas tax",
      "value": "Back Dec 31",
      "change": "33.3c/gal; 34.4c from Jan 1; no extension posted",
-     "ref": 10,
+     "ref": 8,
      "icon": "calendar",
      "accent": "secondary"
     },
@@ -2077,37 +2139,38 @@
      "label": "Next funding deadline",
      "value": "Mar 19, 2027",
      "change": "Stopgap signed Dec 12",
-     "ref": 12,
+     "ref": 10,
      "icon": "calendar",
      "accent": "neutral"
     }
    ],
    "whats_new": [
     {
-     "text": "Trump's signing of the Protect College Sports Act is tentatively expected Jan 4 at the White House, per Yahoo Sports reporting; no signing has been announced.",
+     "text": "US strike on a Havana military facility and shipyard; Cuba severed diplomatic relations and ordered US diplomats out; Jeffries says the incoming House will take up a war powers resolution on Cuba and Iran.",
      "refs": [
-      5
+      17,
+      18
      ]
     },
     {
-     "text": "No Georgia gas tax extension posted as of Monday morning; the tax returns Dec 31 unless Kemp acts.",
+     "text": "Trump signed the Major Richard Star Take Care of America's Veterans Act, ending the retirement-pay offset for about 58,000 combat-injured medical retirees.",
      "refs": [
-      9
+      19
      ]
     },
     {
-     "text": "No new executive actions found since the Dec 24 offshoring memo. Added Georgia laws that take effect Jan 1 to On deck.",
+     "text": "Still no Georgia gas tax extension posted as of Monday evening; no signing yet of the college sports, FISA, health or China vehicle bills.",
      "refs": [
-      11
+      7
      ]
     }
    ],
    "context": {
-    "text": "The outgoing Congress's last week brought the farm bill and a SNAP audit order (signed Dec 23), an IRS rule tying refundable credit refunds to immigration status (published Dec 23) and a Dec 24 memo ordering a study of white-collar offshoring; with no new steps since, those items have left the tab. The week closed with the chip curbs set to become law unsigned and four major bills still awaiting action as the 119th Congress runs out on Jan 3.",
+    "text": "The outgoing Congress's last week brought the farm bill and a SNAP audit order (signed Dec 23), an IRS rule tying refundable credit refunds to immigration status (published Dec 23) and a Dec 24 memo ordering a study of white-collar offshoring. Trump then said Dec 27 he would let the China chip curbs become law unsigned, and on Dec 28 he signed a 60-bill veterans package while the US struck Havana and Cuba cut diplomatic ties; four major bills still await action as the 119th Congress runs out on Jan 3.",
     "refs": [
-     18,
-     19,
-     20
+     16,
+     1,
+     19
     ]
    },
    "sections": [
@@ -2115,14 +2178,27 @@
      "heading": "You'll hear about this",
      "items": [
       {
-       "lead": "Chip curbs become law without Trump's signature",
-       "text": "Trump said Sunday he will not sign the China AI chip export bill Congress passed unanimously, calling it not necessary and damaging to US-China relations, but he is not vetoing it, so it becomes law Jan 1 without his signature, per AP; he also wrote that the deal putting China on course to double US farm purchases is now 'DEAD', without details, and China's commerce ministry promises countermeasures. The law bars Nvidia Blackwell sales to China, requires location tracking on exported advanced chips, raises export-control penalties and requires notice to Congress before certain chip sales to China. Touches you: modestly; chip and farm-export stocks carry the market exposure and the US-China tariff truce still runs to July 10, 2027, while nothing here changes your taxes, mortgage options or retirement accounts.",
+       "lead": "US strikes Havana; Cuba cuts diplomatic ties",
+       "text": "US F-35s struck a military facility and naval shipyard at Havana's port early Monday, which Trump said targeted Cuba's offensive drone and missile program and posed a danger to the US that was not 'remote or theoretical', and he warned any retaliation would bring a much more severe response; Cuba's government said it had no plan to attack the US, severed diplomatic relations and set a deadline for US diplomats to leave. Whether the strike needed congressional authorization is now disputed: House Democratic leader Hakeem Jeffries said the incoming House will take up a war powers resolution covering Cuba and Iran, and Republican Sen. Mike Lee asked why authorization was not requested, while the administration says the President acted to protect the homeland. Touches you: little directly; Treasuries barely moved and stocks closed near flat, the US Embassy told Americans in Cuba to shelter in place, and cruise and airline shares fell, so it matters mainly for Caribbean travel plans.",
        "refs": [
-        1,
-        2,
-        3
+        17,
+        18
        ],
-       "new": false
+       "new": true
+      }
+     ]
+    },
+    {
+     "heading": "Enacted",
+     "items": [
+      {
+       "lead": "Veterans package signed: combat-injured retirees get full retirement and disability pay",
+       "text": "Trump signed the Major Richard Star Take Care of America's Veterans Act on Dec 28. It ends the reduction of military retirement pay for about 58,000 combat-injured veterans medically retired before 20 years of service, so they receive both retirement and VA disability pay, and raises supplemental pay for about 8,000 severely disabled veterans needing aid and attendance by 833.33 dollars a month; some payment changes start in January 2027. Per the American Legion, the package bundles more than 60 veterans bills, including letting surviving spouses keep survivor benefits if they remarry at any age and 180 days of VA health coverage for caregivers leaving the VA caregiver program; vote counts and a cost estimate were not in the sources found.",
+       "refs": [
+        19,
+        20
+       ],
+       "new": true
       }
      ]
     },
@@ -2133,25 +2209,25 @@
        "lead": "College sports bill: signing reportedly set for Jan 4",
        "text": "The Protect College Sports Act, which passed the Senate 71-27 on Dec 20, sets national rules on athlete pay, transfers and school spending. Trump had been expected to sign it at a College Football Playoff game, but Yahoo Sports reported that a White House ceremony is now tentatively planned for Jan 4; this is reported, not confirmed by the White House.",
        "refs": [
-        4,
-        5
+        2,
+        3
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "FISA 702 extended six months if signed",
        "text": "The Section 702 bill Congress sent to Trump on Dec 20 reauthorizes the warrantless foreign surveillance authority only to June 2027, bars surveillance certifications from running past that date, and requires the government to release a secret March FISA court opinion within 45 days. Trump is expected to sign it; no signing has been reported.",
        "refs": [
-        6
+        4
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Health package, vehicle ban and smaller bills await action",
        "text": "Also unsigned: the health package, which includes price-transparency requirements, and the Connected Vehicle Security Act, which bans vehicles and connected hardware and software linked to China, Russia, Iran or North Korea for at least 15 years, phasing in from Jan 1, 2027. Several smaller bills, including the America the Beautiful Act and the Fostering the Future Act, also await action.",
        "refs": [
-        7,
-        8
+        5,
+        6
        ],
        "new": false
       }
@@ -2162,10 +2238,10 @@
      "items": [
       {
        "lead": "Gas tax returns Dec 31 unless extended",
-       "text": "Gov. Kemp's suspension of the state motor fuel excise tax, in effect since late September under a state of emergency, ends at 11:59 pm Dec 30; the 33.3 cents a gallon gasoline rate returns Dec 31 and the 2027 rates of 34.4 cents on gasoline and 38.5 cents on diesel take effect Jan 1. No further extension had been posted as of Monday morning. For you: if it lapses, a 15-gallon fill costs about 5 dollars more.",
+       "text": "Gov. Kemp's suspension of the state motor fuel excise tax, in effect since late September under a state of emergency, ends at 11:59 pm Dec 30; the 33.3 cents a gallon gasoline rate returns Dec 31 and the 2027 rates of 34.4 cents on gasoline and 38.5 cents on diesel take effect Jan 1. No further extension had been posted as of Monday evening. For you: if it lapses, a 15-gallon fill costs about 5 dollars more.",
        "refs": [
-        9,
-        10
+        7,
+        8
        ],
        "new": false
       }
@@ -2178,16 +2254,16 @@
        "lead": "Dec 30: Georgia gas tax",
        "text": "The state motor fuel tax suspension expires at 11:59 pm unless extended.",
        "refs": [
-        9
+        7
        ],
        "new": false
       },
       {
        "lead": "Jan 1: chip law and 2027 limits",
-       "text": "The chip export bill becomes law without Trump's signature, per AP. The 401(k), 403(b) and TSP deferral limit rises to 25,500 dollars from 24,500, the age-50 catch-up to 8,500 dollars and the Roth IRA phase-out for single filers to 158,000 to 173,000 dollars; the IRA limit stays at 7,500 dollars. For you: reset payroll deferrals if you max out your 401(k).",
+       "text": "The China chip export bill becomes law without Trump's signature, per AP; it bars Nvidia Blackwell sales to China and requires location tracking on exported advanced chips, and Beijing has promised countermeasures. The 401(k), 403(b) and TSP deferral limit rises to 25,500 dollars from 24,500, the age-50 catch-up to 8,500 dollars and the Roth IRA phase-out for single filers to 158,000 to 173,000 dollars; the IRA limit stays at 7,500 dollars. For you: reset payroll deferrals if you max out your 401(k).",
        "refs": [
         1,
-        13
+        11
        ],
        "new": false
       },
@@ -2195,15 +2271,15 @@
        "lead": "Jan 1: new Georgia laws",
        "text": "SB 406 requires every homeowners association to register with the Secretary of State and provide governing documents and past financials; an unregistered HOA has limited power to fine. HB 506 makes first-responder-requested ground ambulance trips a covered service under the plans it covers and caps out-of-network cost sharing at in-network levels (air ambulance excluded), and HB 1344 changes catastrophe-claim and storm-mitigation rules for policies issued or renewed from Jan 1. For you: check an HOA's registration and financials before buying in one, and the ambulance rule bears on your health costs.",
        "refs": [
-        11
+        9
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Jan 3: Congress turns over",
        "text": "The 119th Congress ends and the 120th convenes; the fiscal 2027 defense authorization dies if not enacted by then, and neither chamber is scheduled to meet before then except in pro forma sessions.",
        "refs": [
-        14
+        12
        ],
        "new": false
       },
@@ -2211,16 +2287,16 @@
        "lead": "Jan 4: college sports bill signing (reported)",
        "text": "Tentative White House ceremony for the Protect College Sports Act, per Yahoo Sports reporting.",
        "refs": [
-        5
+        3
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Jan 8: Supreme Court opinions",
        "text": "The Court may release opinions at 10 am ET. Awaiting decision: whether Arizona may require proof of citizenship on its state voter registration form (RNC v. Mi Familia Vota) and whether the government may deport people to third countries not named in their removal orders (DHS v. D.V.D.).",
        "refs": [
-        15,
-        16
+        13,
+        14
        ],
        "new": false
       },
@@ -2228,7 +2304,7 @@
        "lead": "Jan 11 and 12: Georgia",
        "text": "The General Assembly convenes Jan 11 for up to 40 legislative days, and Governor-elect Keisha Lance Bottoms and the other statewide officers are sworn in Jan 12.",
        "refs": [
-        17
+        15
        ],
        "new": false
       }
@@ -2245,141 +2321,141 @@
     },
     {
      "n": 2,
-     "outlet": "Yahoo Finance",
-     "title": "Trump won't sign chip export control bill, saying it 'does serious damage' to US-China relations (Dec 27)",
-     "url": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html",
-     "kind": "news"
-    },
-    {
-     "n": 3,
-     "outlet": "AP (via KSAT)",
-     "title": "Trump administration says the US and China have agreed to extend their trade truce for 6 months (Dec 23)",
-     "url": "https://www.ksat.com/news/politics/2026/12/23/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/",
-     "kind": "wire"
-    },
-    {
-     "n": 4,
      "outlet": "Washington Post (via Spokesman-Review)",
      "title": "Senate punts defense bill, passes college sports measure as it wraps up work (Dec 20)",
      "url": "https://www.spokesman.com/stories/2026/dec/20/senate-punts-defense-bill-passes-college-sports-me/",
      "kind": "news"
     },
     {
-     "n": 5,
+     "n": 3,
      "outlet": "Awful Announcing (via Yahoo Sports)",
      "title": "Donald Trump shakes up plans for Protect College Sports Act (Dec 28)",
      "url": "https://sports.yahoo.com/college-football/articles/donald-trump-shakes-plans-protect-010029404.html",
      "kind": "news"
     },
     {
-     "n": 6,
+     "n": 4,
      "outlet": "CyberScoop",
      "title": "Congress sends temporary six-month FISA Section 702 reauthorization to Trump (Dec 21)",
      "url": "https://cyberscoop.com/fisa-section-702-temporary-six-month-reauthorization-june-2027/",
      "kind": "news"
     },
     {
-     "n": 7,
+     "n": 5,
      "outlet": "PBS NewsHour (AP)",
      "title": "Congress votes to ban Chinese vehicles for at least 15 years. It's a boon for U.S. automakers",
      "url": "https://www.pbs.org/newshour/politics/congress-votes-to-ban-chinese-vehicles-for-at-least-15-years-its-a-boon-for-us-automakers",
      "kind": "wire"
     },
     {
-     "n": 8,
+     "n": 6,
      "outlet": "Newsweek",
      "title": "Trump reveals list of lame-duck legislative victories (Dec 23)",
      "url": "https://newsweek.com/trump-reveals-list-lame-duck-legislative-victories-12859914",
      "kind": "news"
     },
     {
-     "n": 9,
+     "n": 7,
      "outlet": "Office of Gov. Brian Kemp",
      "title": "Gov. Kemp Announces Extension of State Gas Tax Suspension (Nov 30)",
      "url": "https://gov.georgia.gov/press-releases/2026-11-30/gov-kemp-announces-extension-state-gas-tax-suspension",
      "kind": "primary"
     },
     {
-     "n": 10,
+     "n": 8,
      "outlet": "Georgia Department of Revenue",
      "title": "State Excise Tax on Motor Fuel Sales Effective: January 1, 2027",
      "url": "https://dor.georgia.gov/node/60011",
      "kind": "primary"
     },
     {
-     "n": 11,
+     "n": 9,
      "outlet": "Atlanta News First (via WTOC)",
      "title": "New Georgia laws taking effect Jan. 1, 2027: HOAs, ambulance bills and more (Dec 2)",
      "url": "https://www.wtoc.com/2026/12/02/new-georgia-laws-taking-effect-jan-1-2027-hoas-ambulance-bills-more/",
      "kind": "news"
     },
     {
-     "n": 12,
+     "n": 10,
      "outlet": "GovCon Wire",
      "title": "Trump Signs Stopgap Bill Funding Most Agencies Through March 19 (Dec 14)",
      "url": "https://www.govconwire.com/articles/trump-stopgap-funding-march-19-va-military-construction",
      "kind": "news"
     },
     {
-     "n": 13,
+     "n": 11,
      "outlet": "IRS",
      "title": "401(k) limit increases to $25,500 for 2027, IRA limit remains $7,500 (IR-2026-136)",
      "url": "https://irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
      "kind": "us_official"
     },
     {
-     "n": 14,
+     "n": 12,
      "outlet": "Roll Call",
      "title": "Dems plan 2027 war hearings as Republicans want 2026 NDAA vote (Dec 23)",
      "url": "https://rollcall.com/2026/12/23/dems-plan-2027-war-hearings-as-republicans-want-2026-ndaa-vote",
      "kind": "news"
     },
     {
-     "n": 15,
+     "n": 13,
      "outlet": "SCOTUSblog",
      "title": "A very significant week at SCOTUS (Dec 18)",
      "url": "https://www.scotusblog.com/2026/12/a-very-significant-week-at-scotus/",
      "kind": "independent"
     },
     {
-     "n": 16,
+     "n": 14,
      "outlet": "SCOTUSblog",
      "title": "The second half of the December sitting (Dec 11)",
      "url": "https://www.scotusblog.com/2026/12/the-second-half-of-the-december-sitting/",
      "kind": "independent"
     },
     {
-     "n": 17,
+     "n": 15,
      "outlet": "Georgia.gov",
      "title": "Georgia's 2027 State Government Transition",
      "url": "https://georgia.gov/node/34381",
      "kind": "primary"
     },
     {
-     "n": 18,
+     "n": 16,
      "outlet": "AP (via Butler Eagle)",
      "title": "A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law (Dec 23)",
      "url": "https://www.butlereagle.com/20261223/a-5-year-farm-bill-to-expand-ethanol-in-gasoline-and-delay-snap-changes-becomes-law/",
      "kind": "wire"
     },
     {
+     "n": 17,
+     "outlet": "ABC News",
+     "title": "Cuba strike live updates: Trump says danger to homeland was not remote or theoretical (updated Dec 28, 3:33 pm ET)",
+     "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514",
+     "kind": "news"
+    },
+    {
+     "n": 18,
+     "outlet": "Military.com",
+     "title": "US bombs Havana shipyard; Trump warns Cuba against retaliation (Dec 28)",
+     "url": "https://www.military.com/trump-orders-f-35-strike-on-havana-shipyard-warns-cuba-against-retaliation",
+     "kind": "news"
+    },
+    {
      "n": 19,
-     "outlet": "IRS (Federal Register public inspection)",
-     "title": "Final regulations, TD 10064: refunded portion of certain refundable credits treated as a federal public benefit (publication Dec 23)",
-     "url": "https://public-inspection.federalregister.gov/2026-26208.pdf",
-     "kind": "primary"
+     "outlet": "IJR News",
+     "title": "Trump signs veterans benefits expansion into law (Dec 28)",
+     "url": "https://ijr.com/discover/politics-2026-12-28-trump-signs-veterans-benefits-expansion-law-b6f09950",
+     "kind": "news"
     },
     {
      "n": 20,
-     "outlet": "The White House",
-     "title": "Fact Sheet: President Donald J. Trump Protects American Workers from the Corporate Offshoring of White-Collar Jobs (Dec 24)",
-     "url": "https://whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-american-workers-from-the-corporate-offshoring-of-white-collar-jobs",
-     "kind": "primary"
+     "outlet": "The American Legion (veterans group)",
+     "title": "President Trump signs MRS TCAVA into law (Dec 28)",
+     "url": "https://www.legion.org/information-center/news/commander/2026/december/president-trump-signs-mrs-tcava-into-law",
+     "kind": "analysis"
     }
    ]
   },
   "ukraine": {
-   "headline": "Ukraine's military intelligence chief warns Russia is preparing another massive strike of around 70 missiles on energy, water and transport before the New Year pause starts 23:01 Dec 30, after 197 drones overnight; on the ground ISW's Dec 27 assessment still shows no confirmed Russian advance and calls Russia's claim to Lyman unsupported, and DeepState has Ukraine out-gaining Russia over 7 and 30 days.",
+   "headline": "Zelensky ordered his ministers to press the US and Europe for more air defense after military intelligence warned of a roughly 70-missile Russian strike before the New Year pause starts 23:01 Dec 30; on the ground ISW's Dec 27 assessment still shows no confirmed Russian advance, and DeepState has Ukraine out-gaining Russia over 7 and 30 days.",
    "read_min": 4,
    "figures": [
     {
@@ -2449,19 +2525,19 @@
    ],
    "whats_new": [
     {
-     "text": "Military intelligence chief Ivashchenko: Russia is preparing another massive strike, around 70 missiles aimed mainly at energy, water and transport; Foreign Minister Sybiha says hundreds of drones may accompany it. No date given.",
+     "text": "Zelensky told his foreign and defense ministers, security council secretary and office to contact US and European officials for more air defense and aid, citing the intelligence warning of around 70 missiles.",
      "refs": [
-      14
+      16
      ]
     },
     {
-     "text": "The 7th Air Assault Corps reports Starshield satellite links disrupted twice in two days on the Huliaipole front, costing drones near targets; it suspects new Russian electronic warfare, unconfirmed.",
+     "text": "Zaporizhzhia officials say about half the region's apartment buildings and 30% of private homes in the city have been damaged by Russian attacks, more than 45% of it in 2026; Zelensky says electronic warfare and air defense there are the priority.",
      "refs": [
-      15
+      17
      ]
     },
     {
-     "text": "No new ISW assessment since Dec 27; front-line picture and DeepState figures unchanged since the morning update.",
+     "text": "No new ISW assessment since Dec 27 and no large Russian missile strike reported by Monday evening; DeepState figures unchanged.",
      "refs": [
       2,
       1
@@ -2521,13 +2597,14 @@
      "items": [
       {
        "lead": "Overnight: 197 drones, fires in Kyiv, 3 killed in Zaporizhzhia",
-       "text": "Ukraine's Air Force says Russia launched 197 drones from 6 pm Dec 27, 155 of them jet-powered, and claims 165 downed or jammed, with hits at 15 locations and debris at 14; no missiles were reported. In Kyiv drones partly destroyed a non-residential building in the Dnipro district and set fires on the upper floors of an empty high-rise and on a road in Darnytsia, with no casualties (State Emergency Service). Acting Zaporizhzhia governor Semikin says an overnight strike killed two women and a man.",
+       "text": "Ukraine's Air Force says Russia launched 197 drones from 6 pm Dec 27, 155 of them jet-powered, and claims 165 downed or jammed, with hits at 15 locations and debris at 14; no missiles were reported. In Kyiv drones partly destroyed a non-residential building in the Dnipro district and set fires on the upper floors of an empty high-rise and on a road in Darnytsia, with no casualties (State Emergency Service). Acting Zaporizhzhia governor Semikin says an overnight strike killed two women and a man; officials there say about half the region's apartment buildings and 30% of the city's private homes have now been damaged, more than 45% of the damage in 2026, and the city is short of utility crews and equipment.",
        "refs": [
         4,
         6,
-        7
+        7,
+        17
        ],
-       "new": false
+       "new": true
       },
       {
        "lead": "Starshield links disrupted on the Huliaipole front",
@@ -2535,7 +2612,7 @@
        "refs": [
         15
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Past day: at least 10 killed, 66 injured, power out in seven oblasts",
@@ -2586,10 +2663,11 @@
        "new": false
       },
       {
-       "lead": "Next pause Dec 30 to Jan 1; intelligence chief warns of a 70-missile strike first",
-       "text": "Per a Russian MoD order, the New Year pause runs from 23:01 Dec 30 to 23:01 Jan 1 Kyiv time, and the Orthodox Christmas pause at the same hours Jan 5 to 7; Kyiv had asked for one unbroken truce. On Dec 28 Ukraine's military intelligence chief Oleh Ivashchenko said Russia is preparing another massive strike of around 70 missiles, likely aimed mainly at energy, water supply and transport, and Foreign Minister Sybiha said hundreds of drones could come with it; neither gave a date. Peskov says the Christmas truce 'took place'; Ukraine's General Staff counted 7,383 Russian violations in 48 hours and Russia's MoD claims 5,924 Ukrainian ones, neither verified.",
+       "lead": "Next pause Dec 30 to Jan 1; Kyiv expects a 70-missile strike first and asks partners for air defense",
+       "text": "Per a Russian MoD order, the New Year pause runs from 23:01 Dec 30 to 23:01 Jan 1 Kyiv time, and the Orthodox Christmas pause at the same hours Jan 5 to 7; Kyiv had asked for one unbroken truce. On Dec 28 military intelligence chief Oleh Ivashchenko said Russia is preparing another massive strike of around 70 missiles, likely aimed mainly at energy, water supply and transport, and Foreign Minister Sybiha said hundreds of drones could come with it; neither gave a date. Zelensky then instructed his foreign and defense ministers, security council secretary Klymenko and his office to contact US and European counterparts for more air defense and aid. Peskov says the Christmas truce 'took place'; Ukraine's General Staff counted 7,383 Russian violations in 48 hours and Russia's MoD claims 5,924 Ukrainian ones, neither verified.",
        "refs": [
         14,
+        16,
         9
        ],
        "new": true
@@ -2640,7 +2718,7 @@
     }
    ],
    "map": {
-    "as_of": "per ISW Dec 27; DeepState Dec 28; Ukrainian officials Dec 28 midday",
+    "as_of": "per ISW Dec 27; DeepState Dec 28; Ukrainian officials Dec 28 evening",
     "hotspots": [
      {
       "name": "Lyman",
@@ -2686,10 +2764,11 @@
       "lon": 30.52,
       "level": 2,
       "type": "strike",
-      "note": "Overnight drones caused fires in the Dnipro and Darnytsia districts, no casualties. Ukraine's military intelligence warns of a strike of around 70 missiles on energy, water and transport before the Dec 30 pause.",
+      "note": "Overnight drones caused fires in the Dnipro and Darnytsia districts, no casualties. Military intelligence warns of a strike of around 70 missiles on energy, water and transport before the Dec 30 pause; Zelensky has asked partners for more air defense.",
       "refs": [
        6,
-       14
+       14,
+       16
       ],
       "new": true
      },
@@ -2699,12 +2778,12 @@
       "lon": 35.14,
       "level": 2,
       "type": "strike",
-      "note": "Overnight strike killed 3 (acting governor Semikin); 4 killed in the region over the past day. Russia's MoD claims hits on a gas distribution station and substations (unverified).",
+      "note": "Overnight strike killed 3 (acting governor Semikin); officials say about half the region's apartment buildings and 30% of the city's private homes are damaged, and Zelensky calls air defense and electronic warfare there the priority.",
       "refs": [
        7,
-       5
+       17
       ],
-      "new": false
+      "new": true
      },
      {
       "name": "Huliaipole",
@@ -2717,7 +2796,7 @@
        2,
        15
       ],
-      "new": true
+      "new": false
      },
      {
       "name": "Barvinkove",
@@ -2862,6 +2941,20 @@
      "outlet": "Kyiv Independent (citing 7th Air Assault Corps)",
      "title": "Ukraine reports Starshield disruptions on Zaporizhzhia front, Russian electronic warfare suspected (Dec 28)",
      "url": "https://kyivindependent.com/ukraine-reports-starshield-disruptions-on-zaporizhzhia-front-russian-electronic-warfare-suspected/",
+     "kind": "ua_official"
+    },
+    {
+     "n": 16,
+     "outlet": "UA.News (citing President Zelensky)",
+     "title": "Zelensky instructed officials to contact the US and Europe over the threat of a new Russian strike and the shortage of air defense (Dec 28)",
+     "url": "https://ua.news/en/war-vs-rf/zelenskii-doruchiv-zviazatisia-zi-ssha-ta-evropoiu-cherez-zagrozu-novogo-udaru-rf-i-nestachu-ppo",
+     "kind": "ua_official"
+    },
+    {
+     "n": 17,
+     "outlet": "UA.News (citing President Zelensky and Zaporizhzhia officials)",
+     "title": "Zelensky spoke about the current situation in Zaporizhzhia (Dec 28)",
+     "url": "https://ua.news/en/war-vs-rf/zelenskii-rozpoviv-pro-aktualnu-situatsiiu-v-zaporizhzhi",
      "kind": "ua_official"
     }
    ]
@@ -3137,13 +3230,13 @@
    ]
   },
   "concerts": {
-   "headline": "No new Atlanta-area dates for Muse, Last Dinosaurs or Marshmello in Monday morning's check; Starset at the Tabernacle on Apr 12 is the next notable show on the list, and Foo Fighters at Truist Park on May 24 remains the biggest rock date announced.",
+   "headline": "No new Atlanta-area dates for Muse, Last Dinosaurs or Marshmello in Monday evening's check; Starset at the Tabernacle on Apr 12 is the next notable show on the list, and Foo Fighters at Truist Park on May 24 remains the biggest rock date announced.",
    "read_min": 1,
    "figures": [
     {
      "label": "Watchlist alerts",
      "value": "0 new",
-     "change": "None for Muse, Last Dinosaurs or Marshmello (Dec 28)",
+     "change": "None for Muse, Last Dinosaurs or Marshmello (Dec 28 evening)",
      "ref": 10,
      "icon": "info",
      "accent": "neutral"
@@ -3337,13 +3430,13 @@
    ]
   },
   "dv": {
-   "headline": "NWS now forecasts a wet New Year's in Death Valley, a 90% chance of rain from Wednesday night Dec 30 through New Year's Day with significant accumulations possible and snow in the mountains; the park's road page is unchanged since Dec 17 and Lake Manly is still shallow and shrinking.",
+   "headline": "NWS Las Vegas put Death Valley under a Flood Watch from Wednesday afternoon Dec 30 through late Friday night, with 1 to 2 inches of rain expected widely and locally over 3, close to a normal year's total, enough to refill Lake Manly and possibly close roads again; the park's road page is still on its Dec 17 update.",
    "read_min": 3,
    "figures": [
     {
      "label": "Lake Manly",
      "value": "Present",
-     "change": "A few inches deep Dec 16; evaporating, no newer measurement",
+     "change": "A few inches deep Dec 16; Flood Watch Dec 30 to Jan 1 could refill it",
      "ref": 2,
      "icon": "drop",
      "accent": "primary"
@@ -3360,7 +3453,7 @@
      "label": "El Nino",
      "value": "Strong",
      "change": "Advisory; Dec Nino 3.4 +2.3 C; 80%+ strong through Jan-Mar",
-     "ref": 11,
+     "ref": 10,
      "icon": "globe",
      "accent": "secondary"
     },
@@ -3375,30 +3468,25 @@
    ],
    "whats_new": [
     {
-     "text": "Storm upgraded: NWS's Dec 26 forecast, the newest retrieved, raises rain chances to 90% from Wednesday night Dec 30 through New Year's Day, with significant accumulations possible and snow in the mountains, but no amounts and no watches.",
+     "text": "Flood Watch issued Dec 28, 10:44 am PST, for Death Valley National Park, Wednesday afternoon through late Friday night: widespread 1 to 2 inches, locally over 3, prolonged moderate to at times heavy rain, low-water crossings may flood.",
      "refs": [
-      3
-     ]
-    },
-    {
-     "text": "FOX Weather (Dec 26): at least six more atmospheric rivers through the new year, with a Level 3 of 4 flash flood risk for coastal California Wednesday.",
-     "refs": [
+      16,
       15
      ]
     },
     {
-     "text": "No road change: the park's road page, in a copy retrieved Dec 28, still carries its Dec 17, 5:05 pm PT update.",
+     "text": "No road change: the park's road page still carries its Dec 17, 5:05 pm PT update.",
      "refs": [
       1
      ]
     }
    ],
    "context": {
-    "text": "A Dec 1-2 storm dropped a record 1.73 inches at Furnace Creek, about 80% of a normal year, and refilled Lake Manly a few inches deep. The park's road closures have stood since its Dec 17 update while the lake slowly evaporated through a dry stretch. Over the past four days the park forecast has gone from 50 to 70% shower chances to 90% with significant accumulations possible for Dec 30 to Jan 1, the first storm since early December that could top up the lake or close roads again.",
+    "text": "A Dec 1-2 storm dropped a record 1.73 inches at Furnace Creek, about 80% of a normal year, and refilled Lake Manly a few inches deep. The park's road closures have stood since its Dec 17 update while the lake slowly evaporated through a dry stretch. Over the past four days the outlook for Dec 30 to Jan 1 went from 50 to 70% shower chances to 90%, and on Dec 28 to a Flood Watch with 1 to 2 inches possible, the first storm since early December that could top up the lake or close roads again.",
     "refs": [
-     13,
+     12,
      1,
-     3
+     16
     ]
    },
    "sections": [
@@ -3416,17 +3504,19 @@
       },
       {
        "lead": "Roads still on the Dec 17 update",
-       "text": "The park's road page, in a copy retrieved Dec 28, still carries its Dec 17, 5:05 pm PT update, with three paved closures: Artist's Drive, Badwater Road from Badwater to Shoshone, and Bonnie Clare Road and Scotty's Castle, which has no reopening date. Park officials told local TV on Dec 17 that North Highway to the Grapevine area, Dante's View, Emigrant Canyon, Mosaic, Grotto Canyon, Mustard Canyon and Salt Creek roads had reopened, with debris and soft shoulders still throughout the park. Titus Canyon's one-way section and five other canyon and mountain dirt roads stay closed, with caution on all dirt roads; the Dec 30 to Jan 1 storm could change this, so confirm before driving.",
+       "text": "The park's road page still carries its Dec 17, 5:05 pm PT update, with three paved closures: Artist's Drive, Badwater Road from Badwater to Shoshone, and Bonnie Clare Road and Scotty's Castle, which has no reopening date. Park officials told local TV on Dec 17 that North Highway to the Grapevine area, Dante's View, Emigrant Canyon, Mosaic, Grotto Canyon, Mustard Canyon and Salt Creek roads had reopened, with debris and soft shoulders still throughout the park. Titus Canyon's one-way section and five other canyon and mountain dirt roads stay closed, with caution on all dirt roads; with a Flood Watch out for Dec 30 to Jan 1, confirm before driving.",
        "refs": [
         1,
-        12
+        11
        ],
        "new": false
       },
       {
-       "lead": "Wet New Year's: 90% rain chance Dec 30 to Jan 1",
-       "text": "NWS Las Vegas's Dec 26, 3 pm forecast, the newest retrieved, has today mostly sunny near 63 at Furnace Creek with south winds gusting near 30 mph tonight, and Tuesday mostly sunny near 64 before turning breezy and cloudy Tuesday night. Wednesday Dec 30 is windy with a 50% chance of showers, then Wednesday night through Thursday night is windy with showers (90%) and significant accumulations possible, and New Year's Day brings rain and snow showers (90%), again with significant accumulations possible, Furnace Creek near 64 and the mountains 39 to 42. Chances drop to 50% Friday night and 30% Saturday Jan 2; the forecast gives no amounts and lists no watches or warnings.",
+       "lead": "Flood Watch Dec 30 to Jan 1: 1 to 2 inches, locally over 3",
+       "text": "NWS Las Vegas issued a Flood Watch at 10:44 am PST Dec 28 for Death Valley National Park, running from Wednesday afternoon Dec 30 through late Friday night Jan 1: a strong system brings prolonged moderate to at times heavy rain, with widespread totals of 1 to 2 inches and locally over 3, and creeks, low-lying areas and low-water crossings may flood. The park forecast (Dec 26, the newest retrieved) has Tuesday mostly sunny near 64 at Furnace Creek, then windy with 90% shower chances Wednesday night through New Year's Day, rain and snow showers on Jan 1 with mountain highs of 39 to 42, and chances easing to 50% Friday night and 30% Saturday. Roads could close on short notice.",
        "refs": [
+        16,
+        15,
         3
        ],
        "new": true
@@ -3445,12 +3535,12 @@
      "heading": "Rare events watch",
      "items": [
       {
-       "lead": "Lake Manly could get a top-up",
-       "text": "It forms only after big storms and then evaporates over weeks to months; the previous lake lasted from November 2025 into January 2026, and a park ranger told WBUR on Dec 21 that this one is gradually evaporating. NWS now forecasts significant accumulations possible Dec 30 to Jan 1, the first real rain threat since the lake formed; an inch-plus storm would deepen and spread it again, but no forecast gives amounts yet.",
+       "lead": "Lake Manly likely to get a top-up",
+       "text": "It forms only after big storms and then evaporates over weeks to months; the previous lake lasted from November 2025 into January 2026, and a park ranger told WBUR on Dec 21 that this one is gradually evaporating. The Flood Watch for Dec 30 to Jan 1 calls for 1 to 2 inches widely and locally over 3; the Dec 1-2 storm's 1.73 inches at Furnace Creek is what refilled the lake, so a storm in that range would deepen and spread it ahead of your Jan 21-29 trip, though amounts at Badwater are not forecast separately.",
        "refs": [
-        10,
-        14,
-        3
+        13,
+        16,
+        12
        ],
        "new": true
       },
@@ -3460,7 +3550,7 @@
        "refs": [
         3
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Wildflowers in spring 2027",
@@ -3489,7 +3579,7 @@
        "lead": "NOAA leans January to March wet",
        "text": "NOAA's Dec 17 seasonal outlook says above-normal precipitation is very likely from California into much of the Southwest for January to March, with temperatures leaning slightly below normal in parts of the Southwest, and puts the chance of the El Nino staying strong or very strong through that season above 80%. That tilts the odds toward another lake-filling storm and a good bloom, but the outlook gives odds for the season, not a storm date.",
        "refs": [
-        11
+        10
        ],
        "new": false
       },
@@ -3497,10 +3587,10 @@
        "lead": "Atmospheric river train through New Year's",
        "text": "FOX Weather reported Dec 26 that at least six more atmospheric rivers could bring daily rain and mountain snow to the West Coast through the start of the new year, with the largest storm arriving Tuesday into Wednesday, a NOAA Level 3 of 4 flash flood risk for coastal California on Wednesday, and 5 to 8 inches possible in coastal ranges and Sierra foothills through Thursday. Nothing gives desert amounts; an inch-plus in the park would refill Lake Manly and help a bloom, but could close roads again before your Jan 21-29 trip.",
        "refs": [
-        15,
+        14,
         3
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -3629,44 +3719,51 @@
     },
     {
      "n": 10,
-     "outlet": "FOX5 Las Vegas",
-     "title": "Death Valley's Lake Manly returns as Badwater Road reopens (Dec 9)",
-     "url": "https://www.fox5vegas.com/2026/12/09/death-valleys-lake-manly-returns-badwater-road-reopens/",
-     "kind": "news"
-    },
-    {
-     "n": 11,
      "outlet": "NOAA Climate Prediction Center",
      "title": "Prognostic discussion for long-lead seasonal outlooks (FXUS05), issued Dec 17, 2026",
      "url": "https://www.atmos.albany.edu/gopher-local/national/FXUS05",
      "kind": "primary"
     },
     {
-     "n": 12,
+     "n": 11,
      "outlet": "FOX5 Las Vegas",
      "title": "Death Valley reopens multiple roads and campgrounds after flooding (Dec 17)",
      "url": "https://www.fox5vegas.com/2026/12/18/death-valley-reopens-multiple-road-campgrounds-after-flooding/",
      "kind": "news"
     },
     {
-     "n": 13,
+     "n": 12,
      "outlet": "National Park Service",
      "title": "December 2026 Flooding",
      "url": "https://www.nps.gov/deva/learn/nature/december-2026-flooding.htm",
      "kind": "primary"
     },
     {
-     "n": 14,
+     "n": 13,
      "outlet": "WBUR Here & Now",
      "title": "Death Valley's Lake Manly shimmers to life after torrential rains (Dec 21)",
      "url": "https://www.wbur.org/hereandnow/2026/12/21/death-valley-lake",
      "kind": "news"
     },
     {
-     "n": 15,
+     "n": 14,
      "outlet": "FOX Weather",
      "title": "Atmospheric rivers and King Tides deliver punishing one-two punch to West Coast heading into 2027 (updated Dec 26)",
      "url": "https://www.foxweather.com/weather-news/relentless-atmospheric-rivers-king-tides-target-west-coast-2027",
+     "kind": "news"
+    },
+    {
+     "n": 15,
+     "outlet": "The Weather Network (NWS Las Vegas Flood Watch)",
+     "title": "Active alerts: Death Valley National Park, Flood Watch issued 11:44 am Dec 28",
+     "url": "https://www.theweathernetwork.com/en/alerts/us/w_wwuscaz522",
+     "kind": "news"
+    },
+    {
+     "n": 16,
+     "outlet": "GovOneStop (NWS alert text)",
+     "title": "California Flood Watch, NWS Las Vegas, issued Dec 28, 2026, 10:44 am PST",
+     "url": "https://govonestop.com/nws/california-severe-flood-watch-effective-12282026-1044",
      "kind": "news"
     }
    ],
@@ -3896,7 +3993,7 @@
    }
   },
   "sports": {
-   "headline": "Arsenal lead the Premier League by four after Sunday's 1-1 draw at Crystal Palace while Manchester United climbed off the bottom, and the College Football Playoff quarterfinals start Wednesday with Utah-Miami before Georgia hosts BYU in the Peach Bowl on New Year's Day.",
+   "headline": "Army ran for 341 yards in a 34-18 Military Bowl win over Virginia Tech, Arsenal lead the Premier League by four with Manchester City at Everton Tuesday, and the College Football Playoff quarterfinals start Wednesday with Utah-Miami before Georgia hosts BYU in the Peach Bowl on New Year's Day.",
    "read_min": 3,
    "figures": [
     {
@@ -3926,7 +4023,7 @@
     {
      "label": "Next Arsenal match",
      "value": "Dec 30",
-     "change": "at Fulham, 2:30 pm ET; City at Everton Dec 29",
+     "change": "at Fulham, 2:30 pm ET; City at Everton Dec 29, 3:15 pm ET",
      "ref": 11,
      "icon": "calendar",
      "accent": "neutral"
@@ -3934,22 +4031,9 @@
    ],
    "whats_new": [
     {
-     "text": "Manchester United beat Nottingham Forest 2-0 to leave the bottom three, and Joao Pedro scored a hat trick in Chelsea's 3-1 win at Coventry.",
+     "text": "Army 34, Virginia Tech 18 in the Military Bowl: 341 rushing yards in a nor'easter downpour, Army's fourth straight bowl win.",
      "refs": [
-      10
-     ]
-    },
-    {
-     "text": "Late Dec 26 bowls now confirmed: UCF 24, Minnesota 3 in the Cactus Bowl, ending Minnesota's nine-game bowl winning streak; Marshall 41, Central Michigan 24 in the 68 Ventures Bowl.",
-     "refs": [
-      3,
-      4
-     ]
-    },
-    {
-     "text": "Bowls resume today with the Military Bowl (Army vs Virginia Tech, 2 pm ET) and the Holiday Bowl (Duke vs Arizona, 5 pm ET).",
-     "refs": [
-      2
+      19
      ]
     }
    ],
@@ -3966,13 +4050,21 @@
      "heading": "College football",
      "items": [
       {
+       "lead": "Army runs over Virginia Tech in the rain",
+       "text": "Army beat Virginia Tech 34-18 in the Military Bowl in Annapolis, rushing for 341 yards and throwing just five passes in a driving nor'easter rain; Bryson Luter ran for 127 yards and two touchdowns and quarterback Cale Hellums scored twice and threw a touchdown pass. Army finish 8-5 with a fourth straight bowl win; Virginia Tech end 6-7 on a five-game losing streak.",
+       "refs": [
+        19
+       ],
+       "new": true
+      },
+      {
        "lead": "UCF end Minnesota's bowl streak; Marshall pull away",
        "text": "UCF beat Minnesota 24-3 in the Cactus Bowl, ending a nine-game Gophers bowl winning streak that ESPN calls the second-longest in FBS history; Minnesota, down to a first-time starting quarterback after portal departures, managed 184 yards and a Cactus Bowl record 56-yard field goal. Scott Frost's UCF finish 7-6. Marshall beat Central Michigan 41-24 in the 68 Ventures Bowl behind running back TJ Lester.",
        "refs": [
         3,
         4
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Northwestern, JMU and Illinois win; Belichick's UNC finish 6-7",
@@ -4005,7 +4097,7 @@
         10,
         9
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -4014,11 +4106,11 @@
      "items": [
       {
        "lead": "Bowls this week",
-       "text": "Today: Military (Army vs Virginia Tech, 2 pm) and Holiday (Duke vs Arizona, 5 pm). Tue Dec 29: Birmingham (East Carolina vs South Carolina, 2 pm), Pop-Tarts (Oklahoma State vs Clemson, 5:30 pm), Alamo (Houston vs Oregon, 9 pm). Wed Dec 30: Gator (Louisville vs Auburn, 11:30 am), Music City (Penn State vs Kentucky, 3 pm). Thu Dec 31: ReliaQuest (Florida vs Nebraska, noon), Sun (SMU vs UCLA, 2 pm), Las Vegas (USC vs Ole Miss, 3:45 pm), Texas (Baylor vs Missouri, 7:30 pm). All ET.",
+       "text": "Tue Dec 29: Birmingham (East Carolina vs South Carolina, 2 pm), Pop-Tarts (Oklahoma State vs Clemson, 5:30 pm), Alamo (Houston vs Oregon, 9 pm). Wed Dec 30: Gator (Louisville vs Auburn, 11:30 am), Music City (Penn State vs Kentucky, 3 pm). Thu Dec 31: ReliaQuest (Florida vs Nebraska, noon), Sun (SMU vs UCLA, 2 pm), Las Vegas (USC vs Ole Miss, 3:45 pm), Texas (Baylor vs Missouri, 7:30 pm). All ET. The Holiday Bowl, Duke vs No. 14 Arizona, was in progress at publication.",
        "refs": [
         2
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "CFP quarterfinals, Georgia hosts BYU",
@@ -4030,11 +4122,12 @@
       },
       {
        "lead": "Premier League midweek",
-       "text": "Tue Dec 29: Everton vs Manchester City, 2:30 pm ET. Wed Dec 30: Fulham vs Arsenal, 2:30 pm, and Aston Villa vs Liverpool, 3:15 pm. Manchester City vs Arsenal, the title race's marquee date, is Sun Jan 31 at 11:30 am ET.",
+       "text": "Tue Dec 29: Everton vs Manchester City, 3:15 pm ET (8:15 pm UK), with Tottenham vs Brighton earlier. Wed Dec 30: Fulham vs Arsenal, 2:30 pm, and Aston Villa vs Liverpool, 3:15 pm. Manchester City vs Arsenal, the title race's marquee date, is Sun Jan 31 at 11:30 am ET.",
        "refs": [
+        20,
         11
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Further out",
@@ -4177,6 +4270,20 @@
      "title": "No. 25 New Mexico beats Liberty 34-20 in Frisco Bowl for school-record 12th victory (Dec 23)",
      "url": "https://www.wral.com/news/ap/f5bab-no-25-new-mexico-beats-liberty-34-20-in-frisco-bowl-for-school-record-12th-victory/",
      "kind": "wire"
+    },
+    {
+     "n": 19,
+     "outlet": "theScore (AP)",
+     "title": "Army's ground game leads Black Knights to 34-18 win over Virginia Tech in Military Bowl (Dec 28)",
+     "url": "https://www.thescore.com/ncaaf/news/3694886/armys-ground-game-leads-black-knights-to-34-18-win-over-virginia-tech-in-military-bowl",
+     "kind": "wire"
+    },
+    {
+     "n": 20,
+     "outlet": "Football Web Pages",
+     "title": "Premier League fixtures, 29 December 2026",
+     "url": "https://www.footballwebpages.co.uk/premier-league/20261229",
+     "kind": "news"
     }
    ]
   },
@@ -4219,13 +4326,7 @@
    ],
    "whats_new": [
     {
-     "text": "Serie A's first round of 2027 is set for Jan 2-3: Fiorentina vs Lazio Sat 9 am ET, Monza vs Milan Sat 2:45 pm, Inter vs Sassuolo Sun 6:30 am, Bologna vs Juventus Sun 2:45 pm.",
-     "refs": [
-      2
-     ]
-    },
-    {
-     "text": "No Atlanta United signing, FIGC decision or Ukrainian football news found since the last update; the Catanzaro line was dropped as stale.",
+     "text": "No Atlanta United signing, Serie A, FIGC or Ukrainian football news found since the morning update.",
      "refs": []
     }
    ],
@@ -4263,7 +4364,7 @@
         2,
         3
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -4291,7 +4392,7 @@
         3,
         5
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Further out",
@@ -4440,24 +4541,8 @@
    ],
    "whats_new": [
     {
-     "text": "Rock Lobsters lost 2-0 at Pensacola Saturday, then won 5-1 Sunday with a Logan Calder hat trick and 49 saves from Sebastian Woods.",
-     "refs": [
-      5,
-      6
-     ]
-    },
-    {
-     "text": "Toronto fired Jim Hiller after 40 games and a seven-game losing streak; Gerard Gallant is interim coach.",
-     "refs": [
-      13
-     ]
-    },
-    {
-     "text": "Edmonton beat Columbus 4-3 in overtime on McDavid's power-play goal to retake the NHL points lead.",
-     "refs": [
-      13,
-      14
-     ]
+     "text": "No change since the morning update: Gladiators and Rock Lobsters idle Monday, and no NHL statement on Atlanta expansion.",
+     "refs": []
     }
    ],
    "context": {
@@ -4495,7 +4580,7 @@
         5,
         7
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -4532,7 +4617,7 @@
         13,
         15
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Edmonton back on top; Predators third in the Central",
@@ -4541,7 +4626,7 @@
         13,
         14
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -4684,7 +4769,7 @@
    ]
   },
   "dolphins": {
-   "headline": "Miami is 1-14 after Sunday's 22-20 loss to the Chargers and locks up the No. 1 pick in the 2027 draft with one more loss in its last two games, starting at home against AFC East champion Buffalo on Sunday, Jan 3, at 1 pm ET.",
+   "headline": "Miami is 1-14 and one loss from the No. 1 pick in the 2027 draft; Jeff Hafley said Monday that Malik Willis needs core and groin surgery and may not play again this season, while rookie Jacob Rodriguez could play both remaining games, starting with Buffalo on Sunday, Jan 3, at 1 pm ET.",
    "read_min": 2,
    "figures": [
     {
@@ -4722,8 +4807,16 @@
    ],
    "whats_new": [
     {
-     "text": "No change since the morning update: no injury updates yet on Rodriguez, Burns, Simpson or Kingston and no roster moves reported.",
-     "refs": []
+     "text": "Hafley: Willis needs surgery for a core and groin injury, the same problem that cost him five games; the team has not decided whether he plays against Buffalo or New England.",
+     "refs": [
+      16
+     ]
+    },
+    {
+     "text": "Hafley: Rodriguez, hurt Sunday, could play both remaining games as long as it does not risk making the injury worse.",
+     "refs": [
+      16
+     ]
     }
    ],
    "context": {
@@ -4763,12 +4856,13 @@
        "new": false
       },
       {
-       "lead": "Rodriguez and three others hurt",
-       "text": "Rookie linebacker Jacob Rodriguez hurt a quad and spent most of the second half on the sideline, safety Major Burns was ruled out with a concussion, and cornerback Jaylin Simpson and lineman Jarrett Kingston, starting at right guard for the injured Jonah Savaiinaea, hurt knees. No updates have been reported since the game.",
+       "lead": "Willis needs surgery; Rodriguez could play",
+       "text": "Hafley said Monday that Malik Willis needs surgery to repair a core and groin injury, the problem that cost him five games earlier, that it worsened after Sunday, when he did not run once, and that the team has not decided whether he plays in either of the last two games; rookie Kyle McCord is the backup. Rookie linebacker Jacob Rodriguez, who missed much of Sunday's second half with a leg injury, could play both games if doing so does not risk worsening it. Safety Major Burns (concussion), cornerback Jaylin Simpson and lineman Jarrett Kingston (knees) were also hurt Sunday, with no updates reported.",
        "refs": [
+        16,
         11
        ],
-       "new": false
+       "new": true
       }
      ]
     },
@@ -4801,10 +4895,10 @@
      "items": [
       {
        "lead": "Rodriguez chasing Zach Thomas",
-       "text": "Jacob Rodriguez had 136 tackles entering Sunday; the Dolphins rookie record is Zach Thomas's 154 from 1996, and his quad injury puts the chase in doubt.",
+       "text": "Jacob Rodriguez had 136 tackles entering Sunday; the Dolphins rookie record is Zach Thomas's 154 from 1996, and Hafley says he could play both remaining games if his leg allows.",
        "refs": [
         7,
-        11
+        16
        ],
        "new": false
       },
@@ -4925,15 +5019,23 @@
      "title": "2026 Miami Dolphins season: schedule",
      "url": "https://en.wikipedia.org/wiki/2026_Miami_Dolphins_season",
      "kind": "news"
+    },
+    {
+     "n": 16,
+     "outlet": "Yardbarker",
+     "title": "Dolphins Haven't Decided If Malik Willis Plays Again This Season (Dec 28)",
+     "url": "https://yardbarker.com/nfl/articles/dolphins_havent_decided_if_malik_willis_plays_again_this_season/s1_17810_44770502",
+     "kind": "news"
     }
    ],
    "roster": {
     "title": "Who's who: starters and key backups",
-    "as_of": "ESPN depth chart, Dec 14; Dec 27 game vs the Chargers (AP recap and box score); no roster moves reported since",
+    "as_of": "ESPN depth chart, Dec 14; Dec 27 game vs the Chargers (AP recap and box score); Hafley injury update Dec 28",
     "refs": [
      3,
      11,
-     10
+     10,
+     16
     ],
     "note": "Starters on each side of the ball plus the quarterbacks. Notes reflect Sunday's loss to the Chargers.",
     "groups": [
@@ -4943,10 +5045,11 @@
        {
         "pos": "QB1",
         "name": "Malik Willis",
-        "note": "Starter; 17 of 30, 233 yards, 2 interceptions vs Chargers",
+        "note": "Starter; needs core and groin surgery, may not play again this season (Hafley, Dec 28)",
         "refs": [
-         10
-        ]
+         16
+        ],
+        "status": "q"
        },
        {
         "pos": "QB2",
@@ -5092,11 +5195,12 @@
        {
         "pos": "LB",
         "name": "Jacob Rodriguez",
-        "note": "Rookie; 136 tackles before Dec 27, then a quad injury vs Chargers",
+        "note": "Rookie; 136 tackles before Dec 27, leg injury vs Chargers; could play both remaining games (Hafley)",
         "refs": [
          7,
-         11
-        ]
+         16
+        ],
+        "status": "q"
        },
        {
         "pos": "LB",
@@ -5544,7 +5648,7 @@
    }
   },
   "hawks": {
-   "headline": "The Hawks are 18-13 and fifth in the East after Sunday's 132-96 loss at San Antonio, half a game behind Detroit, which beat Portland Sunday night, though Atlanta holds the tiebreaker; they host Chicago Tuesday at 7 pm ET with no word yet on Jalen Johnson's ankle.",
+   "headline": "The Hawks (18-13, fifth in the East, half a game behind Detroit with the tiebreaker) host Chicago Tuesday at 7 pm ET without Jalen Johnson, whom the team now says will miss another 7 to 10 days with his sprained left ankle.",
    "read_min": 2,
    "figures": [
     {
@@ -5574,7 +5678,7 @@
     {
      "label": "Next game",
      "value": "vs Chicago",
-     "change": "Tue Dec 29, 7:00 pm ET, State Farm Arena",
+     "change": "Tue Dec 29, 7:00 pm ET, State Farm Arena; Johnson out",
      "ref": 11,
      "icon": "calendar",
      "accent": "primary"
@@ -5582,21 +5686,9 @@
    ],
    "whats_new": [
     {
-     "text": "Detroit beat Portland 104-97 Sunday night to go 19-13, half a game ahead of Atlanta, so the Hawks slip to fifth; Atlanta still holds the tiebreaker.",
+     "text": "Team update: Jalen Johnson is out 7 to 10 more days with the left ankle sprain, ruled out vs Chicago Tuesday, and has progressed to on-court work; Aaron Wiggins (Achilles tendinitis) will be reevaluated on a similar timeline.",
      "refs": [
-      16
-     ]
-    },
-    {
-     "text": "Miami lost 129-123 at Charlotte Sunday, so Atlanta is 1.5 games behind the Heat in the Southeast.",
-     "refs": [
-      17
-     ]
-    },
-    {
-     "text": "Still no reevaluation result announced for Jalen Johnson before Tuesday vs Chicago.",
-     "refs": [
-      13
+      18
      ]
     }
    ],
@@ -5620,7 +5712,7 @@
         17,
         3
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -5637,14 +5729,14 @@
        "new": false
       },
       {
-       "lead": "Same injury list",
-       "text": "Johnson (left ankle, hurt Dec 12 at Portland), McCollum (left calf), Wiggins (Achilles), Gueye (foot) and Newell (toe) were out again at San Antonio, and Veesaar is out for the season with a torn ACL. ESPN's injury listing as of Dec 26 put Dec 29 as an estimated return for Johnson and McCollum, but the team has announced nothing.",
+       "lead": "Johnson out 7 to 10 more days",
+       "text": "The Hawks said Monday that Jalen Johnson, who sprained his left ankle Dec 12 at Portland and has missed seven games, will miss another 7 to 10 days and is out Tuesday against Chicago; he has progressed to on-court activities. Aaron Wiggins (Achilles tendinitis) will be reevaluated on a similar timeline. McCollum (left calf), Gueye (foot) and Newell (toe) were out again at San Antonio, and Veesaar is out for the season with a torn ACL.",
        "refs": [
+        18,
         2,
-        4,
         13
        ],
-       "new": false
+       "new": true
       },
       {
        "lead": "Before that: Hornets 111, Hawks 107",
@@ -5661,12 +5753,12 @@
      "items": [
       {
        "lead": "Johnson's ankle",
-       "text": "Johnson, a first-time All-Star and All-NBA pick last season, was averaging 20.5 points, 9.3 rebounds and 6.4 assists when he hurt the ankle, his third injury to it this season. Atlanta is 3-4 without him, and his reevaluation is the injury news that matters most.",
+       "text": "Johnson, a first-time All-Star and All-NBA pick last season, is averaging about 20 points, 9 rebounds and 6 assists, and this sprain is his third injury to the ankle this season. Atlanta is 3-4 without him, and the new 7-to-10-day timeline runs from Jan 4 to Jan 7, which covers the Jan 4-5 back-to-back at Philadelphia and Charlotte.",
        "refs": [
-        6,
+        18,
         15
        ],
-       "new": false
+       "new": true
       },
       {
        "lead": "Catching Detroit",
@@ -5675,7 +5767,7 @@
         9,
         16
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Next up: three straight home games",
@@ -5821,15 +5913,22 @@
      "title": "NBA December 27 recap: all finals (Dec 28)",
      "url": "https://respectmyregion.com/nba-december-27-2026-recap/",
      "kind": "news"
+    },
+    {
+     "n": 18,
+     "outlet": "Basketnews (citing Hawks update)",
+     "title": "Hawks reveal injury news on Jalen Johnson (Dec 28)",
+     "url": "https://basketnews.com/news-262040-hawks-reveal-awful-injury-news-on-jalen-johnson.html",
+     "kind": "news"
     }
    ],
    "roster": {
     "title": "Who's who: starters and rotation",
-    "as_of": "ESPN depth chart; injuries per the Dec 27 Spurs game report and ESPN injury page",
+    "as_of": "ESPN depth chart; injuries per the Dec 27 Spurs game report and the Dec 28 team update",
     "refs": [
      12,
      2,
-     13
+     18
     ],
     "note": "The usual starting five, then the bench players who get minutes. Coach: Quin Snyder.",
     "groups": [
@@ -5866,11 +5965,11 @@
        {
         "pos": "PF",
         "name": "Jalen Johnson",
-        "note": "The best player: All-Star and All-NBA last season; 20.5 pts, 9.3 reb, 6.4 ast; left ankle sprain Dec 12, missed a seventh straight game at San Antonio, reevaluation result not announced",
+        "note": "The best player: All-Star and All-NBA last season; left ankle sprain Dec 12, out 7 to 10 more days per Dec 28 team update",
         "status": "out",
         "refs": [
          6,
-         2
+         18
         ]
        },
        {
@@ -5934,10 +6033,11 @@
        {
         "pos": "G",
         "name": "Aaron Wiggins",
-        "note": "Bench scorer; left Achilles tendinitis, out since Dec 17, out again at San Antonio",
+        "note": "Bench scorer; left Achilles tendinitis, reevaluation in 7 to 10 days (Dec 28)",
         "status": "out",
         "refs": [
-         2
+         2,
+         18
         ]
        },
        {

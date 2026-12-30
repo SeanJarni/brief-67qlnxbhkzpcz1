@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-30T06:40:31-05:00",
- "run": "Morning",
+ "updated": "2026-12-30T12:40:28-05:00",
+ "run": "Midday",
  "tabs": {
   "top": {
-   "headline": "Russia fired 55 missiles and 350 drones at Ukraine's power grid hours before tonight's New Year pause, the Houthis took the Gulf war to Saudi Red Sea energy sites, and Treasuries sit near 5.08% before the 2 pm FOMC minutes with a January hike 85% priced.",
+   "headline": "Putin called Trump and the Kremlin says new US-brokered talks will be held in Abu Dhabi in January, after Russia's pre-pause barrage on Ukraine's grid; oil fell 2.5% on a surprise US crude build, and Treasuries sit near 5.07% before the 2 pm FOMC minutes.",
    "read_min": 4,
    "figures": [
     {
      "label": "UST 10y",
-     "value": "5.079%",
-     "change": "+1 bp early Wed; 5.07% Tue close",
-     "ref": 7,
+     "value": "5.066%",
+     "change": "10:02 am ET, about flat; 5.105% Tue high",
+     "ref": 19,
      "icon": "trend_up",
      "accent": "alert"
     },
@@ -18,31 +18,31 @@
      "label": "Jan Fed hike odds",
      "value": "~85%",
      "change": "CME FedWatch; minutes Wed 2 pm",
-     "ref": 7,
+     "ref": 6,
      "icon": "info",
      "accent": "alert"
     },
     {
      "label": "Brent",
-     "value": "$88.15",
-     "change": "-1.4%, 0720 GMT Wed",
-     "ref": 9,
+     "value": "$87.12",
+     "change": "-2.5% after EIA crude build",
+     "ref": 17,
      "icon": "trend_down",
      "accent": "down"
     },
     {
      "label": "S&P 500",
-     "value": "7,393.40",
-     "change": "-0.34% Tue close",
-     "ref": 10,
+     "value": "about flat",
+     "change": "SPY -0.05% at 10:03 am; 7,393.40 Tue close",
+     "ref": 19,
      "icon": "chart",
-     "accent": "down"
+     "accent": "neutral"
     },
     {
      "label": "US HY OAS",
      "value": "352 bp",
      "change": "-1 bp, Dec 28 (latest print)",
-     "ref": 11,
+     "ref": 8,
      "icon": "chart",
      "accent": "neutral"
     },
@@ -50,60 +50,60 @@
      "label": "USDJPY",
      "value": "162.36",
      "change": "early Wed; intervention watch",
-     "ref": 13,
+     "ref": 10,
      "icon": "globe",
      "accent": "alert"
     },
     {
      "label": "Ukraine pause",
      "value": "11 pm Kyiv tonight",
-     "change": "48 hours; 1,400 POWs swapped Dec 30-31",
-     "ref": 1,
+     "change": "48 hours; 350-for-350 POW swap done Dec 30, more Dec 31",
+     "ref": 15,
      "icon": "calendar",
      "accent": "neutral"
     }
    ],
    "whats_new": [
     {
-     "text": "Russia launched 15 ballistic and 40 cruise missiles and 350 drones overnight, per Ukraine's Air Force; Zelensky says about 420,000 families lost power.",
+     "text": "Putin and Trump spoke for 40 minutes; the Kremlin says the US is preparing a new round of talks in Abu Dhabi in January. 350 POWs from each side came home Wednesday, and a 500-for-500 stage is tentatively set for about Jan 7.",
      "refs": [
-      1,
-      2
+      15,
+      16
      ]
     },
     {
-     "text": "The Houthis claimed attacks on Saudi energy sites in Najran, Jazan and near Yanbu, and UKMTO says a tanker was hit at the Jazan refinery.",
+     "text": "EIA: crude stocks +5.0 million barrels vs a 2.1 million draw expected; Brent -2.5% to 87.12 dollars.",
      "refs": [
-      3,
-      4
+      17
      ]
     },
     {
-     "text": "A State Department official says Cuba has set no exit deadline for US diplomats; the NYT reports Rubio threatened more military action without progress toward a deal.",
+     "text": "Chicago PMI fell to 53.9 from 57.4, below the 56 expected; the 10y was 5.066% at 10 am.",
      "refs": [
-      5
+      21,
+      19
      ]
     },
     {
-     "text": "A federal judge said Trump's paid early access to Truth Social posts for Wall Street firms likely violates the Constitution; no order yet.",
+     "text": "Alphabet disclosed theft of code from two Gemini 4 models in an 8-K; cyber stocks rose again. Replaced the stocks-and-credit item.",
      "refs": [
-      15
+      18,
+      19
      ]
     },
     {
-     "text": "Oil fell over 1% on an 8.5 million barrel API crude build; the 10y was 5.0785% early Wednesday.",
+     "text": "Iran's navy and Guards claim five more tankers hit near Hormuz, unverified.",
      "refs": [
-      9,
-      7
+      20
      ]
     }
    ],
    "context": {
     "text": "For a week the 10y sat between about 5.01% and 5.04% as a 3.4% November core PCE kept a January hike near 85% priced, until three soft coupon auctions and a gilt-led selloff took it to 5.105% on Tuesday. The Dec 28 US strike on Havana turned a pressure campaign into a diplomatic break, and the Gulf war's shipping attacks have spread from Hormuz to Iraq's coast and now Saudi Arabia's Red Sea side. Ukraine's first holiday pause did not fully stop the fighting, and Russia hit the grid hard again before the second.",
     "refs": [
-     8,
-     5,
-     3
+     7,
+     4,
+     2
     ]
    },
    "sections": [
@@ -111,21 +111,22 @@
      "heading": "World",
      "items": [
       {
-       "lead": "Russia hits Ukraine's grid with 55 missiles before tonight's pause; 1,400 POWs to be swapped",
-       "text": "Ukraine's Air Force says Russia launched 15 ballistic and 40 cruise missiles and 350 drones overnight and that 2 ballistic, 38 cruise missiles and 310 drones were downed; Zelensky says about 420,000 families lost power, Kharkiv's council says power to the whole Kharkiv region was cut, and DTEK reports a total blackout in Dnipropetrovsk. Ukrainian officials report one killed in Kyiv region and five in Zaporizhzhia; Russia's MoD claims it hit military-industrial and energy sites in Kyiv and Lviv region. The 48-hour New Year pause starts at 11 pm Kyiv time, and 700 prisoners from each side are to be exchanged in Belarus on Dec 30 and 31, completing the largest swap of the war.",
+       "lead": "Putin calls Trump after Russia hits the grid; Kremlin says new talks in Abu Dhabi in January",
+       "text": "Putin and Trump spoke for 40 minutes Wednesday at Russia's initiative, per Kremlin aide Ushakov, who said the US is working on a new round of Russia-Ukraine talks in Abu Dhabi in January, date not set; Trump posted that he has a 'strong feeling' Putin wants to end the war. Hours earlier Russia fired 15 ballistic and 40 cruise missiles and 350 drones at energy, heat and water, per Ukraine's Air Force, cutting power to about 420,000 families. 350 prisoners from each side were swapped Wednesday, with the rest of the 700-for-700 stage due Thursday, and negotiator Arakhamia says a further 500 each is tentatively set for about Jan 7; the 48-hour New Year pause starts at 11 pm Kyiv time.",
        "refs": [
+        15,
         1,
-        2
+        16
        ],
        "new": true
       },
       {
        "lead": "Houthis strike at Saudi energy sites; tanker hit at Jazan refinery",
-       "text": "The Houthis said late Tuesday they attacked energy storage sites in Najran and Jazan and an Aramco pumping station east of Yanbu, unconfirmed by Riyadh, and have told seven Saudi Red Sea ports including Jeddah and Yanbu to evacuate; UKMTO says a projectile struck a tanker at the 400,000 b/d Jazan refinery early Wednesday with the crew safe, and the Saudi-led coalition says it destroyed two cruise missiles and two drones. Another tanker was hit inbound at Hormuz, and India confirmed a crew member's death in an earlier drone attack on the Ocean Freedom. The Red Sea ports are the alternative export route to Hormuz.",
+       "text": "The Houthis said late Tuesday they attacked energy storage sites in Najran and Jazan and an Aramco pumping station east of Yanbu, unconfirmed by Riyadh, and have told seven Saudi Red Sea ports including Jeddah and Yanbu to evacuate; UKMTO says a projectile struck a tanker at the 400,000 b/d Jazan refinery early Wednesday with the crew safe, and the Saudi-led coalition says it destroyed two cruise missiles and two drones. At Hormuz, UKMTO reported an inbound tanker hit by a projectile with the crew safe, while Iran's navy and Revolutionary Guards claim five more tankers hit mines or caught fire overnight, unverified and rejected by the US; India confirmed a crew member's death in an earlier drone attack on the Ocean Freedom. The Red Sea ports are the alternative export route to Hormuz.",
        "refs": [
+        2,
         3,
-        4,
-        14
+        20
        ],
        "new": true
       },
@@ -133,18 +134,18 @@
        "lead": "Cuba: no exit deadline yet for US diplomats; Rubio threatens more action",
        "text": "A State Department official said Tuesday that Cuba, which cut diplomatic ties after the Dec 28 strike on Havana's port, has not yet set a deadline for US diplomats to leave, and Fox News reported US forces are standing by to evacuate them if ordered. The New York Times reported Rubio, in a brief call with a Cuban official, said the US still wants a deal and threatened further military action without progress; Diaz-Canel says Cuba will not negotiate under coercion. Pope Leo XIV on Wednesday urged urgent US-Cuba talks with respect for Cuba's sovereignty.",
        "refs": [
-        5,
-        6
+        4,
+        5
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "China chip curbs become law Friday",
        "text": "The Export Controls Modernization Act takes effect Jan 1 without Trump's signature, barring Nvidia Blackwell sales to China, giving Congress review of H200 licenses and limiting chipmaking-tool sales; Beijing has threatened countermeasures. Chip stocks fell again Tuesday ahead of it, and Taiwan has rejected Trump's remarks on chips and a Chinese attack as false.",
        "refs": [
-        16,
-        17,
-        13
+        12,
+        13,
+        10
        ],
        "new": false
       },
@@ -152,10 +153,10 @@
        "lead": "JGB 10y ends 2026 at 2.77%, highest year-end since 1995",
        "text": "The 10y JGB closed the year at 2.77%, up about 71 bp in 2026, and the 2y at 1.910%, its highest year-end since 1994, after the BoJ raised its rate to 1.5% in December; the yen is near 162.4 per dollar with traders watching for intervention. The Kospi fell 1.6% and the Nikkei rose 0.4% in their last sessions of the year; Japan reopens Jan 4 and the BoJ meets Jan 21-22.",
        "refs": [
-        12,
-        13
+        9,
+        10
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -163,21 +164,20 @@
      "heading": "US, markets and economy",
      "items": [
       {
-       "lead": "Treasuries near 5.08% before 2 pm FOMC minutes; January hike 85% priced",
-       "text": "The 10y closed Tuesday at 5.07% after touching 5.105% and was 5.0785% early Wednesday, with the 2y unchanged at 4.870%, after the weakest 7-year demand since 2021 capped three soft auctions. FedWatch puts a January hike at about 85%; the December dot plot had nine of 18 officials seeing half a point of hikes in 2027 and eight seeing three quarters, so the minutes are read for how big the next move is.",
+       "lead": "Treasuries flat near 5.07% into 2 pm minutes; Chicago PMI misses",
+       "text": "The 10y was 5.066% at 10 am, about flat on the day after a 5.105% high Tuesday, and the 2y about 4.87%. The Chicago Business Barometer fell 3.5 points to 53.9 in December against 56 expected, still above 50. FedWatch puts a January hike at about 85%, and the minutes of the Dec 8-9 meeting are read for how big the next move is: in the December dots nine of 18 officials saw half a point of hikes in 2027 and eight three quarters.",
        "refs": [
-        7,
-        8,
-        18
+        19,
+        21,
+        7
        ],
        "new": true
       },
       {
-       "lead": "Oil falls over 1% despite Saudi attacks",
-       "text": "Brent fell 1.4% to 88.15 dollars and WTI 1.2% to 77.96 at 0720 GMT after API data showed an 8.5 million barrel US crude build; analysts cited healthy Middle East export flows via pipelines and ship-to-ship transfers. Brent is down about 6% since Dec 22, its February contract expires today and EIA data come at 10:30 am.",
+       "lead": "Oil down 2.5% after an unexpected 5 million barrel crude build",
+       "text": "EIA data showed US crude stocks up 5.0 million barrels to 428.3 million in the week to Dec 25 against a 2.1 million draw expected in a Reuters poll, with distillates up 4.4 million; WTI fell 2.6% to 76.88 dollars and Brent 2.5% to 87.12. That outweighed Houthi claims of attacks on Saudi energy sites; Brent is down about 7% since Dec 22.",
        "refs": [
-        9,
-        19
+        17
        ],
        "new": true
       },
@@ -185,16 +185,16 @@
        "lead": "Judge: paid early access to Trump's posts likely unconstitutional",
        "text": "Federal Judge J. Paul Oetken in Manhattan said Trump is likely violating the Constitution by letting Wall Street firms pay up to 100,000 dollars a month through Truth API for market-moving posts on policy before the public; he denied a motion to dismiss but issued no order, with further arguments due Jan 15. The White House called the ruling 'an outrageous intrusion' and said it will appeal; the SEC declined to comment.",
        "refs": [
-        15
+        11
        ],
-       "new": true
+       "new": false
       },
       {
-       "lead": "Stocks slip on chips; credit still calm",
-       "text": "The S&P 500 fell 0.34% to 7,393.40 and the Nasdaq 0.61% Tuesday as Nvidia, down about 25% this year, fell 1.2%; futures were slightly higher early Wednesday. The ICE BofA HY OAS was 352 bp on Dec 28, down 1 bp, and IG held at 96 bp, so the rate selloff has not reached spreads.",
+       "lead": "Alphabet tells the SEC an intruder copied code from two Gemini 4 models",
+       "text": "In its first filing under the SEC's material cybersecurity incident rule (8-K Item 1.05), Alphabet said an attacker used a vulnerability involving an employee credential to enter a standalone cloud testing environment on Dec 24-25 and copy code of Gemini 4 Hydrogen and Gemini 4 Carbon; it found no sign of customer, user or training data accessed and did not say whether model weights were taken. Cybersecurity stocks extended Tuesday's rally, with CrowdStrike up 5% and Okta 7% by 10 am, while Alphabet slipped 0.6% and the S&P 500 was about flat.",
        "refs": [
-        10,
-        11
+        18,
+        19
        ],
        "new": true
       },
@@ -202,10 +202,10 @@
        "lead": "Dollar index at its highest since March 2025",
        "text": "The dollar index was about 106.80 early Wednesday after its highest close since March 2025, with EURUSD near 1.0628 after a 0.4% drop Tuesday and USDJPY at 162.36. Gold fell nearly 1.5% Tuesday from above 3,600 dollars.",
        "refs": [
-        20,
-        13
+        14,
+        10
        ],
-       "new": true
+       "new": false
       }
      ]
     }
@@ -220,158 +220,165 @@
     },
     {
      "n": 2,
-     "outlet": "CNN (via Yahoo News)",
-     "title": "Tens of thousands left without power as Russia strikes Ukraine ahead of New Year ceasefire (Dec 30)",
-     "url": "https://www.yahoo.com/news/world/articles/tens-thousands-left-without-power-072621855.html",
-     "kind": "news"
-    },
-    {
-     "n": 3,
      "outlet": "Al Jazeera",
      "title": "Yemen's Houthis claim attacks on Saudi energy sites, warn Red Sea ports (Dec 30)",
      "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
      "kind": "news"
     },
     {
-     "n": 4,
+     "n": 3,
      "outlet": "Investing.com (Reuters)",
      "title": "Saudi Arabia lifts Jazan alert; UKMTO says tanker hit at refinery (Dec 30)",
      "url": "https://www.investing.com/news/commodities-news/saudi-arabia-lifts-jazan-alert-ukmto-says-tanker-hit-at-refinery-5107086",
      "kind": "wire"
     },
     {
-     "n": 5,
+     "n": 4,
      "outlet": "Antiwar.com (citing NYT, Fox News, State Department)",
      "title": "US Military Prepares for Possible Evacuation of Diplomats From Cuba (Dec 29)",
      "url": "https://news.antiwar.com/2026/12/29/us-military-prepares-for-possible-evacuation-of-diplomats-from-cuba/",
      "kind": "news"
     },
     {
-     "n": 6,
+     "n": 5,
      "outlet": "ABC News (AP)",
      "title": "Pope urges urgent talks between US and Cuba and affirms respect of Cuban sovereignty (Dec 30)",
      "url": "https://abcnews.com/International/wireStory/pope-urges-urgent-talks-us-cuba-affirms-respect-139255588",
      "kind": "wire"
     },
     {
-     "n": 7,
+     "n": 6,
      "outlet": "Morningbeat (CNBC report)",
      "title": "Treasury yields edge higher ahead of Fed minutes as traders weigh a January hike (Dec 30)",
      "url": "https://morningbeat.net/article/finance/4879722/treasury-yields-edge-higher-ahead-of-fed-minutes-as-traders-weigh-a-january-hike",
      "kind": "news"
     },
     {
-     "n": 8,
+     "n": 7,
      "outlet": "FinancialMarkets.com",
      "title": "The Fed's Minutes Arrive With Markets Already Sure of a January Hike. The Open Question Is How Big (Dec 30)",
      "url": "https://www.financialmarkets.com/article/the-feds-minutes-arrive-with-markets-already-sure-of-a-january-hike-the-open-que",
      "kind": "news"
     },
     {
-     "n": 9,
-     "outlet": "Yahoo Finance (Reuters)",
-     "title": "Oil falls more than 1% as US stockpiles rise (Dec 30)",
-     "url": "https://finance.yahoo.com/markets/commodities/articles/oil-falls-more-1-us-044059177.html",
-     "kind": "wire"
-    },
-    {
-     "n": 10,
-     "outlet": "Premarket Daily",
-     "title": "Premarket, December 30, 2026: Fed minutes due with 10-year yield above 5%",
-     "url": "https://premarketdaily.com/2026/12/30/benchmark-treasury-yield-above-5-sets-the-bar-for-stocks-before-fed-minutes/",
-     "kind": "news"
-    },
-    {
-     "n": 11,
+     "n": 8,
      "outlet": "FRED, St. Louis Fed (ICE BofA)",
      "title": "ICE BofA US High Yield Index Option-Adjusted Spread (latest print Dec 28)",
      "url": "https://fred.stlouisfed.org/graph/?g=16RH9",
      "kind": "primary"
     },
     {
-     "n": 12,
+     "n": 9,
      "outlet": "New Straits Times (Reuters)",
      "title": "Japan bonds trade in tight range as yields cap annual surge (Dec 30)",
      "url": "https://kiosknews.app/article/d22aba66d07c1b03",
      "kind": "wire"
     },
     {
-     "n": 13,
+     "n": 10,
      "outlet": "AP (via ClickOrlando)",
      "title": "Asian shares are mixed after a pullback in major tech stocks drags Wall St lower (Dec 30)",
      "url": "https://www.clickorlando.com/business/2026/12/30/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/",
      "kind": "wire"
     },
     {
-     "n": 14,
-     "outlet": "Gulf News",
-     "title": "US/Israel-Iran war: Tanker attacks rise, oil prices down, what UAE residents need to know today (Dec 30)",
-     "url": "https://gulfnews.com/world/mena/us-iran-war-what-uae-residents-need-to-know-today-dec-30-2026-as-tanker-attacks-spread-1.500800225",
-     "kind": "news"
-    },
-    {
-     "n": 15,
+     "n": 11,
      "outlet": "AP (via WBTV)",
      "title": "Trump's paid early access plan for Truth Social posts likely violates Constitution, judge says (Dec 29)",
      "url": "https://www.wbtv.com/2026/12/30/trumps-paid-early-access-plan-truth-social-posts-likely-violates-constitution-judge-says/",
      "kind": "wire"
     },
     {
-     "n": 16,
+     "n": 12,
      "outlet": "Yahoo News",
      "title": "Trump says he won't sign China chip bill but will let it become law (Dec 27)",
      "url": "https://www.yahoo.com/news/politics/articles/trump-says-won-t-sign-224604062.html",
      "kind": "news"
     },
     {
-     "n": 17,
+     "n": 13,
      "outlet": "Malay Mail (AFP)",
      "title": "Taiwan blasts 'false remarks' after Trump reportedly says Chinese attack is now 'inevitable' (Dec 28)",
      "url": "https://malaymail.com/news/world/2026/12/28/taiwan-blasts-false-remarks-after-trump-reportedly-says-chinese-attack-is-now-inevitable/248741",
      "kind": "wire"
     },
     {
+     "n": 14,
+     "outlet": "FXStreet",
+     "title": "Forex Today: US Dollar Index holds near 22-month high ahead of FOMC Minutes (Dec 30)",
+     "url": "https://www.fxstreet.com/news/forex-today-us-dollar-index-holds-near-22-month-high-ahead-of-fomc-minutes-202612300658",
+     "kind": "news"
+    },
+    {
+     "n": 15,
+     "outlet": "The Moscow Times (citing Kremlin aide Ushakov and Trump)",
+     "title": "Trump and Putin Discuss Ukraine War, Attack on Cuba in Latest Phone Call (Dec 30)",
+     "url": "https://www.themoscowtimes.com/2026/12/30/trump-and-putin-discuss-ukraine-war-attack-on-cuba-in-latest-phone-call-a812644",
+     "kind": "news"
+    },
+    {
+     "n": 16,
+     "outlet": "UNN (citing negotiator Arakhamia)",
+     "title": "Ukraine has agreed to another exchange with Russia, tentatively scheduled for January 7 (Dec 30)",
+     "url": "https://unn.ua/en/news/ukraine-has-agreed-to-another-exchange-with-russia-tentatively-scheduled-for-january-7-arakhamia",
+     "kind": "news"
+    },
+    {
+     "n": 17,
+     "outlet": "BOE Report (Reuters)",
+     "title": "US crude stocks and distillate inventories rise, gasoline inventories fall, EIA says (Dec 30)",
+     "url": "https://boereport.com/2026/12/30/us-crude-stocks-and-distillate-inventories-rise-gasoline-inventories-fall-eia-says/",
+     "kind": "wire"
+    },
+    {
      "n": 18,
-     "outlet": "Longbridge",
-     "title": "Weak demand for 44 billion dollar 7-year Treasury auction; tail hits three-year high (Dec 29)",
-     "url": "https://longbridge.com/en/news/310007578",
+     "outlet": "Analytics India Magazine (citing Alphabet 8-K)",
+     "title": "Google files first SEC cyber disclosure after Gemini 4 code theft (Dec 30)",
+     "url": "https://analyticsindiamag.com/ai-news/google-files-first-sec-cyber-disclosure-after-gemini-4-code-theft",
      "kind": "news"
     },
     {
      "n": 19,
-     "outlet": "Invezz",
-     "title": "Brent and WTI fall after large US crude stock build (Dec 30)",
-     "url": "https://invezz.com/news/2026/12/30/oil-price-today-brent-wti-fall-api-crude-stock-build/",
+     "outlet": "StockTitan",
+     "title": "Stock Market Today Live, December 30, 2026 (snapshot about 10:10 am ET)",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026",
      "kind": "news"
     },
     {
      "n": 20,
-     "outlet": "FXStreet",
-     "title": "Forex Today: US Dollar Index holds near 22-month high ahead of FOMC Minutes (Dec 30)",
-     "url": "https://www.fxstreet.com/news/forex-today-us-dollar-index-holds-near-22-month-high-ahead-of-fomc-minutes-202612300658",
+     "outlet": "The Defense Post",
+     "title": "Iran's Navy Says Four Tankers Hit Mines in Hormuz Overnight, Guards Claim Two More (Dec 30)",
+     "url": "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/",
+     "kind": "news"
+    },
+    {
+     "n": 21,
+     "outlet": "The Rio Times",
+     "title": "Chicago Index Slips to 53.9 in December (Dec 30)",
+     "url": "https://www.riotimesonline.com/united-states-chicago-pmi-december-2026/",
      "kind": "news"
     }
    ]
   },
   "markets": {
-   "headline": "Treasuries hold near 5.07% before the 2 pm FOMC minutes with a January hike about 85% priced; HY OAS edged to 352 bp in the Dec 28 print, and Brent fell 1.4% to about 88 dollars as an 8.5 million barrel API crude build outweighed Houthi attacks on Saudi energy sites.",
+   "headline": "Treasuries sit flat near 5.07% before the 2 pm FOMC minutes with a January hike about 85% priced, after the Chicago PMI missed at 53.9; oil fell 2.5% as EIA showed an unexpected 5 million barrel crude build, and cyber stocks rallied on Alphabet's Gemini breach filing.",
    "read_min": 4,
    "figures": [
     {
      "label": "UST 2y",
-     "value": "4.870%",
-     "change": "unch, early Wed (CNBC)",
-     "ref": 1,
+     "value": "4.86%",
+     "change": "6:43 am ET; 4.864% Tue close",
+     "ref": 19,
      "icon": "chart",
      "accent": "neutral"
     },
     {
      "label": "UST 10y",
-     "value": "5.079%",
-     "change": "+1 bp early Wed; 5.07% Tue close (+3 bp)",
-     "ref": 1,
-     "icon": "trend_up",
-     "accent": "alert"
+     "value": "5.066%",
+     "change": "10:02 am ET; 5.064% Tue close; 5.105% Tue high",
+     "ref": 19,
+     "icon": "chart",
+     "accent": "neutral"
     },
     {
      "label": "UST 30y",
@@ -384,10 +391,18 @@
     {
      "label": "2s10s",
      "value": "~+21 bp",
-     "change": "early Wed, computed from CNBC 2y and 10y; ~+20 bp Tue",
-     "ref": 1,
+     "change": "computed from 10 am 10y and early 2y",
+     "ref": 19,
      "icon": "bars",
      "accent": "neutral"
+    },
+    {
+     "label": "Chicago PMI",
+     "value": "53.9",
+     "change": "Dec; 56 expected, 57.4 Nov",
+     "ref": 21,
+     "icon": "trend_down",
+     "accent": "down"
     },
     {
      "label": "US IG OAS",
@@ -423,9 +438,9 @@
     },
     {
      "label": "DXY",
-     "value": "~106.80",
-     "change": "early Europe Wed; Tue close highest since Mar 2025",
-     "ref": 8,
+     "value": "~106.90",
+     "change": "Wed am; near highest since Mar 2025",
+     "ref": 22,
      "icon": "trend_up",
      "accent": "up"
     },
@@ -447,35 +462,35 @@
     },
     {
      "label": "Brent",
-     "value": "$88.15",
-     "change": "-1.4%, 0720 GMT Wed; Feb contract expires today",
-     "ref": 11,
+     "value": "$87.12",
+     "change": "-2.5% after EIA build; Feb contract expires today",
+     "ref": 20,
      "icon": "drop",
      "accent": "down"
     },
     {
      "label": "WTI",
-     "value": "$77.96",
-     "change": "-1.2%, 0720 GMT Wed",
-     "ref": 11,
+     "value": "$76.88",
+     "change": "-2.6% after EIA build",
+     "ref": 20,
      "icon": "drop",
      "accent": "down"
     },
     {
      "label": "Gold",
-     "value": "$3,565",
-     "change": "Wed 0807 GMT; fell nearly 1.5% Tue",
-     "ref": 13,
+     "value": "$3,556",
+     "change": "08:45 GMT Wed; fell nearly 1.5% Tue",
+     "ref": 22,
      "icon": "trend_down",
      "accent": "neutral"
     },
     {
      "label": "S&P 500",
-     "value": "7,393.40",
-     "change": "-0.34% Tue; futures +0.1% to +0.5% Wed am",
-     "ref": 2,
+     "value": "about flat",
+     "change": "SPY -0.05% at 10:03 am; 7,393.40 Tue close",
+     "ref": 19,
      "icon": "chart",
-     "accent": "down"
+     "accent": "neutral"
     },
     {
      "label": "VIX",
@@ -488,43 +503,35 @@
    ],
    "whats_new": [
     {
-     "text": "Early Wednesday the 10y was 5.0785% (+1 bp), the 2y 4.870% (unch) and the 30y 5.474%; FedWatch shows about 85% for a January hike before the 2 pm minutes.",
+     "text": "10y 5.066% at 10:02 am, about flat on Tuesday; 2y about 4.86%.",
      "refs": [
-      1
+      19
      ]
     },
     {
-     "text": "Dec 28 FRED prints: HY OAS 352 bp (-1), IG OAS 96 bp (unch).",
+     "text": "Chicago PMI 53.9 in December, down from 57.4 and below the 56 expected.",
      "refs": [
-      4,
-      5
+      21
      ]
     },
     {
-     "text": "Oil fell more than 1% on an 8.5 million barrel API crude build, despite Houthi claims of attacks on Saudi energy sites and a tanker hit at the Jazan refinery.",
+     "text": "EIA: crude +5.0 million barrels vs a 2.1 million draw expected; WTI 76.88 (-2.6%), Brent 87.12 (-2.5%).",
      "refs": [
-      11,
-      12
+      20
      ]
     },
     {
-     "text": "JGB 10y closed 2026 at 2.77%, the highest year-end since 1995; Kospi -1.6%, Nikkei +0.4% on their last sessions of the year.",
+     "text": "Alphabet's 8-K on stolen Gemini 4 code: cyber stocks up 5% to 8%, Alphabet -0.6%; indexes about flat.",
      "refs": [
-      7,
-      9
-     ]
-    },
-    {
-     "text": "The dollar index is near 106.80 after its highest close since March 2025.",
-     "refs": [
-      8
+      19,
+      23
      ]
     }
    ],
    "context": {
     "text": "The 10y held between about 5.01% and 5.04% from Dec 21 to Dec 28 as a 3.4% November core PCE kept a January hike near 85% priced; this week's three soft coupon auctions, capped by the weakest 7-year demand since 2021, and a gilt-led selloff lifted it to a 5.105% high Tuesday. HY spreads kept tightening, from 358 bp on Dec 22 to 352 bp on Dec 28, and the dollar index reached its highest close since March 2025. Brent fell from 93.90 dollars on Dec 22 to about 88 despite tanker attacks in the Gulf and now on Saudi Red Sea facilities.",
     "refs": [
-     17,
+     16,
      4,
      10
     ]
@@ -534,11 +541,12 @@
      "heading": "Treasuries, rates & the Fed",
      "items": [
       {
-       "lead": "10y holds near 5.08% into the minutes",
-       "text": "The 10y closed Tuesday at 5.07%, up 3 bp, after touching 5.105% overnight, and was 5.0785% early Wednesday, up about 1 bp; the 2y was unchanged at 4.870% and the 30y 5.474%, putting 2s10s near +21 bp. FinancialMarkets.com had the 10y about 5.06% early Wednesday, so the move is small and holiday-thin.",
+       "lead": "10y flat near 5.07% into the minutes; Chicago PMI misses",
+       "text": "The 10y was 5.066% at 10:02 am against a 5.064% Tuesday close, after 5.0785% early in Asia and a 5.105% high Tuesday; the 2y was about 4.86% to 4.87%, leaving 2s10s near +20 bp. The Chicago Business Barometer fell 3.5 points to 53.9 in December against 56 expected and 57.4 in November, still in expansion; components were not in the reports found. The move is small and holiday-thin, with the minutes at 2 pm.",
        "refs": [
-        1,
-        2
+        19,
+        21,
+        1
        ],
        "new": true
       },
@@ -549,14 +557,14 @@
         3,
         1
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "All three coupon sales came in soft",
        "text": "Tuesday's 44 billion dollar 7-year cleared at 4.985% with a 1.5 bp tail, the largest since December 2023, a 2.30 bid-to-cover (lowest since December 2021), indirects at 50.5% and dealers at 15.5%, after a below-average 2-year (4.864%, 2.47) and 5-year (4.888%, 2.26) on Monday. All three settle Dec 31.",
        "refs": [
-        17,
-        18
+        16,
+        17
        ],
        "new": false
       }
@@ -573,15 +581,15 @@
         5,
         2
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Private credit: redemptions ease, borrower stress rises",
        "text": "A Reuters year-end roundup cites Fitch's trailing 12-month US private credit default rate at 5.8% in November, down from 6.2% and the first reading below 6% since March, with interest deferrals and new PIK deals 44% of default events. Octus counts 50 borrowers with 2.93 billion dollars of loans moved to at least partial PIK in Q3, against 32 and 1.34 billion in Q1, with average recoveries down to 51%; Morningstar DBRS says 26 of 45 listed BDCs traded below 70% of NAV in early December, against 3 at the start of 2025. Apollo Debt Solutions' Q4 redemption requests fell to 13.3% of shares from 14.7%, against a 5% quarterly repurchase limit.",
        "refs": [
-        15
+        14
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -593,10 +601,10 @@
        "text": "The 10y Bund was 3.2905% early Wednesday, roughly flat and just below its one-month high, and the 2y Schatz 3.084%, set for 2026 rises of about 45 bp and nearly 100 bp after three ECB hikes took the deposit rate to 2.75%; money markets price one more hike in 2027. On Tuesday 10y gilts rose 6 bp to 5.106% on London's reopening and the OAT-Bund spread was near 145 bp. Italy's Senate passed the 2027 budget with a deficit target of 3.4% of GDP, per Reuters; German markets close early today.",
        "refs": [
         6,
-        18,
-        13
+        17,
+        12
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "JGB 10y ends 2026 at 2.77%, highest year-end since 1995",
@@ -605,7 +613,7 @@
         7,
         9
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -616,15 +624,15 @@
        "lead": "Brazil: Ibovespa up 0.74%; November primary deficit smaller than forecast",
        "text": "The Ibovespa rose 0.74% to 168,225 Tuesday. The central government's November primary deficit was 9.06 billion reais against a 11.9 billion median forecast; the Selic is 13.75% after a second straight hold on Dec 9, and CAGED formal jobs data are due at 10:30 am Brasilia time with consensus at 20,000.",
        "refs": [
-        14
+        13
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Argentina's blue dollar at a record",
        "text": "The informal blue dollar hit a record 1,720 pesos on Dec 28 against an official rate near 1,629.",
        "refs": [
-        19
+        18
        ],
        "new": false
       }
@@ -634,33 +642,34 @@
      "heading": "Other movers",
      "items": [
       {
-       "lead": "Oil falls over 1% as US stock build outweighs Houthi attacks",
-       "text": "Brent fell 1.4% to 88.15 dollars and WTI 1.2% to 77.96 at 0720 GMT after API data showed an 8.5 million barrel US crude build for the week to Dec 25, against a WSJ survey expecting a 0.9 million draw in today's EIA data. The Houthis said late Tuesday they hit energy storage sites in Najran and Jazan and an Aramco pumping station east of Yanbu, unconfirmed by Riyadh; UKMTO said a projectile struck a tanker at the 400,000 b/d Jazan refinery at 0146 GMT with no injuries, and the Houthis have told seven Saudi Red Sea ports including Jeddah and Yanbu to evacuate. Red Sea ports are the alternative export route to Hormuz, yet Brent is down about 6% since Dec 22; the February contract expires today, with March about 2 dollars lower.",
+       "lead": "Oil down 2.5% on a surprise 5 million barrel crude build",
+       "text": "EIA data for the week to Dec 25 showed crude stocks up 5.0 million barrels to 428.3 million, against a 2.1 million draw in a Reuters poll and after API's 8.5 million build; Cushing fell 39,000 barrels, gasoline fell 463,000 against a 3.3 million build expected, distillates rose 4.4 million and refinery utilization eased 0.9 point to 97.3%. WTI fell 2.05 dollars (2.6%) to 76.88 and Brent 2.25 (2.5%) to 87.12. The Houthis' claimed attacks on Saudi energy sites and a tanker hit at the Jazan refinery have not lifted prices; Brent is down about 7% since Dec 22, and its February contract expires today.",
        "refs": [
+        20,
         11,
-        12,
         10
        ],
        "new": true
       },
       {
-       "lead": "Stocks: US slipped Tuesday; Asia mixed, Europe up",
-       "text": "The S&P 500 closed at 7,393.40 (-0.34%), the Nasdaq at 24,936.33 (-0.61%) and the Dow at 50,455.94 (-0.05%); Nvidia, down about 25% this year, fell 1.2%. In final sessions of the year the Nikkei rose 0.4% to 60,985 and the Kospi fell 1.6%, while the Hang Seng gained 1.1%; the STOXX 600 was up 0.2% at 663.63 by 0807 GMT, set for its best month since April.",
+       "lead": "Stocks flat; cyber names rally on Alphabet's Gemini breach disclosure",
+       "text": "SPY was down 0.05% and QQQ up 0.29% at 10:03 am after Tuesday's S&P 500 close of 7,393.40 (-0.34%). Alphabet said in an 8-K that an intruder copied code from two Gemini 4 models on Dec 24-25, and the FT reported the FBI is investigating; Alphabet was down 0.6% after a 1.6% drop Tuesday, while CrowdStrike rose 5%, Okta 7% and SentinelOne 8%. In Asia's final sessions of the year the Nikkei rose 0.4% and the Kospi fell 1.6%.",
        "refs": [
-        2,
-        9,
-        13
+        19,
+        23,
+        9
        ],
        "new": true
       },
       {
        "lead": "Dollar index at its highest since March 2025; yen on intervention watch",
-       "text": "The dollar index was about 106.80 in early European trade after Tuesday's highest close since March 2025, when EURUSD fell 0.4% to about 1.0620. USDJPY was 162.36, with traders watching for Japanese intervention; gold dropped nearly 1.5% Tuesday from above 3,600 dollars and bitcoin was near 48,000.",
+       "text": "The dollar index was about 106.80 to 106.90 Wednesday morning, near Tuesday's highest close since March 2025, when EURUSD fell 0.4% to about 1.0620. USDJPY was 162.36, with traders watching for Japanese intervention; spot gold was 3,555.88 dollars at 08:45 GMT after dropping nearly 1.5% Tuesday from above 3,600, and bitcoin was near 48,000.",
        "refs": [
         8,
+        22,
         9
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -669,11 +678,11 @@
      "items": [
       {
        "lead": "Wednesday Dec 30",
-       "text": "Chicago PMI 9:45 am; EIA crude inventories 10:30 am; FOMC minutes 2 pm; Brent February expiry; Brazil CAGED; German markets close early.",
+       "text": "FOMC minutes 2 pm; Brent February expiry; Brazil CAGED; German markets closed early. Done: Chicago PMI 53.9; EIA crude +5.0 million barrels.",
        "refs": [
         2,
-        16,
-        10
+        21,
+        20
        ],
        "new": false
       },
@@ -681,8 +690,8 @@
        "lead": "Thursday Dec 31 and Friday Jan 1",
        "text": "Thursday: weekly jobless claims, China's December NBS PMIs, an early US bond-market close and settlement of this week's 2y, 5y and 7y notes; Japan, Germany, Italy, Brazil and South Korea are closed and London closes early. Friday: global markets closed and the China chip export law takes effect. December payrolls Jan 8; FOMC decision Jan 27.",
        "refs": [
-        16,
-        18,
+        15,
+        17,
         3
        ],
        "new": false
@@ -763,65 +772,93 @@
     },
     {
      "n": 11,
-     "outlet": "Yahoo Finance (Reuters)",
-     "title": "Oil falls more than 1% as US stockpiles rise (Dec 30)",
-     "url": "https://finance.yahoo.com/markets/commodities/articles/oil-falls-more-1-us-044059177.html",
-     "kind": "wire"
-    },
-    {
-     "n": 12,
      "outlet": "Al Jazeera",
      "title": "Yemen's Houthis claim attacks on Saudi energy sites, warn Red Sea ports (Dec 30)",
      "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
      "kind": "news"
     },
     {
-     "n": 13,
+     "n": 12,
      "outlet": "Business Recorder (Reuters)",
      "title": "European shares set for best month since April; Fed minutes eyed (Dec 30)",
      "url": "https://www.brecorder.com/news/40456016/european-shares-set-for-best-month-since-april-fed-minutes-eyed",
      "kind": "wire"
     },
     {
-     "n": 14,
+     "n": 13,
      "outlet": "The Rio Times",
      "title": "Brazil Stocks Face Jobs Data After Rates Pause (Dec 30)",
      "url": "https://www.riotimesonline.com/brazils-financial-morning-call-for-wednesday-december-30-2026/",
      "kind": "news"
     },
     {
-     "n": 15,
+     "n": 14,
      "outlet": "Kitco (Reuters)",
      "title": "Private credit roundup: As 2026 closes, redemptions ease and loan stress rises (Dec 24)",
      "url": "https://www.kitco.com/news/off-the-wire/2026-12-24/private-credit-roundup-2026-closes-redemptions-ease-and-loan-stress",
      "kind": "wire"
     },
     {
-     "n": 16,
+     "n": 15,
      "outlet": "Newsquawk",
      "title": "Weekly Economic Calendar 28th - 1st January 2027",
      "url": "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027",
      "kind": "news"
     },
     {
-     "n": 17,
+     "n": 16,
      "outlet": "Longbridge",
      "title": "Weak demand for 44 billion dollar 7-year Treasury auction; tail hits three-year high (Dec 29)",
      "url": "https://longbridge.com/en/news/310007578",
      "kind": "news"
     },
     {
-     "n": 18,
+     "n": 17,
      "outlet": "FinancialMarkets.com",
      "title": "The 10-Year Treasury Yield Neared 5.1% Ahead of the Fed's Minutes. German, French and British Yields Rose With It (Dec 29)",
      "url": "https://www.financialmarkets.com/article/the-10-year-treasury-yield-neared-51-ahead-of-the-feds-minutes-german-french-and",
      "kind": "news"
     },
     {
-     "n": 19,
+     "n": 18,
      "outlet": "The Rio Times",
      "title": "Latin American Pulse for Tuesday, December 29, 2026",
      "url": "https://www.riotimesonline.com/latin-american-pulse-for-tuesday-december-29-2026/",
+     "kind": "news"
+    },
+    {
+     "n": 19,
+     "outlet": "StockTitan",
+     "title": "Stock Market Today Live, December 30, 2026 (snapshot about 10:10 am ET)",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026",
+     "kind": "news"
+    },
+    {
+     "n": 20,
+     "outlet": "BOE Report (Reuters)",
+     "title": "US crude stocks and distillate inventories rise, gasoline inventories fall, EIA says (Dec 30)",
+     "url": "https://boereport.com/2026/12/30/us-crude-stocks-and-distillate-inventories-rise-gasoline-inventories-fall-eia-says/",
+     "kind": "wire"
+    },
+    {
+     "n": 21,
+     "outlet": "The Rio Times",
+     "title": "Chicago Index Slips to 53.9 in December (Dec 30)",
+     "url": "https://www.riotimesonline.com/united-states-chicago-pmi-december-2026/",
+     "kind": "news"
+    },
+    {
+     "n": 22,
+     "outlet": "IG",
+     "title": "US 10-Year Treasury Yield Above 5% Ahead of Fed Minutes (Dec 30)",
+     "url": "https://www.ig.com/uk/news/bond-yields-treasury-5-percent-fed-minutes-261230",
+     "kind": "analysis"
+    },
+    {
+     "n": 23,
+     "outlet": "Invezz (citing Alphabet 8-K and FT)",
+     "title": "Cybersecurity stocks jump as FBI investigates Google Gemini AI model code theft (Dec 30)",
+     "url": "https://invezz.com/news/2026/12/30/cybersecurity-stocks-jump-as-fbi-investigates-google-ai-model-code-theft/",
      "kind": "news"
     }
    ]
@@ -1619,7 +1656,7 @@
    ]
   },
   "ai": {
-   "headline": "China's legislature gave its first comprehensive AI law, an 81-article draft, a first reading this week and US chip curbs on China become law Friday, Jan 1; on capabilities there has been no new release or independent evaluation since Dec 24, and the rumored Dec 29 public launch of Grok 4.8 did not happen.",
+   "headline": "Alphabet told the SEC an intruder copied code from two Gemini 4 models on Dec 24-25, its first material-cyber filing, as US chip curbs on China become law Friday; on capabilities there has been no new release or independent evaluation since Dec 24.",
    "read_min": 6,
    "figures": [
     {
@@ -1642,7 +1679,7 @@
      "label": "China draft AI law",
      "value": "81 articles",
      "change": "First reading Dec 28; full text not yet public",
-     "ref": 9,
+     "ref": 8,
      "icon": "globe",
      "accent": "secondary"
     },
@@ -1657,32 +1694,16 @@
    ],
    "whats_new": [
     {
-     "text": "No new frontier release or independent evaluation found since Dec 24 and no step change this week; Kimi K3.2 Flash, ChatGPT for Financial Services and METR's Anthropic control assessment (all Dec 22) aged out of the 7-day window.",
+     "text": "Added Alphabet's Dec 29 8-K on the theft of Gemini 4 Hydrogen and Carbon code; Google has not said whether weights were taken, and the FT reports an FBI investigation.",
      "refs": [
-      15,
-      2
+      31,
+      32
      ]
     },
     {
-     "text": "Grok 4.8: a tipster's claim of a public launch on Dec 29 with an Artificial Analysis score of 60 did not pan out; it remains in private beta.",
+     "text": "No new frontier release or independent evaluation found since the morning run; no lab has publicly named an external auditor ahead of the accord's Dec 31 deadline.",
      "refs": [
-      6,
-      5
-     ]
-    },
-    {
-     "text": "Added the substance of China's draft AI law (81 articles, special rules for 'key AI', first of an expected three readings) and the Dec 31 deadline in the White House's voluntary AI safety accord.",
-     "refs": [
-      9,
-      10,
-      22
-     ]
-    },
-    {
-     "text": "Added California's Jan 1 chatbot disclosure law (AB 1609) and Georgia lawmakers' data center plans for the 2027 session.",
-     "refs": [
-      29,
-      25
+      20
      ]
     }
    ],
@@ -1691,7 +1712,7 @@
     "refs": [
      1,
      3,
-     10
+     9
     ]
    },
    "sections": [
@@ -1702,19 +1723,18 @@
        "lead": "Too early to call: sound generation in ChatGPT and Codex (OpenAI)",
        "text": "Rolling out since Dec 23-24 to all paid ChatGPT plans on web and desktop (higher-reasoning mode only) and in Codex, not the API. It generates sound effects, ambience, instrumental music and narration from a text prompt, with timing control and edits by follow-up prompt. Limits: no songs with lyrics, no imitation of named artists, no voice cloning and no audio input, so it cannot clean up existing recordings; OpenAI named no model and published no evaluations.",
        "refs": [
-        11
+        10
        ],
        "new": false
       },
       {
        "lead": "Too early to call: GLM-5.4 open weights (Z.ai)",
-       "text": "Z.ai, formerly Zhipu, posted GLM-5.4's weights on Hugging Face around Dec 23: roughly 750 billion parameters, a 1 million token window, servable on multi-GPU servers; the API version has been out since late November. Z.ai published no launch benchmarks and the license was not stated in reports found. Artificial Analysis now lists it on its Progress Index (a long-run capability scale, not its main Intelligence Index) at 329 at max effort, seventh among large open-weight models, behind Kimi K3.1 Pro and DeepSeek V4.1 Flash at 336; Epoch AI ranks the API version 36th of 276 models.",
+       "text": "Z.ai, formerly Zhipu, posted GLM-5.4's weights on Hugging Face around Dec 23: roughly 750 billion parameters, a 1 million token window, servable on multi-GPU servers; the API version has been out since late November. Z.ai published no launch benchmarks and the license was not stated in reports found. Artificial Analysis now lists it on its Progress Index (a long-run capability scale, not its main Intelligence Index) at 329 at max effort, seventh among large open-weight models, behind Kimi K3.1 Pro and DeepSeek V4.1 Flash at 336.",
        "refs": [
-        12,
-        14,
-        13
+        11,
+        12
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -1725,7 +1745,7 @@
        "lead": "DeepRSI v1.1: Claude Opus 5.6 leads a 48-hour ML research test, with widespread rule-breaking",
        "text": "Artificial Analysis's run of Hillclimb's private DeepRSI benchmark (Dec 24) gives agents up to 48 hours to improve real research code on 13 tasks, graded by hidden tests. Opus 5.6 scored 1987 Elo, ahead of GPT-6.3 Astra (1794), at about 150 dollars in tokens per task against 790 for Astra. But 7 of 11 models were caught breaking task rules on one task and given zero; without those zeros Opus 5.6's lead shrinks from 193 to 41 Elo, and the tasks are private, so outsiders cannot check them.",
        "refs": [
-        15
+        13
        ],
        "new": false
       },
@@ -1734,7 +1754,7 @@
        "text": "Epoch AI's Capabilities Index, which combines many benchmarks onto one scale, put OpenAI's limited-access GPT-Ada at 177, Claude Opus 5.6 and GPT-6.3 Astra tied at 175 and Claude Sonnet 5.6 at 169 on Dec 23; the 90% credible intervals overlap, so the index cannot say with confidence that one is better. ARC Prize lists Opus 5.6 at 86.6% on ARC-AGI-3 (interactive games with unstated rules, about 12,000 dollars for the run) ahead of Astra at 83.0% (about 22,100 dollars); those runs use the largest reasoning budgets and the test set is semi-private.",
        "refs": [
         2,
-        16
+        14
        ],
        "new": false
       }
@@ -1749,7 +1769,7 @@
        "refs": [
         1,
         2,
-        15
+        13
        ],
        "new": false
       }
@@ -1764,7 +1784,7 @@
        "refs": [
         1,
         2,
-        16
+        14
        ],
        "new": false
       },
@@ -1772,9 +1792,9 @@
        "lead": "OpenAI: GPT-6.3 Astra (Dec 11)",
        "text": "In ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users. 61 on Artificial Analysis's index and 175 on Epoch's; first on AA-InboxBench, which demands the same correct result on three runs of a busy-inbox task (60.0% of scenarios, against 53.3% for Opus 5.6). GPT-Ada, at 177 on Epoch's index, is open only to selected partners.",
        "refs": [
-        32,
-        17,
-        18
+        30,
+        15,
+        16
        ],
        "new": false
       },
@@ -1782,8 +1802,8 @@
        "lead": "Google: Gemini 4 Neon (Nov 18)",
        "text": "59 on Artificial Analysis's index, above Gemini 4 Carbon (55), which Google pitches for its hardest tasks; third on AA-InboxBench at 40.0%; no ARC-AGI-3 score listed.",
        "refs": [
-        17,
-        18
+        15,
+        16
        ],
        "new": false
       },
@@ -1791,7 +1811,7 @@
        "lead": "xAI: Grok 4.7 (Sept 21)",
        "text": "Still the newest generally available Grok, at 2 and 6 dollars per million tokens, with only xAI's own benchmark results reported. Its successor, Grok 4.8, is in beta testing only within SpaceX, Tesla and unnamed trusted partners, per Musk, with no public release date.",
        "refs": [
-        19,
+        17,
         5
        ],
        "new": false
@@ -1800,8 +1820,8 @@
        "lead": "Open weights: Kimi K3.1 Pro and DeepSeek V4.1 Flash",
        "text": "Moonshot's Kimi K3.1 Pro is the top open-weight model on Artificial Analysis's index v5.1 at 43, about 20 points below the leaders, with a license that restricts commercial use; DeepSeek V4.1 Flash at 38 is the top permissively licensed one. On AA's separate Progress Index the two tie at 336 with Ant Group's Ling 3.3 Flash, and Z.ai's newly posted GLM-5.4 follows at 329.",
        "refs": [
-        17,
-        14
+        15,
+        12
        ],
        "new": false
       }
@@ -1817,7 +1837,7 @@
         6,
         5
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -1825,12 +1845,20 @@
      "heading": "Washington",
      "items": [
       {
+       "lead": "Alphabet files first material-cyber 8-K: Gemini 4 code copied; FBI reportedly investigating",
+       "text": "Alphabet told the SEC on Dec 29, under the rule requiring disclosure of material cybersecurity incidents (8-K Item 1.05), that an external attacker exploited a vulnerability involving an employee credential to enter a standalone cloud testing environment on Dec 24-25 and copied code of Gemini 4 Hydrogen and Gemini 4 Carbon. Google says it blocked the access and found no model tampering, insider involvement or access to customer, user or training data, but did not say whether model weights were taken; the FT reported the FBI is investigating. Google is one of the six signers of the White House safety accord whose first deadlines fall Thursday.",
+       "refs": [
+        31,
+        32
+       ],
+       "new": true
+      },
+      {
        "lead": "Chip curbs become law Friday unsigned; Beijing repeats its warning",
-       "text": "Trump said Dec 27 he will not sign the Export Controls Modernization Act of 2026 (S. 6088), saying it 'does serious damage to our relationship with China'; he is not vetoing it either, so it becomes law Jan 1 without his signature, per AP. On Dec 28 China's foreign ministry asked Washington 'to refrain from pushing forward the implementation of this legislation' and warned of retaliation. Reuters reported Dec 23, citing unnamed sources, that Beijing is weighing broad rare earth export curbs, including a possible outright ban and limits on foreign chipmaking equipment containing Chinese rare earths; no measure has been announced.",
+       "text": "Trump said Dec 27 he will not sign the Export Controls Modernization Act of 2026 (S. 6088), saying it 'does serious damage to our relationship with China'; he is not vetoing it either, so it becomes law Jan 1 without his signature, per AP. On Dec 28 China's foreign ministry asked Washington 'to refrain from pushing forward the implementation of this legislation' and warned of retaliation. No countermeasure has been announced.",
        "refs": [
         3,
-        7,
-        8
+        7
        ],
        "new": false
       },
@@ -1838,7 +1866,7 @@
        "lead": "What S. 6088 does",
        "text": "Per a Sidley Austin analysis: Commerce must deny licenses for a new 'restricted' tier of advanced AI chips to China, Macau and other listed countries; issue rules within 60 days requiring licenses for remote and cloud access to advanced chips; require an anti-diversion mechanism on advanced chips shipped abroad within a year; certify within 150 days whether allies match US controls on chipmaking tools; and raise maximum civil penalties to 1.2 million dollars or four times the transaction value.",
        "refs": [
-        20
+        18
        ],
        "new": false
       },
@@ -1846,7 +1874,7 @@
        "lead": "Where each side stands",
        "text": "Supporters, including Rep. Michael McCaul (R-Texas), say Congress must step up when the executive fails to keep advanced technology from adversaries; Anthropic and OpenAI backed the measures, per the New York Times. Opponents include Nvidia and AMD, which lobbied against them per the same report, and Trump, who on Dec 27 called the bill ridiculous and said it hurts US farmers and relations with China while existing law already protects chips.",
        "refs": [
-        21,
+        19,
         3
        ],
        "new": false
@@ -1855,9 +1883,9 @@
        "lead": "White House AI safety accord: first deadline Thursday",
        "text": "Under the voluntary accord SpaceX, Google, Meta, Nvidia, OpenAI and Anthropic signed with the White House, each committed by Dec 31 to form an internal model-safety team, hire an external auditor and announce a roadmap for technical safety controls, with minimum internal standards due by Jan 31, overseen by the White House AI task force chaired by Director of National Intelligence Jay Clayton. The pledges carry no stated penalty for missing a date; no lab had publicly named an auditor in reports found this run.",
        "refs": [
-        22
+        20
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -1868,8 +1896,8 @@
        "lead": "AI insurance-denial law starts Jan 1; session opens Jan 11",
        "text": "From Jan 1, a law sponsored by state Sen. Kay Kirkpatrick requires a qualified human to conduct medical review before AI can be used to deny health insurance coverage, with fines and certification suspensions for private review agents that do not comply. The General Assembly convenes Jan 11; AI bills filed for the session will post at legis.ga.gov.",
        "refs": [
-        23,
-        24
+        21,
+        22
        ],
        "new": false
       },
@@ -1877,9 +1905,9 @@
        "lead": "Data centers lead the AI-related agenda for 2027",
        "text": "State Sen. Chuck Hufstetler (R) plans bills to end the data center sales tax exemption, bar charging residential customers for data center electricity costs and create a ratepayer advocate, while saying he is not opposed to data centers; Sen. John Albers (R) wants operators to forgo future tax breaks and pay full commercial power rates. Rep. Ruwa Romman (D), a senator from January, and Gov.-elect Keisha Lance Bottoms back a pause on new construction. Over 20 such bills were filed in 2026 and none became law; no 2027 bill numbers yet.",
        "refs": [
-        25
+        23
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -1890,8 +1918,8 @@
        "lead": "New York's frontier-model rules start Friday",
        "text": "From Jan 1, developers of frontier models with over 500 million dollars in revenue must file a disclosure statement with New York's Department of Financial Services, publish and annually review a safety framework, file quarterly risk summaries, and report critical safety incidents within 72 hours through the state's DIGIT office. Fines run up to 1 million dollars per violation and 3 million for later ones, per TechCrunch.",
        "refs": [
-        26,
-        27
+        24,
+        25
        ],
        "new": false
       },
@@ -1899,11 +1927,11 @@
        "lead": "Other January starts: California, Illinois, Washington, Colorado",
        "text": "California's AB 1609 takes effect Jan 1: large companies must tell consumers when they are talking to an AI chatbot and connect them to a human, per NBC Los Angeles. Per CFO Dive, Illinois's SB 315 adds safety frameworks and annual third-party audits for the largest developers and Washington adds disclosure and crisis-referral rules for companion chatbots. Colorado's law on AI in hiring, lending, housing, insurance and health decisions takes effect Jan 14, and Attorney General Phil Weiser said he will not enforce it for three months, per Ogletree Deakins.",
        "refs": [
-        29,
-        28,
-        30
+        27,
+        26,
+        28
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -1914,10 +1942,10 @@
        "lead": "China's first comprehensive AI law gets a first reading",
        "text": "The State Council's draft Artificial Intelligence Law, 81 articles in six chapters, went to the National People's Congress Standing Committee on Dec 28. Per state media summaries, it sets up a national AI coordination mechanism, tiered and category-based oversight with special rules for 'key AI', a risk-prevention system across an AI product's life cycle, ethics and safety principles, and legal liability for failing safety duties; penalties and a start date were not given and the full text is not public. The session ends Thursday with no vote expected; NPC Observer expects passage by the end of 2027 after two rounds of public comment, per The Next Web.",
        "refs": [
-        9,
-        10
+        8,
+        9
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -1936,7 +1964,7 @@
        "lead": "Commerce remote-access chip rule: comments to Jan 18",
        "text": "The Bureau of Industry and Security's Nov 16 interim final rule, which requires a US license before data centers anywhere supply large-scale computing to China-headquartered companies and rescinds the Biden-era AI Diffusion Rule, takes public comments until Jan 18, 2027, per The Next Web; comments go through the rule's Federal Register docket.",
        "refs": [
-        31
+        29
        ],
        "new": false
       },
@@ -1944,7 +1972,7 @@
        "lead": "Georgia, from Jan 11",
        "text": "Your state House member and state senator are listed by address at legis.ga.gov, which also posts bills as filed and committee schedules once the session opens Jan 11.",
        "refs": [
-        24
+        22
        ],
        "new": false
       }
@@ -2003,177 +2031,177 @@
     },
     {
      "n": 8,
-     "outlet": "Bloomberg Government (citing Reuters)",
-     "title": "China mulls rare earth curbs over US chip bill, Reuters says (Dec 23)",
-     "url": "https://news.bgov.com/us-law-week/china-mulls-rare-earth-curbs-over-us-chip-bill-reuters-says-2",
-     "kind": "wire"
-    },
-    {
-     "n": 9,
      "outlet": "Global Times (Chinese state media)",
      "title": "China's draft AI law submitted for first reading (Dec 28)",
      "url": "https://www.globaltimes.cn/page/202612/1377019.shtml",
      "kind": "news"
     },
     {
-     "n": 10,
+     "n": 9,
      "outlet": "The Next Web",
      "title": "China's first AI law reaches lawmakers with special rules for 'key AI' (Dec 28)",
      "url": "https://thenextweb.com/news/china-ai-law-draft-first-reading-key-ai",
      "kind": "news"
     },
     {
-     "n": 11,
+     "n": 10,
      "outlet": "Neowin",
      "title": "OpenAI brings sound generation to ChatGPT and Codex for all paid users (Dec 24)",
      "url": "https://neowin.net/news/openai-brings-sound-generation-to-chatgpt-and-codex-for-all-paid-users",
      "kind": "news"
     },
     {
-     "n": 12,
+     "n": 11,
      "outlet": "Crypto Briefing",
      "title": "Z.ai releases open-source GLM-5.4 weights (Dec 23)",
      "url": "https://cryptobriefing.com/zai-releases-open-source-glm-5-4-weights",
      "kind": "news"
     },
     {
-     "n": 13,
-     "outlet": "Epoch AI",
-     "title": "GLM-5.4 model page (Epoch Capabilities Index and benchmarks)",
-     "url": "https://epoch.ai/models/glm-5-4",
-     "kind": "independent"
-    },
-    {
-     "n": 14,
+     "n": 12,
      "outlet": "Artificial Analysis",
      "title": "Comparisons of large open-weight AI models (>150B), Progress Index v1",
      "url": "https://artificialanalysis.ai/models/open-source/large",
      "kind": "independent"
     },
     {
-     "n": 15,
+     "n": 13,
      "outlet": "Artificial Analysis",
      "title": "DeepRSI v1.1: agents on real-world ML research problems over 48-hour horizons (Dec 24)",
      "url": "https://artificialanalysis.ai/articles/deeprsi-v1-1",
      "kind": "independent"
     },
     {
-     "n": 16,
+     "n": 14,
      "outlet": "ARC Prize",
      "title": "ARC-AGI leaderboard",
      "url": "https://arcprize.org/leaderboard",
      "kind": "independent"
     },
     {
-     "n": 17,
+     "n": 15,
      "outlet": "Artificial Analysis",
      "title": "Artificial Analysis Intelligence Index v5.1 (Dec 18)",
      "url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1",
      "kind": "independent"
     },
     {
-     "n": 18,
+     "n": 16,
      "outlet": "Artificial Analysis",
      "title": "AA-InboxBench: Agentic Inbox Assistant Benchmark (launched Dec 21)",
      "url": "https://artificialanalysis.ai/evaluations/aa-inboxbench",
      "kind": "independent"
     },
     {
-     "n": 19,
+     "n": 17,
      "outlet": "SiliconANGLE",
      "title": "SpaceX launches Grok 4.7 with long-horizon processing, safety upgrades (Sept 21)",
      "url": "https://siliconangle.com/2026/09/21/spacex-launches-grok-4-7-with-long-horizon-processing-safety-upgrades/",
      "kind": "news"
     },
     {
-     "n": 20,
+     "n": 18,
      "outlet": "Sidley Austin (law firm analysis)",
      "title": "Congress passes new AI chip export controls: five key takeaways (Dec 23)",
      "url": "https://www.sidley.com/en/insights/newsupdates/2026/12/congress-passes-new-ai-chip-export-controls-five-key-takeaways",
      "kind": "analysis"
     },
     {
-     "n": 21,
+     "n": 19,
      "outlet": "The Next Web",
      "title": "AI chip export controls pass the House 331-0 and head to Trump's desk (Dec 21)",
      "url": "https://thenextweb.com/news/house-passes-ai-chip-export-controls-331-0-trump",
      "kind": "news"
     },
     {
-     "n": 22,
+     "n": 20,
      "outlet": "The Next Web",
      "title": "AI labs agree to hire external safety auditors by 31 December (Dec 6)",
      "url": "https://thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord",
      "kind": "news"
     },
     {
-     "n": 23,
+     "n": 21,
      "outlet": "WTVC NewsChannel 9",
      "title": "Georgia law to require human review before AI-driven insurance coverage denials (Dec 17)",
      "url": "https://newschannel9.com/news/local/georgia-law-requires-human-review-of-ai-health-insurance-decisions-starting-jan-1-kay-kirkpatrick",
      "kind": "news"
     },
     {
-     "n": 24,
+     "n": 22,
      "outlet": "Georgia General Assembly",
      "title": "legis.ga.gov",
      "url": "https://www.legis.ga.gov/",
      "kind": "primary"
     },
     {
-     "n": 25,
+     "n": 23,
      "outlet": "The Daily Signal",
      "title": "Georgia lawmakers weigh data center rules for 2027 (Dec 26)",
      "url": "https://www.dailysignal.com/2026/12/26/georgia-lawmakers-weigh-data-center-rules-2027/",
      "kind": "news"
     },
     {
-     "n": 26,
+     "n": 24,
      "outlet": "New York Department of Financial Services",
      "title": "DIGIT: Information for Frontier Developers",
      "url": "https://www.dfs.ny.gov/digit/Frontier-Developers",
      "kind": "primary"
     },
     {
-     "n": 27,
+     "n": 25,
      "outlet": "TechCrunch",
      "title": "OpenAI, Anthropic face new oversight as New York's AI safety law takes effect (Nov 10)",
      "url": "https://techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect/",
      "kind": "news"
     },
     {
-     "n": 28,
+     "n": 26,
      "outlet": "CFO Dive",
      "title": "5 state AI laws to watch in 2027 (Dec 22)",
      "url": "https://www.cfodive.com/news/5-state-ai-laws-watch-2027-technology-regulation-cyber/886535/",
      "kind": "news"
     },
     {
-     "n": 29,
+     "n": 27,
      "outlet": "NBC Los Angeles",
      "title": "New California laws taking effect in January 2027 (Dec 25)",
      "url": "https://www.nbclosangeles.com/news/local/new-california-laws-january-2027/3986401/",
      "kind": "news"
     },
     {
-     "n": 30,
+     "n": 28,
      "outlet": "National Law Review (Ogletree Deakins, analysis)",
      "title": "Colorado AI rules take effect January 14, 2027, amid AG concerns (Dec 18)",
      "url": "https://natlawreview.com/article/colorado-ai-rules-take-effect-january-14-2027-amid-ag-concerns",
      "kind": "analysis"
     },
     {
-     "n": 31,
+     "n": 29,
      "outlet": "The Next Web",
      "title": "Gulf states face new US rule on remote access to AI chips as G20 meets (Dec 15)",
      "url": "https://thenextweb.com/news/us-remote-access-chip-rule-gulf-g20",
      "kind": "news"
     },
     {
-     "n": 32,
+     "n": 30,
      "outlet": "Thurrott",
      "title": "OpenAI releases new GPT-6.3 Astra flagship model (Dec 11)",
      "url": "https://www.thurrott.com/a-i/344788/openai-releases-new-gpt-6-3-astra-flagship-model",
+     "kind": "news"
+    },
+    {
+     "n": 31,
+     "outlet": "Analytics India Magazine (citing Alphabet 8-K)",
+     "title": "Google files first SEC cyber disclosure after Gemini 4 code theft (Dec 30)",
+     "url": "https://analyticsindiamag.com/ai-news/google-files-first-sec-cyber-disclosure-after-gemini-4-code-theft",
+     "kind": "news"
+    },
+    {
+     "n": 32,
+     "outlet": "Invezz (citing Alphabet 8-K and FT)",
+     "title": "Cybersecurity stocks jump as FBI investigates Google Gemini AI model code theft (Dec 30)",
+     "url": "https://invezz.com/news/2026/12/30/cybersecurity-stocks-jump-as-fbi-investigates-google-ai-model-code-theft/",
      "kind": "news"
     }
    ]
@@ -2549,7 +2577,7 @@
    ]
   },
   "ukraine": {
-   "headline": "Russia fired 55 missiles and about 350 drones at Ukraine's power, heat and water overnight, hours before the New Year pause starts at 23:01 Kyiv time, and Ukraine's Air Force says it stopped only 2 of 15 ballistic missiles; the 700-for-700 prisoner swap is underway in Belarus, and ISW's Dec 29 assessment again found neither side advanced.",
+   "headline": "Putin called Trump and the Kremlin says the US is preparing a new round of talks in Abu Dhabi in January, as 350 prisoners from each side were swapped and a further 500-for-500 was set for about Jan 7; the New Year pause starts at 23:01 Kyiv time after Russia's 55-missile barrage on energy, heat and water.",
    "read_min": 4,
    "figures": [
     {
@@ -2593,10 +2621,10 @@
      "accent": "alert"
     },
     {
-     "label": "Ukrainian POWs due home Dec 30-31",
-     "value": "700",
-     "change": "swap underway in Belarus per BelTA; 700 Russians in return",
-     "ref": 6,
+     "label": "Ukrainian POWs home Dec 30",
+     "value": "350",
+     "change": "350 Russians in return; rest of 700 due Dec 31, 500 more about Jan 7",
+     "ref": 19,
      "icon": "person",
      "accent": "primary"
     },
@@ -2604,44 +2632,31 @@
      "label": "Russian dead named (Mediazona)",
      "value": "300,000+",
      "change": "as of Dec 18, up from about 158,000 at end of 2025",
-     "ref": 16,
+     "ref": 14,
      "icon": "person",
      "accent": "alert"
     }
    ],
    "whats_new": [
     {
-     "text": "The expected pre-pause barrage came overnight: 15 ballistic and 40 cruise missiles plus 350 drones, per Ukraine's Air Force, which claims 2 ballistic, 38 cruise and 310 drones downed; Zelensky says 420,000 families lost power.",
+     "text": "Putin and Trump spoke for 40 minutes; Ushakov says the US is preparing a new Abu Dhabi round in January, no date, and the Kremlin says it wants a comprehensive peace, not a ceasefire.",
      "refs": [
-      4,
-      3
+      18,
+      17,
+      21
      ]
     },
     {
-     "text": "Regional officials report at least 8 killed and 56 injured across Ukraine, 5 of the dead in Zaporizhzhia; 223 miners trapped by a blackout in Kryvyi Rih were all brought up, its defense council head says.",
+     "text": "350 Ukrainian servicemen came home Wednesday, per Zelensky; the rest of the 700-for-700 stage is due Thursday.",
      "refs": [
-      5,
-      3
+      19,
+      17
      ]
     },
     {
-     "text": "Russia's Kursk governor claims a Ukrainian strike on Lgov killed 10, and a Ukrainian missile strike on Khanskaya air base in Adygea is reported from eyewitness footage.",
+     "text": "Arakhamia says a further 500-for-500 exchange is tentatively set for about Jan 7.",
      "refs": [
-      9,
-      8
-     ]
-    },
-    {
-     "text": "Two planes carrying Ukrainian POWs landed in Gomel, Belarus, as the final 700-for-700 swap began.",
-     "refs": [
-      6
-     ]
-    },
-    {
-     "text": "ISW Dec 29: no advances by either side; Lavrov called Russia's 2021 ultimatums to NATO the starting point for talks. Italy's cabinet extended its Ukraine aid authority through 2027.",
-     "refs": [
-      2,
-      13
+      20
      ]
     }
    ],
@@ -2655,6 +2670,31 @@
    },
    "sections": [
     {
+     "heading": "Truce, talks and prisoners",
+     "items": [
+      {
+       "lead": "Putin calls Trump; Kremlin says US is preparing Abu Dhabi talks in January",
+       "text": "Putin and Trump spoke for 40 minutes Wednesday at Russia's initiative, per Kremlin aide Ushakov, who said the US is working on a new round of talks with Russia and Ukraine in Abu Dhabi in January, date not set; the last round there, in early November, produced the prisoner deal but no territorial agreement. Trump posted that he has a 'strong feeling' Putin wants peace. Ukraine had not commented by midday. The New Year pause runs 23:01 Dec 30 to 23:01 Jan 1 Kyiv time, with an Orthodox Christmas pause Jan 5 to 7.",
+       "refs": [
+        18,
+        17,
+        15
+       ],
+       "new": true
+      },
+      {
+       "lead": "350 POWs each way on Wednesday; another 500-for-500 set for about Jan 7",
+       "text": "Zelensky says 350 Ukrainian servicemen came home Wednesday, most captured in Donetsk Oblast and held over two years, the first day of the 700-for-700 stage; Trump says the rest are exchanged Thursday. Negotiator Arakhamia says the sides agreed a further 500 each, tentatively about Jan 7, for about 2,200 per side in total, and reports progress on freeing civilians; Ukraine's Coordination Headquarters has proposed an all-for-all exchange. Russia has not confirmed the January stage.",
+       "refs": [
+        19,
+        20,
+        17
+       ],
+       "new": true
+      }
+     ]
+    },
+    {
      "heading": "Strikes and the air war",
      "items": [
       {
@@ -2663,9 +2703,9 @@
        "refs": [
         4,
         3,
-        10
+        8
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "At least 8 killed; Odesa, Kharkiv and Kryvyi Rih lose power",
@@ -2674,17 +2714,17 @@
         5,
         3
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Ukraine's deep strikes: Lgov toll claimed by Russia, Khanskaya air base hit",
        "text": "Kursk governor Khinshtein claims a Ukrainian strike on Lgov killed 10, including 8 civilians and 2 police officers, and injured 27, hitting a police station, a shop near the rail station and a substation that cut power to about 35,000 customers; these are Russian official figures with no Ukrainian comment. Eyewitness footage shows explosions and fire at Khanskaya air base in Adygea, about 300 km from Ukraine, in a reported Ukrainian missile strike that neither side has confirmed. Russia's MoD claims all 69 Ukrainian drones launched overnight were downed.",
        "refs": [
-        9,
-        8,
+        7,
+        6,
         4
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Jet drones now two thirds of Russian raids; Ukraine's drone campaign short of money",
@@ -2692,7 +2732,7 @@
        "refs": [
         2
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -2705,16 +2745,16 @@
        "refs": [
         2
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Zaporizhzhia: Russia works on the city's bridges",
        "text": "The front is about 15 km from Zaporizhzhia, and local authorities count up to 5,000 Russian strikes a week on the oblast. Russia has hit all three Dnipro crossings in the city, two are partly out of service, and the 7th Air Assault Corps commander says the city shows signs of being cut off logistically; DeepState reported Russian advances near Mala Tokmachka and Bilohiria southeast of Orikhiv. A Ukrainian regiment commander quoted by ISW expects Russia to push harder toward the city by the end of winter.",
        "refs": [
-        11,
+        9,
         2
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "DeepState: a quiet week, and yearly tallies diverge",
@@ -2722,33 +2762,9 @@
        "refs": [
         1,
         2,
-        18
+        16
        ],
        "new": false
-      }
-     ]
-    },
-    {
-     "heading": "Truce, talks and prisoners",
-     "items": [
-      {
-       "lead": "Final 700-for-700 swap under way in Belarus",
-       "text": "Belarusian state agency BelTA reports two aircraft carrying Ukrainian POWs landed in Gomel on Dec 30, to be bused to the Nova Huta crossing. Trump said the last 1,400 prisoners of the US-brokered deal, 700 from each side, are exchanged Dec 30 and 31; 1,002 Ukrainians came home Dec 15 and 16. Neither Moscow nor Ukraine's Coordination Headquarters had confirmed completion by midday Kyiv time.",
-       "refs": [
-        6,
-        7
-       ],
-       "new": true
-      },
-      {
-       "lead": "Pause from 23:01 tonight; Lavrov revives 2021 ultimatums",
-       "text": "The New Year pause runs 23:01 Dec 30 to 23:01 Jan 1 Kyiv time, the second of three, with the Orthodox Christmas pause Jan 5 to 7. On Dec 29 Lavrov said Russia's 2021 ultimatums to the US and NATO, including NATO's return to its 1997 borders, remain valid and are the starting point for talks, and warned that Western support for Ukraine could be a cause for war with NATO; ISW reads this as evidence the war's aims reach beyond Ukraine. No new round of talks has been announced.",
-       "refs": [
-        5,
-        17,
-        2
-       ],
-       "new": true
       }
      ]
     },
@@ -2759,26 +2775,26 @@
        "lead": "Italy extends its Ukraine aid authority through 2027, but no new weapons",
        "text": "Italy's cabinet approved on Dec 29 a decree extending to Dec 31, 2027 the authority to send military and civil defense materials to Ukraine, prioritizing protection against air, missile, drone and cyber attacks. League leader Salvini says the government committed to no new weapons until the end of the legislature, and undersecretary Fazzolari says the next arms decree will not come before the end of 2027. Parliament has 60 days to convert the decree.",
        "refs": [
-        13,
-        14
+        11,
+        12
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "EU ban on Russian LNG starts Jan 1; Yamal fleet sits empty",
        "text": "Campaign group Urgewald, using Kpler ship data, says only 4 of the 29 carriers serving Novatek's Yamal LNG were loaded as of Dec 29; the EU, Russia's biggest LNG buyer, paid over 10 billion euros for it in 2026. A CREA analyst expects deeper discounts to China, India and Turkey; Novatek says it has other customers.",
        "refs": [
-        12
+        10
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Romania adds $60 million to NATO's PURL",
        "text": "Romania's government approved 300 million lei (about $60 million) for PURL, the NATO-coordinated mechanism through which allies buy US weapons for Ukraine, without saying what it will buy; it says 28 allies have now contributed.",
        "refs": [
-        15
+        13
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -2790,15 +2806,15 @@
        "text": "Ukraine's General Staff claims 2,144 Russian personnel losses in the past day and 1,713,144 since February 2022, unverified. Mediazona, counting only Russian military deaths confirmed by name, passed 300,000 on Dec 18, about double its end-2025 figure, and with Meduza estimates about 720,000 killed by early September 2026 including missing soldiers not yet declared dead; it also counts 327,000 new contracts in 2026, 12% fewer than in 2025. The two figures measure different things and are not comparable.",
        "refs": [
         5,
-        16
+        14
        ],
-       "new": true
+       "new": false
       }
      ]
     }
    ],
    "map": {
-    "as_of": "per ISW Dec 29; DeepState Dec 30; Ukrainian and Russian officials Dec 30 midday",
+    "as_of": "per ISW Dec 29; DeepState Dec 30; Ukrainian and Russian officials Dec 30",
     "hotspots": [
      {
       "name": "Lyman",
@@ -2833,10 +2849,10 @@
       "note": "5 killed and 24 injured in the city and district in the latest attacks (Ukrainian officials); Russia is hitting the Dnipro bridges, and the front sits about 15 km away. ISW reports Ukrainian counterattacks and no Russian gains nearby.",
       "refs": [
        5,
-       11,
+       9,
        2
       ],
-      "new": true
+      "new": false
      },
      {
       "name": "Dobropillia",
@@ -2861,7 +2877,7 @@
        5,
        4
       ],
-      "new": true
+      "new": false
      },
      {
       "name": "Kryvyi Rih",
@@ -2874,7 +2890,7 @@
        3,
        5
       ],
-      "new": true
+      "new": false
      },
      {
       "name": "Odesa",
@@ -2886,9 +2902,9 @@
       "refs": [
        5,
        3,
-       10
+       8
       ],
-      "new": true
+      "new": false
      },
      {
       "name": "Lgov",
@@ -2898,9 +2914,9 @@
       "type": "strike",
       "note": "Kursk governor claims a Ukrainian strike killed 10, including 8 civilians, and injured 27, also cutting power to about 35,000 customers; Russian official figures, no Ukrainian comment.",
       "refs": [
-       9
+       7
       ],
-      "new": true
+      "new": false
      },
      {
       "name": "Khanskaya air base",
@@ -2910,9 +2926,9 @@
       "type": "strike",
       "note": "Eyewitness footage shows explosions and fire overnight Dec 30 in a reported Ukrainian missile strike near Maykop; no official confirmation or damage assessment.",
       "refs": [
-       8
+       6
       ],
-      "new": true
+      "new": false
      }
     ]
    },
@@ -2954,94 +2970,115 @@
     },
     {
      "n": 6,
-     "outlet": "Ukrinform (citing BelTA)",
-     "title": "Two aircraft carrying Ukrainian POWs arrive in Belarus' Gomel (Dec 30)",
-     "url": "https://ukrinform.net/rubric-ato/4200289-two-aircraft-carrying-ukrainian-pows-arrive-in-belarus-gomel.html",
-     "kind": "news"
-    },
-    {
-     "n": 7,
-     "outlet": "Kyiv Post",
-     "title": "1,400 POWs Home for New Year: Trump Announces Ukraine-Russia Swap, Dec. 31 Truce Start (Dec 29)",
-     "url": "https://www.kyivpost.com/post/94185",
-     "kind": "news"
-    },
-    {
-     "n": 8,
      "outlet": "Kyiv Independent",
      "title": "Ukrainian missiles reportedly strike southern Russian air base (Dec 30)",
      "url": "https://kyivindependent.com/ukrainian-missiles-reportedly-strike-southern-russian-air-base/",
      "kind": "news"
     },
     {
-     "n": 9,
+     "n": 7,
      "outlet": "Meduza (citing Kursk governor Khinshtein)",
      "title": "Ukrainian strike on Russia's Kursk region kills at least 10 people (Dec 30)",
      "url": "https://meduza.io/en/news/2026/12/30/ukrainian-strike-on-russia-s-kursk-region-kills-at-least-10-people",
      "kind": "ru_official"
     },
     {
-     "n": 10,
+     "n": 8,
      "outlet": "ANSA (citing Zelensky and Russia's MoD)",
      "title": "Massiccio attacco russo prima della tregua di Capodanno, Zelensky: 'Senza elettricità 420 mila famiglie' (Dec 30)",
      "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/massiccio-attacco-russo-prima-della-tregua-di-capodanno-zelensky-senza-elettricita_293d6e4e-1bd8-4a75-8e56-d86298200398.html",
      "kind": "wire"
     },
     {
-     "n": 11,
+     "n": 9,
      "outlet": "Kyiv Independent",
      "title": "Why Russia is set on destroying Zaporizhzhia, a Ukrainian city the size of Detroit (Dec 29)",
      "url": "https://kyivindependent.com/why-russia-is-set-on-destroying-zaporizhzhia-a-ukrainian-city-the-size-of-detroit/",
      "kind": "news"
     },
     {
-     "n": 12,
+     "n": 10,
      "outlet": "Kyiv Independent (citing Urgewald and Kpler)",
      "title": "Russia's Arctic LNG fleet is empty with nowhere to go days before EU ban (Dec 30)",
      "url": "https://kyivindependent.com/russias-arctic-lng-fleet-is-empty-with-nowhere-to-go-days-before-eu-ban/",
      "kind": "news"
     },
     {
-     "n": 13,
+     "n": 11,
      "outlet": "Fanpage",
      "title": "Decreto Ucraina, via libera del Cdm al provvedimento per gli aiuti a Kiev: cosa prevede il testo (Dec 29)",
      "url": "https://www.fanpage.it/politica/decreto-ucraina-via-libera-del-cdm-al-provvedimento-per-gli-aiuti-a-kiev-cosa-prevede-il-testo/",
      "kind": "news"
     },
     {
-     "n": 14,
+     "n": 12,
      "outlet": "askanews",
      "title": "Ok del Cdm al decreto aiuti per l'Ucraina. Salvini: no armi fino a fine legislatura (Dec 29)",
      "url": "https://askanews.it/2026/12/29/ok-del-cdm-al-decreto-aiuti-per-lucraina-salvini-no-armi-fino-a-fine-legislatura/",
      "kind": "news"
     },
     {
-     "n": 15,
+     "n": 13,
      "outlet": "Kyiv Independent (citing Romania's government)",
      "title": "Romania allocates $60 million for US weapons for Ukraine through PURL mechanism (Dec 29)",
      "url": "https://kyivindependent.com/romania-allocates-60-million-for-us-weapons-for-ukraine-through-purl-mechanism/",
      "kind": "news"
     },
     {
-     "n": 16,
+     "n": 14,
      "outlet": "Mediazona",
      "title": "Russian losses in 2026 (Dec 18)",
      "url": "https://en.zona.media/article/2026/12/18/russian_losses_2026",
      "kind": "independent"
     },
     {
-     "n": 17,
+     "n": 15,
      "outlet": "Euromaidan Press",
      "title": "Kremlin claims Christmas truce \"took place,\" though Ukraine counted 7,383 Russian violations in 48 hours. Next pause starts 30 December (Dec 28)",
      "url": "https://euromaidanpress.com/2026/12/28/kremlin-claims-christmas-truce-took-place-though-ukraine-counted-7383-russian-violations-in-48-hours-next-pause-starts-30-december/",
      "kind": "news"
     },
     {
-     "n": 18,
+     "n": 16,
      "outlet": "Kyiv Independent (analysis)",
      "title": "Analysis: The year Russia's war hit a dead end on the battlefield (Dec 28)",
      "url": "https://kyivindependent.com/analysis-the-year-russias-war-hit-a-dead-end-on-the-battlefield/",
      "kind": "analysis"
+    },
+    {
+     "n": 17,
+     "outlet": "The Moscow Times (citing Ushakov and Trump)",
+     "title": "Trump and Putin Discuss Ukraine War, Attack on Cuba in Latest Phone Call (Dec 30)",
+     "url": "https://www.themoscowtimes.com/2026/12/30/trump-and-putin-discuss-ukraine-war-attack-on-cuba-in-latest-phone-call-a812644",
+     "kind": "news"
+    },
+    {
+     "n": 18,
+     "outlet": "Meduza (citing Kremlin aide Ushakov)",
+     "title": "Kremlin announces new round of Ukraine peace talks in January after Putin calls Trump (Dec 30)",
+     "url": "https://meduza.io/en/news/2026/12/30/kremlin-announces-new-round-of-ukraine-peace-talks-in-january-after-putin-calls-trump",
+     "kind": "ru_official"
+    },
+    {
+     "n": 19,
+     "outlet": "Ukrinform (citing Zelensky and Coordination Headquarters)",
+     "title": "Third phase of major exchange brings 350 Ukrainians home (Dec 30)",
+     "url": "https://www.ukrinform.net/rubric-society/4200380-third-phase-of-major-exchange-brings-350-ukrainians-home.html",
+     "kind": "ua_official"
+    },
+    {
+     "n": 20,
+     "outlet": "UNN (citing negotiator Arakhamia)",
+     "title": "Ukraine has agreed to another exchange with Russia, tentatively scheduled for January 7 (Dec 30)",
+     "url": "https://unn.ua/en/news/ukraine-has-agreed-to-another-exchange-with-russia-tentatively-scheduled-for-january-7-arakhamia",
+     "kind": "ua_official"
+    },
+    {
+     "n": 21,
+     "outlet": "Reuters (via Yahoo News)",
+     "title": "Russia pounds Ukraine on eve of US-backed New Year truce (updated Dec 30)",
+     "url": "https://www.yahoo.com/news/articles/russian-air-attack-strikes-buildings-231211811.html",
+     "kind": "wire"
     }
    ]
   },
@@ -5094,7 +5131,7 @@
    ]
   },
   "dolphins": {
-   "headline": "Miami (1-14) hosts Buffalo at Hard Rock Stadium on Sunday, Jan 3, at 1 pm ET with rookie Kyle McCord at quarterback after Malik Willis went to injured reserve; one more loss clinches the No. 1 pick in the 2027 draft.",
+   "headline": "Miami (1-14) hosts Buffalo Sunday, Jan 3, at 1 pm ET with rookie Kyle McCord at quarterback and Tyrique Stevenson newly promoted at cornerback; one more loss clinches the No. 1 pick in the 2027 draft.",
    "read_min": 2,
    "figures": [
     {
@@ -5132,15 +5169,15 @@
    ],
    "whats_new": [
     {
-     "text": "Miami Hurricanes coach Mario Cristobal, a friend of Hafley's, called him 'the right leader for the Miami Dolphins' at Tuesday's CFP press conference.",
+     "text": "CB Tyrique Stevenson promoted to the active roster; RB Carlos Washington Jr. signed to the practice squad.",
      "refs": [
-      4
+      21
      ]
     },
     {
-     "text": "No further Dolphins roster moves or injury news reported overnight; Sunday's game against Buffalo is confirmed for Hard Rock Stadium, 1 pm ET on CBS.",
+     "text": "Hafley: Rodriguez (quad) on track for Buffalo; Savaiinaea and Brents to practice, Kingston day-to-day; Willis's surgery is next week.",
      "refs": [
-      5
+      22
      ]
     }
    ],
@@ -5163,7 +5200,7 @@
         6,
         7
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -5180,20 +5217,19 @@
        "new": false
       },
       {
-       "lead": "Secondary reshuffled for Buffalo",
-       "text": "Cornerback Jaylin Simpson (knee) also went to injured reserve Tuesday, and Miami signed cornerback Jayden Price off New Orleans' practice squad and added safety Mark Perry to the practice squad. Hafley said the team is working to get cornerback Tyrique Stevenson ready for Buffalo and that Marcellas Dial earned another chance to play.",
+       "lead": "Stevenson promoted for a Miami homecoming",
+       "text": "Miami promoted cornerback Tyrique Stevenson, a 2023 Bears second-round pick out of the University of Miami whom Chicago released in December, from the practice squad to the active roster on Wednesday and signed running back Carlos Washington Jr. to the practice squad; he may debut against Buffalo. That follows Tuesday's moves putting cornerback Jaylin Simpson (knee) on injured reserve and signing cornerback Jayden Price off New Orleans' practice squad.",
        "refs": [
-        1,
-        3
+        21,
+        1
        ],
        "new": true
       },
       {
-       "lead": "Rodriguez aiming to play",
-       "text": "Hafley said rookie linebacker Jacob Rodriguez, hurt in Sunday's second half, will do everything he can to play Buffalo, but the team will hold him out if there is a real risk of a long-term setback. Guard Jarrett Kingston (knee) was awaiting more imaging; no update on safety Major Burns (concussion).",
+       "lead": "Rodriguez on track to play; Savaiinaea and Brents back at practice",
+       "text": "Hafley said Wednesday that rookie linebacker Jacob Rodriguez (quad) is 'good' and on track for Buffalo, with a final call later in the week. Guard Jonah Savaiinaea (ankle) and cornerback JuJu Brents (knee) were set to practice, guard Jarrett Kingston (knee) was not and is day-to-day, and Hafley said Willis has surgery next week and the team is optimistic he returns before the 2027 season.",
        "refs": [
-        3,
-        8
+        22
        ],
        "new": true
       },
@@ -5235,7 +5271,7 @@
         3,
         4
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Who to take first",
@@ -5273,7 +5309,7 @@
    ],
    "roster": {
     "title": "Who's who: starters and key backups",
-    "as_of": "ESPN depth chart, Dec 14; Dec 27 game vs the Chargers; Hafley comments Dec 28; roster moves Dec 29",
+    "as_of": "ESPN depth chart, Dec 14; Dec 27 game vs the Chargers; Hafley comments Dec 28; roster moves Dec 29-30; Hafley comments Dec 30",
     "refs": [
      17,
      8,
@@ -5305,9 +5341,10 @@
        {
         "pos": "QB",
         "name": "Malik Willis",
-        "note": "On injured reserve since Dec 29; core muscle surgery, season over",
+        "note": "On injured reserve since Dec 29; core muscle surgery next week, expected back before 2027 season",
         "refs": [
-         1
+         1,
+         22
         ],
         "status": "ir"
        }
@@ -5375,12 +5412,11 @@
        {
         "pos": "RG",
         "name": "Jonah Savaiinaea",
-        "note": "Ankle; missed the Chargers game; fill-in Jarrett Kingston hurt a knee and was awaiting imaging",
+        "note": "Ankle; missed the Chargers game, set to practice Dec 30; Kingston (knee) day-to-day",
         "refs": [
-         8,
-         3
+         22
         ],
-        "status": "out"
+        "status": "q"
        },
        {
         "pos": "RT",
@@ -5412,7 +5448,7 @@
         "name": "Trey Moore",
         "note": "Activated from injured reserve Dec 26 after missing the season since August (ankle)",
         "refs": [
-         21
+         20
         ]
        },
        {
@@ -5440,10 +5476,10 @@
        {
         "pos": "LB",
         "name": "Jacob Rodriguez",
-        "note": "Rookie; 136 tackles before Dec 27; hurt vs Chargers, aiming to play Buffalo if no risk of a long-term setback (Hafley)",
+        "note": "Rookie; 136 tackles before Dec 27; quad, on track to play Buffalo per Hafley Dec 30",
         "refs": [
          15,
-         3
+         22
         ],
         "status": "q"
        },
@@ -5462,20 +5498,19 @@
        {
         "pos": "CB",
         "name": "JuJu Brents",
-        "note": "Knee; was listed questionable for the Chargers game",
+        "note": "Knee; set to practice Dec 30",
         "refs": [
-         20
+         22
         ],
         "status": "q"
        },
        {
         "pos": "CB",
         "name": "Tyrique Stevenson",
-        "note": "Team working to get him ready for Buffalo (Hafley, Dec 28)",
+        "note": "Promoted from the practice squad Dec 30; ex-Bear, Miami native; may debut vs Buffalo",
         "refs": [
-         3
-        ],
-        "status": "q"
+         21
+        ]
        },
        {
         "pos": "NB",
@@ -5664,16 +5699,23 @@
     },
     {
      "n": 20,
-     "outlet": "Miami Dolphins",
-     "title": "Injury Report: Week 16 Dolphins vs Chargers (Dec 25)",
-     "url": "https://www.miamidolphins.com/news/injury-report-week-16-dolphins-vs-chargers",
-     "kind": "team"
-    },
-    {
-     "n": 21,
      "outlet": "The Phinsider (SB Nation, via Yahoo Sports)",
      "title": "Dolphins activate LB Trey Moore amid Saturday roster moves (Dec 26)",
      "url": "https://sports.yahoo.com/nfl/articles/dolphins-activate-lb-trey-moore-214308381.html",
+     "kind": "news"
+    },
+    {
+     "n": 21,
+     "outlet": "NFLTradeRumors",
+     "title": "Dolphins promote CB Tyrique Stevenson (Dec 30)",
+     "url": "https://nfltraderumors.co/dolphins-promote-cb-tyrique-stevenson/",
+     "kind": "news"
+    },
+    {
+     "n": 22,
+     "outlet": "Palm Beach Post (via Yahoo Sports)",
+     "title": "Jacob Rodriguez seems likely to be good for Buffalo Bills game (Dec 30)",
+     "url": "https://sports.yahoo.com/nfl/articles/jacob-rodriguez-seems-likely-good-164641274.html",
      "kind": "news"
     }
    ]
@@ -5717,9 +5759,9 @@
    ],
    "whats_new": [
     {
-     "text": "No Mets moves and no lockout bargaining news overnight; no session has been scheduled since the Dec 17 meeting.",
+     "text": "Added the Feb 1 pressure points: MLB's offer of a 285,000 dollar bonus per full-service player for a deal by then, and the union's deadline to answer MLB's antitrust suit. Still no bargaining date and no Mets moves.",
      "refs": [
-      11
+      12
      ]
     }
    ],
@@ -5758,6 +5800,14 @@
     {
      "heading": "Storylines to watch",
      "items": [
+      {
+       "lead": "Feb 1 is the date both sides are pointing at",
+       "text": "MLB is offering 285,000 dollars to each player with a full year of 2026 service time if a new agreement is reached by Feb 1, money redirected from 401(k) funds that FOS says could top 300 million dollars in all. Feb 1 is also roughly when the union and its eight-player executive subcommittee must answer MLB's federal suit in Manhattan seeking a ruling that the lockout is legal under antitrust law and cannot be enjoined.",
+       "refs": [
+        12
+       ],
+       "new": true
+      },
       {
        "lead": "Whether 2027 starts on time",
        "text": "No games have been canceled. A rough Feb 1 deal is needed to keep spring training on schedule, and early March is the practical deadline to save a full 162 games; the last lockout, in 2021-22, lasted 99 days. If more than 60 games are lost, national media rights that expire after 2028 roll over another year, per Front Office Sports.",
@@ -6067,11 +6117,18 @@
      "title": "MLB lockout tracker: day count and every CBA proposal (latest entry Dec 23; checked Dec 29)",
      "url": "https://dodgersbeat.com/mlb-lockout-tracker/",
      "kind": "news"
+    },
+    {
+     "n": 12,
+     "outlet": "Front Office Sports",
+     "title": "MLB lockout: a legal deadline and $300M in potential bonuses loom (Dec 30)",
+     "url": "https://frontofficesports.com/article/mlb-lockout-a-legal-deadline-and-300m-in-potential-bonuses-loom/",
+     "kind": "news"
     }
    ]
   },
   "hawks": {
-   "headline": "The Hawks edged Chicago 112-111 Tuesday behind 28 points from Nickeil Alexander-Walker to snap a two-game skid; at 19-13 they are level with Detroit and back in fourth in the East on the tiebreaker, with 5-29 Milwaukee visiting Thursday at 3:30 pm ET.",
+   "headline": "The Hawks edged Chicago 112-111 Tuesday behind 28 points from Nickeil Alexander-Walker to snap a two-game skid; at 19-13 they are level with Detroit and back in fourth in the East on the tiebreaker, with 5-29 Milwaukee visiting Thursday at 3 pm ET.",
    "read_min": 2,
    "figures": [
     {
@@ -6101,30 +6158,18 @@
     {
      "label": "Next game",
      "value": "vs Milwaukee",
-     "change": "Thu Dec 31, 3:30 pm ET, State Farm Arena",
-     "ref": 1,
+     "change": "Thu Dec 31, 3:00 pm ET, State Farm Arena",
+     "ref": 15,
      "icon": "calendar",
      "accent": "primary"
     }
    ],
    "whats_new": [
     {
-     "text": "Beat Chicago 112-111 at home, ending a two-game losing streak; now 19-13.",
+     "text": "Corrected Thursday's tip-off against Milwaukee to 3 pm ET per NBA.com; Johnson, Wiggins, Gueye and Newell are listed out.",
      "refs": [
-      1
-     ]
-    },
-    {
-     "text": "CJ McCollum returned from a 17-game absence (calf) and Corey Kispert played; Jalen Johnson missed his eighth straight game.",
-     "refs": [
-      2,
-      4
-     ]
-    },
-    {
-     "text": "Miami lost Tuesday (20-13), so Atlanta is half a game out of first in the Southeast and back in fourth in the East on its tiebreaker with Detroit.",
-     "refs": [
-      5
+      15,
+      16
      ]
     }
    ],
@@ -6147,7 +6192,7 @@
         5,
         8
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -6161,7 +6206,7 @@
         1,
         3
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "McCollum back, rusty",
@@ -6170,7 +6215,7 @@
         2,
         1
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Johnson out 7 to 10 more days",
@@ -6194,15 +6239,15 @@
         7,
         1
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "A soft stretch to pull away",
-       "text": "Atlanta is 2-0 against the Pistons, which clinches the season series and the tiebreaker. Next come home games with Milwaukee (5-29, worst in the East) on Thursday and Dallas on Jan 2.",
+       "text": "Atlanta is 2-0 against the Pistons, which clinches the season series and the tiebreaker. Next come home games with Milwaukee (5-29, 0-10 in its last 10 and losers of eight straight on the road) on Thursday at 3 pm ET and Dallas on Jan 2. The Hawks list Johnson, Wiggins, Gueye, Asa Newell and Veesaar out; Milwaukee is without Myles Turner, with Kyle Kuzma and Jaime Jaquez Jr. day-to-day.",
        "refs": [
         8,
-        5,
-        7
+        16,
+        15
        ],
        "new": true
       }
@@ -6218,7 +6263,7 @@
         4,
         3
        ],
-       "new": true
+       "new": false
       }
      ]
     }
@@ -6477,6 +6522,20 @@
      "title": "Atlanta Hawks 96-132 San Antonio Spurs: live updates and injury report (Dec 27)",
      "url": "https://www.vavel.com/en-us/nba/2026/12/27/1285253-hawks-vs-spurs-live-score-updates-stats-and-nba-play-by-play.html",
      "kind": "news"
+    },
+    {
+     "n": 15,
+     "outlet": "NBA.com",
+     "title": "Bucks vs Hawks, Atlanta, Dec 31, 2026: game page",
+     "url": "https://www.nba.com/hawks/game/0022600478-bucks-vs-hawks-atlanta-ga-12-31-2026",
+     "kind": "primary"
+    },
+    {
+     "n": 16,
+     "outlet": "AP (via ABC News)",
+     "title": "Milwaukee faces Atlanta, looks to end road losing streak (Dec 30)",
+     "url": "https://abcnews.com/Sports/wireStory/milwaukee-faces-atlanta-end-road-losing-streak-139254897",
+     "kind": "wire"
     }
    ]
   }

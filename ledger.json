@@ -3,11 +3,11 @@
   {
    "date": "2026-12-30",
    "notes": [
-    "Russia overnight: 15 ballistic + 40 cruise missiles, 350 drones (UA Air Force; 2 ballistic, 38 cruise, 310 drones downed); ~420,000 families without power; New Year pause 11 pm Kyiv Dec 30; 1,400 POW swap Dec 30-31 in Belarus",
-    "Houthis claim hits on Saudi energy sites (Najran, Jazan, Aramco pump station east of Yanbu); tanker struck at Jazan refinery 0146 GMT; evacuation warning for 7 Saudi Red Sea ports",
-    "Cuba: no exit deadline yet for US diplomats (State Dept); US forces ready to evacuate (Fox); NYT: Rubio threatened more action; Pope urges talks",
     "Judge Oetken: Truth API paid early access likely unconstitutional, no order, arguments due Jan 15; White House to appeal; Wed am: 10y 5.0785%, FedWatch 85% before 2 pm minutes; Brent 88.15 (-1.4%) on API +8.5m bbl; JGB 10y 2.77% year-end",
-    "Midday: Putin-Trump 40-min call; Kremlin says US preparing Abu Dhabi talks in January; 350-for-350 swap Dec 30, 500 each ~Jan 7; EIA crude +5.0m vs -2.1m exp; Brent 87.12 (-2.5%); Chicago PMI 53.9 vs 56; 10y 5.066% 10 am; Alphabet 8-K Item 1.05 on Gemini 4 Hydrogen/Carbon code theft Dec 24-25; cyber stocks up"
+    "Midday: Putin-Trump 40-min call; Kremlin says US preparing Abu Dhabi talks in January; 350-for-350 swap Dec 30, 500 each ~Jan 7; EIA crude +5.0m vs -2.1m exp; Brent 87.12 (-2.5%); Chicago PMI 53.9 vs 56; 10y 5.066% 10 am; Alphabet 8-K Item 1.05 on Gemini 4 Hydrogen/Carbon code theft Dec 24-25; cyber stocks up",
+    "Evening: Fed minutes show a half-point hike was weighed in December; S&P 500 -0.84%",
+    "Second Russia-Ukraine truce began 11 pm Kyiv Dec 30; Zelensky rejects Trump's 'Putin wants peace'",
+    "Brent near 85 dollars, fifth straight daily drop"
    ]
   },
   {
@@ -78,11 +78,11 @@
   {
    "date": "2026-12-30",
    "notes": [
-    "Wed am: 10y 5.0785% (+1 bp), 2y 4.870% unch, 30y 5.474%; Tue close 10y 5.07% (+3 bp); FedWatch Jan hike 85%; minutes 2 pm",
-    "FRED Dec 28: HY OAS 352 bp (-1), IG 96 bp unch",
-    "Oil: API +8.5m bbl; Brent 88.15 (-1.4%), WTI 77.96 at 0720 GMT; Houthis claim Saudi energy hits, tanker struck at Jazan refinery; Brent Feb expires Dec 30",
     "JGB 10y 2.77% year-end (+71 bp in 2026, highest year-end since 1995); Bund 3.29%, Schatz 3.084%; DXY ~106.80, highest close since Mar 2025; Reuters private credit roundup: Fitch PC default rate 5.8% Nov; 26 of 45 BDCs below 70% of NAV; Brazil Nov primary deficit R$9.06bn vs 11.9bn exp",
-    "Midday: 10y 5.066% 10 am (Tue close 5.064%); Chicago PMI 53.9 (exp 56, prior 57.4); EIA wk to Dec 25 crude +5.0m to 428.3m (exp -2.1m), gasoline -0.46m, distillates +4.4m, util 97.3%; WTI 76.88, Brent 87.12; Alphabet Gemini code theft 8-K; CRWD +5%, OKTA +7%, GOOGL -0.6%; DXY ~106.90; gold 3,556"
+    "Midday: 10y 5.066% 10 am (Tue close 5.064%); Chicago PMI 53.9 (exp 56, prior 57.4); EIA wk to Dec 25 crude +5.0m to 428.3m (exp -2.1m), gasoline -0.46m, distillates +4.4m, util 97.3%; WTI 76.88, Brent 87.12; Alphabet Gemini code theft 8-K; CRWD +5%, OKTA +7%, GOOGL -0.6%; DXY ~106.90; gold 3,556",
+    "Minutes: 50 bp hike weighed, almost all see more tightening in 2027; Jan odds ~85% unchanged",
+    "Late Dec 30: 2y 4.839%, 10y 5.055%, 30y 5.470%; S&P 500 7,331.44 (-0.84%); DXY 106.92",
+    "Brent about 85 dollars, fifth straight loss"
    ]
   },
   {
@@ -333,11 +333,11 @@
   {
    "date": "2026-12-30",
    "notes": [
-    "Dec 30 am: no new frontier releases or independent evals since Dec 24; no step change. Aged out (Dec 22, past 7 days): Kimi K3.2 Flash, ChatGPT for Financial Services, METR Anthropic control assessment. Shipped now: OpenAI sound generation and GLM-5.4 weights, both Too early to call",
     "GLM-5.4 now on AA Progress Index at 329 (max), 7th among large open-weight models; Kimi K3.1 Pro, DeepSeek V4.1 Flash, Ling 3.3 Flash tie at 336",
     "Grok 4.8: tipster's Dec 29 launch claim (AA score 60) did not happen; still private beta; no AA evaluation found",
     "China draft AI law: 81 articles, six chapters, first reading Dec 28, 'key AI' special rules, text not public; NPC Observer expects passage by end-2027 after two comment rounds; Added: White House voluntary accord Dec 31 deadline (internal safety team, external auditor, roadmap), no lab announcements found; CA AB 1609 chatbot disclosure Jan 1; GA 2027 data center bills (Hufstetler, Albers, Romman); dropped Anthropic Dec 18 pretraining-research policy and EU Omnibus item (no new development)",
-    "Midday: Alphabet Dec 29 8-K (first Item 1.05): code of Gemini 4 Hydrogen and Carbon copied Dec 24-25 via employee credential; weights unstated; FT: FBI investigating; no new releases or evals; no lab named an auditor before Dec 31 accord deadline; dropped Reuters rare earth sentence (no new development)"
+    "Midday: Alphabet Dec 29 8-K (first Item 1.05): code of Gemini 4 Hydrogen and Carbon copied Dec 24-25 via employee credential; weights unstated; FT: FBI investigating; no new releases or evals; no lab named an auditor before Dec 31 accord deadline; dropped Reuters rare earth sentence (no new development)",
+    "Evening: no new frontier release or independent evaluation; accord auditor deadline Dec 31, none named publicly"
    ]
   },
   {
@@ -409,7 +409,8 @@
     "White House: Protect College Sports Act signing Jan 4 in East Room (AP); FISA 702 and vehicle ban still unsigned Wed am",
     "Judge Oetken: Truth API paid early access likely unconstitutional, motion to dismiss denied, no order, arguments due Jan 15; White House to appeal",
     "GA gas tax suspension ends 11:59 pm Dec 30, no extension (ANF); Bottoms campaign proposed 28c gasoline rate",
-    "Cuba: State Dept says no exit deadline set for US diplomats; Fox: forces ready to evacuate; NYT: Rubio threatened more action"
+    "Cuba: State Dept says no exit deadline set for US diplomats; Fox: forces ready to evacuate; NYT: Rubio threatened more action",
+    "Evening: no new actions; GA gas tax suspension ends 11:59 pm Dec 30; FISA 702 and vehicle ban still unsigned"
    ]
   },
   {
@@ -475,11 +476,11 @@
   {
    "date": "2026-12-30",
    "notes": [
-    "Pre-pause barrage Dec 30 from ~00:15 Kyiv: 15 ballistic (1 Kinzhal) + 40 cruise missiles, 350 drones (280 jet) per AF; claimed downed 2 ballistic, 38 cruise, 310 drones; Zelensky: 420k families without power; smaller than the ~70-missile warning",
-    "KI tally: 8 killed, 56 injured (Zaporizhzhia 5, Donetsk 2, Boryspil 1; Kyiv 4 injured); Odesa, Kharkiv, Dnipropetrovsk outages; Kryvyi Rih 223 miners trapped, all brought up (Vilkul)",
-    "Kursk gov claims Ukrainian strike on Lgov killed 10 (8 civilians, 2 police), 27 injured; Khanskaya air base (Adygea) hit per eyewitness footage, unconfirmed; RU MoD claims 69 UA drones downed",
     "POW swap 700-for-700 underway Dec 30 via Gomel (BelTA); ISW Dec 29: no advances, Lavrov calls 2021 NATO ultimatums starting point; Italy CdM approved 2027 aid decree (no new weapons per Salvini); EU LNG ban Jan 1; Romania $60M to PURL; DeepState Dec 30: 116,221 km2 (19.3%); 7d RU +8.6 vs UA 0.0; 30d UA +258.7 vs RU +56.1; YTD RU 1,569 gross, net 837; map: Kryvyi Rih, Odesa, Lgov, Khanskaya added; Siversk, Barvinkove, Shostka, Smolensk dropped",
-    "Midday: Putin-Trump 40-min call (Russian initiative); Ushakov: US preparing new Abu Dhabi round in January, no date; Kremlin wants comprehensive peace not ceasefire; 350 Ukrainian servicemen home Dec 30 (Zelensky); rest of 700 due Dec 31; Arakhamia: 500-for-500 ~Jan 7, ~2,200 per side total"
+    "Midday: Putin-Trump 40-min call (Russian initiative); Ushakov: US preparing new Abu Dhabi round in January, no date; Kremlin wants comprehensive peace not ceasefire; 350 Ukrainian servicemen home Dec 30 (Zelensky); rest of 700 due Dec 31; Arakhamia: 500-for-500 ~Jan 7, ~2,200 per side total",
+    "Second 48-hour truce took effect 23:00 Kyiv Dec 30, to evening of Jan 1",
+    "Zelensky rejected Trump's claim Putin wants peace; Ushakov: Witkoff and Kushner to convene Abu Dhabi talks as early as January",
+    "Kursk governor raised Lgov toll to 18 killed, 40 injured (Russian official, unverified)"
    ]
   },
   {
@@ -620,7 +621,8 @@
    "notes": [
     "Dec 30 morning: no Atlanta-area dates for Muse, Last Dinosaurs or Marshmello; 0 watchlist alerts",
     "Live Nation Dec 30: Marshmello only Minneapolis Dec 30 and Ultra Miami Mar 26-28; JamBase: Last Dinosaurs not on tour; Muse no 2027 North American dates",
-    "No new big Atlanta rock, alternative or electronic announcements found; big-tours list unchanged; no notable on-sales before Jan 13, Bon Jovi Jan 29"
+    "No new big Atlanta rock, alternative or electronic announcements found; big-tours list unchanged; no notable on-sales before Jan 13, Bon Jovi Jan 29",
+    "Evening check: no new watchlist dates"
    ]
   },
   {
@@ -681,10 +683,11 @@
   {
    "date": "2026-12-30",
    "notes": [
-    "Morning Dec 30: NPS conditions page not fetchable (permission timeout; copies found Dec 4 and Dec 10, older than Dec 17); roads carried from Dec 17, 5:05 pm PT; no road status changes",
-    "NWS Las Vegas reissued Flood Watch Dec 30 1:55 am PST for DEVA, this afternoon through late Fri night: 1-2 in widespread, locally 3-4 in higher terrain",
     "AP Dec 30: park urged visitors to leave before Wednesday night; Wind Advisory to 10 am Thu, gusts 45",
-    "NWS zone forecast and AFD not fetchable; Dec 29 AFD (>80% odds of 1+ in) carried; CPC ENSO Dec 10 confirmed; moon 48% at sunset Dec 30"
+    "NWS zone forecast and AFD not fetchable; Dec 29 AFD (>80% odds of 1+ in) carried; CPC ENSO Dec 10 confirmed; moon 48% at sunset Dec 30",
+    "NPS Dec 30 8:30 am: parkwide road closures expected from tonight; CA-190 and Beatty Cutoff/Daylight Pass open until impassable",
+    "Road status changes: sr190, mudcanyon, beattycutoff unlisted to open; twentymule closed to caution (off closed list)",
+    "Flood Watch reissued 9:14 am: 4 pm Dec 30 through late Fri, 1-2 in, 3-4 in higher terrain"
    ]
   },
   {
@@ -752,11 +755,11 @@
   {
    "date": "2026-12-30",
    "notes": [
-    "Trump to sign Protect College Sports Act Jan 4 at the White House (House 218-205, Senate 71-27)",
-    "Dec 29 bowls: Oregon 38-16 Houston (Alamo, Raiola 292 yds); Oklahoma State 44-21 Clemson (Pop-Tarts, Hawkins 137 rush yds, MVP)",
     "DeChambeau and Gooch subordinate LIV claims ($15M, $25M) and are released; LIV liquidation hearing Jan 7",
     "Rugby added: Munster 24-7 Leinster (first home win over Leinster since 2018); Leicester top of Prem after 27-12 at Bath",
-    "Arsenal at Fulham Dec 30 2:30 pm ET: Saka (quad) missed training, Timber trained; Dubois-Parker Jan 30 added to On deck"
+    "Arsenal at Fulham Dec 30 2:30 pm ET: Saka (quad) missed training, Timber trained; Dubois-Parker Jan 30 added to On deck",
+    "Arsenal 2-1 at Fulham, six clear of City (41 vs 35 after 18)",
+    "Gator Bowl: Auburn 61, Louisville 17, bowl scoring record"
    ]
   },
   {
@@ -825,7 +828,8 @@
     "Galliani in Dubai (Dec 28): told Mancini he must win him a Euro, Mancini said 'va bene'; Dagospia report of an Ancelotti plan unconfirmed",
     "Fiorentina lost 10 of 16 under Vanoli before hosting Lazio Jan 2; Lazio's Taylor (thigh) expected fit, Pongracic near return",
     "Catanzaro 0-0 Empoli Dec 27 (1W 3D 1L in December); at Ascoli Jan 10 9 am ET",
-    "Full Serie A round 17 times in ET added; no Atlanta United, Ukraine NT or UPL news Dec 30"
+    "Full Serie A round 17 times in ET added; no Atlanta United, Ukraine NT or UPL news Dec 30",
+    "Evening: no change"
    ]
   },
   {
@@ -890,7 +894,8 @@
     "Gladiators beat Greenville 4-2 Dec 29 (Haider 37 saves, PK 5/5); 12-17-1-1, 26 pts in 31 GP per Elite Prospects, 5th in South, 3 behind Savannah; ECHL page not reachable",
     "Predators won 5-4 SO at Tampa Dec 29 after trailing 4-1 (Forsberg tied it with 0:02 left)",
     "Rock Lobsters idle since Dec 27; 7-14-3 as of Dec 28, SPHL table not reachable; host Fayetteville Dec 31",
-    "No NHL announcement on Atlanta: no application process, no application accepted, vote or award; NHL standings not reconfirmed (Edmonton 60 as of Dec 28)"
+    "No NHL announcement on Atlanta: no application process, no application accepted, vote or award; NHL standings not reconfirmed (Edmonton 60 as of Dec 28)",
+    "Evening: no games, no NHL Atlanta news"
    ]
   },
   {
@@ -956,11 +961,11 @@
   {
    "date": "2026-12-30",
    "notes": [
-    "Morning Dec 30: no new moves or injury news overnight; Bills at Miami Sun Jan 3, 1 pm ET, Hard Rock Stadium, CBS (Bills site confirms home game)",
     "Hafley (Dec 28): Rodriguez to try to play Buffalo; Kingston awaiting imaging; working to get Tyrique Stevenson ready; Dial earned another chance",
     "Cristobal at CFP presser Dec 29: Hafley 'the right leader for the Miami Dolphins'",
     "SI draft order after Week 16: MIA, TEN, LAC, NYJ (via IND), PHI; ESPN gives Miami 98% for No. 1",
-    "Midday: CB Tyrique Stevenson promoted from practice squad; RB Carlos Washington Jr. to practice squad; Hafley: Rodriguez (quad) on track; Savaiinaea, Brents practicing; Kingston day-to-day; Willis surgery next week"
+    "Midday: CB Tyrique Stevenson promoted from practice squad; RB Carlos Washington Jr. to practice squad; Hafley: Rodriguez (quad) on track; Savaiinaea, Brents practicing; Kingston day-to-day; Willis surgery next week",
+    "Evening: no change"
    ]
   },
   {
@@ -1030,7 +1035,8 @@
    "notes": [
     "Day 29: no Mets moves; no bargaining session scheduled since Dec 17, talks expected after the holidays",
     "No new lockout tracker entries after Dec 23 (Manfred letter)",
-    "Midday: FOS: MLB offers $285k per full-service player for deal by Feb 1; union's answer to MLB antitrust suit due ~Feb 1; no talks scheduled"
+    "Midday: FOS: MLB offers $285k per full-service player for deal by Feb 1; union's answer to MLB antitrust suit due ~Feb 1; no talks scheduled",
+    "Evening: no change, lockout day 29"
    ]
   },
   {
@@ -1093,11 +1099,11 @@
   {
    "date": "2026-12-30",
    "notes": [
-    "Beat Chicago 112-111 Dec 29: NAW 28 (17 in 4th, six 3s), Daniels 18/15/7/5 stl, Flemings 16, Okongwu 15; Giddey triple-double",
     "McCollum returned after 17 games out: 2 pts, 1-of-6 in about 18 min; Kispert played; Johnson out 8th straight",
     "Now 19-13, tied with Detroit, 4th on tiebreaker; Miami 20-13 after loss, Hawks half game back in Southeast; Philly 22-11",
     "Next: vs Milwaukee (5-29) Thu Dec 31, 3:30 pm ET; then Dallas Jan 2",
-    "Midday: Bucks game Thu 3 pm ET (NBA.com), not 3:30; Hawks out: Johnson, Wiggins, Gueye, Newell, Veesaar; Bucks: Turner out"
+    "Midday: Bucks game Thu 3 pm ET (NBA.com), not 3:30; Hawks out: Johnson, Wiggins, Gueye, Newell, Veesaar; Bucks: Turner out",
+    "Evening: no change before Thursday's Milwaukee game"
    ]
   },
   {

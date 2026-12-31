@@ -1,102 +1,100 @@
 {
- "updated": "2026-12-31T06:40:36-05:00",
- "run": "Morning",
+ "updated": "2026-12-31T12:40:37-05:00",
+ "run": "Midday",
  "tabs": {
   "top": {
-   "headline": "Trump is seriously weighing a new round of major strikes on Iran, the NYT and Axios report, sending Brent up about 5% to near 89 dollars and the 10y to 5.13%, on course for its first year-end above 5% since 2001; a 15% US tariff on refined copper starts Friday.",
+   "headline": "No decision yet on new US strikes on Iran, but the reports pushed Brent up about 7% to near 90 dollars and the 10y to about 5.19%, set for its first year-end above 5% since 2001, while the S&P 500 fell about 1% toward a fourth straight loss; a 15% US tariff on refined copper starts Friday.",
    "read_min": 4,
    "figures": [
     {
      "label": "UST 10y",
-     "value": "5.13%",
-     "change": "+6 bp early Thu; 5.07% Wed close",
-     "ref": 9,
+     "value": "~5.19%",
+     "change": "+13 bp vs Wed 5.056% close, 11:31 am ET",
+     "ref": 14,
      "icon": "trend_up",
      "accent": "alert"
     },
     {
      "label": "Brent",
-     "value": "$88.92",
-     "change": "+5.5% Thu morning; ~+44% in 2026",
-     "ref": 1,
+     "value": "$89.94",
+     "change": "+6.7% at 11:01 am ET; ~+44% in 2026",
+     "ref": 15,
      "icon": "trend_up",
      "accent": "up"
     },
     {
      "label": "S&P 500",
-     "value": "7,331.44",
-     "change": "-0.84% Wed; futures -0.4% Thu",
-     "ref": 13,
+     "value": "~7,246",
+     "change": "-1.17% at 11:31 am ET; 4th straight loss in view",
+     "ref": 14,
      "icon": "trend_down",
      "accent": "down"
     },
     {
-     "label": "LME copper",
-     "value": "$12,321/t",
-     "change": "+2.6% at 1000 GMT after +9% spike",
-     "ref": 11,
+     "label": "COMEX copper",
+     "value": "$6.065/lb",
+     "change": "+10.7% at 11:01 am ET on the tariff",
+     "ref": 15,
      "icon": "chart",
      "accent": "up"
     },
     {
-     "label": "USDJPY",
-     "value": "162.50",
-     "change": "little changed; Japan closed Thu",
-     "ref": 9,
+     "label": "Dollar index",
+     "value": "107.3",
+     "change": "+1.1% w/w, strongest since Apr 2025 (11:50 am ET)",
+     "ref": 19,
      "icon": "globe",
      "accent": "alert"
     },
     {
      "label": "Ukraine pause",
      "value": "In effect",
-     "change": "Until 11:01 pm Kyiv Jan 1; 700-for-700 swap done",
-     "ref": 5,
+     "change": "Until 11:01 pm Kyiv Jan 1; child killed in Kharkiv Thu",
+     "ref": 13,
      "icon": "calendar",
      "accent": "neutral"
     }
    ],
    "whats_new": [
     {
-     "text": "NYT and Axios: Trump is weighing a return to major combat against Iran, Israel's military is on high alert; no decision yet.",
-     "refs": [
-      2,
-      1
-     ]
-    },
-    {
-     "text": "Brent up about 5% to near 89 dollars; 10y +6 bp to 5.13%; S&P futures -0.4%; gold +1%.",
-     "refs": [
-      1,
-      9
-     ]
-    },
-    {
-     "text": "Trump set a 15% tariff on refined copper imports from Jan 1, rising to 30% in 2028; LME copper spiked as much as 9%.",
+     "text": "Still no US decision on Iran: Israeli officials tell Al-Monitor the odds of US action have risen and Israel's security cabinet meets tonight; Iran's foreign minister posted 'Do not threaten us.'",
      "refs": [
       11,
+      15
+     ]
+    },
+    {
+     "text": "By late morning the 10y was about 5.19%, Brent 89.94 dollars (+6.7%) and the S&P 500 down 1.17%; Freeport and Hudbay rose about 13% on the copper tariff.",
+     "refs": [
+      14,
+      15
+     ]
+    },
+    {
+     "text": "Jobless claims rose to 188,000 for the week ended Dec 26, below the 190,000 expected; continuing claims 1.637 million.",
+     "refs": [
+      16
+     ]
+    },
+    {
+     "text": "The Saudi-led coalition says it intercepted a Houthi ballistic missile aimed at the Riyadh area early Thursday; no damage reported.",
+     "refs": [
       12
      ]
     },
     {
-     "text": "Houthis told people to evacuate a 54-storey Riyadh tower; Saudi Arabia briefly issued a danger alert in the capital.",
+     "text": "A Russian drone killed a child in Kharkiv on Thursday afternoon during the truce, per the city's mayor.",
      "refs": [
-      1
-     ]
-    },
-    {
-     "text": "Russia and Ukraine swapped another 350 each Thursday, completing the 700-for-700 stage; the truce held without major attacks.",
-     "refs": [
-      5,
-      4
+      13
      ]
     }
    ],
    "context": {
     "text": "The 10y has climbed from about 5.02% before Christmas to above 5.1% through soft coupon auctions, a gilt-led selloff, the Dec 28 US strike on Havana and Fed minutes that all but promise more hikes in 2027. The Gulf war that began Feb 28 has spread shipping attacks from Hormuz to Saudi Arabia's Red Sea coast, and a report that Trump may resume major strikes on Iran reversed five days of oil declines. Ukraine's second holiday pause is holding better than the first, with prisoner swaps on track and talks in Abu Dhabi floated for January.",
     "refs": [
-     9,
+     7,
      2,
-     4
+     20
     ]
    },
    "sections": [
@@ -105,28 +103,29 @@
      "items": [
       {
        "lead": "Trump weighing new major strikes on Iran",
-       "text": "The New York Times, citing US and Israeli officials, reports Trump is seriously considering a new round of major military strikes on Iran and that Israel's military is on high alert; Axios reports he met his national security team at Mar-a-Lago on Wednesday to weigh resuming major combat operations in the coming days. No final decision has been made and timing and scale are unclear; advisers are split, with Bessent focused on retaliation driving up energy prices and inflation. Iran's army says 13 ships struck mines east of Hormuz over two nights, unverified.",
+       "text": "The New York Times and Axios, citing US and Israeli officials, report Trump is seriously considering a new round of major strikes on Iran after meeting his national security team Wednesday; no decision had been made as of midday Thursday. Israeli officials told Al-Monitor the chance of US action has risen over the past week, that the push is coming from Washington, and that Israel would likely join a strike aimed at Iran's hidden enriched-uranium stocks; Israel's security cabinet meets Thursday evening. Iran's foreign minister Araghchi posted 'Do not threaten us'; Iran's army says ships struck mines near Hormuz, which a regional maritime center calls unconfirmed.",
        "refs": [
         2,
+        11,
+        15
+       ],
+       "new": true
+      },
+      {
+       "lead": "Houthis threaten Riyadh; coalition says it downed a missile aimed at the capital",
+       "text": "The Houthis told people to evacuate Al Majdoul Tower, a 54-storey commercial tower in Riyadh, calling it a target, and the Saudi-led coalition says its air defenses intercepted a Houthi ballistic missile aimed at the Riyadh area early Thursday, with no damage reported; it is unclear whether the tower was the target. This follows Houthi claims of attacks on Saudi energy sites in Najran, Jazan and near Yanbu and a tanker hit by a projectile at Aramco's Jazan refinery, the Red Sea alternative to Hormuz. Saudi authorities have not confirmed the Houthi claims.",
+       "refs": [
         1,
-        3
+        12
        ],
        "new": true
       },
       {
-       "lead": "Houthis threaten Riyadh skyscraper after strikes on Saudi energy sites",
-       "text": "The Houthis told people to immediately evacuate Al Majdoul Tower, a 54-storey commercial tower on Riyadh's King Fahd Road, saying it is a target; Saudi authorities issued a danger warning in the capital and lifted it about 10 minutes later. This follows Houthi claims late Wednesday of attacks on four Saudi sites including energy facilities in Najran, Jazan and near Yanbu, and a UKMTO report of a tanker hit by a projectile at Aramco's Jazan refinery, the Red Sea alternative to Hormuz.",
+       "lead": "Ukraine truce strained: child killed in Kharkiv; 700-for-700 swap done",
+       "text": "Kharkiv's mayor says a Russian drone hit a car about 1 pm Thursday, killing a child and injuring the father and another child. The 48-hour truce runs to 11:01 pm Kyiv time Jan 1. Another 350 prisoners from each side came home Thursday, completing the 700-for-700 stage, with 500 each tentatively set for Jan 7. Just before the truce, Russia fired over 50 missiles and about 350 drones, and Russian officials now say a Ukrainian strike on Lgov in Kursk region killed 21; the Kremlin says new US-brokered talks could come in January, which a US official says is not confirmed.",
        "refs": [
-        1
-       ],
-       "new": true
-      },
-      {
-       "lead": "Ukraine truce holding; 700-for-700 swap completed",
-       "text": "Another 350 prisoners from each side came home Thursday, completing the 700-for-700 stage after Wednesday's 350 each; a further 500 each is tentatively set for Jan 7. The 48-hour truce, running to 11:01 pm Kyiv time Jan 1, has seen no major attacks but both sides allege hundreds of front-line violations. Just before it began, Russia fired over 50 missiles and about 350 drones, cutting power to 400,000-plus families, and Russian officials say a Ukrainian strike on Lgov in Kursk region killed 18; the Kremlin says new US-brokered talks could come in January, nothing confirmed.",
-       "refs": [
-        5,
-        4
+        13,
+        20
        ],
        "new": true
       },
@@ -134,16 +133,16 @@
        "lead": "US chip curbs take effect; Beijing holds fire so far",
        "text": "The Export Controls Modernization Act, barring Nvidia Blackwell sales to China and limiting chipmaking-tool sales, becomes law without Trump's signature at the turn of the year (AP says Jan 1, Bloomberg Jan 2). China has announced no specific countermeasure; advisers cited by Bloomberg expect an early warning first, with options such as farm purchases, pharma trade cases and yttrium limits, while Reuters reported Beijing weighing broader rare earth curbs. China's suspension of its October 2025 rare earth rules expires Jan 10.",
        "refs": [
-        6
+        4
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Cuba standoff: diplomats still in place, no departure deadline",
        "text": "More than a day after Cuba cut ties and ordered US diplomats out over the Dec 28 strike on Havana, staff remained at both embassies with no deadline set, and AP says both sides may be looking to back down; the UN Security Council took no action Tuesday after Guterres said the strike violated international law. Diaz-Canel says the drones Washington cited never threatened the US. Democrats, who take control of Congress Jan 3, are preparing a war powers resolution.",
        "refs": [
-        7,
-        8
+        5,
+        6
        ],
        "new": false
       }
@@ -153,39 +152,42 @@
      "heading": "US, markets and economy",
      "items": [
       {
-       "lead": "10y jumps to 5.13%, set for first year-end above 5% since 2001",
-       "text": "The 10y rose 6 bp to 5.13% early Thursday as oil jumped on the Iran report, with gilts up 7 bp to 5.14% and Bunds flat at 3.29%, per Bloomberg; the 10y is on course to end a year above 5% for the first time since 2001. S&P 500 futures were down 0.4%, pointing to a fourth straight loss; the dollar is headed for an annual gain of nearly 6%, the yen is at 162.50 with Japan closed, and gold rose 1% to about 3,561 dollars.",
+       "lead": "10y near 5.19%, set for first year-end above 5% since 2001; stocks fall about 1%",
+       "text": "The 10y was about 5.19% at 11:31 am ET, up about 13 bp from Wednesday's close, with the 2y at 4.97% and the 30y at 5.57%; Bloomberg says it is set for its highest year-end close in decades, the first above 5% since 2001. The S&P 500 was down 1.17% near 7,246, the Nasdaq 1.4% and the Dow 1.1%, putting the S&P on course for a fourth straight daily loss and a fourth straight monthly decline, its longest monthly losing streak since 2011, per AP. Airlines fell 3.5% to 4.5%, gold rose 1.4% to about 3,573 dollars and the dollar index reached 107.3, its strongest since April 2025. Bond markets close at 2 pm ET and stay shut Friday.",
        "refs": [
-        9,
-        10
+        14,
+        17,
+        18,
+        19
        ],
        "new": true
       },
       {
-       "lead": "Brent up 5% to near 89 dollars, heading for biggest annual gain since 2021",
-       "text": "Brent rose 5.46% to 88.92 dollars and WTI 5.36% to 80.45 by mid-morning in the Gulf on the Iran strike report and the Houthi threat, putting Brent on track for about a 44% gain in 2026. Both had fallen about 3% Wednesday, a fifth straight Brent drop, after the EIA reported a 5.0 million barrel crude build against an expected 2.1 million draw.",
+       "lead": "Brent up about 7% to near 90 dollars, heading for biggest annual gain since 2021",
+       "text": "Brent was up 6.67% at 89.94 dollars at 11:01 am ET and WTI about 5.9% at 80.86 earlier in the morning, on the Iran strike reports and the Houthi threats to Saudi Arabia, putting Brent on track for about a 44% gain in 2026. Both had fallen about 3% Wednesday, a fifth straight Brent drop, after the EIA reported a 5.0 million barrel crude build.",
        "refs": [
-        1,
+        15,
         3
        ],
        "new": true
       },
       {
        "lead": "Trump puts 15% tariff on refined copper from Jan 1",
-       "text": "Trump signed a proclamation Wednesday imposing a 15% national security tariff on refined copper imports, including cathodes and unwrought alloys, from Jan 1, rising to 30% a year later; ores, concentrates and scrap are excluded, and countries with qualifying trade deals by Jan 1, 2028 may get relief. LME copper jumped as much as 9% before trading 2.6% higher at 12,321 dollars a ton at 1000 GMT, New York futures rose more than 18%, and Freeport was up nearly 13% premarket.",
+       "text": "Trump signed a proclamation Wednesday imposing a 15% national security tariff on refined copper imports, including cathodes and unwrought alloys, from Jan 1, rising to 30% a year later; ores, concentrates and scrap are excluded, and countries with qualifying trade deals by Jan 1, 2028 may get relief. COMEX copper was up 10.7% at 6.065 dollars a pound at 11 am ET after rising as much as 18% overnight, and Freeport-McMoRan and Hudbay Minerals were each up about 13%.",
        "refs": [
-        11,
-        12
+        8,
+        15,
+        14
        ],
        "new": true
       },
       {
-       "lead": "Fed minutes: all backed December hike, almost all see more in 2027",
-       "text": "Minutes of the Dec 8-9 meeting showed officials saw merit in a half-point hike before voting for a quarter point to 4.00% to 4.25%, almost all judged further increases likely appropriate, and nearly all saw inflation risks tilted to the upside. Wednesday the Dow fell 0.98% to 49,962.51, back below 50,000, the S&P 500 lost 0.84% to 7,331.44 for a third straight decline, and the 10y ended about 5.07%.",
+       "lead": "Claims stay low at 188,000, backing the Fed minutes signal of more hikes",
+       "text": "Initial jobless claims rose 6,000 to 188,000 in the week ended Dec 26, below the 190,000 expected, with the four-week average at 186,250, near multi-decade lows. Minutes of the Dec 8-9 meeting showed officials saw merit in a half-point hike before voting for a quarter point to 4.00% to 4.25%, and almost all judged further increases likely appropriate; markets price a January hike as close to certain.",
        "refs": [
-        13,
-        14,
-        9
+        16,
+        9,
+        19
        ],
        "new": true
       },
@@ -193,7 +195,7 @@
        "lead": "Alphabet tells the SEC an intruder copied code from two Gemini 4 models",
        "text": "In its first filing under the SEC's material cybersecurity incident rule, Alphabet said an attacker used an employee credential vulnerability to enter a standalone cloud testing environment on Dec 24-25 and copy code of Gemini 4 Hydrogen and Gemini 4 Carbon; it found no sign customer, user or training data was accessed and did not say whether model weights were taken.",
        "refs": [
-        15
+        10
        ],
        "new": false
       }
@@ -224,139 +226,174 @@
     },
     {
      "n": 4,
-     "outlet": "Malay Mail (Kyiv dateline)",
-     "title": "US-brokered New Year ceasefire begins as Russia, Ukraine trade blame for deadly strikes (Dec 31)",
-     "url": "https://www.malaymail.com/news/world/2026/12/31/us-brokered-new-year-ceasefire-begins-as-russia-ukraine-trade-blame-for-deadly-strikes/249020",
-     "kind": "news"
-    },
-    {
-     "n": 5,
-     "outlet": "Kyiv Independent",
-     "title": "Ukraine returns 350 POWs from Russian captivity in 2nd stage of New Year's exchange (Dec 31)",
-     "url": "https://kyivindependent.com/ukraine-returns-350-pows-from-russian-captivity-in-2nd-stage-of-new-years-exchange/",
-     "kind": "news"
-    },
-    {
-     "n": 6,
      "outlet": "Storm Media (citing Bloomberg, AP, China MFA)",
      "title": "China Holds Back Big Punches as US Chip Curbs Become Law, Advisers Say (Dec 31)",
      "url": "https://world.storm.mg/articles/1196227",
      "kind": "news"
     },
     {
-     "n": 7,
+     "n": 5,
      "outlet": "OPB (AP)",
      "title": "US and Cuban diplomats spar at United Nations over airstrikes (Dec 30)",
      "url": "https://www.opb.org/article/2026/12/30/us-and-cuban-diplomats-spar-at-united-nations-over-airstrikes/",
      "kind": "wire"
     },
     {
-     "n": 8,
+     "n": 6,
      "outlet": "The Standard (Hong Kong)",
      "title": "Morning Recap - December 31, 2026",
      "url": "https://www.thestandard.com.hk/news/article/352744/Morning-Recap-December-31-2026",
      "kind": "news"
     },
     {
-     "n": 9,
+     "n": 7,
      "outlet": "Bloomberg (via swissinfo)",
      "title": "Oil Jolt Weighs on Stocks and Bonds Into Year-End: Markets Wrap (Dec 31; Dec 30 version for Wednesday close)",
      "url": "https://www.swissinfo.ch/eng/oil-jolt-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744",
      "kind": "wire"
     },
     {
-     "n": 10,
-     "outlet": "Tilt",
-     "title": "US 10-Year Treasury Yield Set for First Year-End Above 5% Since 2001 (Dec 31)",
-     "url": "https://tilt.now/news/story/2026-12-31-us-10-year-treasury-yield-set-for-first-year-end-above-5-cdxdic6qr5yofujckef9pugpi",
-     "kind": "news"
-    },
-    {
-     "n": 11,
+     "n": 8,
      "outlet": "Reuters (via Yahoo Finance)",
      "title": "Copper miners rise as Trump announces tariffs on refined copper imports (Dec 31)",
      "url": "https://finance.yahoo.com/markets/commodities/articles/copper-miners-rise-trump-announces-103355577.html",
      "kind": "wire"
     },
     {
-     "n": 12,
-     "outlet": "Euronews",
-     "title": "Copper prices surge worldwide as Trump imposes 15% import tariff, raising fears of supply shortages (Dec 31)",
-     "url": "https://www.euronews.com/2026/12/31/copper-prices-surge-worldwide-as-trump-imposes-15-import-tariff-raising-fears-of-supply-sh",
-     "kind": "news"
-    },
-    {
-     "n": 13,
-     "outlet": "Yahoo Finance",
-     "title": "Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes (Dec 30)",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
-     "kind": "news"
-    },
-    {
-     "n": 14,
+     "n": 9,
      "outlet": "CTOL Digital Solutions (citing WSJ and Reuters/CME)",
      "title": "Fed debated a half-point hike, but markets had already priced most of 2027's tightening (Dec 30)",
      "url": "https://www.ctol.digital/news/hawkish-fed-minutes-2027-rate-hikes-chip-stocks-dollar-treasury-yields/",
      "kind": "news"
     },
     {
-     "n": 15,
+     "n": 10,
      "outlet": "Analytics India Magazine (citing Alphabet 8-K)",
      "title": "Google files first SEC cyber disclosure after Gemini 4 code theft (Dec 30)",
      "url": "https://analyticsindiamag.com/ai-news/google-files-first-sec-cyber-disclosure-after-gemini-4-code-theft",
      "kind": "news"
+    },
+    {
+     "n": 11,
+     "outlet": "Al-Monitor (Ben Caspit, citing Israeli officials)",
+     "title": "'This is in Trump's hands': Israel on alert, poised to join US strikes on Iran (Dec 31)",
+     "url": "https://www.al-monitor.com/originals/2026/12/trumps-hands-israel-alert-poised-join-us-strikes-iran",
+     "kind": "news"
+    },
+    {
+     "n": 12,
+     "outlet": "The Defense Post (citing the Saudi-led coalition via Anadolu)",
+     "title": "Saudi-Led Coalition Says It Intercepted Houthi Missile Fired at Riyadh (Dec 31)",
+     "url": "https://thedefensepost.com/2026/12/31/saudi-houthi-missile-riyadh/",
+     "kind": "news"
+    },
+    {
+     "n": 13,
+     "outlet": "Kyiv Independent (citing Kharkiv mayor Terekhov)",
+     "title": "Child killed, 2 other people injured in Kharkiv as Russia violates New Year's ceasefire (Dec 31)",
+     "url": "https://kyivindependent.com/child-killed-2-other-people-injured-in-kharkiv-as-russia-violates-new-years-ceasefire/",
+     "kind": "news"
+    },
+    {
+     "n": 14,
+     "outlet": "The Motley Fool",
+     "title": "Stock Market Midday, Dec. 31: Markets Slide as Headwinds Mount, Copper Stocks Gain",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/",
+     "kind": "news"
+    },
+    {
+     "n": 15,
+     "outlet": "StockTitan",
+     "title": "Stock Market Today Live, December 31, 2026: Oil and Copper Prices Jump (updated 11:13 am ET)",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+     "kind": "news"
+    },
+    {
+     "n": 16,
+     "outlet": "investingLive",
+     "title": "US initial jobless claims 188K vs 190K estimate (Dec 31)",
+     "url": "https://investinglive.com/news/us-initial-jobless-claims-188k-vs-190k-estimate/",
+     "kind": "news"
+    },
+    {
+     "n": 17,
+     "outlet": "Bloomberg (via Edward Conard Macro Roundup)",
+     "title": "US benchmark yield set to end 2026 at highest in 27 years (Dec 31)",
+     "url": "https://www.edwardconard.com/macro-roundup/us-benchmark-yield-set-to-end-2026-at-highest-in-27-years/",
+     "kind": "wire"
+    },
+    {
+     "n": 18,
+     "outlet": "AP (via CP24)",
+     "title": "Stock market today: U.S. stocks losing ground (Dec 31, updated 10:14 am ET)",
+     "url": "https://www.cp24.com/news/money/2026/12/31/the-sp-500-is-on-track-for-its-longest-losing-streak-since-2011/",
+     "kind": "wire"
+    },
+    {
+     "n": 19,
+     "outlet": "Yahoo Finance",
+     "title": "US Weekly Treasury Wrap: Iran Strike Jitters Lift Yields to Six-Week High With Dollar At Multi-Year Peak (Dec 31, data as of 11:50 am ET)",
+     "url": "https://finance.yahoo.com/economy/policy/articles/us-weekly-treasury-wrap-iran-171900603.html",
+     "kind": "news"
+    },
+    {
+     "n": 20,
+     "outlet": "AFP (via Yahoo News)",
+     "title": "Russia-Ukraine New Year truce appears to hold (Dec 31)",
+     "url": "https://sg.news.yahoo.com/russia-ukraine-years-truce-appears-105358265.html",
+     "kind": "wire"
     }
    ]
   },
   "markets": {
-   "headline": "Oil jumped about 6% and the 10y Treasury rose to about 5.14%, its highest since November, after reports that Trump is seriously weighing new Iran strikes, while a new 15% US tariff on refined copper from Jan 1 sent New York copper up as much as 18%; US bond markets close at 2 pm ET today and stay shut Friday.",
+   "headline": "The 10y rose about 13 bp to near 5.19% by late morning and Brent about 7% to near 90 dollars on reports Trump is weighing new Iran strikes, with the S&P 500 down about 1% toward a fourth straight loss; claims stayed low at 188,000, and US bond markets close at 2 pm ET and stay shut Friday.",
    "read_min": 4,
    "figures": [
     {
      "label": "UST 2y",
-     "value": "4.92%",
-     "change": "about +6 bp d/d, Thu overnight (Wed 3:42 pm 4.839%)",
-     "ref": 2,
+     "value": "4.97%",
+     "change": "11:50 am ET; up as much as 11 bp on the day",
+     "ref": 17,
      "icon": "trend_up",
      "accent": "up"
     },
     {
      "label": "UST 10y",
-     "value": "~5.14%",
-     "change": "about +8 bp overnight, early Thu; Wed close ~5.06%",
-     "ref": 1,
+     "value": "~5.19%",
+     "change": "11:31 am ET; Wed close 5.056%",
+     "ref": 18,
      "icon": "trend_up",
-     "accent": "up"
+     "accent": "alert"
     },
     {
      "label": "UST 30y",
-     "value": "~5.56%",
-     "change": "early Thu",
-     "ref": 1,
+     "value": "5.57%",
+     "change": "11:50 am ET; +14 bp w/w",
+     "ref": 17,
      "icon": "trend_up",
      "accent": "up"
     },
     {
      "label": "2s10s",
-     "value": "~+23 bp",
-     "change": "computed from Thu overnight quotes (4.92%, 5.15%)",
-     "ref": 2,
+     "value": "~+21 bp",
+     "change": "computed from 11:50 am quotes (4.97%, 5.18%)",
+     "ref": 17,
      "icon": "bars",
      "accent": "neutral"
     },
     {
      "label": "US IG OAS",
      "value": "96 bp",
-     "change": "unch, Dec 28 (latest print retrieved)",
-     "ref": 12,
+     "change": "unch, Dec 30 (latest print)",
+     "ref": 9,
      "icon": "chart",
      "accent": "neutral"
     },
     {
      "label": "US HY OAS",
-     "value": "352 bp",
-     "change": "-1 bp, Dec 28 (latest print retrieved); 358 bp Dec 22",
-     "ref": 11,
+     "value": "351 bp",
+     "change": "-1 bp, Dec 29 (latest print); 358 bp Dec 22",
+     "ref": 8,
      "icon": "chart",
      "accent": "neutral"
     },
@@ -364,7 +401,7 @@
      "label": "Bund 10y",
      "value": "3.29%",
      "change": "Wed am, near 1-month high; Germany shut today",
-     "ref": 14,
+     "ref": 11,
      "icon": "chart",
      "accent": "neutral"
     },
@@ -372,95 +409,85 @@
      "label": "JGB 10y",
      "value": "2.77%",
      "change": "2026 final close Dec 30; +71 bp in 2026",
-     "ref": 15,
+     "ref": 12,
      "icon": "chart",
      "accent": "neutral"
     },
     {
      "label": "DXY",
-     "value": "106.92",
-     "change": "+0.13% late Wed; near highest since Mar 2025",
-     "ref": 3,
+     "value": "107.3",
+     "change": "11:50 am ET; +1.13% w/w, strongest since Apr 2025",
+     "ref": 17,
      "icon": "trend_up",
      "accent": "up"
     },
     {
-     "label": "EURUSD",
-     "value": "1.0597",
-     "change": "Thu Asia, from 1.0603",
-     "ref": 4,
-     "icon": "globe",
-     "accent": "neutral"
-    },
-    {
-     "label": "USDJPY",
-     "value": "162.28",
-     "change": "Thu Asia, from 162.38",
-     "ref": 4,
-     "icon": "globe",
-     "accent": "alert"
-    },
-    {
      "label": "Brent",
-     "value": "$89.42",
-     "change": "+6.05% Thu early; WTI $80.95",
-     "ref": 6,
+     "value": "$89.94",
+     "change": "+6.67% at 11:01 am ET; WTI $80.86 early",
+     "ref": 19,
      "icon": "drop",
      "accent": "up"
     },
     {
      "label": "COMEX copper",
-     "value": "$6.2783/lb",
-     "change": "+13.9% at 4 pm Seoul Thu; up as much as 18%",
-     "ref": 8,
+     "value": "$6.065/lb",
+     "change": "+10.69% at 11:01 am ET; up as much as 18% overnight",
+     "ref": 19,
      "icon": "trend_up",
      "accent": "alert"
     },
     {
      "label": "S&P 500",
-     "value": "7,331.44",
-     "change": "-0.84% Wed, 3rd straight loss; futures -0.4% 5:35 am Thu",
-     "ref": 4,
+     "value": "~7,246",
+     "change": "-1.17% at 11:31 am ET; Nasdaq -1.41%",
+     "ref": 18,
      "icon": "trend_down",
      "accent": "down"
     }
    ],
    "whats_new": [
     {
-     "text": "NYT and Axios report Trump is seriously weighing new strikes on Iran; Brent jumped 6% to 89.42 dollars and WTI to 80.95; Iran's military says seven tankers hit mines near Hormuz overnight.",
+     "text": "10y about 5.19% at 11:31 am ET (Wed 5.056%), 2y 4.97%, 30y 5.57%; Bloomberg had the 10y +10 bp at 5.17%, set for the first year-end above 5% since 2001.",
      "refs": [
-      5,
-      6
+      18,
+      17,
+      22
      ]
     },
     {
-     "text": "10y about 5.14% early Thursday (+8 bp overnight), 30y about 5.56%, 2y 4.92%; 10y at its highest since November.",
+     "text": "Brent +6.67% to 89.94 dollars at 11 am; still no US decision on Iran, and Israeli officials say the odds of US action have risen.",
      "refs": [
-      1,
-      2
+      19,
+      21
      ]
     },
     {
-     "text": "Trump proclamation: 15% Section 232 tariff on refined copper from Jan 1, 30% from Jan 1, 2028; COMEX copper up as much as 18%, LME as much as 8.5% to 9%, Shanghai limit up.",
+     "text": "Claims 188,000 for the week ended Dec 26 vs 190,000 expected (prior revised to 182,000); continuing claims 1.637 million.",
+     "refs": [
+      20
+     ]
+    },
+    {
+     "text": "S&P 500 -1.17%, Nasdaq -1.41%, Dow -1.08% at 11:31 am; Freeport and Hudbay about +13%, United and Delta down 3.5% to 4.5%.",
+     "refs": [
+      18
+     ]
+    },
+    {
+     "text": "FRED: HY OAS 351 bp on Dec 29 (-1 bp), IG OAS 96 bp on Dec 30, unchanged; no print yet showing a reaction to the oil spike.",
      "refs": [
       8,
       9
      ]
-    },
-    {
-     "text": "US stock futures about -0.4% to -0.5% at 5:35 am after Wednesday's third straight S&P loss; Shanghai +0.7%, Hang Seng +0.2%, ASX -0.9%; Japan, Korea and Germany shut.",
-     "refs": [
-      7,
-      4
-     ]
     }
    ],
    "context": {
-    "text": "The 10y held near 5.01% to 5.04% from Dec 21 to Dec 28 as a 3.4% November core PCE kept a January hike near 85% priced; soft 2y, 5y and 7y auctions pushed it to a 5.105% high Tuesday, and Wednesday's minutes, showing a half-point hike was weighed, left it near 5.06%. Overnight Iran strike reports reversed this week's oil slide and lifted the 10y to about 5.14%. HY spreads tightened from 358 bp on Dec 22 to 352 bp on Dec 28 in the last print retrieved.",
+    "text": "The 10y held near 5.01% to 5.04% from Dec 21 to Dec 28 as a 3.4% November core PCE kept a January hike near fully priced; soft 2y, 5y and 7y auctions pushed it to a 5.105% high Tuesday, and Wednesday's minutes, showing a half-point hike was weighed, left it near 5.06%. Thursday's Iran strike reports reversed this week's oil slide and lifted the 10y about 13 bp to near 5.19%, about 18 bp higher on the week. HY spreads still tightened, from 358 bp on Dec 22 to 351 bp on Dec 29, in the last print retrieved.",
     "refs": [
-     1,
-     3,
-     11
+     17,
+     2,
+     8
     ]
    },
    "sections": [
@@ -468,20 +495,30 @@
      "heading": "Treasuries, rates & the Fed",
      "items": [
       {
-       "lead": "10y jumps to about 5.14% on Iran strike reports",
-       "text": "The 10y was about 5.14% early Thursday, up about 8 bp overnight after slipping 1 bp to 5.06% Wednesday, with the 30y near 5.56%; Trading Economics shows the 2y at 4.92% and ties the move to oil reviving inflation worries, putting the 10y at its highest since November. A close above 5% today would be the first year-end above 5% since 2001 (5.07%); the 10y ended 2025 at 4.18%. Liquidity is thin before the 2 pm ET bond close.",
+       "lead": "10y near 5.19% on Iran strike reports, set for first year-end above 5% since 2001",
+       "text": "The 10y was about 5.19% at 11:31 am ET, up about 13 bp from Wednesday's 5.056% close and its highest in six weeks, with the 2y at 4.97% and the 30y at 5.57% at 11:50 am, as oil revived inflation worries. Bloomberg had the 10y at 5.17%, up 10 bp, set for the first year-end above 5% since 2001 (5.07%); it ended 2025 at 4.18%. Liquidity is thin before the 2 pm ET bond close.",
        "refs": [
-        1,
-        2,
-        19
+        18,
+        17,
+        22,
+        16
+       ],
+       "new": true
+      },
+      {
+       "lead": "Claims 188,000, below forecast",
+       "text": "Initial jobless claims rose 6,000 to 188,000 in the week ended Dec 26 against 190,000 expected, after an upward revision to 182,000; the four-week average rose to 186,250. Continuing claims were 1.637 million for the week ended Dec 19. Layoffs remain near multi-decade lows, which leaves nothing in the labor data to slow the Fed.",
+       "refs": [
+        20
        ],
        "new": true
       },
       {
        "lead": "Minutes: half-point hike weighed; January hike still near 85%",
-       "text": "Minutes of the Dec 8-9 meeting show officials saw merit in a 50 bp hike but backed 25 bp, 12-0, to 4.00% to 4.25%; a couple said larger steps could become appropriate and almost all expect more tightening in 2027. January hike odds stayed near 85%, with about 60 bp of 2027 tightening priced, per Reuters/CME data cited by CTOL.",
+       "text": "Minutes of the Dec 8-9 meeting show officials saw merit in a 50 bp hike but backed 25 bp, 12-0, to 4.00% to 4.25%; a couple said larger steps could become appropriate and almost all expect more tightening in 2027. Markets price a January hike as almost certain, per Reuters/CME data cited by CTOL and Thursday's market coverage, with about 60 bp of 2027 tightening priced.",
        "refs": [
-        3
+        2,
+        17
        ],
        "new": false
       },
@@ -489,7 +526,7 @@
        "lead": "Soft auctions settle today",
        "text": "This week's 2y (4.864%, 2.47 bid-to-cover), 5y (4.888%, 2.26) and 7y (4.985%, 1.5 bp tail, 2.30, lowest bid-to-cover since December 2021) settle Dec 31.",
        "refs": [
-        18
+        15
        ],
        "new": false
       }
@@ -502,18 +539,18 @@
        "lead": "CCC spreads end 2026 near 1,000 bp; 77 billion dollars of weak debt due by 2028",
        "text": "Barclays counts about 77 billion dollars of CCC-rated, defaulted or unrated bonds and loans maturing in 2027 and 2028, and CCC spreads end the year near 1,000 bp after widening in November to their highest since 2020, per Bloomberg. Stress is concentrated in building products, mortgage REITs, telecom and software; Apollo-backed Brightspeed filed for bankruptcy weeks earlier.",
        "refs": [
-        13
+        10
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Index spreads still near the tights in the last print",
-       "text": "The ICE BofA US HY OAS was 352 bp on Dec 28, from 358 bp on Dec 22, and IG OAS held at 96 bp. FRED could not be reached this run, so Tuesday and Wednesday prints and any reaction to the oil spike are unconfirmed.",
+       "text": "The ICE BofA US HY OAS was 351 bp on Dec 29, from 352 bp on Dec 28 and 358 bp on Dec 22, and IG OAS held at 96 bp through Dec 30. No print yet covers Thursday's oil and rates move.",
        "refs": [
-        11,
-        12
+        8,
+        9
        ],
-       "new": false
+       "new": true
       }
      ]
     },
@@ -524,8 +561,8 @@
        "lead": "Bund near 3.29%; one more ECB hike priced for 2027",
        "text": "The 10y Bund was about 3.29% early Wednesday, just below its one-month high, and the 2y Schatz 3.084%, set for 2026 rises of about 45 bp and nearly 100 bp after three ECB hikes took the deposit rate to 2.75%; money markets price one more hike in 2027. German markets are shut today.",
        "refs": [
-        14,
-        4
+        11,
+        3
        ],
        "new": false
       },
@@ -533,8 +570,8 @@
        "lead": "JGB 10y ended 2026 at 2.77%, highest year-end since 1995",
        "text": "The 10y JGB eased 1 bp to 2.77% on the year's final session, up about 71 bp in 2026; the 2y held at 1.910%, up 74 bp, and the 30y was 4.095%. Tokyo reopens Monday Jan 4.",
        "refs": [
-        15,
-        4
+        12,
+        3
        ],
        "new": false
       }
@@ -547,18 +584,18 @@
        "lead": "Copper tariff hits Chile's main export to the US",
        "text": "Chile supplies 46% of US refined copper imports, ahead of Canada, Congo, Peru and Mexico. Duties can be suspended or modified for countries that reach trade agreements with the US by Jan 1, 2028, and analysts expect the step-up to 30% to pull shipments into the US during 2027.",
        "refs": [
-        9
+        6
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Brazil unemployment falls to 5.0%",
        "text": "IBGE's jobless rate was 5.0% in the quarter to November, from 5.1% in the quarter to October and 5.2% a year earlier. The Selic stays at 13.75% after a second straight hold on Dec 9.",
        "refs": [
-        16,
-        17
+        13,
+        14
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -566,30 +603,33 @@
      "heading": "Other movers",
      "items": [
       {
-       "lead": "Oil up about 6% as Trump weighs new Iran strikes",
-       "text": "The New York Times and Axios, citing US and Israeli officials, reported Trump is seriously weighing new strikes on Iran after meeting top officials Wednesday, with no final decision. Brent rose 6.05% to 89.42 dollars and WTI to 80.95; Iran's military said seven tankers hit naval mines near Hormuz overnight, 13 vessels in two days, and the Houthis claimed attacks on Saudi energy sites in Najran, Jazan and near Yanbu.",
+       "lead": "Oil up about 7%; no US decision on Iran yet",
+       "text": "Brent was up 6.67% at 89.94 dollars at 11:01 am ET from Wednesday's 84.32 settlement, and WTI was 80.86 early in the morning, after the New York Times and Axios reported Trump is seriously weighing new strikes on Iran. Israeli officials told Al-Monitor no final decision has been made but the odds of US action have risen, and Israel's security cabinet meets Thursday evening. Iran's army claims seven ships hit mines near Hormuz overnight; a regional maritime center says official reports point to projectiles and calls the mine accounts unconfirmed.",
        "refs": [
-        5,
-        6
+        4,
+        19,
+        21
        ],
        "new": true
       },
       {
        "lead": "Copper soars on 15% refined copper tariff",
-       "text": "A proclamation signed Wednesday imposes a 15% Section 232 tariff on refined copper and some alloys from Jan 1, rising to 30% on Jan 1, 2028, with more derivative products to be proposed within weeks. COMEX copper rose as much as 18% and was up 13.9% at 6.2783 dollars per pound at 4 pm Seoul time; LME hit 13,029.50 dollars per ton, up as much as 8.5%, and Shanghai hit its 9% limit.",
+       "text": "A proclamation signed Wednesday imposes a 15% Section 232 tariff on refined copper and some alloys from Jan 1, rising to 30% on Jan 1, 2028, with more derivative products to be proposed within weeks. COMEX March copper was up 10.69% at 6.065 dollars a pound at 11:01 am ET after rising as much as 18% overnight; LME hit 13,029.50 dollars a ton, up as much as 8.5%. Freeport-McMoRan and Hudbay Minerals were up about 13%.",
        "refs": [
-        8,
-        9
+        5,
+        19,
+        18
        ],
        "new": true
       },
       {
-       "lead": "Stocks fall a third day; futures lower",
-       "text": "Wednesday the S&P 500 fell 0.84% to 7,331.44, the Dow 1% to 49,962.51 and the Nasdaq 0.8% to 24,729.82, leaving the S&P up about 7.1% for 2026. At 5:35 am Thursday S&P futures were down 0.42% and Nasdaq-100 futures 0.48%. The dollar index was 106.92 late Wednesday; in Asia USDJPY was 162.28 and EURUSD 1.0597.",
+       "lead": "Stocks down about 1% for a fourth straight loss",
+       "text": "At 11:31 am ET the S&P 500 was down 1.17% near 7,246, the Nasdaq 1.41% near 24,380 and the Dow 1.08% near 49,424, with energy and materials leading and tech and industrials lagging; United fell about 4.5% and Delta 3.5%. Per AP, the S&P is headed for a fourth straight daily loss and a fourth straight monthly decline, its longest monthly losing streak since 2011; it entered the day up about 7.1% for 2026. Gold rose 1.42% to about 3,573 dollars, and the dollar index was 107.3 at 11:50 am, its strongest since April 2025.",
        "refs": [
-        4,
-        7,
-        3
+        18,
+        23,
+        3,
+        17
        ],
        "new": true
       }
@@ -599,12 +639,12 @@
      "heading": "On deck",
      "items": [
       {
-       "lead": "Thursday Dec 31",
-       "text": "8:30 am ET weekly jobless claims (prior 181,000) and the Freddie Mac mortgage survey (prior 7.21%); SIFMA recommends a 2 pm ET close for US bond markets. Japan, South Korea and Germany are closed.",
+       "lead": "Rest of Thursday Dec 31",
+       "text": "SIFMA recommends a 2 pm ET close for US bond markets; stocks trade a full session. Israel's security cabinet meets Thursday evening as Washington weighs Iran strikes. Japan, South Korea and Germany are closed.",
        "refs": [
-        1,
-        10,
-        4
+        7,
+        21,
+        3
        ],
        "new": true
       },
@@ -612,11 +652,11 @@
        "lead": "Friday Jan 1 and next week",
        "text": "US, UK and Japan bond markets closed Friday, when the copper tariff and the US China chip law take effect; next US session Monday Jan 4. December payrolls Jan 8, CPI Jan 13, FOMC decision Jan 27.",
        "refs": [
-        10,
-        9,
+        7,
+        6,
         1
        ],
-       "new": true
+       "new": false
       }
      ]
     }
@@ -631,129 +671,157 @@
     },
     {
      "n": 2,
-     "outlet": "Trading Economics",
-     "title": "United States 10-Year Government Bond Yield (Dec 31 quotes)",
-     "url": "https://tradingeconomics.com/united-states/government-bond-yield",
-     "kind": "analysis"
-    },
-    {
-     "n": 3,
      "outlet": "CTOL Digital Solutions (citing WSJ and Reuters/CME)",
      "title": "Fed debated a half-point hike, but markets had already priced most of 2027's tightening (Dec 30)",
      "url": "https://www.ctol.digital/news/hawkish-fed-minutes-2027-rate-hikes-chip-stocks-dollar-treasury-yields/",
      "kind": "news"
     },
     {
-     "n": 4,
+     "n": 3,
      "outlet": "AP (via KSAT)",
      "title": "Tokyo and some other Asian markets are closed for a holiday, while those that are open trade mixed (Dec 31)",
      "url": "https://www.ksat.com/business/2026/12/31/tokyo-and-some-other-asian-markets-are-closed-for-a-holiday-while-those-that-are-open-trade-mixed/",
      "kind": "wire"
     },
     {
-     "n": 5,
+     "n": 4,
      "outlet": "Al Jazeera",
      "title": "Oil prices spike after reports Trump considering new strikes on Iran (Dec 31)",
      "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran",
      "kind": "news"
     },
     {
-     "n": 6,
-     "outlet": "Invezz",
-     "title": "Oil prices jump 6% after report says Trump 'seriously weighing' fresh Iran strikes (Dec 31)",
-     "url": "https://invezz.com/news/2026/12/31/oil-prices-jump-6-after-report-says-trump-seriously-weighing-fresh-iran-strikes/",
-     "kind": "news"
-    },
-    {
-     "n": 7,
-     "outlet": "TipRanks",
-     "title": "Wall Street Braces for Final Trading Day of 2026 as Oil Prices Jump 5% (Dec 31)",
-     "url": "https://www.tipranks.com/news/wall-street-braces-for-final-trading-day-of-2026-as-oil-prices-jump-5",
-     "kind": "news"
-    },
-    {
-     "n": 8,
+     "n": 5,
      "outlet": "Seoul Economic Daily",
      "title": "Copper Futures Surge 18% as Trump Imposes 15% Tariff (Dec 31)",
      "url": "https://en.sedaily.com/world/2026/12/31/copper-futures-surge-18-percent-as-trump-imposes-15-percent",
      "kind": "news"
     },
     {
-     "n": 9,
+     "n": 6,
      "outlet": "The Nation (Thailand)",
      "title": "Trump signs proclamation imposing 15% tariff on refined copper imports from January 1, 2027, rising to 30% in early 2028 (Dec 31)",
      "url": "https://www.nationthailand.com/news/world/40075276",
      "kind": "news"
     },
     {
-     "n": 10,
+     "n": 7,
      "outlet": "SIFMA",
      "title": "SIFMA Fixed Income Market Close Recommendations in the U.S., the U.K. and Japan for New Year's Day Holiday (Dec 11)",
      "url": "https://www.sifma.org/news/press-releases/sifma-fixed-income-market-close-recommendations-in-the-u-s-the-u-k-and-japan-for-new-years-day-holiday-2026",
      "kind": "primary"
     },
     {
-     "n": 11,
+     "n": 8,
      "outlet": "FRED, St. Louis Fed (ICE BofA)",
-     "title": "ICE BofA US High Yield Index Option-Adjusted Spread (latest print retrieved: Dec 28)",
-     "url": "https://fred.stlouisfed.org/graph/?g=16RH9",
+     "title": "ICE BofA US High Yield Index Option-Adjusted Spread (latest print retrieved, Dec 29)",
+     "url": "https://fred.stlouisfed.org/graph/?g=lGZ5",
      "kind": "primary"
     },
     {
-     "n": 12,
+     "n": 9,
      "outlet": "FRED, St. Louis Fed (ICE BofA)",
-     "title": "ICE BofA US Corporate Index Option-Adjusted Spread (latest print retrieved: Dec 28)",
+     "title": "ICE BofA US Corporate Index Option-Adjusted Spread (latest print retrieved, Dec 30)",
      "url": "https://fred.stlouisfed.org/graph/?g=qudb",
      "kind": "primary"
     },
     {
-     "n": 13,
+     "n": 10,
      "outlet": "Advisor Perspectives (Bloomberg)",
      "title": "Credit Traders to Traverse a Minefield of Imperiled Debt in 2027 (Dec 29)",
      "url": "https://www.advisorperspectives.com/articles/2026/12/29/credit-traders-traverse-minefield-imperiled-debt-2027",
      "kind": "wire"
     },
     {
-     "n": 14,
+     "n": 11,
      "outlet": "Investing.com (Reuters)",
      "title": "Euro yields hover near 1-month highs, capping inflation-scarred 2026 (Dec 30)",
      "url": "https://ca.investing.com/news/forex-news/euro-yields-hover-near-1month-highs-capping-inflationscarred-2026-5031761",
      "kind": "wire"
     },
     {
-     "n": 15,
+     "n": 12,
      "outlet": "New Straits Times (Reuters)",
      "title": "Japan bonds trade in tight range as yields cap annual surge (Dec 30)",
      "url": "https://kiosknews.app/article/d22aba66d07c1b03",
      "kind": "wire"
     },
     {
-     "n": 16,
+     "n": 13,
      "outlet": "O Povo (IBGE data)",
      "title": "Taxa de desemprego no Brasil cai a 5,0% no trimestre ate novembro, mostra IBGE (Dec 29)",
      "url": "https://www.opovo.com.br/noticias/economia/2026/12/29/amp/taxa-de-desemprego-no-brasil-cai-a-50-no-trimestre-ate-novembro-mostra-ibge.html",
      "kind": "news"
     },
     {
-     "n": 17,
+     "n": 14,
      "outlet": "The Rio Times",
      "title": "Brazil Stocks Face Jobs Data After Rates Pause (Dec 30)",
      "url": "https://www.riotimesonline.com/brazils-financial-morning-call-for-wednesday-december-30-2026/",
      "kind": "news"
     },
     {
-     "n": 18,
+     "n": 15,
      "outlet": "Longbridge",
      "title": "Weak demand for 44 billion dollar 7-year Treasury auction; tail hits three-year high (Dec 29)",
      "url": "https://longbridge.com/en/news/310007578",
      "kind": "news"
     },
     {
-     "n": 19,
+     "n": 16,
      "outlet": "StockAnalysis",
      "title": "10-year Treasury yield rises to 5.05%, on course for first year-end above 5% since 2001 (Dec 29)",
      "url": "https://stockanalysis.com/news/10-year-treasury-yield-highest-year-end/",
      "kind": "news"
+    },
+    {
+     "n": 17,
+     "outlet": "Yahoo Finance",
+     "title": "US Weekly Treasury Wrap: Iran Strike Jitters Lift Yields to Six-Week High With Dollar At Multi-Year Peak (Dec 31, data as of 11:50 am ET)",
+     "url": "https://finance.yahoo.com/economy/policy/articles/us-weekly-treasury-wrap-iran-171900603.html",
+     "kind": "news"
+    },
+    {
+     "n": 18,
+     "outlet": "The Motley Fool",
+     "title": "Stock Market Midday, Dec. 31: Markets Slide as Headwinds Mount, Copper Stocks Gain",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/",
+     "kind": "news"
+    },
+    {
+     "n": 19,
+     "outlet": "StockTitan",
+     "title": "Stock Market Today Live, December 31, 2026: Oil and Copper Prices Jump (updated 11:13 am ET)",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+     "kind": "news"
+    },
+    {
+     "n": 20,
+     "outlet": "investingLive",
+     "title": "US initial jobless claims 188K vs 190K estimate (Dec 31)",
+     "url": "https://investinglive.com/news/us-initial-jobless-claims-188k-vs-190k-estimate/",
+     "kind": "news"
+    },
+    {
+     "n": 21,
+     "outlet": "Al-Monitor (Ben Caspit, citing Israeli officials)",
+     "title": "'This is in Trump's hands': Israel on alert, poised to join US strikes on Iran (Dec 31)",
+     "url": "https://www.al-monitor.com/originals/2026/12/trumps-hands-israel-alert-poised-join-us-strikes-iran",
+     "kind": "news"
+    },
+    {
+     "n": 22,
+     "outlet": "Bloomberg (via Edward Conard Macro Roundup)",
+     "title": "US benchmark yield set to end 2026 at highest in 27 years (Dec 31)",
+     "url": "https://www.edwardconard.com/macro-roundup/us-benchmark-yield-set-to-end-2026-at-highest-in-27-years/",
+     "kind": "wire"
+    },
+    {
+     "n": 23,
+     "outlet": "AP (via CP24)",
+     "title": "Stock market today: U.S. stocks losing ground (Dec 31, updated 10:14 am ET)",
+     "url": "https://www.cp24.com/news/money/2026/12/31/the-sp-500-is-on-track-for-its-longest-losing-streak-since-2011/",
+     "kind": "wire"
     }
    ]
   },
@@ -1374,22 +1442,22 @@
    ]
   },
   "home": {
-   "headline": "Freddie Mac's last survey of 2026 lands around noon today from a 7.21% base (it did not post early), daily lender quotes were last at 7.44%, and Cobb's November numbers still show prices slipping as listings build.",
+   "headline": "Freddie Mac's 30-year rate rose to 7.25% in its last survey of 2026, a second weekly rise and more than a point above a year ago, and the 10-year Treasury jumped to about 5.19% today; Cobb's November numbers still show prices slipping as listings build.",
    "read_min": 3,
    "figures": [
     {
      "label": "30-yr fixed (Freddie Mac)",
-     "value": "7.21%",
-     "change": "+6 bp w/w; 6.18% a year ago (Dec 24)",
-     "ref": 1,
+     "value": "7.25%",
+     "change": "+4 bp w/w; 6.15% a year ago (Dec 31)",
+     "ref": 10,
      "icon": "trend_up",
      "accent": "alert"
     },
     {
      "label": "15-yr fixed",
-     "value": "6.59%",
-     "change": "+4 bp w/w; 5.50% a year ago (Dec 24)",
-     "ref": 1,
+     "value": "6.63%",
+     "change": "+4 bp w/w; 5.44% a year ago (Dec 31)",
+     "ref": 10,
      "icon": "trend_up",
      "accent": "alert"
     },
@@ -1397,7 +1465,7 @@
      "label": "Cobb single-family median",
      "value": "$429.5K",
      "change": "-2.3% y/y (Nov 2026)",
-     "ref": 2,
+     "ref": 1,
      "icon": "trend_down",
      "accent": "primary"
     },
@@ -1405,38 +1473,32 @@
      "label": "Cobb months of supply",
      "value": "3.6",
      "change": "2.8 a year ago (Nov 2026, single-family)",
-     "ref": 2,
+     "ref": 1,
      "icon": "bars",
      "accent": "primary"
     }
    ],
    "whats_new": [
     {
-     "text": "No early PMMS: Freddie Mac's page still showed the Dec 24 survey (7.21%) before dawn today; the Dec 31 release is scheduled for noon ET, with the next on Jan 7.",
+     "text": "Freddie Mac's Dec 31 survey: 30-year 7.25% (7.21% a week ago, 6.15% a year ago), 15-year 6.63% (6.59%, 5.44%); next survey Jan 7.",
      "refs": [
-      1,
-      4
-     ]
-    },
-    {
-     "text": "No MBA weekly report for the Dec 30 slot was found, consistent with last year's practice of folding the year-end week into a two-week report on Jan 7.",
-     "refs": [
-      9
-     ]
-    },
-    {
-     "text": "Otherwise quiet: no newer daily rate reading than Tuesday's 7.44% retrieved, and no new Cobb data, Part 108 publication, Z8 or D7500 firmware, Lightroom release, Godox news or Georgia MLS/FMLS photo rule change found.",
-     "refs": [
+      10,
       3
+     ]
+    },
+    {
+     "text": "The 10-year Treasury, which mortgage rates track, rose about 13 bp to near 5.19% Thursday morning on Iran strike reports; no daily lender-rate reading for today was retrieved.",
+     "refs": [
+      11
      ]
     }
    ],
    "context": {
-    "text": "Freddie Mac's rate has stayed in a narrow band near 7.2% for five weeks, and daily lender quotes have held between 7.40% and 7.44% since Dec 21 with the 10-year Treasury above 5%. Purchase applications fell to a two-month low before the holiday, and both Cobb's November figures and October's national indexes show prices slipping while listings build: more choice and more room to negotiate. On the photo side, the week's one development was the FAA's drone rule clearing White House review on Dec 22.",
+    "text": "Freddie Mac's rate stayed near 7.2% through the holidays and ended 2026 at 7.25%, about 1.1 points above a year earlier, while daily lender quotes held between 7.40% and 7.44% from Dec 21 with the 10-year Treasury above 5%. Purchase applications fell to a two-month low before the holiday, and both Cobb's November figures and October's national indexes show prices slipping while listings build: more choice and more room to negotiate. On the photo side, the week's one development was the FAA's drone rule clearing White House review on Dec 22.",
     "refs": [
-     1,
-     3,
-     2
+     10,
+     2,
+     1
     ]
    },
    "sections": [
@@ -1444,21 +1506,21 @@
      "heading": "Mortgages",
      "items": [
       {
-       "lead": "Freddie Mac: 7.21%, new reading at noon",
-       "text": "Freddie Mac's Dec 24 survey put the 30-year fixed at 7.21%, up from 7.15% a week earlier and about a point above the 6.18% of a year ago; the 15-year rose to 6.59% from 6.55% (5.50% a year ago). Per AP, the 30-year has been above 7% for 14 straight weeks. Today's survey, covering Dec 24 to 30, is scheduled for noon ET and was not out early; the next is Jan 7.",
+       "lead": "Freddie Mac ends 2026 at 7.25%",
+       "text": "Freddie Mac's Dec 31 survey put the 30-year fixed at 7.25%, up from 7.21% a week earlier and 1.1 points above the 6.15% of a year ago; the 15-year rose to 6.63% from 6.59% (5.44% a year ago). That is a second straight weekly rise and extends to 15 weeks the run above 7% that AP counted at 14 on Dec 24. Freddie Mac's chief economist Sam Khater repeated that comparing quotes from multiple lenders remains a vital step. The next survey is Jan 7.",
        "refs": [
-        1,
-        5,
-        4
+        10,
+        4,
+        3
        ],
-       "new": false
+       "new": true
       },
       {
        "lead": "Daily quotes last at 7.44%",
        "text": "Mortgage News Daily's index of lender rate sheets rose 2 bp to 7.44% for the 30-year and 6.95% for the 15-year on Tuesday Dec 29, after three flat sessions at 7.42%. MND put the move on an overnight bond selloff that started in Europe; the 10-year Treasury yield ended that day a little above 5.06%.",
        "refs": [
-        3,
-        10
+        2,
+        9
        ],
        "new": false
       },
@@ -1466,8 +1528,8 @@
        "lead": "MBA: last reading a two-month low in applications",
        "text": "For the week ending Dec 18, the MBA's 30-year contract rate eased to 7.30% from 7.32%, purchase applications fell 6% on the week and were 18% below a year earlier, and refinances fell 5%. No Dec 30 report was found; last year the MBA skipped the year-end week and covered two weeks, with a holiday adjustment, on Jan 7.",
        "refs": [
-        6,
-        9
+        5,
+        8
        ],
        "new": false
       }
@@ -1480,7 +1542,7 @@
        "lead": "Cobb prices slip, supply builds",
        "text": "Georgia Realtors' November report for Cobb County shows a single-family median sale price of $429,500, down 2.3% from a year earlier, with 44 days on market (39 a year ago), 1,828 homes for sale (up 22.8%) and 3.6 months of supply (2.8). Closed sales fell 17.3% to 354 while new listings rose 2.9%; December data is not out yet.",
        "refs": [
-        2
+        1
        ],
        "new": false
       },
@@ -1488,7 +1550,7 @@
        "lead": "Starter-home segment softer still",
        "text": "Cobb townhouses and condos had a November median of $320,000, down 12.8% from $367,000 a year earlier, with 5.8 months of supply (4.2 a year ago) and 57 days on market. That is where a first-time buyer has the most leverage right now.",
        "refs": [
-        2
+        1
        ],
        "new": false
       },
@@ -1496,7 +1558,7 @@
        "lead": "National prices slip in October",
        "text": "The FHFA house price index fell 0.6% in October against a forecast of -0.1%, cutting its annual gain to 1.5% from 2.5%, and the S&P Case-Shiller 20-city index was up 2.4% from a year earlier, down from 2.6%, per data released Dec 29. Both are national or multi-city measures that lag by two months; they point the same way as Cobb's November figures.",
        "refs": [
-        10
+        9
        ],
        "new": false
       }
@@ -1509,8 +1571,8 @@
        "lead": "Drone rule: Part 108 cleared review, still unpublished",
        "text": "The White House regulatory office finished reviewing the FAA's final Part 108 beyond-visual-line-of-sight rule on Dec 22 with changes that have not been made public; the FAA missed Congress's Dec 7 deadline and has not given a publication or effective date. Nothing changes yet for listing work: you fly under Part 107 within visual line of sight, and BVLOS still requires a waiver.",
        "refs": [
-        7,
-        8
+        6,
+        7
        ],
        "new": false
       }
@@ -1520,78 +1582,85 @@
    "sources": [
     {
      "n": 1,
-     "outlet": "Freddie Mac",
-     "title": "Mortgage Rates Average 7.21% (PMMS, Dec 24)",
-     "url": "https://globenewswire.com/news-release/2026/12/24/3427322/0/en/mortgage-rates-average-7-21.html",
-     "kind": "primary"
-    },
-    {
-     "n": 2,
      "outlet": "Georgia Realtors (ShowingTime)",
      "title": "Local Market Update: Cobb County, November 2026",
      "url": "https://gar.stats.showingtime.com/docs/lmu/x/CobbCounty?src=map",
      "kind": "primary"
     },
     {
-     "n": 3,
+     "n": 2,
      "outlet": "Mortgage News Daily",
      "title": "Daily Newsletter: Tuesday December 29, 2026",
      "url": "https://www.mortgagenewsdaily.com/newsletter/n/20261229",
      "kind": "independent"
     },
     {
-     "n": 4,
+     "n": 3,
      "outlet": "Freddie Mac",
      "title": "PMMS Publication Calendar (2026)",
      "url": "https://www.freddiemac.com/pmms/docs/PMMS_Publication_Calendar.pdf",
      "kind": "primary"
     },
     {
-     "n": 5,
+     "n": 4,
      "outlet": "AP (via ABC News)",
      "title": "Average US 30-year mortgage rate inches up to 7.21% this week, remaining a hurdle for homebuyers (Dec 24)",
      "url": "https://abcnews.com/Business/wireStory/average-us-30-year-mortgage-rate-inches-721-139170029",
      "kind": "wire"
     },
     {
-     "n": 6,
+     "n": 5,
      "outlet": "StockAnalysis (MBA weekly survey)",
      "title": "30-year mortgage rate dips from 7.32% to 7.30% as applications fall 6% to two-month low (Dec 23)",
      "url": "https://stockanalysis.com/news/mortgage-rate-falls-third-week-december-2026/",
      "kind": "news"
     },
     {
-     "n": 7,
+     "n": 6,
      "outlet": "AVweb",
      "title": "FAA's Part 108 Drone Rule Clears White House Review (Dec 24)",
      "url": "https://avweb.com/aviation-news/part-108-clears-white-house-review/",
      "kind": "news"
     },
     {
-     "n": 8,
+     "n": 7,
      "outlet": "DroneXL",
      "title": "Part 108 drone rule clears White House with changes not yet public (Dec 24)",
      "url": "https://dronexl.co/2026/12/24/part-108-clears-white-house-review-with-changes/",
      "kind": "news"
     },
     {
-     "n": 9,
+     "n": 8,
      "outlet": "Mortgage Bankers Association",
      "title": "Mortgage Applications Decreased Over a Two-Week Period in Latest MBA Weekly Survey (Jan 7, 2026)",
      "url": "https://www.mba.org/news-and-research/newsroom/news/2026/01/07/mortgage-applications-decreased-over-a-two-week-period-in-latest-mba-weekly-survey",
      "kind": "primary"
     },
     {
-     "n": 10,
+     "n": 9,
      "outlet": "Mortgage News Daily",
      "title": "Sharply Sideways After Initial Losses (MBS recap, Dec 29)",
      "url": "https://www.mortgagenewsdaily.com/markets/mbs-recap-12292026",
      "kind": "independent"
+    },
+    {
+     "n": 10,
+     "outlet": "Freddie Mac",
+     "title": "Mortgage Rates Average 7.25% (PMMS, Dec 31)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/31/3428921/0/en/mortgage-rates-average-7-25.html",
+     "kind": "primary"
+    },
+    {
+     "n": 11,
+     "outlet": "The Motley Fool",
+     "title": "Stock Market Midday, Dec. 31: Markets Slide as Headwinds Mount, Copper Stocks Gain",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/",
+     "kind": "news"
     }
    ]
   },
   "ai": {
-   "headline": "US chip curbs on China become law Friday with most of their rules still to be written, and today is the White House accord's deadline for AI labs to hire outside safety auditors, with none named publicly; on capabilities, nothing new shipped since Dec 24 and there is no step change this week.",
+   "headline": "Today is the White House accord's deadline for AI labs to line up outside safety assessors and, as of midday, no lab has publicly named a firm; US chip curbs on China become law Friday with Beijing still naming no countermeasure; on capabilities, nothing new shipped since Dec 24 and there is no step change this week.",
    "read_min": 7,
    "figures": [
     {
@@ -1606,7 +1675,7 @@
      "label": "Chip export law (S. 6088)",
      "value": "Law Jan 1",
      "change": "Cloud-access licensing rules due about March 2",
-     "ref": 28,
+     "ref": 27,
      "icon": "contract",
      "accent": "primary"
     },
@@ -1614,7 +1683,7 @@
      "label": "House AI CEO hearing",
      "value": "Feb 9",
      "change": "Energy and Commerce; five CEOs invited",
-     "ref": 29,
+     "ref": 28,
      "icon": "calendar",
      "accent": "secondary"
     },
@@ -1629,30 +1698,21 @@
    ],
    "whats_new": [
     {
-     "text": "No release that outsiders can use passed the shipping test for Dec 24-31, and there is still no step change this week; OpenAI's sound generation and Z.ai's GLM-5.4 weights (both Dec 23) aged out, and Grok 4.8 is still in private beta.",
+     "text": "Midday check: no signer of the White House AI accord had publicly named an outside safety assessor on deadline day; a summary of the Frontier Model Forum's Dec 23 update lists eight signers, adding Amazon and Microsoft to the six in earlier reports.",
      "refs": [
-      26,
-      5
+      31
      ]
     },
     {
-     "text": "Hype check now covers the anonymous Dec 29 Lean proof claimed for Langlands reciprocity: machine checks are partial and no author or AI model is named.",
+     "text": "China has still announced no specific countermeasure to the chip law that takes effect Jan 1; the law also doubles the enforcement statute of limitations to 10 years.",
      "refs": [
-      30
-     ]
-    },
-    {
-     "text": "Added: a House Energy and Commerce hearing with five AI CEOs set for Feb 9, and what in the chip law applies Jan 1 versus later.",
-     "refs": [
-      29,
-      28
-     ]
-    },
-    {
-     "text": "The accord's external-auditor deadline is today; the Frontier Model Forum said Dec 23 the signers will meet it, but no firm has been named in reports found. Also added: Anthropic's 30-day retention requirement for Claude Opus 5.6.",
-     "refs": [
-      31,
       32
+     ]
+    },
+    {
+     "text": "No release that outsiders can use passed the shipping test since the morning run; still no step change this week.",
+     "refs": [
+      25
      ]
     }
    ],
@@ -1661,7 +1721,7 @@
     "refs": [
      1,
      7,
-     28
+     27
     ]
    },
    "sections": [
@@ -1672,10 +1732,10 @@
        "lead": "Nothing shipped since Dec 24 passes the test",
        "text": "No major-lab or notable open-weight release that outsiders can use today was found for Dec 24-31. The newest, OpenAI's sound generation in ChatGPT and Codex and Z.ai's GLM-5.4 open weights, both from Dec 23 and both rated Too early to call, are now past the 7-day window. xAI's Grok 4.8 is still in beta only within SpaceX, Tesla and trusted partners, with no public date, so it does not qualify.",
        "refs": [
-        26,
+        25,
         5
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -1733,7 +1793,7 @@
        "lead": "Google: Gemini 4 Neon (Nov 18)",
        "text": "59 on Artificial Analysis's index, above Gemini 4 Carbon (55), which Google pitches for its hardest tasks; no ARC-AGI-3 score listed.",
        "refs": [
-        27,
+        26,
         9
        ],
        "new": false
@@ -1752,7 +1812,7 @@
        "text": "Moonshot's Kimi K3.1 Pro is the top open-weight model on Artificial Analysis's index v5.1 at 43, about 20 points below the leaders, with a license that restricts commercial use; DeepSeek V4.1 Flash at 38 is the top permissively licensed one. On AA's separate Progress Index the two tie at 336 with Ant Group's Ling 3.3 Flash, and Z.ai's GLM-5.4 follows at 329.",
        "refs": [
         9,
-        25
+        24
        ],
        "new": false
       }
@@ -1765,9 +1825,9 @@
        "lead": "An anonymous repository claims an AI-assisted Lean proof of Langlands reciprocity",
        "text": "An anonymous GitHub account posted over 18 million lines of Lean code on Dec 29 that it says prove Langlands reciprocity for general linear groups over number fields, plus the grand Riemann hypothesis and the Ramanujan and Selberg conjectures for those groups; reports say AI was used, but no model and no author is named, and Anthropic mathematician Levent Alpöge, whom some posters linked to it, has not claimed it. Evidence: MIT's Andrew Sutherland, running checks with Claude Code, reported 5 of 8 machine checks passed on Dec 29, one still running and two with no verdict because the 99.7 GB export was too large for one checker; a pass means Lean accepts the proofs, not that the formal statements mean what their names suggest, which Sutherland calls a separate question, and no mathematician has endorsed the result. An analysis cited by SiliconANGLE found about 4,400 files matching code Alpöge had released in obfuscated form two weeks earlier.",
        "refs": [
-        30
+        29
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -1776,10 +1836,11 @@
      "items": [
       {
        "lead": "Chip curbs become law Friday; most rules come later",
-       "text": "Trump will neither sign nor veto the Export Controls Modernization Act (S. 6088), so it becomes law Jan 1 (some accounts say Jan 2). At once, Commerce must deny licenses for a new restricted tier of chips, including Nvidia's Blackwell, to China and Macau, and maximum civil penalties rise from 300,000 to 1.2 million dollars or four times the transaction value; H200-class chips can still be licensed with 15 days' notice to Congress. Rules for cloud and remote access are due within 60 days (about March 2), ally certification on chipmaking tools within 150 days, and an anti-diversion chip-location mechanism within a year. China's foreign ministry has promised 'resolute countermeasures' but named none; its rare earth pause ends Jan 10.",
+       "text": "Trump will neither sign nor veto the Export Controls Modernization Act (S. 6088), so it becomes law Jan 1 (some accounts say Jan 2). At once, Commerce must deny licenses for a new restricted tier of chips, including Nvidia's Blackwell, to China and Macau; maximum civil penalties rise from about 300,000 to 1.2 million dollars or four times the transaction value, and the enforcement statute of limitations doubles to 10 years. H200-class chips can still be licensed with notice to Congress. Rules for cloud and remote access are due within 60 days (about March 2), ally certification on chipmaking tools within 150 days, and an anti-diversion chip-location mechanism within a year. China has promised 'resolute countermeasures' but named none as of Dec 31; its rare earth pause ends Jan 10.",
        "refs": [
-        28,
-        11
+        27,
+        11,
+        32
        ],
        "new": true
       },
@@ -1796,13 +1857,13 @@
        "lead": "House sets Feb 9 hearing with five AI CEOs",
        "text": "Rep. Frank Pallone (D-N.J.), incoming chairman of the House Energy and Commerce Committee, scheduled a Feb 9 hearing with Dario Amodei (Anthropic), Sundar Pichai (Google), Mark Zuckerberg (Meta), Sam Altman (OpenAI) and Elon Musk (SpaceX), per AP; not all have confirmed. Topics include federal AI rules, safety oversight, China, AI-driven cyberattacks and the risk to encryption. Pallone says Democrats, who take control of Congress on Jan 3, are 'ready to deliver strong, enforceable guardrails'; the administration has relied on the voluntary accord and encouraged industry self-policing.",
        "refs": [
-        29
+        28
        ],
-       "new": true
+       "new": false
       },
       {
-       "lead": "Safety accord: auditor deadline is today",
-       "text": "Under the voluntary accord SpaceX, Google, Meta, Nvidia, OpenAI and Anthropic signed with the White House, each committed by Dec 31 to form an internal model-safety team, hire an external auditor and announce a safety-controls roadmap, with minimum internal standards due Jan 31. The Frontier Model Forum said Dec 23 that the signers confirmed they will appoint internal assurance teams and work with independent external firms by year end, but no firm had been named in reports found; the pledges carry no stated penalty.",
+       "lead": "Safety accord: deadline day, no assessor named publicly",
+       "text": "Under the voluntary accord with the White House, each signer committed by Dec 31 to name an internal assurance team and have an independent outside firm lined up or engaged to assess its safety controls, with minimum internal standards and a board-level progress review due by Jan 31. Earlier reports listed six signers (SpaceX, Google, Meta, Nvidia, OpenAI, Anthropic); a summary of the Frontier Model Forum's Dec 23 update lists eight, adding Amazon and Microsoft. As of midday Dec 31 no company had publicly named its assessor or said how much access it will get, and the pledges carry no stated penalty.",
        "refs": [
         13,
         31
@@ -1811,10 +1872,9 @@
       },
       {
        "lead": "Alphabet's first material-cyber 8-K: Gemini 4 code copied",
-       "text": "Alphabet told the SEC on Dec 29, under the rule requiring disclosure of material cybersecurity incidents (8-K Item 1.05), that an attacker exploited a vulnerability involving an employee credential to enter a standalone cloud testing environment on Dec 24-25 and copied code of Gemini 4 Hydrogen and Gemini 4 Carbon. Google says it blocked the access and found no model tampering, insider involvement or access to customer, user or training data, but did not say whether model weights were taken or give a financial impact; the FT reported the FBI is investigating.",
+       "text": "Alphabet told the SEC on Dec 29, under the rule requiring disclosure of material cybersecurity incidents (8-K Item 1.05), that an attacker exploited a vulnerability involving an employee credential to enter a standalone cloud testing environment on Dec 24-25 and copied code of Gemini 4 Hydrogen and Gemini 4 Carbon. Google says it blocked the access and found no model tampering, insider involvement or access to customer, user or training data, but did not say whether model weights were taken or give a financial impact.",
        "refs": [
-        23,
-        24
+        23
        ],
        "new": false
       }
@@ -1878,9 +1938,9 @@
        "lead": "Anthropic requires 30-day retention for Claude Opus 5.6, including most zero-retention customers",
        "text": "Per Anthropic's help center and a Dec 21 changelog note that drew coverage this week, prompts and outputs sent to Opus 5.6 are kept 30 days on every platform, including AWS Bedrock, Google Cloud and Microsoft Foundry, then deleted unless flagged by safety systems or legally required; legacy zero-data-retention customers get errors until they enable it. Anthropic says misuse such as repeated jailbreak attempts and state-sponsored espionage only shows up across many requests. Exceptions: legacy-ZDR enterprises may skip retention for internal use or products whose users cannot prompt Claude, and Opus 5.5 keeps retention off. Consumer plans already retain data and are unaffected.",
        "refs": [
-        32
+        30
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -2078,66 +2138,66 @@
     },
     {
      "n": 24,
-     "outlet": "Invezz (citing Alphabet 8-K and FT)",
-     "title": "Cybersecurity stocks jump as FBI investigates Google Gemini AI model code theft (Dec 30)",
-     "url": "https://invezz.com/news/2026/12/30/cybersecurity-stocks-jump-as-fbi-investigates-google-ai-model-code-theft/",
-     "kind": "news"
-    },
-    {
-     "n": 25,
      "outlet": "Artificial Analysis",
      "title": "Comparisons of large open-weight AI models (>150B), Progress Index v1",
      "url": "https://artificialanalysis.ai/models/open-source/large",
      "kind": "independent"
     },
     {
-     "n": 26,
+     "n": 25,
      "outlet": "Neowin",
      "title": "OpenAI brings sound generation to ChatGPT and Codex for all paid users (Dec 24)",
      "url": "https://neowin.net/news/openai-brings-sound-generation-to-chatgpt-and-codex-for-all-paid-users",
      "kind": "news"
     },
     {
-     "n": 27,
+     "n": 26,
      "outlet": "Artificial Analysis",
      "title": "Gemini 4 Neon (Nov 18)",
      "url": "https://artificialanalysis.ai/articles/gemini-4-neon-intelligence-gain",
      "kind": "independent"
     },
     {
-     "n": 28,
+     "n": 27,
      "outlet": "Tech Times",
      "title": "Trump will let Nvidia Blackwell China chip ban become law; cloud tracking rules wait (Dec 29)",
      "url": "https://www.techtimes.com/articles/333108/20261229/trump-will-let-nvidia-blackwell-china-chip-ban-become-law-cloud-tracking-rules-wait.htm",
      "kind": "news"
     },
     {
-     "n": 29,
+     "n": 28,
      "outlet": "AP (via The Washington Times)",
      "title": "Top AI company leaders set to testify before Congress in February (Dec 29)",
      "url": "https://www.washingtontimes.com/news/2026/dec/29/top-ai-company-leaders-set-testify-congress-february-security-fears/",
      "kind": "wire"
     },
     {
-     "n": 30,
+     "n": 29,
      "outlet": "SiliconANGLE",
      "title": "AI-assisted proof claims to settle part of math's grand unified theory, the Langlands program (Dec 29)",
      "url": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/",
      "kind": "news"
     },
     {
-     "n": 31,
-     "outlet": "SecNews",
-     "title": "Report on the White House AI accord and outside audits (Dec 26)",
-     "url": "https://www.secnews.gr/en/762074/openai-accord-asphalt-road-to-the-elegchoi/",
-     "kind": "news"
-    },
-    {
-     "n": 32,
+     "n": 30,
      "outlet": "Anthropic (Claude Help Center)",
      "title": "Data retention practices for covered models",
      "url": "https://support.claude.com/articles/15425996-data-retention-practices-for-covered-models/",
      "kind": "primary"
+    },
+    {
+     "n": 31,
+     "outlet": "CASRAI (summarizing the Frontier Model Forum update of Dec 23)",
+     "title": "Frontier Model Forum accord: external assessors due by December 31, 2026",
+     "url": "https://casrai.org/news/frontier-model-forum-accord-external-assessors-december-31-2026",
+     "kind": "news"
+    },
+    {
+     "n": 32,
+     "outlet": "Chip Dispatch",
+     "title": "AI Chip Export Law Takes Effect With $1.2M Fines (Dec 31)",
+     "url": "https://chipdispatch.com/articles/penalties-jump-to-1-2-million-as-ai-chip-export-law-takes-effect-without-trump-s",
+     "kind": "news"
     }
    ]
   },
@@ -2548,7 +2608,7 @@
    ]
   },
   "ukraine": {
-   "headline": "The 48-hour New Year truce is broadly in place but not quiet: Russia's MoD claims 420 Ukrainian violations while saying fire has decreased, Kherson reports drones overhead, the last 350 Ukrainian POWs of the 700-for-700 stage came home, and ISW reports small Ukrainian gains near Sloviansk and in northern Kharkiv Oblast.",
+   "headline": "The New Year truce is reducing but not stopping fire: a Russian drone killed a child in Kharkiv on Thursday afternoon, per the mayor, Russia's MoD claims 420 Ukrainian violations, and the 700-for-700 prisoner stage is complete with 500 more each way expected about Jan 7.",
    "read_min": 4,
    "figures": [
     {
@@ -2618,36 +2678,21 @@
    ],
    "whats_new": [
     {
-     "text": "The final 350 Ukrainian POWs of the 700-for-700 stage came home Dec 31, per Zelensky; the next stage is expected in early January, tentatively Jan 7.",
+     "text": "Kharkiv mayor Terekhov says a Russian Molniya drone hit a car about 1 pm Thursday, killing a child and injuring the father and another child; a second drone targeted the same spot about 50 minutes later.",
      "refs": [
-      7
+      24
      ]
     },
     {
-     "text": "Russia's MoD claims 420 Ukrainian truce violations, mostly FPV drones, but says fire has decreased; Ukraine's General Staff logged 114 clashes in a daily tally that includes pre-truce hours.",
+     "text": "Russian officials now put the Dec 30 Lgov toll at 21 killed, per AFP; unverified.",
      "refs": [
-      5,
-      6
+      25
      ]
     },
     {
-     "text": "ISW (Dec 30) says Ukrainian forces recently advanced in northern Kharkiv Oblast and in the Sloviansk direction, and that Ukraine struck Su-34s at Khanskaya air base.",
+     "text": "A US official told AFP 'nothing is confirmed yet' on the January talks the Kremlin floated.",
      "refs": [
-      2,
-      10
-     ]
-    },
-    {
-     "text": "Kursk's governor raised the Lgov toll to 19 killed; Belgorod's governor says Ukrainian attacks killed 5 in 24 hours, both unverified.",
-     "refs": [
-      9,
-      4
-     ]
-    },
-    {
-     "text": "The last Yamal LNG cargo bound for Europe was due Dec 31, the day before the EU ban on Russian LNG starts.",
-     "refs": [
-      13
+      25
      ]
     }
    ],
@@ -2665,10 +2710,10 @@
      "items": [
       {
        "lead": "Truce day one: both sides report fire, neither calls it a collapse",
-       "text": "The second holiday truce runs from 23:01 Kyiv time Dec 30 to 23:01 Jan 1. Russia's MoD, per Reuters and TASS, says it is strictly observing it and that fire has decreased overall, but claims 420 Ukrainian violations, including 257 FPV drone strikes, 79 munition drops and 13 artillery and mortar attacks; Ukraine did not immediately comment. Ukraine's General Staff reported 114 combat engagements in its latest daily tally, a window that includes hours before the truce, and a Kherson outlet reported drones over the city on Thursday morning. None of these claims is independently verified.",
+       "text": "The second holiday truce runs from 23:01 Kyiv time Dec 30 to 23:01 Jan 1. Russia's MoD, per Reuters and TASS, says it is strictly observing it and that fire has decreased overall, but claims 420 Ukrainian violations, mostly FPV drone strikes. On the Ukrainian side, Kharkiv's mayor says a Russian Molniya drone killed a child and injured two in the city's Nemyshlianskyi district about 1 pm Thursday, and Kharkiv Oblast logged 21 air raid alerts by 3 pm. Ukraine's General Staff reported 114 combat engagements in a daily tally that includes hours before the truce. None of these claims is independently verified.",
        "refs": [
         5,
-        4,
+        24,
         6
        ],
        "new": true
@@ -2681,17 +2726,18 @@
         8,
         4
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Abu Dhabi round planned for January, no date",
-       "text": "Kremlin aide Ushakov says US envoys Witkoff and Kushner are working to hold a new round in Abu Dhabi as early as January, and that Putin told Trump in their Dec 30 call he wants a comprehensive settlement, not a short ceasefire. ISW reads the call as Putin trying to sell Trump Russia's version of the battlefield. Zelensky says Putin only wants to inflict pain on Ukraine; Kyiv still rejects withdrawing from the rest of Donbas.",
+       "text": "Kremlin aide Ushakov says US envoys Witkoff and Kushner are working to hold a new round in Abu Dhabi as early as January, and that Putin told Trump in their Dec 30 call he wants a comprehensive settlement, not a short ceasefire; a US official told AFP 'nothing is confirmed yet.' ISW reads the call as Putin trying to sell Trump Russia's version of the battlefield. Zelensky says Putin only wants to inflict pain on Ukraine; Kyiv still rejects withdrawing from the rest of Donbas.",
        "refs": [
         11,
+        25,
         2,
         12
        ],
-       "new": false
+       "new": true
       }
      ]
     },
@@ -2705,7 +2751,7 @@
         2,
         3
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "DeepState: 6.5 km2 for Russia in a week, nothing for Ukraine",
@@ -2715,7 +2761,7 @@
         2,
         22
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Zaporizhzhia: over 1,000 strikes in a day on the oblast",
@@ -2724,7 +2770,7 @@
         6,
         17
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -2738,12 +2784,13 @@
         10,
         2
        ],
-       "new": true
+       "new": false
       },
       {
-       "lead": "Lgov toll raised to 19; Belgorod reports 5 dead",
-       "text": "Kursk governor Khinshtein now says the Dec 30 drone attack on Lgov killed at least 19, including a four-year-old girl, her mother and several police officers, and wounded about 40; a store and a police station were hit and about 35,000 people lost power. Belgorod's governor says Ukrainian attacks killed 5 in the past 24 hours, and Reuters says it is unclear whether any came after the truce began. These are Russian official figures, unverified, with no Ukrainian comment.",
+       "lead": "Lgov toll raised to 21; Belgorod reports 5 dead",
+       "text": "Russian officials now say the Dec 30 drone attack on Lgov in Kursk region killed 21, per AFP, up from 19 claimed by governor Khinshtein, who said the dead included a four-year-old girl, her mother and several police officers; a store and a police station were hit. Belgorod's governor says Ukrainian attacks killed 5 in the past 24 hours, and Reuters says it is unclear whether any came after the truce began. These are Russian official figures, unverified, with no Ukrainian comment.",
        "refs": [
+        25,
         9,
         4
        ],
@@ -2757,7 +2804,7 @@
         2,
         16
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Jet drones now two thirds of Russian raids; Ukraine's drone campaign short of money",
@@ -2779,7 +2826,7 @@
         13,
         14
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Italy extends Ukraine aid authority through 2027, but no new weapons",
@@ -2810,13 +2857,13 @@
         6,
         21
        ],
-       "new": true
+       "new": false
       }
      ]
     }
    ],
    "map": {
-    "as_of": "per ISW Dec 30 (key takeaways) and Dec 29 (axis detail); DeepState Dec 31; officials Dec 31",
+    "as_of": "per ISW Dec 30 (key takeaways) and Dec 29 (axis detail); DeepState Dec 31; officials Dec 31 afternoon",
     "hotspots": [
      {
       "name": "Lyman",
@@ -2853,7 +2900,7 @@
        6,
        17
       ],
-      "new": true
+      "new": false
      },
      {
       "name": "Sloviansk",
@@ -2866,7 +2913,7 @@
        2,
        3
       ],
-      "new": true
+      "new": false
      },
      {
       "name": "Kherson",
@@ -2879,7 +2926,7 @@
        6,
        23
       ],
-      "new": true
+      "new": false
      },
      {
       "name": "Khanskaya air base",
@@ -2892,7 +2939,7 @@
        10,
        2
       ],
-      "new": true
+      "new": false
      },
      {
       "name": "Lgov",
@@ -2900,24 +2947,24 @@
       "lon": 35.27,
       "level": 2,
       "type": "strike",
-      "note": "Kursk governor now claims the Dec 30 Ukrainian drone strike killed at least 19 and wounded about 40; Russian official figures, no Ukrainian comment.",
+      "note": "Russian officials now say the Dec 30 Ukrainian drone strike killed 21 (AFP); Russian official figures, unverified, no Ukrainian comment.",
       "refs": [
+       25,
        9
       ],
       "new": true
      },
      {
-      "name": "Kyiv",
-      "lat": 50.45,
-      "lon": 30.52,
-      "level": 1,
+      "name": "Kharkiv",
+      "lat": 49.99,
+      "lon": 36.23,
+      "level": 2,
       "type": "strike",
-      "note": "Ballistic missiles on Dec 30 hit a social services building; 4 injured in the city and 1 killed in Boryspil (Ukrainian officials). Quiet since the truce began.",
+      "note": "The mayor says a Russian Molniya drone killed a child and injured two in the Nemyshlianskyi district about 1 pm Dec 31, during the truce; 21 air raid alerts in the oblast by 3 pm.",
       "refs": [
-       16,
-       15
+       24
       ],
-      "new": false
+      "new": true
      }
     ]
    },
@@ -3082,6 +3129,20 @@
      "title": "Drones heard over Kherson despite New Year ceasefire (Dec 31)",
      "url": "https://most.ks.ua/en/news/url/u-hersoni-zranku-chuti-droni-popri-novorichne-peremirja/",
      "kind": "news"
+    },
+    {
+     "n": 24,
+     "outlet": "Kyiv Independent (citing Kharkiv mayor Terekhov)",
+     "title": "Child killed, 2 other people injured in Kharkiv as Russia violates New Year's ceasefire (Dec 31)",
+     "url": "https://kyivindependent.com/child-killed-2-other-people-injured-in-kharkiv-as-russia-violates-new-years-ceasefire/",
+     "kind": "news"
+    },
+    {
+     "n": 25,
+     "outlet": "AFP (via Yahoo News)",
+     "title": "Russia-Ukraine New Year truce appears to hold (Dec 31)",
+     "url": "https://sg.news.yahoo.com/russia-ukraine-years-truce-appears-105358265.html",
+     "kind": "wire"
     }
    ]
   },
@@ -5130,27 +5191,7 @@
      "accent": "neutral"
     }
    ],
-   "whats_new": [
-    {
-     "text": "First injury report of the week: Jarrett Kingston (knee) and Michael Taaffe (elbow) did not practice, Jordyn Brooks rested, and Rodriguez, Savaiinaea, Brents, Ollie Gordon II and Dante Trader Jr. were limited.",
-     "refs": [
-      5
-     ]
-    },
-    {
-     "text": "Hafley confirmed McCord starts Sunday; Tyrique Stevenson's contract runs through the season.",
-     "refs": [
-      4
-     ]
-    },
-    {
-     "text": "Buffalo (13-2) clinches the AFC's No. 1 seed with a win in Miami; DJ Moore, Dawson Knox and Keleki Latu sat out Wednesday's practice.",
-     "refs": [
-      6,
-      7
-     ]
-    }
-   ],
+   "whats_new": [],
    "context": {
     "text": "Miami lost the Dec 27 head-to-head with the Chargers for the top pick 22-20 on a late tipped-pass interception, its ninth straight defeat, leaving it two games clear for the No. 1 pick with two to play. Malik Willis went back on injured reserve Tuesday for core muscle surgery, handing the last two games to McCord, and Mario Cristobal publicly backed Hafley the same day.",
     "refs": [
@@ -5183,7 +5224,7 @@
         4,
         10
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Kingston and Taaffe sit, Rodriguez 'good'",
@@ -5192,7 +5233,7 @@
         5,
         4
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Stevenson on the 53, cornerbacks thin",
@@ -5232,7 +5273,7 @@
         6,
         7
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "McCord's last audition",
@@ -5263,7 +5304,7 @@
         15,
         16
        ],
-       "new": true
+       "new": false
       }
      ]
     }
@@ -5738,9 +5779,9 @@
    ],
    "whats_new": [
     {
-     "text": "No change: still no bargaining date and no Mets moves on day 30 of the lockout.",
+     "text": "Still no talks scheduled on day 30; sessions are expected to resume after the holidays.",
      "refs": [
-      3
+      14
      ]
     }
    ],
@@ -5826,7 +5867,7 @@
        "refs": [
         13
        ],
-       "new": true
+       "new": false
       }
      ]
     }
@@ -6128,11 +6169,18 @@
      "url": "https://mlb.com/news/riley-thompson-mets-free-agent-deal",
      "kind": "primary",
      "n": 13
+    },
+    {
+     "n": 14,
+     "outlet": "Bleed Cubbie Blue (SB Nation, via Yahoo Sports)",
+     "title": "Cubs BCB This Morning: Don't expect any movement in the MLB owner/player talks anytime soon (Dec 31)",
+     "url": "https://sports.yahoo.com/mlb/articles/cubs-bcb-morning-don-t-150000677.html",
+     "kind": "news"
     }
    ]
   },
   "hawks": {
-   "headline": "Detroit's win Wednesday dropped the 19-13 Hawks to fifth in the East, half a game behind the Pistons and Heat; Atlanta hosts 5-29 Milwaukee, losers of 10 straight, today at 3 pm ET with Jalen Johnson still out.",
+   "headline": "Detroit's win Wednesday dropped the 19-13 Hawks to fifth in the East, half a game behind the Pistons and Heat; Atlanta hosts 5-29 Milwaukee, losers of 10 straight and now without Myles Turner, Kyle Kuzma and Ryan Rollins, today at 3 pm ET with Jalen Johnson still out.",
    "read_min": 2,
    "figures": [
     {
@@ -6170,15 +6218,9 @@
    ],
    "whats_new": [
     {
-     "text": "Detroit beat New Orleans 115-97 Wednesday to reach 20-13, dropping Atlanta to fifth, half a game back; Boston won at Chicago (25-8) and Philadelphia lost at Phoenix (22-12).",
+     "text": "Milwaukee's final injury list rules out Kuzma (oblique) and Rollins (back) along with Turner (MCL); Jaquez is listed with left ankle synovitis. Atlanta adds Rafael Castro, RayJ Dennis and Jalen Wilson as questionable on G League assignments.",
      "refs": [
-      1
-     ]
-    },
-    {
-     "text": "Milwaukee adds Ryan Rollins (back) to Kyle Kuzma and Jaime Jaquez Jr. as day-to-day for today's game; Atlanta's out list is unchanged.",
-     "refs": [
-      5
+      17
      ]
     }
    ],
@@ -6202,7 +6244,7 @@
         8,
         2
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -6253,9 +6295,10 @@
       },
       {
        "lead": "Milwaukee today, Dallas Saturday",
-       "text": "Milwaukee (5-29) has lost 10 straight, eight in a row on the road, and allows 119.6 points a game; Atlanta won the first meeting 113-106 in Milwaukee on Nov 16. The Hawks list Johnson, Aaron Wiggins, Mouhamed Gueye, Asa Newell and Henri Veesaar out, while the Bucks are without Myles Turner, with Kuzma, Jaquez and Rollins day-to-day. Dallas visits Saturday, Jan 2.",
+       "text": "Milwaukee (5-29) has lost 10 straight, eight in a row on the road, and allows 119.6 points a game; Atlanta won the first meeting 113-106 in Milwaukee on Nov 16. The Hawks list Johnson, Aaron Wiggins, Mouhamed Gueye, Asa Newell and Henri Veesaar out, while the Bucks rule out Myles Turner (MCL), Kyle Kuzma (oblique) and Ryan Rollins (back), with Jaime Jaquez Jr. listed with an ankle issue. Dallas visits Saturday, Jan 2.",
        "refs": [
         5,
+        17,
         4
        ],
        "new": true
@@ -6280,7 +6323,7 @@
        "refs": [
         5
        ],
-       "new": true
+       "new": false
       }
      ]
     }
@@ -6553,6 +6596,13 @@
      "outlet": "ESPN",
      "title": "Atlanta Hawks injury status",
      "url": "https://www.espn.com/nba/team/injuries/_/name/atl/atlanta-hawks",
+     "kind": "news"
+    },
+    {
+     "n": 17,
+     "outlet": "Yahoo Sports",
+     "title": "Hawks vs. Bucks: Jalen Johnson, Myles Turner Lead Injury Lists (Dec 31)",
+     "url": "https://sports.yahoo.com/nba/articles/hawks-vs-bucks-jalen-johnson-050448790.html",
      "kind": "news"
     }
    ]

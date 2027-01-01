@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T06:40:33-05:00",
- "run": "Morning",
+ "updated": "2027-01-01T12:40:46-05:00",
+ "run": "Midday",
  "tabs": {
   "top": {
    "headline": "Trump says new Iran strikes are 'nothing imminent' and he will decide in January, leaving Brent at 90.33 dollars and the 10y at its 5.20% year-end close as world markets take the holiday; the copper tariff and China chip law are now in force, and Ukraine's New Year truce ends at 4 pm ET today.",
@@ -49,30 +49,21 @@
    ],
    "whats_new": [
     {
-     "text": "Trump says new Iran strikes are 'nothing imminent' and he will decide next steps in January; CENTCOM officials deny Iranian media reports of overnight US strikes near Bandar Abbas.",
+     "text": "Trump also spoke with Qatar's emir on easing tensions; Araghchi says Iran is 'ready for war,' and Axios dates the regional foreign ministers' meeting in Tehran to Sunday Jan 3. No new strikes or ship attacks reported Friday.",
      "refs": [
-      1,
-      2
+      18
      ]
     },
     {
-     "text": "Ukraine says Russian attacks killed 6 civilians during the New Year truce; each side claims thousands of violations, and the truce ends at 4 pm ET today.",
+     "text": "Correction: the US-China Kuala Lumpur trade arrangements were extended Dec 24 from Jan 10 to July 10, 2027; whether the rare earth pause is covered is unconfirmed.",
+     "refs": [
+      19
+     ]
+    },
+    {
+     "text": "Ukraine's truce still ends at 4 pm ET; no post-truce strikes could be reported by this update.",
      "refs": [
       5
-     ]
-    },
-    {
-     "text": "Cuba's deputy foreign minister tells AP dialogue with Washington is possible; the US Embassy dropped shelter-in-place advice but still tells Americans to consider leaving.",
-     "refs": [
-      8,
-      9
-     ]
-    },
-    {
-     "text": "The copper tariff and China chip law took effect at the turn of the year; markets in the US, Britain, Germany, France, Japan, China and South Korea are closed Friday and reopen Monday.",
-     "refs": [
-      13,
-      4
      ]
     }
    ],
@@ -90,10 +81,11 @@
      "items": [
       {
        "lead": "Trump: new Iran strikes 'nothing imminent,' decision in January",
-       "text": "Arriving at his New Year's Eve party at Mar-a-Lago, Trump said 'Nothing imminent, but Iran is misbehaving,' and per The Week said no decision had been made and he would decide next steps in January, a day after Hegseth, Gen. Caine and other aides weighed resuming major combat; officials are reported split on whether a limited operation would bring Iran back to talks. CENTCOM officials told the Jerusalem Post there were 'no American strikes in Iran' after Iranian media reported overnight blasts around Bandar Abbas and Qeshm Island, whose cause is unverified. Iran's Guards claim up to seven vessels were set ablaze in Hormuz on Dec 30-31, a regional maritime center counts 22 ships struck in December, and Foreign Minister Araghchi says Iran's forces are 'locked and loaded.'",
+       "text": "Arriving at his New Year's Eve party at Mar-a-Lago, Trump said 'Nothing imminent, but Iran is misbehaving' and 'I wouldn't tell you if I was going to be doing it'; per The Week he will decide next steps in January, a day after weighing a resumption of major combat with Hegseth, Gen. Caine and other aides. He also spoke with Qatar's emir about easing tensions and freedom of navigation. CENTCOM officials told the Jerusalem Post there were 'no American strikes in Iran' after Iranian media reported overnight blasts around Bandar Abbas and Qeshm Island, cause unverified. Foreign Minister Araghchi said Iran is 'ready for war, more ready than any time before,' while his ministry says Tehran will host a regional security meeting, which Axios dates to Sunday Jan 3 with the Saudi, Qatari, Turkish, Egyptian and Pakistani foreign ministers.",
        "refs": [
         1,
-        2
+        2,
+        18
        ],
        "new": true
       },
@@ -104,7 +96,7 @@
         3,
         4
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Ukraine says 6 killed during New Year truce; pause ends 4 pm ET",
@@ -113,15 +105,16 @@
         5,
         6
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "China chip curbs are now law; Beijing has not yet retaliated",
-       "text": "The Export Controls Modernization Act, barring Nvidia Blackwell sales to China and limiting chipmaking-tool sales, became law without Trump's signature at the turn of the year (AP dates it Jan 1, Bloomberg Jan 2). China had announced no specific countermeasure in the latest reports; advisers cited by Bloomberg expect an early warning first, with options such as farm purchases, pharma trade cases and yttrium limits, while Reuters reported Beijing weighing broader rare earth curbs. China's suspension of its October 2025 rare earth export rules expires Jan 10.",
+       "text": "The Export Controls Modernization Act, barring Nvidia Blackwell sales to China and limiting chipmaking-tool sales, became law without Trump's signature at the turn of the year (AP dates it Jan 1, Bloomberg Jan 2). China has vowed countermeasures but named none; advisers cited by Bloomberg expect an early warning first, with options such as farm purchases, pharma trade cases and yttrium limits. Correction to earlier briefs: China's Commerce Ministry said Dec 24 that the Kuala Lumpur trade arrangements from the October 2025 truce, due to lapse Jan 10, now run to July 10, 2027; it did not spell out which measures that covers, so whether the rare earth export pause is included is unconfirmed.",
        "refs": [
-        7
+        7,
+        19
        ],
-       "new": false
+       "new": true
       },
       {
        "lead": "Cuba says dialogue is possible; US tells Americans to consider leaving",
@@ -130,7 +123,7 @@
         8,
         9
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -304,11 +297,25 @@
      "title": "Google files first SEC cyber disclosure after Gemini 4 code theft (Dec 30)",
      "url": "https://analyticsindiamag.com/ai-news/google-files-first-sec-cyber-disclosure-after-gemini-4-code-theft",
      "kind": "news"
+    },
+    {
+     "n": 18,
+     "outlet": "Al Jazeera",
+     "title": "Trump signals no imminent Iran strikes as Tehran says it is 'ready for war' (Jan 1)",
+     "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps",
+     "kind": "news"
+    },
+    {
+     "n": 19,
+     "outlet": "SMM (citing China's Commerce Ministry)",
+     "title": "China and US Agree to Extend Trade Consultation Arrangements Until July 2027 (Dec 24)",
+     "url": "https://news.metal.com/newscontent/LQ7AWQJVBHD6QBXTQM3F2WIXENAZO7SNHOHIPEQ-china-and-us-agree-to-extend-trade-consultation-arrangements-until-july-2027",
+     "kind": "news"
     }
    ]
   },
   "markets": {
-   "headline": "The 10y ended 2026 at 5.21% and Brent at 90.33 dollars on Iran strike reports; overnight Trump said nothing is imminent but no decision is made, so Iran headlines over the long weekend, Tuesday's ISM and Friday's payrolls set the tone when US markets reopen Monday.",
+   "headline": "US markets are shut until Monday with the 10y at 5.21% and Brent at 90.33 dollars from the Dec 31 close; Trump says nothing is imminent on Iran but will not say whether he will strike, so Sunday's regional talks in Tehran, Tuesday's ISM and Friday's payrolls set the tone for the reopen.",
    "read_min": 4,
    "figures": [
     {
@@ -386,29 +393,22 @@
    ],
    "whats_new": [
     {
-     "text": "Trump said late Thursday that nothing is imminent on Iran but no decision has been made; reports say he expects to decide next steps in January, and five regional foreign ministers meet in Tehran Saturday.",
+     "text": "Holiday: US, UK, German, Japanese and Chinese markets are shut, so no new prices; figures are Dec 31 closes.",
      "refs": [
-      13,
-      14
+      1,
+      20
      ]
     },
     {
-     "text": "AP's final closes put the 10y at 5.21% (+15 bp) and the 2y at 4.99% (+16 bp), about 1 bp above last night's figures, and Brent's gain at 7.1%.",
+     "text": "Trump spoke with Qatar's emir about easing tensions and freedom of navigation and declined to say whether he would strike Iran; Iran's foreign minister says it is 'ready for war.' No new ship attacks reported Friday.",
      "refs": [
-      1
+      13
      ]
     },
     {
-     "text": "Copper closed the day up 10.1% and Freeport-McMoRan 12.5%; the 15% refined copper tariff is now in effect.",
+     "text": "Date fix: the regional foreign ministers' visit to Tehran is Sunday Jan 3, not Saturday.",
      "refs": [
-      1
-     ]
-    },
-    {
-     "text": "Calendar check: ISM manufacturing is Tuesday Jan 5, not Monday; December payrolls Friday Jan 8, forecast +70,000.",
-     "refs": [
-      17,
-      18
+      13
      ]
     }
    ],
@@ -431,7 +431,7 @@
         1,
         2
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "January hike still seen as near certain",
@@ -489,7 +489,7 @@
        "refs": [
         9
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Argentina keeps its band; big 2027 maturities",
@@ -497,7 +497,7 @@
        "refs": [
         9
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Brazil: real at 5.72, fiscal slippage",
@@ -505,7 +505,7 @@
        "refs": [
         10
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Copper tariff now in force; Chile most exposed",
@@ -514,7 +514,7 @@
         11,
         12
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -529,7 +529,7 @@
         2,
         14
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Copper +10.1% on the tariff; COMEX premium near 900 dollars a ton",
@@ -538,7 +538,7 @@
         1,
         12
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Dollar ends best year since 2015",
@@ -546,7 +546,7 @@
        "refs": [
         15
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "China PMIs: factories still contracting, services stabilize",
@@ -554,7 +554,7 @@
        "refs": [
         16
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -563,7 +563,7 @@
      "items": [
       {
        "lead": "Weekend: Iran",
-       "text": "Foreign ministers of Turkey, Saudi Arabia, Qatar, Egypt and Pakistan meet in Tehran Saturday Jan 3 on a regional security framework; any US or Israeli action would first show in oil and futures Sunday evening.",
+       "text": "Foreign ministers of Turkey, Saudi Arabia, Qatar, Egypt and Pakistan plan to visit Tehran Sunday Jan 3, per Axios via Al Jazeera (earlier reports said Saturday), as Tehran says 'war is not the solution' and Araghchi says Iran is 'ready for war.' Any US or Israeli action would first show in oil and futures at the Sunday evening reopen.",
        "refs": [
         13
        ],
@@ -577,7 +577,7 @@
         17,
         18
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Thu Jan 7 to Fri Jan 8 and later",
@@ -587,7 +587,7 @@
         19,
         9
        ],
-       "new": true
+       "new": false
       }
      ]
     }
@@ -679,9 +679,9 @@
     },
     {
      "n": 13,
-     "outlet": "RFE/RL",
-     "title": "Trump Says 'Nothing Imminent' On Iran As Regional Powers Prepare To Meet (Jan 1)",
-     "url": "https://www.rferl.org/a/trump-says-nothing-imminent-on-iran-as-regional-powers-prepare-to-meet/33931687.html",
+     "outlet": "Al Jazeera",
+     "title": "Trump signals no imminent Iran strikes as Tehran says it is 'ready for war' (Jan 1)",
+     "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps",
      "kind": "news"
     },
     {
@@ -1626,24 +1626,15 @@
    ],
    "whats_new": [
     {
-     "text": "xAI (now SpaceX's AI unit) opened a Grok 5 beta on Dec 31; Artificial Analysis scored it 60, fourth behind Claude Opus 5.6, Claude Fable 5.2 and GPT-6.3 Astra.",
+     "text": "Quiet holiday: no qualifying release, new independent evaluation or policy action found since the morning; Artificial Analysis's Dec 31 Grok 5 result is still the newest measurement. No step change this week.",
      "refs": [
-      1,
-      2
+      1
      ]
     },
     {
-     "text": "Jay Clayton, Trump's AI czar, told Semafor the accord's signers, including OpenAI, Anthropic and Meta, hired outside safety auditors by the Dec 31 deadline; no auditor firm has been named.",
+     "text": "Correction: the US-China Kuala Lumpur trade arrangements were extended Dec 24 from Jan 10 to July 10, 2027, so Jan 10 is no longer a firm rare earth deadline; coverage of the rare earth pause is unconfirmed.",
      "refs": [
-      19
-     ]
-    },
-    {
-     "text": "The China chip export law and New York's frontier-model rules took effect Jan 1; Alibaba's Qwen-Audio-4 and China Telecom's Xing4.1-Flash open weights (Dec 30) added to Shipped; still no step change this week.",
-     "refs": [
-      14,
-      4,
-      5
+      31
      ]
     }
    ],
@@ -1666,7 +1657,7 @@
         1,
         2
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Incremental: Alibaba's Qwen-Audio-4 voice models and Qwen-Image-3.5",
@@ -1674,7 +1665,7 @@
        "refs": [
         4
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Incremental: China Telecom's Xing4.1-Flash open weights",
@@ -1682,7 +1673,7 @@
        "refs": [
         5
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -1696,7 +1687,7 @@
         1,
         3
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "DeepRSI v1.1: Claude Opus 5.6 leads a 48-hour ML research test, with widespread rule-breaking",
@@ -1726,7 +1717,7 @@
         1,
         6
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -1769,7 +1760,7 @@
         1,
         13
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Open weights: Kimi K3.1 Pro and DeepSeek V4.1 Flash",
@@ -1778,7 +1769,7 @@
         8,
         5
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -1792,7 +1783,7 @@
         3,
         1
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -1801,10 +1792,11 @@
      "items": [
       {
        "lead": "Chip curbs on China now law; most rules come later",
-       "text": "The Export Controls Modernization Act (S. 6088) became law Jan 1 without Trump's signature (some accounts said Jan 2). Commerce must now deny licenses for a new restricted tier of chips, including Nvidia's Blackwell, to China and Macau, with penalties up to 1.2 million dollars or four times the deal value; H200-class chips can still be licensed with notice to Congress. Cloud-access rules are due within 60 days (about March 2), chip-tool ally certification in 150 days, chip-location tracking within a year. China has promised countermeasures but named none; its rare earth pause ends Jan 10.",
+       "text": "The Export Controls Modernization Act (S. 6088) became law Jan 1 without Trump's signature (some accounts said Jan 2). Commerce must now deny licenses for a new restricted tier of chips, including Nvidia's Blackwell, to China and Macau, with penalties up to 1.2 million dollars or four times the deal value; H200-class chips can still be licensed with notice to Congress. Cloud-access rules are due within 60 days (about March 2), chip-tool ally certification in 150 days, chip-location tracking within a year. China has promised countermeasures but named none; its Commerce Ministry said Dec 24 that the US-China Kuala Lumpur trade arrangements, due to lapse Jan 10, now run to July 10, 2027, without saying whether its rare earth export pause is covered.",
        "refs": [
         14,
-        15
+        15,
+        31
        ],
        "new": true
       },
@@ -1837,7 +1829,7 @@
         21,
         22
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -1851,7 +1843,7 @@
         23,
         24
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Illinois and Washington rules started; Colorado next on Jan 14",
@@ -1860,7 +1852,7 @@
         25,
         26
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -1888,7 +1880,7 @@
         19,
         20
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -2131,6 +2123,13 @@
      "outlet": "The Next Web",
      "title": "AI chip export controls pass the House 331-0 and head to Trump's desk (Dec 21)",
      "url": "https://thenextweb.com/news/house-passes-ai-chip-export-controls-331-0-trump",
+     "kind": "news"
+    },
+    {
+     "n": 31,
+     "outlet": "SMM (citing China's Commerce Ministry)",
+     "title": "China and US Agree to Extend Trade Consultation Arrangements Until July 2027 (Dec 24)",
+     "url": "https://news.metal.com/newscontent/LQ7AWQJVBHD6QBXTQM3F2WIXENAZO7SNHOHIPEQ-china-and-us-agree-to-extend-trade-consultation-arrangements-until-july-2027",
      "kind": "news"
     }
    ]
@@ -2597,36 +2596,10 @@
    ],
    "whats_new": [
     {
-     "text": "Ukraine's General Staff now claims 5,726 Russian truce violations and 6 civilians killed as of 8 am Jan 1; Russia's MoD raised its claim to 4,007 Ukrainian violations. Neither is verified.",
+     "text": "No material change since the morning update: DeepState's map is unchanged, no ISW assessment for Dec 31 has been published, and the truce runs to 23:01 Kyiv time (4 pm ET) with no long-range strike wave reported yet.",
      "refs": [
-      4,
-      5
-     ]
-    },
-    {
-     "text": "US European Command says no long-range strikes were reported during the truce, only activity at the line of contact.",
-     "refs": [
-      8,
-      6
-     ]
-    },
-    {
-     "text": "DeepState shows Ukraine gaining 9.7 km2 in the past week, almost matching Russia's 11.1 km2.",
-     "refs": [
-      1
-     ]
-    },
-    {
-     "text": "The EU ban on Russian LNG, including long-term contracts, took effect today.",
-     "refs": [
-      14
-     ]
-    },
-    {
-     "text": "Italy's President Mattarella signed the decree extending Ukraine aid authority through 2027; US envoy Kushner says talks on more prisoner exchanges are under way.",
-     "refs": [
-      17,
-      6
+      1,
+      8
      ]
     }
    ],
@@ -2650,7 +2623,7 @@
         4,
         5
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Watch for a post-truce strike wave",
@@ -2659,7 +2632,7 @@
         6,
         2
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Swaps: 1,702 per side since mid-December, next stage about Jan 7",
@@ -2669,7 +2642,7 @@
         10,
         7
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Abu Dhabi round planned for January, still no date",
@@ -2692,7 +2665,7 @@
         1,
         2
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Where the truce fighting was, per Ukraine",
@@ -2700,7 +2673,7 @@
        "refs": [
         4
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "ISW: latest axis detail shows no Russian gains",
@@ -2722,7 +2695,7 @@
        "refs": [
         8
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Last deep strikes before the truce",
@@ -2754,7 +2727,7 @@
         14,
         15
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Italy's 2027 aid decree signed, but no new weapons",
@@ -2764,7 +2737,7 @@
         16,
         18
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -2778,7 +2751,7 @@
         9,
         19
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -2850,7 +2823,7 @@
       "refs": [
        4
       ],
-      "new": true
+      "new": false
      },
      {
       "name": "Huliaipole",
@@ -2863,7 +2836,7 @@
        4,
        3
       ],
-      "new": true
+      "new": false
      },
      {
       "name": "Kharkiv",
@@ -5112,19 +5085,13 @@
    ],
    "whats_new": [
     {
-     "text": "McCord, facing Buffalo for the second time, said 'putting out good tape' is the best way to set himself up for next season; he went 12 of 33 for 102 yards in the 26-9 loss at Buffalo in November.",
+     "text": "CBS Sports, in an opinion column, argues Miami should use the No. 1 pick on receiver Jeremiah Smith ahead of a quarterback or a trade down; its projection gives Miami a 97.8% chance at the pick.",
      "refs": [
-      4
+      21
      ]
     },
     {
-     "text": "Bills receiver DJ Moore (knee) and tight end Dalton Kincaid (hip) had encouraging test results but neither is assured of playing; Buffalo's final injury report is due Friday.",
-     "refs": [
-      5
-     ]
-    },
-    {
-     "text": "No new Dolphins roster moves or injury news since Thursday's practice report; Miami's Friday report, with game designations, comes later today.",
+     "text": "Miami's Friday injury report, with game designations for Sunday, was not yet out at this update.",
      "refs": [
       6
      ]
@@ -5162,7 +5129,7 @@
         4,
         8
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Safeties thin: four hurt",
@@ -5205,11 +5172,12 @@
      "items": [
       {
        "lead": "No. 1 pick one loss away",
-       "text": "A single Miami loss finishes it. Only if Miami wins both games and the Titans or Chargers lose both would tiebreakers decide it. The Chargers host Kansas City Jan 2, a day before Miami plays.",
+       "text": "A single Miami loss finishes it. Only if Miami wins both games and the Titans or Chargers lose both would tiebreakers decide it; CBS's projection puts Miami's odds at 97.8%. The Chargers host Kansas City Jan 2, a day before Miami plays. In an opinion column, CBS Sports ranks Miami's options as drafting Heisman-winning Ohio State receiver Jeremiah Smith, who grew up in Miami Gardens, then a quarterback, then trading down, with a Lamar Jackson trade a distant fourth.",
        "refs": [
-        10
+        10,
+        21
        ],
-       "new": false
+       "new": true
       },
       {
        "lead": "Buffalo playing for the top seed",
@@ -5219,7 +5187,7 @@
         12,
         5
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "McCord's last audition",
@@ -5266,7 +5234,7 @@
        "refs": [
         12
        ],
-       "new": true
+       "new": false
       }
      ]
     }
@@ -5698,6 +5666,13 @@
      "title": "Dolphins QB Willis returns to practice after 4-week stint on IR",
      "url": "https://www.foxsports.com/articles/nfl/dolphins-qb-willis-returns-to-practice-after-4week-stint-on-ir",
      "kind": "wire"
+    },
+    {
+     "n": 21,
+     "outlet": "CBS Sports (opinion)",
+     "title": "Ranking Dolphins' options with No. 1 pick in 2027 NFL Draft: Why Miami should take Jeremiah Smith (Jan 1)",
+     "url": "https://www.cbssports.com/nfl/news/2027-nfl-draft-ranking-dolphins-options-no-1-pick-jeremiah-smith/",
+     "kind": "opinion"
     }
    ]
   },
@@ -5740,7 +5715,7 @@
    ],
    "whats_new": [
     {
-     "text": "The lockout reached Day 31 on New Year's Day with no bargaining session scheduled and no Mets moves; the newest labor development remains Manfred's Dec 23 letter to Congress.",
+     "text": "No change: Day 31 of the lockout, no bargaining session scheduled and no Mets moves; MLBTR's bargaining log has nothing newer than Dec 23.",
      "refs": [
       3
      ]
@@ -6172,24 +6147,11 @@
    ],
    "whats_new": [
     {
-     "text": "Miami lost 114-109 at Oklahoma City on New Year's Eve, falling to 20-14, so Atlanta moves a half game ahead in the Southeast; Giannis Antetokounmpo had 27 points, 13 rebounds and 8 assists for the Heat.",
+     "text": "No Hawks news since the morning. Detroit (20-13) hosts Orlando tonight at 7:30 pm ET; a Pistons win would put them a half game ahead of Atlanta for third in the East.",
      "refs": [
-      2
-     ]
-    },
-    {
-     "text": "Detroit, idle Dec 31 after beating New Orleans Dec 30, is also 20-13; Atlanta is third on its 2-0 season series, and the Pistons play Orlando tonight.",
-     "refs": [
-      1,
+      6,
       5,
-      6
-     ]
-    },
-    {
-     "text": "Saturday's game against Dallas tips at 7:30 pm ET; Johnson, Aaron Wiggins, Mouhamed Gueye, Asa Newell and Henri Veesaar are listed out.",
-     "refs": [
-      4,
-      7
+      1
      ]
     }
    ],
@@ -6213,7 +6175,7 @@
         2,
         10
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -6237,7 +6199,7 @@
         11,
         7
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -6260,7 +6222,7 @@
         7,
         12
        ],
-       "new": true
+       "new": false
       }
      ]
     },

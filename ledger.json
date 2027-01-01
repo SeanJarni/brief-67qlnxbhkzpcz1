@@ -3,11 +3,11 @@
   {
    "date": "2027-01-01",
    "notes": [
-    "Trump on NYE: new Iran strikes 'nothing imminent', decision in January; CENTCOM denies Iranian reports of US strikes near Bandar Abbas/Qeshm; IRGC claims up to 7 ships ablaze Dec 30-31, 22 ships hit in December",
-    "Ukraine truce: Kyiv says 6 civilians killed, 15 hurt; >5,700 vs >4,000 violation claims; ends midnight Moscow (4 pm ET) Jan 1; next pause Jan 6-8",
     "Cuba deputy FM tells AP dialogue possible; US Embassy drops shelter-in-place, still advises considering departure",
     "Coalition says 26 Houthi floating mines removed in southern Red Sea; al-Salif port strike kills 6",
-    "Markets closed Jan 1 (US, UK, DE, FR, JP, CN, KR); copper tariff and chip law in force; figures unchanged from Dec 31 close; Midday: Trump-Qatar emir call on easing tensions; Araghchi 'ready for war'; regional FMs to Tehran Sun Jan 3 (Axios); correction: US-China KL arrangements extended Dec 24 from Jan 10 to Jul 10, 2027 (rare earth pause coverage unconfirmed)"
+    "Markets closed Jan 1 (US, UK, DE, FR, JP, CN, KR); copper tariff and chip law in force; figures unchanged from Dec 31 close; Midday: Trump-Qatar emir call on easing tensions; Araghchi 'ready for war'; regional FMs to Tehran Sun Jan 3 (Axios); correction: US-China KL arrangements extended Dec 24 from Jan 10 to Jul 10, 2027 (rare earth pause coverage unconfirmed)",
+    "Jan 1 eve: Ukraine truce expired 4 pm ET; Kyiv alerts lifted within 30 min, no long-range attacks at expiry (Reuters)",
+    "UK temporarily withdrew diplomatic staff from Iran; AP confirms Tehran FM meeting Sun Jan 3; Amran airstrike killed 11 (Houthis blame Saudi)"
    ]
   },
   {
@@ -78,11 +78,11 @@
   {
    "date": "2027-01-01",
    "notes": [
-    "Jan 1 am: Trump says 'nothing imminent' on Iran but no decision; reportedly to decide in January; Turkey/Saudi/Qatar/Egypt/Pakistan FMs meet in Tehran Jan 3; IRGC claimed up to 7 vessels ablaze Dec 30-31",
     "AP final Dec 31 closes: 10y 5.21% (+15 bp), 2y 4.99% (+16 bp), 30y ~5.58%; Brent 90.33 (+7.1%), WTI 80.87; copper +10.1%, FCX +12.5%; DXY ~107.10, EURUSD 1.0582 (-9.9% in 2026), USDJPY 162.67",
     "China NBS Dec mfg PMI 49.5 (Nov 49.4), non-mfg 50.0 (exp 49.7); LatAm 2026 FX: CLP -11.9%, ARS -10.9%, MXN -10.1%, BRL -4.2%, COP up; BCRA keeps band in 2027, reserves 50.36bn",
     "FRED and Treasury.gov blocked; spreads still HY 351 (Dec 29), IG 96 (Dec 30)",
-    "Next week: ISM mfg Tue Jan 5 (fcst ~55.0, prior 55.4), JOLTS; EZ flash CPI Wed Jan 6; ISM services Thu; payrolls Fri Jan 8 (fcst +70K, UE 4.1%); CPI Jan 13; FOMC Jan 27; Midday: holiday, no prices; Trump declined to say if he'd strike; regional FM visit to Tehran is Sun Jan 3 (not Sat)"
+    "Next week: ISM mfg Tue Jan 5 (fcst ~55.0, prior 55.4), JOLTS; EZ flash CPI Wed Jan 6; ISM services Thu; payrolls Fri Jan 8 (fcst +70K, UE 4.1%); CPI Jan 13; FOMC Jan 27; Midday: holiday, no prices; Trump declined to say if he'd strike; regional FM visit to Tehran is Sun Jan 3 (not Sat)",
+    "Jan 1 eve: holiday, no prices; UK pulled Iran embassy staff ahead of Sunday Tehran talks"
    ]
   },
   {
@@ -336,11 +336,11 @@
   {
    "date": "2027-01-01",
    "notes": [
-    "Jan 1 am: Grok 5 beta opened Dec 31 (Ultra plan, application, select API; $2/$6 per M half off in beta); AA index 60, 4th behind Opus 5.6 65, Fable 5.2 62, GPT-6.3 Astra 61; first on AA-Briefcase; rated Incremental; Hype check switched from Langlands Lean proof (no new checks since Dec 29) to Musk's 'clear path to #1'",
     "Shipped added: Qwen-Audio-4 voice API and Qwen-Image-3.5 (Dec 30, no weights) Incremental; China Telecom Xing4.1-Flash open weights (Dec 30, Apache 2.0, AA 33) Incremental; no step change this week; METR time-horizon page dormant since Sept 8",
     "Policy: S. 6088 and NY frontier-model rules, IL SB 315, WA chatbot rules, GA AI insurance-denial law in effect Jan 1; China still no named countermeasure; Clayton told Semafor signers incl. OpenAI, Anthropic, Meta hired outside auditors by Dec 31, no firms named",
     "Dropped: Alphabet Gemini code-theft 8-K, China draft AI law, Anthropic Opus 5.6 retention item (no development in 3 days)",
-    "Midday: quiet holiday, no release or eval, no step change; correction: KL arrangements extended to Jul 10, 2027 (rare earth pause coverage unconfirmed)"
+    "Midday: quiet holiday, no release or eval, no step change; correction: KL arrangements extended to Jul 10, 2027 (rare earth pause coverage unconfirmed)",
+    "Jan 1 eve: no qualifying release, evaluation or policy action; no step change this week"
    ]
   },
   {
@@ -412,7 +412,8 @@
     "No new federal action overnight; Jan 1 effective dates (2027 brackets, 401k 25,500, copper tariff, vehicle ban, GA laws, GA gas tax 34.4c) rephrased as in force",
     "Added Dec 30 EO banning money transfers to Somalia (wind-down license to Mar 3, 2027)",
     "Added Medicaid work requirements from Jan 1; 31 states incl DC delay enforcement to June 30 (KFF)",
-    "On deck: House Democrats target Jan 5 Cuba war powers vote via Jan 3 rules package (Politico); chip law dropped from Policy (AI/Top cover it)"
+    "On deck: House Democrats target Jan 5 Cuba war powers vote via Jan 3 rules package (Politico); chip law dropped from Policy (AI/Top cover it)",
+    "Jan 1 eve: no new government actions"
    ]
   },
   {
@@ -479,11 +480,11 @@
   {
    "date": "2027-01-01",
    "notes": [
-    "Truce day 2: UA General Staff claims 5,726 RU violations (4,681 drone, 990 shelling, 55 assaults), 6 civilians killed, 15 hurt as of 8 am Jan 1; RU MoD claims 4,007; EUCOM: no long-range strikes; truce ends 23:01 Kyiv Jan 1",
-    "DeepState Jan 1: 116,219 km2 (19.3%); 7d RU +11.1 vs UA +9.7; 30d UA +268.4 vs RU +63.9; full-2026 RU 1,572 gross, net 840; no ISW Dec 31 retrieved",
-    "Swaps: 1,702 per side since Dec 15 (RFE/RL); Kushner: more exchanges under discussion; 500-for-500 ~Jan 7; third truce dates vary (AP Jan 6-8, UA outlets 23:01 Jan 5 to 23:01 Jan 7)",
     "EU Russian LNG ban in force Jan 1 (pipeline by Sept 30, 2027); Mattarella signed Italy's 2027 Ukraine aid decree Dec 31",
-    "Map: Pokrovsk, Huliaipole added; Zaporizhzhia, Kherson, Lgov dropped; Sloviansk raised to level 3, Khanskaya to level 1; Romania PURL item dropped as stale; Midday: no change; no ISW Dec 31; DeepState unchanged; truce ends 23:01 Kyiv"
+    "Map: Pokrovsk, Huliaipole added; Zaporizhzhia, Kherson, Lgov dropped; Sloviansk raised to level 3, Khanskaya to level 1; Romania PURL item dropped as stale; Midday: no change; no ISW Dec 31; DeepState unchanged; truce ends 23:01 Kyiv",
+    "Jan 1 eve: truce expired 23:00 Kyiv; alerts lifted within 30 min, no long-range attacks at expiry (Reuters)",
+    "2026 net Russian gains by source: DeepState 840 km2, Black Bird Group 562, ISW about 83 (to Dec 11); Drapatyi: RU took ~1,700, UA regained ~1,200",
+    "Belgorod governor: 5 hurt by Ukrainian attack overnight; Zaporizhzhia repair crew hit by drone (officials, unverified)"
    ]
   },
   {
@@ -625,7 +626,8 @@
    "notes": [
     "Jan 1 morning: no Atlanta-area dates for Muse, Last Dinosaurs or Marshmello; 0 watchlist alerts",
     "JamBase/Live Nation Jan 1: Marshmello nearest still Ultra Miami Mar 26-28; Last Dinosaurs not on tour (last US show Honolulu Oct 22); no Muse North American 2027 dates",
-    "Big-tours list unchanged; no notable Atlanta on-sales before Jan 15; Bon Jovi on-sale Jan 29"
+    "Big-tours list unchanged; no notable Atlanta on-sales before Jan 15; Bon Jovi on-sale Jan 29",
+    "Jan 1 evening: 0 watchlist alerts; Marshmello next Las Vegas Jan 23, Ultra Miami Mar 26-28 nearest"
    ]
   },
   {
@@ -686,10 +688,11 @@
   {
    "date": "2027-01-01",
    "notes": [
-    "No road status changes: NPS road page still Dec 31, 8:22 am PT at Jan 1 morning check; most paved roads closed, CA-190, Beatty Cutoff, Daylight Pass open",
-    "Storm day: Flood Watch through 4 am Sat Jan 2; no observed rain totals, newer NWS zone forecast (tgftp copies stale) or Lake Manly report retrieved",
     "Lake Manly: no measurement newer than Dec 16; Dec 29 AFD dropped, snow item now cites Dec 31 zone forecast (up to 25 in mountain snow)",
-    "Moon 28% at sunset Jan 1; new moon Jan 7 12:24 pm, full Jan 22 4:17 am; Quadrantids Jan 3-4 ~11%"
+    "Moon 28% at sunset Jan 1; new moon Jan 7 12:24 pm, full Jan 22 4:17 am; Quadrantids Jan 3-4 ~11%",
+    "ROAD CHANGE Jan 1 pm: park closed all entrances/exits, Furnace Creek Wash over CA-190 (The Inn to Badwater Rd), shelter in place (KSNV/RJ citing NPS)",
+    "Roads map: sr190, beattycutoff, mudcanyon open -> closed; NPS road page still Dec 31 8:22 am PT",
+    "No rain totals or Lake Manly update yet"
    ]
   },
   {
@@ -757,11 +760,11 @@
   {
    "date": "2027-01-01",
    "notes": [
-    "Dec 31 bowls: Nebraska 22-18 Florida (ReliaQuest, first 8-win season since 2016), Ole Miss 35-24 USC (Las Vegas), Missouri 31-28 Baylor (Texas)",
-    "Peach Bowl today 4 pm: Georgia out LBs Kruah, Abrams, DB Kyron Jones; BYU without RT Mulitalo; Cotton noon, Rose 8 pm",
-    "PL resumes Jan 1 with Leeds v Everton 3 pm ET; Arsenal v Ipswich Sat 10 am ET, City v Spurs Sun 11:30 am ET",
-    "Fights added: Joshua beat Fury by split decision in Cardiff in December; Dubois v Parker Jan 30 for a Kabayel unification",
-    "Music City, Gator and Alamo bowl items aged out; no new NASCAR or rugby news"
+    "Music City, Gator and Alamo bowl items aged out; no new NASCAR or rugby news",
+    "Cotton: Notre Dame 34-21 Iowa (Carr 311 yds, 3 TD); ND vs Utah Sugar Bowl Jan 15",
+    "Peach: Georgia led BYU 17-0 at half (blocked punt TD, Stockton-Canion TD, FG); not final at evening run",
+    "Rose Bowl Texas-Wake Forest moved to Sat Jan 2 4 pm ET by LA storm; Rose Parade postponed",
+    "Leeds 3-1 Everton, into top four"
    ]
   },
   {
@@ -829,7 +832,8 @@
    "notes": [
     "Fiorentina v Lazio Jan 2 9 am ET probable XIs: Lazio Mandas; Floriani Mussolini, Leite, Provstgaard, Tavares; Fiorentina De Gea, Pellegrino up front",
     "No Atlanta United signing, FIGC decision, Ukraine NT or UPL news Jan 1 (Maldera Christmas message only)",
-    "Italy item kept as standing (Galliani 'win me a Euro', Dec 28); Sportal/Dagospia Ancelotti gossip dropped"
+    "Italy item kept as standing (Galliani 'win me a Euro', Dec 28); Sportal/Dagospia Ancelotti gossip dropped",
+    "Jan 1 eve: no news; Serie A resumes Sat"
    ]
   },
   {
@@ -890,11 +894,11 @@
   {
    "date": "2027-01-01",
    "notes": [
-    "Winter Classic: Utah 2-1 Colorado, Trocheck winner with 44 s left, Weegar tied with 5:05 left, 50,034 at Rice-Eccles",
     "Gladiators won 3-2 SO at Greenville Dec 31 (Crane SO winner, Haider 32 saves); 13-17-1-1, 28 pts in 32 GP per ECHL, 5th in South, 3 behind Savannah; host Florida Jan 2 7 pm and Jan 3 3 pm",
     "Rock Lobsters lost 5-1 to Fayetteville Dec 31 (Borodaenko goal); record 7-14-3 as of Dec 28, SPHL table not reachable; host Roanoke Jan 2",
     "Carolina 65 pts in 40 GP, Edmonton 62 in 42 (EP Jan 1); Preds 51 in 40",
-    "No NHL announcement on Atlanta: no process opened, no application accepted, no vote or award"
+    "No NHL announcement on Atlanta: no process opened, no application accepted, no vote or award",
+    "Jan 1 eve: no news"
    ]
   },
   {
@@ -961,11 +965,11 @@
   {
    "date": "2027-01-01",
    "notes": [
-    "McCord (6th start) vs Buffalo Sun 1 pm ET: 'putting out good tape'; went 12-of-33, 102 yds in 26-9 November loss at Buffalo",
-    "Bills: DJ Moore (knee), Kincaid (hip) encouraging tests, not assured to play; Buffalo final report Friday",
     "No new Dolphins moves or injury news since Thursday; Friday report pending",
     "Sun-Sentinel: Bills fans may be 35%+ of Hard Rock crowd; Allen 15-3 vs Miami",
-    "Midday: CBS opinion column backs Jeremiah Smith at No. 1; CBS odds 97.8%; Friday report pending"
+    "Midday: CBS opinion column backs Jeremiah Smith at No. 1; CBS odds 97.8%; Friday report pending",
+    "Final injury report: Kingston out, Taaffe doubtful, all others full; Trader and Anderson to start at safety",
+    "Bills: DJ Moore, Knox, Latu out; Kincaid questionable"
    ]
   },
   {
@@ -1037,7 +1041,8 @@
     "Day 31 (Jan 1): no Mets moves, no bargaining session scheduled; sides last met Dec 17",
     "MLBTR: no new CBA entries since Dec 23 Manfred letter; talks expected in January",
     "Next markers: Feb 1 ($285k per-player bonus lapses; union answer to MLB suit), Feb 9 pitchers and catchers",
-    "Midday: no change, day 31"
+    "Midday: no change, day 31",
+    "Jan 1 eve: no change, lockout day 31"
    ]
   },
   {
@@ -1103,7 +1108,8 @@
     "Miami lost 114-109 at OKC Dec 31 (20-14); Hawks 20-13 lead Southeast by half game",
     "Detroit idle Dec 31 (20-13, vs Orlando Jan 1); Hawks 3rd in East on 2-0 tiebreaker; Boston 25-8, Philly 22-12",
     "Vs Dallas (20-11, won 5 straight) Sat Jan 2 7:30 pm ET; Johnson, Wiggins, Gueye, Newell, Veesaar listed out; Mavs list Irving, Lively, Washington out, Flagg day-to-day",
-    "Midday: no news; DET vs ORL tonight (DET win drops ATL to 4th)"
+    "Midday: no news; DET vs ORL tonight (DET win drops ATL to 4th)",
+    "Jan 1 eve: no Hawks news; Detroit hosts Orlando tonight"
    ]
   },
   {

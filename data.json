@@ -1,16 +1,16 @@
 {
- "updated": "2027-01-01T12:40:46-05:00",
- "run": "Midday",
+ "updated": "2027-01-01T18:40:34-05:00",
+ "run": "Evening",
  "tabs": {
   "top": {
-   "headline": "Trump says new Iran strikes are 'nothing imminent' and he will decide in January, leaving Brent at 90.33 dollars and the 10y at its 5.20% year-end close as world markets take the holiday; the copper tariff and China chip law are now in force, and Ukraine's New Year truce ends at 4 pm ET today.",
+   "headline": "Ukraine's New Year truce expired at 4 pm ET with missile alerts in Kyiv lifted within half an hour and no long-range attacks recorded, Iran hosts five regional foreign ministers Sunday as Britain pulls its embassy staff from Tehran, and US markets stay shut until Monday with the 10y at 5.20%.",
    "read_min": 4,
    "figures": [
     {
      "label": "UST 10y",
      "value": "5.200%",
      "change": "+14 bp, Dec 31 close; first year-end above 5% since 2001",
-     "ref": 10,
+     "ref": 8,
      "icon": "trend_up",
      "accent": "alert"
     },
@@ -18,7 +18,7 @@
      "label": "Brent",
      "value": "$90.33",
      "change": "Dec 31 settle; about +48% in 2026 (TipRanks)",
-     "ref": 11,
+     "ref": 9,
      "icon": "trend_up",
      "accent": "up"
     },
@@ -26,7 +26,7 @@
      "label": "S&P 500",
      "value": "7,265.61",
      "change": "-0.90% Dec 31; about +6.1% in 2026 (computed); shut until Mon Jan 4",
-     "ref": 10,
+     "ref": 8,
      "icon": "trend_down",
      "accent": "down"
     },
@@ -34,45 +34,45 @@
      "label": "COMEX copper",
      "value": "$6.065/lb",
      "change": "+10.7% at 11:01 am ET Dec 31; 15% tariff now in force",
-     "ref": 14,
+     "ref": 12,
      "icon": "chart",
      "accent": "up"
     },
     {
      "label": "Ukraine truce",
-     "value": "Ends 4 pm ET today",
-     "change": "Midnight Moscow time; next pause Jan 6-8",
-     "ref": 5,
+     "value": "Ended 4 pm ET",
+     "change": "No long-range attacks recorded at expiry (Reuters); next pause Jan 6-8",
+     "ref": 17,
      "icon": "calendar",
      "accent": "neutral"
     }
    ],
    "whats_new": [
     {
-     "text": "Trump also spoke with Qatar's emir on easing tensions; Araghchi says Iran is 'ready for war,' and Axios dates the regional foreign ministers' meeting in Tehran to Sunday Jan 3. No new strikes or ship attacks reported Friday.",
+     "text": "Ukraine's truce expired at 4 pm ET; Kyiv missile alerts were lifted within half an hour and no long-range attacks were recorded.",
+     "refs": [
+      17
+     ]
+    },
+    {
+     "text": "Britain temporarily withdrew its diplomatic staff from Iran; AP confirms Sunday's Tehran meeting of five regional foreign ministers.",
      "refs": [
       18
      ]
     },
     {
-     "text": "Correction: the US-China Kuala Lumpur trade arrangements were extended Dec 24 from Jan 10 to July 10, 2027; whether the rare earth pause is covered is unconfirmed.",
+     "text": "Yemen: a Friday airstrike in Amran killed 11, per the Houthis, who blame Saudi Arabia.",
      "refs": [
-      19
-     ]
-    },
-    {
-     "text": "Ukraine's truce still ends at 4 pm ET; no post-truce strikes could be reported by this update.",
-     "refs": [
-      5
+      18
      ]
     }
    ],
    "context": {
     "text": "The 10y climbed from about 5.02% before Christmas to a 5.20% year-end close through soft coupon auctions, a gilt-led selloff and Fed minutes that point to more hikes in 2027, and oil reversed five days of declines on reports Trump may resume major strikes on Iran. The Gulf war that began Feb 28 has spread shipping attacks from Hormuz to Saudi Arabia's Red Sea coast, and the Dec 28 US strike on Havana led Cuba to cut ties. Ukraine's second holiday pause has held better than the first, with prisoner swaps on track.",
     "refs": [
-     10,
+     8,
      1,
-     8
+     6
     ]
    },
    "sections": [
@@ -80,8 +80,8 @@
      "heading": "World",
      "items": [
       {
-       "lead": "Trump: new Iran strikes 'nothing imminent,' decision in January",
-       "text": "Arriving at his New Year's Eve party at Mar-a-Lago, Trump said 'Nothing imminent, but Iran is misbehaving' and 'I wouldn't tell you if I was going to be doing it'; per The Week he will decide next steps in January, a day after weighing a resumption of major combat with Hegseth, Gen. Caine and other aides. He also spoke with Qatar's emir about easing tensions and freedom of navigation. CENTCOM officials told the Jerusalem Post there were 'no American strikes in Iran' after Iranian media reported overnight blasts around Bandar Abbas and Qeshm Island, cause unverified. Foreign Minister Araghchi said Iran is 'ready for war, more ready than any time before,' while his ministry says Tehran will host a regional security meeting, which Axios dates to Sunday Jan 3 with the Saudi, Qatari, Turkish, Egyptian and Pakistani foreign ministers.",
+       "lead": "Iran hosts regional ministers Sunday; UK pulls embassy staff",
+       "text": "Iran's state TV says foreign ministers from Pakistan, Turkey, Egypt, Saudi Arabia and Qatar are expected in Tehran on Sunday Jan 3 for talks on regional security, per AP, and Britain has temporarily withdrawn its diplomatic staff from Iran as a precaution, running the embassy remotely. Trump said on New Year's Eve that new strikes are 'nothing imminent' but that Iran is 'misbehaving,' and per The Week he will decide next steps in January; Foreign Minister Araghchi says Iran is 'ready for war, more ready than at any other time.' The US still blockades Iranian ports and Iranian attacks on Hormuz shipping continue, per AP.",
        "refs": [
         1,
         2,
@@ -90,38 +90,38 @@
        "new": true
       },
       {
-       "lead": "Red Sea front widens: Riyadh missile intercepted, Houthi mines cleared",
-       "text": "The Saudi-led coalition says it intercepted a Houthi ballistic missile fired toward the Riyadh region early Thursday, after the Houthis told people to evacuate the capital's Al Majdoul Tower, and says it has removed 26 floating mines the Houthis laid in the southern Red Sea. A strike on Yemen's al-Salif port killed at least six people; the Houthi-run health ministry blamed Saudi Arabia. The Red Sea coast, including Aramco's Jazan refinery, is Saudi Arabia's export route around Hormuz.",
+       "lead": "Yemen: strikes blamed on Saudi Arabia kill 11 in Amran",
+       "text": "An airstrike in Amran on Friday killed 11 people, including a child, and a mosque in Taiz was struck during Friday prayers, per the Houthis, who blame Saudi Arabia; a strike on al-Salif port Thursday killed at least six. The Saudi-led coalition says it intercepted a Houthi cruise missile aimed at Riyadh and an explosives-laden boat in the southern Red Sea on Thursday and has cleared 26 Houthi mines. AP could not verify the claims. The Red Sea coast is Saudi Arabia's export route around Hormuz.",
        "refs": [
         3,
-        4
+        18
        ],
-       "new": false
+       "new": true
       },
       {
-       "lead": "Ukraine says 6 killed during New Year truce; pause ends 4 pm ET",
-       "text": "Ukraine's General Staff says Russian attacks killed 6 civilians and wounded 15 since the US-brokered New Year truce began and counts more than 5,700 Russian violations, mostly front-line drone strikes; Russia's Defense Ministry claims more than 4,000 Ukrainian breaches. The truce ends at midnight Moscow time (4 pm ET) Friday, and a third pause, for Orthodox Christmas, is set for Jan 6 to 8. More than 3,400 prisoners have been freed by both sides since mid-December, with 500 more each way planned about Jan 7.",
+       "lead": "Ukraine's New Year truce expired with no strike wave so far",
+       "text": "The 48-hour truce ended at 2100 GMT (4 pm ET) Friday; Ukraine declared missile alerts in Kyiv and other areas within minutes but lifted most within half an hour, and no long-range attacks were recorded, per Reuters. During the pause Ukraine's General Staff claimed more than 5,700 Russian violations and 6 civilians killed, and Russia's Defense Ministry claimed more than 4,000 Ukrainian breaches. A third pause, for Orthodox Christmas, is set for Jan 6 to 8, with a 500-for-500 prisoner swap planned about Jan 7. After the Christmas truce ended Dec 25, Russia struck Kyiv within hours.",
        "refs": [
-        5,
-        6
+        17,
+        4
        ],
-       "new": false
+       "new": true
       },
       {
        "lead": "China chip curbs are now law; Beijing has not yet retaliated",
        "text": "The Export Controls Modernization Act, barring Nvidia Blackwell sales to China and limiting chipmaking-tool sales, became law without Trump's signature at the turn of the year (AP dates it Jan 1, Bloomberg Jan 2). China has vowed countermeasures but named none; advisers cited by Bloomberg expect an early warning first, with options such as farm purchases, pharma trade cases and yttrium limits. Correction to earlier briefs: China's Commerce Ministry said Dec 24 that the Kuala Lumpur trade arrangements from the October 2025 truce, due to lapse Jan 10, now run to July 10, 2027; it did not spell out which measures that covers, so whether the rare earth export pause is included is unconfirmed.",
        "refs": [
-        7,
-        19
+        5,
+        16
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Cuba says dialogue is possible; US tells Americans to consider leaving",
        "text": "Deputy Foreign Minister Carlos Fernández de Cossío told AP there is 'the possibility of a structured, serious and responsible dialogue' if Washington respects Cuba and international law, as soldiers patrolled Havana; Cuba has cut ties and ordered US diplomats out, and next steps for embassy staff remain unclear. The US Embassy dropped its shelter-in-place advice Thursday but still tells Americans to limit their visibility and consider leaving, as airlines restore Havana flights.",
        "refs": [
-        8,
-        9
+        6,
+        7
        ],
        "new": false
       }
@@ -134,9 +134,9 @@
        "lead": "10y ended 2026 at 5.20%, first year-end close above 5% since 2001",
        "text": "The 10y closed at 5.200% on Dec 31, up 14 bp on the day, with the 2y at 4.983% and the 30y at 5.581%; per TipRanks it is the first calendar-year close above 5% since 2001. The S&P 500 fell 0.90% to 7,265.61, a fourth straight loss; measured from its 2025 close of 6,845, it gained about 6.1% in 2026, ending a run of three straight double-digit years. US markets are shut Friday and reopen Monday Jan 4.",
        "refs": [
-        10,
-        11,
-        12
+        8,
+        9,
+        10
        ],
        "new": false
       },
@@ -144,8 +144,8 @@
        "lead": "Brent settled at 90.33 dollars, its biggest annual gain since 2021",
        "text": "Brent settled at 90.33 dollars and WTI rose 5.9% to 80.87 on Dec 31 on the Iran strike reports and Houthi threats to Saudi Arabia. Reports differ on Brent's daily gain, 3.8% per Seoul Economic Daily and 7.1% per TipRanks, likely because they measure from different contract months; TipRanks puts 2026 gains near 48% for Brent and 41% for WTI.",
        "refs": [
-        10,
-        11
+        8,
+        9
        ],
        "new": false
       },
@@ -153,8 +153,8 @@
        "lead": "15% tariff on refined copper took effect Jan 1",
        "text": "Trump's national security proclamation puts a 15% tariff on refined copper imports, including cathodes and unwrought alloys, from Jan 1, rising to 30% a year later; ores, concentrates and scrap are excluded, and countries with qualifying trade deals by Jan 1, 2028 may get relief. COMEX copper was up 10.7% at 6.065 dollars a pound late Thursday morning after rising as much as 18% overnight, and Freeport-McMoRan and Hudbay Minerals each rose about 13%.",
        "refs": [
-        13,
-        14
+        11,
+        12
        ],
        "new": false
       },
@@ -162,8 +162,8 @@
        "lead": "Claims at 188,000 back the Fed minutes signal of more hikes",
        "text": "Initial jobless claims rose 6,000 to 188,000 in the week ended Dec 26, below the 190,000 expected, with the four-week average at 186,250, near multi-decade lows. Minutes of the Dec 8-9 meeting showed officials saw merit in a half-point hike before voting for a quarter point to 4.00% to 4.25%, and almost all judged further increases likely appropriate; markets price a January hike as close to certain.",
        "refs": [
-        15,
-        16
+        13,
+        14
        ],
        "new": false
       },
@@ -171,7 +171,7 @@
        "lead": "Alphabet tells the SEC an intruder copied code from two Gemini 4 models",
        "text": "In its first filing under the SEC's material cybersecurity incident rule, Alphabet said an attacker used an employee credential vulnerability to enter a standalone cloud testing environment on Dec 24-25 and copy code of Gemini 4 Hydrogen and Gemini 4 Carbon; it found no sign customer, user or training data was accessed and did not say whether model weights were taken.",
        "refs": [
-        17
+        15
        ],
        "new": false
       }
@@ -202,120 +202,113 @@
     },
     {
      "n": 4,
-     "outlet": "WHAV (AP summaries)",
-     "title": "Jan. 1 National & World News Summary",
-     "url": "https://whav.net/2027/01/01/jan-1-national-world-news-summary/",
-     "kind": "news"
-    },
-    {
-     "n": 5,
      "outlet": "AP (via WSLS)",
      "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations (Jan 1)",
      "url": "https://www.wsls.com/news/world/2027/01/01/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations/",
      "kind": "wire"
     },
     {
-     "n": 6,
-     "outlet": "Al Jazeera (AP, AFP)",
-     "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners (Dec 31)",
-     "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners",
-     "kind": "news"
-    },
-    {
-     "n": 7,
+     "n": 5,
      "outlet": "Storm Media (citing Bloomberg, AP, China MFA)",
      "title": "China Holds Back Big Punches as US Chip Curbs Become Law, Advisers Say (Dec 31)",
      "url": "https://world.storm.mg/articles/1196227",
      "kind": "news"
     },
     {
-     "n": 8,
+     "n": 6,
      "outlet": "AP (via WVTM 13)",
      "title": "Cuba signals potential for dialogue after US strikes as Havana sees increased military presence (Dec 31)",
      "url": "https://www.wvtm13.com/article/cuba-signals-potential-for-dialogue-after-us-strikes-as-havana-sees-increased-military-presence/74825740",
      "kind": "wire"
     },
     {
-     "n": 9,
+     "n": 7,
      "outlet": "CiberCuba (citing US Embassy Havana alert)",
      "title": "The U.S. urges its citizens in Cuba to maintain a low profile and consider leaving the country (Jan 1)",
      "url": "https://en.cibercuba.com/noticias/2027-01-01-u1-e208933-s27061-nid349860-embajada-eeuu-pide-estadounidenses-cuba-mantener",
      "kind": "news"
     },
     {
-     "n": 10,
+     "n": 8,
      "outlet": "Seoul Economic Daily",
      "title": "Wall Street Falls on Iran Strike Review; Yields, Copper Surge (Dec 31 close)",
      "url": "https://en.sedaily.com/world/2027/01/01/wall-street-falls-on-iran-strike-review-yields-copper-surge",
      "kind": "news"
     },
     {
-     "n": 11,
+     "n": 9,
      "outlet": "TipRanks",
      "title": "U.S. Stocks Close Lower While Oil Surges and Treasury Yields Hit a 25-Year Milestone (Dec 31)",
      "url": "https://www.tipranks.com/news/u-s-stocks-close-lower-as-oil-surges-and-treasury-yields-hit-a-25-year-milestone",
      "kind": "news"
     },
     {
-     "n": 12,
+     "n": 10,
      "outlet": "Kiplinger",
      "title": "Stocks End Volatile Year on a Down Note (Dec 31, 2025 closes)",
      "url": "https://www.kiplinger.com/investing/stocks/stocks-end-volatile-year-on-a-down-note-stock-market-today",
      "kind": "news"
     },
     {
-     "n": 13,
+     "n": 11,
      "outlet": "Reuters (via Yahoo Finance)",
      "title": "Copper miners rise as Trump announces tariffs on refined copper imports (Dec 31)",
      "url": "https://finance.yahoo.com/markets/commodities/articles/copper-miners-rise-trump-announces-103355577.html",
      "kind": "wire"
     },
     {
-     "n": 14,
+     "n": 12,
      "outlet": "StockTitan",
      "title": "Stock Market Today Live, December 31, 2026: Oil and Copper Prices Jump (updated 11:13 am ET)",
      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
      "kind": "news"
     },
     {
-     "n": 15,
+     "n": 13,
      "outlet": "investingLive",
      "title": "US initial jobless claims 188K vs 190K estimate (Dec 31)",
      "url": "https://investinglive.com/news/us-initial-jobless-claims-188k-vs-190k-estimate/",
      "kind": "news"
     },
     {
-     "n": 16,
+     "n": 14,
      "outlet": "CTOL Digital Solutions (citing WSJ and Reuters/CME)",
      "title": "Fed debated a half-point hike, but markets had already priced most of 2027's tightening (Dec 30)",
      "url": "https://www.ctol.digital/news/hawkish-fed-minutes-2027-rate-hikes-chip-stocks-dollar-treasury-yields/",
      "kind": "news"
     },
     {
-     "n": 17,
+     "n": 15,
      "outlet": "Analytics India Magazine (citing Alphabet 8-K)",
      "title": "Google files first SEC cyber disclosure after Gemini 4 code theft (Dec 30)",
      "url": "https://analyticsindiamag.com/ai-news/google-files-first-sec-cyber-disclosure-after-gemini-4-code-theft",
      "kind": "news"
     },
     {
-     "n": 18,
-     "outlet": "Al Jazeera",
-     "title": "Trump signals no imminent Iran strikes as Tehran says it is 'ready for war' (Jan 1)",
-     "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps",
-     "kind": "news"
-    },
-    {
-     "n": 19,
+     "n": 16,
      "outlet": "SMM (citing China's Commerce Ministry)",
      "title": "China and US Agree to Extend Trade Consultation Arrangements Until July 2027 (Dec 24)",
      "url": "https://news.metal.com/newscontent/LQ7AWQJVBHD6QBXTQM3F2WIXENAZO7SNHOHIPEQ-china-and-us-agree-to-extend-trade-consultation-arrangements-until-july-2027",
      "kind": "news"
+    },
+    {
+     "n": 17,
+     "outlet": "Reuters (via Yahoo News)",
+     "title": "Authorities issue, then lift missile alerts in Kyiv after New Year ceasefire expires (Jan 1)",
+     "url": "https://www.yahoo.com/news/world/articles/authorities-issue-then-lift-missile-215314558.html",
+     "kind": "wire"
+    },
+    {
+     "n": 18,
+     "outlet": "AP (via Killeen Daily Herald)",
+     "title": "Iran will meet with regional foreign ministers as tensions rise, and other Mideast news (Jan 1)",
+     "url": "https://kdhnews.com/news/nation/iran-will-meet-with-regional-foreign-ministers-as-tensions-rise-and-other-mideast-news/article_aa562bfe-e9e4-5134-a627-c00cf3da3513.html",
+     "kind": "wire"
     }
    ]
   },
   "markets": {
-   "headline": "US markets are shut until Monday with the 10y at 5.21% and Brent at 90.33 dollars from the Dec 31 close; Trump says nothing is imminent on Iran but will not say whether he will strike, so Sunday's regional talks in Tehran, Tuesday's ISM and Friday's payrolls set the tone for the reopen.",
+   "headline": "US markets are shut until Monday with the 10y at 5.21% and Brent at 90.33 dollars from the Dec 31 close; Britain has pulled its embassy staff from Iran ahead of Sunday's regional talks in Tehran, so the Sunday evening futures open, Tuesday's ISM and Friday's payrolls set the tone.",
    "read_min": 4,
    "figures": [
     {
@@ -393,20 +386,13 @@
    ],
    "whats_new": [
     {
-     "text": "Holiday: US, UK, German, Japanese and Chinese markets are shut, so no new prices; figures are Dec 31 closes.",
+     "text": "Holiday: no new prices; figures are Dec 31 closes.",
      "refs": [
-      1,
-      20
+      1
      ]
     },
     {
-     "text": "Trump spoke with Qatar's emir about easing tensions and freedom of navigation and declined to say whether he would strike Iran; Iran's foreign minister says it is 'ready for war.' No new ship attacks reported Friday.",
-     "refs": [
-      13
-     ]
-    },
-    {
-     "text": "Date fix: the regional foreign ministers' visit to Tehran is Sunday Jan 3, not Saturday.",
+     "text": "Britain withdrew its embassy staff from Iran as a precaution ahead of Sunday's regional talks in Tehran; no new Hormuz ship attacks were reported with dates, per AP.",
      "refs": [
       13
      ]
@@ -563,7 +549,7 @@
      "items": [
       {
        "lead": "Weekend: Iran",
-       "text": "Foreign ministers of Turkey, Saudi Arabia, Qatar, Egypt and Pakistan plan to visit Tehran Sunday Jan 3, per Axios via Al Jazeera (earlier reports said Saturday), as Tehran says 'war is not the solution' and Araghchi says Iran is 'ready for war.' Any US or Israeli action would first show in oil and futures at the Sunday evening reopen.",
+       "text": "Foreign ministers of Pakistan, Turkey, Egypt, Saudi Arabia and Qatar are expected in Tehran Sunday Jan 3, per Iranian state TV via AP, and Britain has temporarily withdrawn its diplomatic staff from Iran as a precaution. Araghchi says Iran is 'ready for war, more ready than at any other time,' and Trump calls Iran 'misbehaving' while saying nothing is imminent. Any US or Israeli action would first show in oil and futures at the Sunday evening reopen.",
        "refs": [
         13
        ],
@@ -679,10 +665,10 @@
     },
     {
      "n": 13,
-     "outlet": "Al Jazeera",
-     "title": "Trump signals no imminent Iran strikes as Tehran says it is 'ready for war' (Jan 1)",
-     "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps",
-     "kind": "news"
+     "outlet": "AP (via Killeen Daily Herald)",
+     "title": "Iran will meet with regional foreign ministers as tensions rise, and other Mideast news (Jan 1)",
+     "url": "https://kdhnews.com/news/nation/iran-will-meet-with-regional-foreign-ministers-as-tensions-rise-and-other-mideast-news/article_aa562bfe-e9e4-5134-a627-c00cf3da3513.html",
+     "kind": "wire"
     },
     {
      "n": 14,
@@ -1626,15 +1612,9 @@
    ],
    "whats_new": [
     {
-     "text": "Quiet holiday: no qualifying release, new independent evaluation or policy action found since the morning; Artificial Analysis's Dec 31 Grok 5 result is still the newest measurement. No step change this week.",
+     "text": "No qualifying release, independent evaluation or policy action found on Jan 1; Artificial Analysis's Dec 31 Grok 5 result is still the newest measurement. No step change this week.",
      "refs": [
       1
-     ]
-    },
-    {
-     "text": "Correction: the US-China Kuala Lumpur trade arrangements were extended Dec 24 from Jan 10 to July 10, 2027, so Jan 10 is no longer a firm rare earth deadline; coverage of the rare earth pause is unconfirmed.",
-     "refs": [
-      31
      ]
     }
    ],
@@ -1798,7 +1778,7 @@
         15,
         31
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Where each side stands",
@@ -2173,29 +2153,9 @@
    ],
    "whats_new": [
     {
-     "text": "No major government actions that affect you since the last update; the Jan 1 effective dates (tax brackets, retirement limits, copper tariff, vehicle ban, Georgia laws) are now in force.",
+     "text": "No major government actions that affect you since the last update.",
      "refs": [
-      7,
-      8,
-      12
-     ]
-    },
-    {
-     "text": "Added: a Dec 30 executive order banning money transfers to Somalia from or through the US, with commercial wind-down allowed to March 3.",
-     "refs": [
-      2
-     ]
-    },
-    {
-     "text": "Added: Medicaid work requirements began Jan 1; 31 states, including D.C., are delaying enforcement to June 30.",
-     "refs": [
-      9
-     ]
-    },
-    {
-     "text": "House Democrats are targeting Jan 5 for a vote on a Cuba war powers resolution, per Politico.",
-     "refs": [
-      16
+      7
      ]
     }
    ],
@@ -2217,7 +2177,7 @@
        "refs": [
         1
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -2231,7 +2191,7 @@
         7,
         8
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Order bans money transfers to Somalia",
@@ -2239,7 +2199,7 @@
        "refs": [
         2
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Medicaid work requirements begin; 31 states delay enforcement",
@@ -2247,7 +2207,7 @@
        "refs": [
         9
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "15% tariff on refined copper in force, 30% from 2028",
@@ -2345,7 +2305,7 @@
         16,
         20
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Jan 8: Supreme Court opinions",
@@ -2526,7 +2486,7 @@
    ]
   },
   "ukraine": {
-   "headline": "The New Year truce expires at 11:01 pm Kyiv tonight having paused long-range strikes but not front-line fire: Ukraine's General Staff claims 5,726 Russian violations and 6 civilians killed, Russia's MoD claims 4,007 Ukrainian violations, and the next test is whether Russia resumes mass strikes before the Orthodox Christmas pause and a 500-for-500 swap about Jan 7.",
+   "headline": "The New Year truce expired at 23:00 Kyiv time with missile alerts lifted within half an hour and no long-range attacks recorded, per Reuters; the next tests are whether Russia resumes mass strikes before the Jan 6-8 Orthodox Christmas pause and a 500-for-500 swap about Jan 7, while 2026 ends with Russian net gains counted anywhere from about 83 km2 (ISW, to Dec 11) to 840 km2 (DeepState).",
    "read_min": 4,
    "figures": [
     {
@@ -2596,15 +2556,29 @@
    ],
    "whats_new": [
     {
-     "text": "No material change since the morning update: DeepState's map is unchanged, no ISW assessment for Dec 31 has been published, and the truce runs to 23:01 Kyiv time (4 pm ET) with no long-range strike wave reported yet.",
+     "text": "Truce expired at 23:00 Kyiv time; missile alerts in Kyiv were lifted within half an hour and no long-range attacks were recorded at expiry.",
+     "refs": [
+      21
+     ]
+    },
+    {
+     "text": "Added: how the 2026 territory counts compare (DeepState net 840 km2, Black Bird Group 562, ISW about 83 to Dec 11).",
      "refs": [
       1,
-      8
+      23,
+      24
+     ]
+    },
+    {
+     "text": "DeepState's map is unchanged since the morning; no ISW assessment newer than Dec 30 could be retrieved.",
+     "refs": [
+      1,
+      2
      ]
     }
    ],
    "context": {
-    "text": "The holiday fortnight has produced two short US-brokered truces that stopped long-range strikes but not front-line drone and artillery fire, heavy Russian strike packages timed just before each pause, which ISW reads as deliberate, and prisoner swaps, now 1,702 per side since mid-December, as the one concrete output of diplomacy. The ground war is near-frozen: DeepState counts 11.1 km2 of Russian gains and 9.7 km2 of Ukrainian gains in the past week, with Ukraine still well ahead over 30 days after its November and December counterattacks. When the Christmas truce ended on Dec 25, Russia struck Kyiv within hours, the pattern to watch tonight.",
+    "text": "The holiday fortnight produced two short US-brokered truces that stopped long-range strikes but not front-line drone and artillery fire, heavy Russian strike packages timed just before each pause, which ISW reads as deliberate, and prisoner swaps of 1,702 per side since mid-December as the one concrete output of diplomacy. The ground war is near-frozen: DeepState counts 11.1 km2 of Russian gains and 9.7 km2 of Ukrainian gains in the past week, with Ukraine well ahead over 30 days. The New Year truce ended without an immediate strike wave, unlike Dec 25, when Russia struck Kyiv within hours.",
     "refs": [
      2,
      1,
@@ -2616,23 +2590,24 @@
      "heading": "Truce, talks and prisoners",
      "items": [
       {
-       "lead": "Truce ends tonight: long-range strikes paused, front-line fire did not",
-       "text": "The 48-hour truce runs to 23:01 Kyiv time Jan 1. US European Command says no long-range strikes were reported but 'periods of activity at the line of contact' continue. Ukraine's General Staff claims 5,726 Russian violations as of 8 am Jan 1, mostly drone strikes, with 6 civilians killed and 15 injured; Russia's MoD claims 4,007 Ukrainian violations and says its troops hold their positions. Neither side's count is independently verified, and the two measure different things.",
+       "lead": "Truce over: long-range strikes paused, front-line fire did not",
+       "text": "The 48-hour truce ended at 23:00 Kyiv time Jan 1. Ukraine's General Staff claimed 5,726 Russian violations as of 8 am Jan 1, mostly drone strikes, with 6 civilians killed and 15 injured; Russia's MoD claimed 4,007 Ukrainian violations, including one missile attack and 3,840 drone strikes. Each side says it observed the pause. Neither count is independently verified, and the two measure different things.",
        "refs": [
-        8,
         4,
-        5
+        5,
+        22
        ],
        "new": false
       },
       {
-       "lead": "Watch for a post-truce strike wave",
-       "text": "After the Christmas truce expired on Dec 25, Russia launched heavy strikes on Kyiv and other cities, per RFE/RL. ISW counted 62 missiles and 350 drones in the last pre-truce strike, Dec 29-30, and assesses that Russia times large strike packages around the pauses. No Air Force report of an overnight long-range attack was found for the truce period.",
+       "lead": "First hours after: alerts, no strike wave yet",
+       "text": "Within minutes of the 2100 GMT expiry Ukraine declared missile alerts in Kyiv and other regions, then lifted most within half an hour; alerts for drones or missiles stayed in parts of the north and east, and no long-range attacks were recorded at that point, per Reuters. After the Christmas truce ended Dec 25, Russia struck Kyiv within hours, and ISW assesses Russia times large strike packages around the pauses.",
        "refs": [
+        21,
         6,
         2
        ],
-       "new": false
+       "new": true
       },
       {
        "lead": "Swaps: 1,702 per side since mid-December, next stage about Jan 7",
@@ -2668,6 +2643,16 @@
        "new": false
       },
       {
+       "lead": "2026 totals: the counts differ tenfold",
+       "text": "Per DeepState, Russia gained 1,572 km2 in 2026 and Ukraine regained 732, a net 840. Finland's Black Bird Group, an independent OSINT collective, puts the net Russian gain at 562 km2, against 4,232 in 2025; Ukraine's commander-in-chief Drapatyi says Russia captured about 1,700 and Ukraine reclaimed about 1,200 as of early December. ISW's own count was about 83 km2 net as of Dec 11, against Russian claims of 8,100. The methods differ, especially in how contested gray zones and infiltrations are counted, but all four show the smallest Russian advance since 2022.",
+       "refs": [
+        1,
+        23,
+        24
+       ],
+       "new": true
+      },
+      {
        "lead": "Where the truce fighting was, per Ukraine",
        "text": "Ukraine's General Staff says Russia kept attacking during the truce: 18 attacks near Pokrovsk, 13 near Huliaipole, 6 near Sloviansk, 4 near Kostiantynivka including assaults, and 2 near Lyman, with artillery on 7 settlements in Sumy Oblast and no active Russian operations on the Kupiansk, Kramatorsk and Dnipro River axes. These are Ukrainian official figures.",
        "refs": [
@@ -2689,6 +2674,14 @@
     {
      "heading": "Strikes and the air war",
      "items": [
+      {
+       "lead": "Last truce-day incidents",
+       "text": "Ukrainian officials say a Russian drone attacked a roof-repair crew in Zaporizhzhia on Friday morning, sending one person to hospital; Belgorod's governor says a Ukrainian attack wounded five overnight. Both are unverified official claims.",
+       "refs": [
+        22
+       ],
+       "new": true
+      },
       {
        "lead": "Truce deaths came from drones and shelling near the front",
        "text": "Kharkiv prosecutors say a Russian drone strike on a car on Dec 31 killed a 16-year-old and wounded a 24-year-old and a 17-year-old; Donetsk Oblast head Filashkin says Russian attacks that day killed 3 residents in Sloviansk, Kramatorsk and Sukhanivka. These are Ukrainian official accounts; Russia has not commented.",
@@ -2771,7 +2764,7 @@
     }
    ],
    "map": {
-    "as_of": "per ISW Dec 30 (key takeaways) and Dec 29 (axis detail); DeepState Jan 1; Ukraine's General Staff Jan 1 8 am",
+    "as_of": "per ISW Dec 30 (key takeaways) and Dec 29 (axis detail); DeepState Jan 1; Reuters Jan 1 evening",
     "hotspots": [
      {
       "name": "Lyman",
@@ -3005,6 +2998,34 @@
      "title": "Putin vows 'Russia shall prevail' in Ukraine in New Year message (Dec 31)",
      "url": "https://www.lbc.co.uk/article/putin-issues-chilling-new-year-message-5Hjdq9f_2/",
      "kind": "news"
+    },
+    {
+     "n": 21,
+     "outlet": "Reuters (via Yahoo News)",
+     "title": "Authorities issue, then lift missile alerts in Kyiv after New Year ceasefire expires (Jan 1)",
+     "url": "https://www.yahoo.com/news/world/articles/authorities-issue-then-lift-missile-215314558.html",
+     "kind": "wire"
+    },
+    {
+     "n": 22,
+     "outlet": "The National",
+     "title": "Both sides allege breaches, but no major attacks in Ukraine-Russia truce (Jan 1)",
+     "url": "https://www.thenationalnews.com/news/europe/2027/01/01/both-sides-allege-breaches-but-no-major-attacks-in-ukraine-russia-truce/",
+     "kind": "news"
+    },
+    {
+     "n": 23,
+     "outlet": "Kyiv Independent (analysis)",
+     "title": "The year Russia's war hit a dead end on the battlefield (Dec 28)",
+     "url": "https://kyivindependent.com/analysis-the-year-russias-war-hit-a-dead-end-on-the-battlefield/",
+     "kind": "analysis"
+    },
+    {
+     "n": 24,
+     "outlet": "Euromaidan Press (citing ISW)",
+     "title": "Putin's war math: 8,100 km2 claimed, about 83 km2 by ISW's count (Dec 11)",
+     "url": "https://euromaidanpress.com/2026/12/11/putins-war-math-8100-km%c2%b2-claimed-about-83-km%c2%b2-by-isws-count/",
+     "kind": "analysis"
     }
    ]
   },
@@ -3312,13 +3333,13 @@
    ]
   },
   "concerts": {
-   "headline": "No new Atlanta-area dates for Muse, Last Dinosaurs or Marshmello to start 2027; Starset at the Tabernacle on Apr 12 is still the next notable date, and Bon Jovi's Truist Park on-sale Jan 29 is the next big ticket event.",
+   "headline": "No new Atlanta-area dates for Muse, Last Dinosaurs or Marshmello on New Year's Day; Starset at the Tabernacle on Apr 12 is still the next notable date, and Bon Jovi's Truist Park on-sale Jan 29 is the next big ticket event.",
    "read_min": 1,
    "figures": [
     {
      "label": "Watchlist alerts",
      "value": "0 new",
-     "change": "None for Muse, Last Dinosaurs or Marshmello (Jan 1 morning)",
+     "change": "None for Muse, Last Dinosaurs or Marshmello (Jan 1 evening)",
      "ref": 7,
      "icon": "info",
      "accent": "neutral"
@@ -3340,11 +3361,10 @@
    "watch_note": "Tell Claude which artists to add. Seeded from artists you've mentioned before.",
    "whats_new": [
     {
-     "text": "Jan 1 morning check: still no Atlanta-area dates for Muse, Last Dinosaurs or Marshmello, no new North American Muse dates, and nothing new for the big-shows list.",
+     "text": "Jan 1 evening check: no new Atlanta-area dates for Muse, Last Dinosaurs or Marshmello, and nothing new for the big-shows list.",
      "refs": [
       4,
-      7,
-      9
+      7
      ]
     }
    ],
@@ -3380,7 +3400,7 @@
       },
       {
        "lead": "Marshmello",
-       "text": "No Atlanta-area dates. Next up: San Bernardino (today, Jan 1), Las Vegas (Jan 23), Aspen (Jan 29-30), then Ultra Music Festival in Miami (Mar 26-28), still the closest to Atlanta, plus the North Dakota State Fair (Jul 31) and Frequency Festival in Austria (Aug 19).",
+       "text": "No Atlanta-area dates. Next up: Las Vegas (Jan 23) and Aspen (Jan 29-30), then Ultra Music Festival in Miami (Mar 26-28), still the closest to Atlanta, plus the North Dakota State Fair (Jul 31) and Frequency Festival in Austria (Aug 19).",
        "refs": [
         7,
         9
@@ -3537,13 +3557,13 @@
    ]
   },
   "dv": {
-   "headline": "Death Valley's New Year's storm is in its forecast peak today under a Flood Watch through late tonight; the park's road page still shows most paved roads closed, with only CA-190, Beatty Cutoff and Daylight Pass open (Dec 31, 8:22 am PT), and no rain totals or Lake Manly update had been posted by this morning.",
+   "headline": "Death Valley closed every entrance and exit Friday as Furnace Creek Wash flowed over CA-190 between The Inn and Badwater Road, with people in the park told to shelter in place; no rain totals or reopening time have been posted, and the storm that was projected to bring about 1.8 inches to Furnace Creek should also refill Lake Manly.",
    "read_min": 3,
    "figures": [
     {
      "label": "Lake Manly",
      "value": "Present",
-     "change": "A few inches deep Dec 16; storm under way, about 1.8 in. projected at Furnace Creek, no totals yet",
+     "change": "A few inches deep Dec 16; storm hit Jan 1, about 1.8 in. projected at Furnace Creek, no totals yet",
      "ref": 2,
      "icon": "drop",
      "accent": "primary"
@@ -3551,8 +3571,8 @@
     {
      "label": "Badwater Road (north)",
      "value": "Closed",
-     "change": "Closed per NPS update of Dec 31, 8:22 am PT (unchanged at Jan 1 check); south end also closed",
-     "ref": 1,
+     "change": "All park entrances and exits closed Jan 1 (News 3 citing NPS); road page still Dec 31, 8:22 am PT",
+     "ref": 14,
      "icon": "info",
      "accent": "alert"
     },
@@ -3575,31 +3595,32 @@
    ],
    "whats_new": [
     {
-     "text": "No change on roads: the park's road page, checked this morning, still carries the Dec 31, 8:22 am PT update, with most paved roads and 11 dirt roads closed and CA-190, Beatty Cutoff and Daylight Pass open until impassable.",
+     "text": "Park closed all entrances and exits Friday as Furnace Creek Wash flowed over CA-190; people in the park told to shelter in place.",
      "refs": [
-      1
+      14,
+      15
      ]
     },
     {
-     "text": "No observed rain totals, newer NWS zone forecast or Lake Manly report could be retrieved this morning; the Flood Watch runs through late tonight.",
+     "text": "Road map: CA-190, Beatty Cutoff and Daylight Pass changed from open to closed; the NPS road page itself has not been updated since Dec 31, 8:22 am PT.",
      "refs": [
-      5,
-      13
+      1,
+      14
      ]
     },
     {
-     "text": "Moon about 28% lit at sunset tonight and shrinking toward the Jan 7 new moon; Quadrantids peak Jan 3-4 with the moon about 11% lit.",
+     "text": "No rain totals, Lake Manly report or reopening time posted yet.",
      "refs": [
-      4
+      6
      ]
     }
    ],
    "context": {
-    "text": "A Dec 1-2 storm dropped a record 1.73 inches at Furnace Creek, about 80% of a normal year, and refilled Lake Manly a few inches deep, which slowly evaporated through a dry stretch. Over the past week the outlook for Dec 30 to Jan 1 went from shower chances to a Flood Watch through late Friday night, and on Dec 31 the park closed most paved roads, leaving CA-190, Beatty Cutoff and Daylight Pass open. If the projected 1.8 inches verifies, Furnace Creek will have had roughly 1.5 normal years of rain since Dec 1.",
+    "text": "A Dec 1-2 storm dropped a record 1.73 inches at Furnace Creek, about 80% of a normal year, and refilled Lake Manly a few inches deep, which slowly evaporated through a dry stretch. Over the past week the outlook for Dec 30 to Jan 1 went from shower chances to a Flood Watch, the park closed most paved roads on Dec 31, and on Jan 1 it closed every entrance as floodwater crossed CA-190. If the projected 1.8 inches verifies, Furnace Creek will have had roughly 1.5 normal years of rain since Dec 1.",
     "refs": [
      6,
      5,
-     1
+     14
     ]
    },
    "sections": [
@@ -3607,8 +3628,18 @@
      "heading": "Right now",
      "items": [
       {
-       "lead": "Flood Watch through late tonight; heaviest rain expected today",
-       "text": "NWS Las Vegas's Flood Watch for Death Valley National Park runs until 4 am Saturday. The latest zone forecast retrieved (3:56 pm PST Thursday) has rain this morning, then showers with a chance of heavy rain in afternoon thunderstorms. The watch calls for widespread 1 to 2 inches of rain, locally 3 to 4 inches in higher terrain, and the park projects about 1.8 inches at Furnace Creek; no observed totals had been posted by this morning.",
+       "lead": "Park sealed: all entrances and exits closed, shelter in place",
+       "text": "On Friday afternoon the park closed every entrance and exit after Furnace Creek Wash began flowing over CA-190 between The Inn at Death Valley and Badwater Road, and told employees, visitors and travelers to shelter in place, per News 3 Las Vegas and the Review-Journal citing the park. Rangers warn that debris can bury roads and that undermined sections may collapse. No reopening time or rain totals have been given; the park says it will post results after the storm.",
+       "refs": [
+        14,
+        15,
+        6
+       ],
+       "new": true
+      },
+      {
+       "lead": "Flood Watch through 4 am Saturday",
+       "text": "NWS Las Vegas's Flood Watch for Death Valley National Park runs until 4 am Saturday. The latest zone forecast retrieved (3:56 pm PST Thursday) called for rain Friday, then showers with a chance of heavy rain in afternoon thunderstorms; the watch calls for widespread 1 to 2 inches, locally 3 to 4 inches in higher terrain, and the park projected about 1.8 inches at Furnace Creek. No observed totals had been posted by this evening.",
        "refs": [
         5,
         13,
@@ -3625,12 +3656,14 @@
        "new": false
       },
       {
-       "lead": "Roads: most paved roads closed; CA-190 and Daylight Pass open for now",
-       "text": "The park's road page, still showing its Dec 31, 8:22 am PT update when checked this morning, says most paved roads are closed; CA-190, Beatty Cutoff and Daylight Pass stay open until flooding makes them impassable, and Bonnie Clare Road and Scotty's Castle stay closed with no reopening date. The park warns of significant storm impacts on all dirt roads Dec 31 to Jan 1 and lists as closed Salt Creek, Keane Wonder Mine, Mosaic Canyon, Twenty Mule Team Canyon, Greenwater Valley, Lower Wildrose, Mustard Canyon, Cottonwood/Marble, Echo Canyon, Hole in the Wall, Hunter Mountain Road and the one-way section of Titus Canyon.",
+       "lead": "Roads: everything closed, including CA-190",
+       "text": "With the Jan 1 closure, CA-190, Beatty Cutoff and Daylight Pass, which the Dec 31 road page (8:22 am PT, not yet updated) listed as open until impassable, are closed along with the rest of the paved roads; Bonnie Clare Road and Scotty's Castle stay closed with no reopening date. The Dec 31 page listed as closed Salt Creek, Keane Wonder Mine, Mosaic Canyon, Twenty Mule Team Canyon, Greenwater Valley, Lower Wildrose, Mustard Canyon, Cottonwood/Marble, Echo Canyon, Hole in the Wall, Hunter Mountain Road and the one-way section of Titus Canyon. Check the park's page before driving once it reopens; the Dec 1-2 storm left CA-190 shut for about 24 hours.",
        "refs": [
-        1
+        1,
+        14,
+        6
        ],
-       "new": false
+       "new": true
       },
       {
        "lead": "The Inn closed, The Ranch open",
@@ -3789,15 +3822,15 @@
    ],
    "roads": {
     "updated": "Dec 31, 2026, 8:22 am PT",
-    "alert": "Most paved roads are closed; CA-190, Beatty Cutoff and Daylight Pass remain open until they become impassable due to flooding. Significant storm impacts expected on all dirt roads Dec 31 to Jan 1.",
+    "alert": "Jan 1: the park closed all entrances and exits as Furnace Creek Wash flooded CA-190 and told people in the park to shelter in place (reported by News 3 Las Vegas, citing NPS); the road page itself still shows the Dec 31 update.",
     "ref": 1,
     "items": [
      {
       "id": "sr190",
       "name": "CA-190",
       "type": "paved",
-      "status": "open",
-      "note": "Open until it becomes impassable due to flooding."
+      "status": "closed",
+      "note": "Closed Jan 1 with all park entrances and exits; Furnace Creek Wash flowing over the road between The Inn and Badwater Road."
      },
      {
       "id": "badwater_n",
@@ -3859,15 +3892,15 @@
       "id": "mudcanyon",
       "name": "Mud Canyon and Daylight Pass",
       "type": "paved",
-      "status": "open",
-      "note": "Daylight Pass open until it becomes impassable due to flooding."
+      "status": "closed",
+      "note": "Closed Jan 1 with all park entrances and exits; the road page still lists Daylight Pass open until impassable."
      },
      {
       "id": "beattycutoff",
       "name": "Beatty Cutoff",
       "type": "paved",
-      "status": "open",
-      "note": "Open until it becomes impassable due to flooding."
+      "status": "closed",
+      "note": "Closed Jan 1 with all park entrances and exits; the road page still lists it open until impassable."
      },
      {
       "id": "emigrant",
@@ -4123,34 +4156,48 @@
      "title": "Zone forecast for Death Valley National Park (CAZ522), issued Dec 31, 3:56 pm PST",
      "url": "https://tgftp.ncep.noaa.gov/data/forecasts/zone/ca/caz522.txt",
      "kind": "us_official"
+    },
+    {
+     "n": 14,
+     "outlet": "News 3 Las Vegas (KSNV, citing NPS)",
+     "title": "Severe flooding closes entrance, exit roads to Death Valley National Park (Jan 1)",
+     "url": "https://news3lv.com/news/local/severe-flooding-closes-entrance-exit-roads-to-death-valley-national-park",
+     "kind": "news"
+    },
+    {
+     "n": 15,
+     "outlet": "Las Vegas Review-Journal (via Beloud)",
+     "title": "Flash flooding shuts down Death Valley National Park as powerful storm hits (Jan 1)",
+     "url": "https://www.beloud.com/news/155116047",
+     "kind": "news"
     }
    ]
   },
   "sports": {
-   "headline": "No. 1 Georgia host No. 8 BYU in a sold-out Peach Bowl in Atlanta at 4 pm ET today, between the Cotton (Iowa vs Notre Dame, noon) and Rose (Texas vs Wake Forest, 8 pm) quarterfinals; Nebraska, Ole Miss and Missouri won New Year's Eve bowls, and Arsenal stay six clear as the Premier League resumes.",
+   "headline": "Notre Dame beat Iowa 34-21 in the Cotton Bowl to meet unbeaten Utah in the Jan 15 Sugar Bowl semifinal, Georgia led BYU 17-0 at halftime of the Peach Bowl in Atlanta, and the storm soaking Southern California pushed the Rose Bowl, Texas vs Wake Forest, to Saturday at 4 pm ET; Leeds beat Everton 3-1 to go fourth in England.",
    "read_min": 3,
    "figures": [
     {
-     "label": "Peach Bowl",
-     "value": "Today 4 pm",
-     "change": "No. 8 BYU vs No. 1 Georgia, Mercedes-Benz Stadium, sold out",
-     "ref": 4,
-     "icon": "calendar",
+     "label": "Sugar Bowl semifinal",
+     "value": "Jan 15",
+     "change": "Utah (14-0) vs Notre Dame, New Orleans",
+     "ref": 19,
+     "icon": "scoreboard",
      "accent": "primary"
     },
     {
-     "label": "Sugar Bowl semifinal",
-     "value": "Jan 15",
-     "change": "Utah (14-0) vs Cotton Bowl winner",
-     "ref": 1,
-     "icon": "scoreboard",
-     "accent": "secondary"
+     "label": "Rose Bowl",
+     "value": "Sat 4 pm ET",
+     "change": "Texas vs Wake Forest, moved from Friday by the storm",
+     "ref": 20,
+     "icon": "calendar",
+     "accent": "alert"
     },
     {
      "label": "Premier League",
      "value": "Arsenal +6",
      "change": "41 pts after 18; City 35, Brighton 34, Liverpool 33",
-     "ref": 9,
+     "ref": 7,
      "icon": "rank",
      "accent": "neutral"
     },
@@ -4158,45 +4205,44 @@
      "label": "College sports law",
      "value": "Jan 4",
      "change": "White House signing set for Monday",
-     "ref": 6,
+     "ref": 4,
      "icon": "contract",
      "accent": "neutral"
     }
    ],
    "whats_new": [
     {
-     "text": "New Year's Eve bowls: Nebraska 22, Florida 18 (ReliaQuest); Ole Miss 35, USC 24 (Las Vegas); Missouri 31, Baylor 28 (Texas).",
+     "text": "Cotton Bowl: Notre Dame 34, Iowa 21; the Irish play Utah in the Sugar Bowl on Jan 15.",
      "refs": [
-      2,
-      3
+      19
      ]
     },
     {
-     "text": "Peach Bowl availability: Georgia without linebackers AJ Kruah and Nick Abrams III and DB Kyron Jones; BYU without starting right tackle Bott Mulitalo.",
+     "text": "Peach Bowl: Georgia led BYU 17-0 at halftime; not final at this update.",
      "refs": [
-      5
+      21
      ]
     },
     {
-     "text": "Premier League resumes tonight with Leeds vs Everton at 3 pm ET; leaders Arsenal host Ipswich Saturday at 10 am ET.",
+     "text": "Rose Bowl, Texas vs Wake Forest, moved to Saturday at 4 pm ET because of the storm.",
      "refs": [
-      8
+      20
      ]
     },
     {
-     "text": "Fights section added: Anthony Joshua is heavyweight champion again after a December split decision over Tyson Fury; Dubois vs Parker is Jan 30.",
+     "text": "Leeds beat Everton 3-1 to move into the Premier League top four.",
      "refs": [
-      14,
-      15
+      22,
+      23
      ]
     }
    ],
    "context": {
     "text": "Congress cleared the college sports overhaul before Christmas and the White House has set a Monday, Jan 4 signing. Bowl week has handed over to the playoff: unbeaten Utah won the first quarterfinal 35-18 over Miami on Dec 30, and the other three are all today, with top seed Georgia at home in Atlanta. In England, Arsenal end 2026 six points clear after City drew at Everton and Arsenal came from behind at Fulham.",
     "refs": [
-     6,
+     4,
      1,
-     10
+     8
     ]
    },
    "sections": [
@@ -4204,22 +4250,29 @@
      "heading": "College football",
      "items": [
       {
-       "lead": "Georgia vs BYU at 4 pm ET today in a sold-out Peach Bowl",
-       "text": "No. 1 Georgia (12-1), coming off a first-round bye, host No. 8 BYU (11-2), who beat Indiana in the first round; it is BYU's first Peach Bowl and the teams' first meeting in 44 years. Georgia list linebackers AJ Kruah and Nick Abrams III and defensive back Kyron Jones as out; BYU are without starting right tackle Bott Mulitalo, hurt against Indiana.",
+       "lead": "Peach Bowl: Georgia led BYU 17-0 at halftime",
+       "text": "A blocked punt by Terrell Foster, recovered in the end zone by Ethan Barbour, opened the scoring, then Gunner Stockton hit Isiah Canion for a 12-yard touchdown and Peyton Woodring added a field goal; BYU's five first-half drives ended in a fumble, an interception, a blocked punt and two punts. The game was still in progress at this update; the winner plays in the Orange Bowl semifinal on Jan 14.",
        "refs": [
-        4,
+        21,
         5
        ],
        "new": true
       },
       {
-       "lead": "Also today: Cotton at noon, Rose at 8 pm",
-       "text": "Iowa play Notre Dame in the Cotton Bowl at AT&T Stadium at noon ET, with the winner facing Utah in the Sugar Bowl semifinal on Jan 15; Texas play Wake Forest in the Rose Bowl at 8 pm ET. The other semifinal is the Orange Bowl on Jan 14, and the title game is Jan 25 in Las Vegas.",
+       "lead": "Notre Dame 34, Iowa 21: Irish meet Utah in the Sugar Bowl",
+       "text": "CJ Carr threw for 311 yards and three touchdowns and Nolan James Jr. ran for 115 as Notre Dame survived three turnovers at AT&T Stadium; Iowa scored on a 27-yard interception return by Cam Buffington and was within 28-21 after three quarters before Notre Dame added 6 points in the fourth. Notre Dame face 14-0 Utah in the Sugar Bowl semifinal on Jan 15 in New Orleans.",
        "refs": [
-        7,
-        1
+        19
        ],
-       "new": false
+       "new": true
+      },
+      {
+       "lead": "Rose Bowl moved to Saturday by the storm",
+       "text": "Texas vs Wake Forest was moved to Saturday Jan 2 at 1 pm PT (4 pm ET) in Pasadena after heavy rain, flooding and a tornado warning hit the Los Angeles area; the CFP, the Tournament of Roses, the city, both conferences and both schools made the call, and fans were told not to travel to the stadium Friday. The Rose Parade had already been postponed, a first in its history.",
+       "refs": [
+        20
+       ],
+       "new": true
       },
       {
        "lead": "Utah 35, Miami 18: unbeaten Utes into the semifinals",
@@ -4236,13 +4289,13 @@
         2,
         3
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "College sports overhaul to be signed Monday",
        "text": "The White House says Trump will sign the Protect College Sports Act on Jan 4. Per AP, it sets national rules on athlete pay, requires NIL deals to be genuine endorsements, gives five years of eligibility and one penalty-free transfer, and lets schools spend an extra $27.5 million a year to keep athletes; it leaves open whether athletes are employees.",
        "refs": [
-        6
+        4
        ],
        "new": false
       }
@@ -4255,8 +4308,8 @@
        "lead": "Arsenal six clear at the turn of the year",
        "text": "Arsenal's 2-1 comeback win at Fulham on Wednesday, with goals from Piero Hincapie and Christos Tzolis, left them on 41 points from 18 games, ahead of Manchester City (35), Brighton (34) and Liverpool (33). City host Arsenal on Jan 31.",
        "refs": [
-        10,
-        9
+        8,
+        7
        ],
        "new": false
       },
@@ -4264,15 +4317,17 @@
        "lead": "Liverpool scored five at 10-man Villa",
        "text": "Aston Villa led 2-0 before Tyrone Mings was sent off in the 40th minute; Liverpool then scored five to win 5-2, ending Villa's 13-game unbeaten run and moving into the top four.",
        "refs": [
-        11
+        9
        ],
        "new": false
       },
       {
-       "lead": "Premier League back tonight, full round this weekend",
-       "text": "Leeds host Everton at 3 pm ET today. Saturday: Brighton vs Manchester United 7:30 am, Arsenal vs Ipswich and Liverpool vs Coventry 10 am, Bournemouth vs Aston Villa 12:30 pm. Sunday: Chelsea vs Newcastle 9 am, Manchester City vs Tottenham 11:30 am. All ET.",
+       "lead": "Leeds 3, Everton 1: Leeds into the top four",
+       "text": "Leeds led 3-0 at halftime at Elland Road through Noah Okafor, Sean Longstaff and Dominic Calvert-Lewin, his first goal against his former club, before Carlos Alcaraz pulled one back for Everton. Saturday: Brighton vs Manchester United 7:30 am, Arsenal vs Ipswich and Liverpool vs Coventry 10 am, Bournemouth vs Aston Villa 12:30 pm. Sunday: Chelsea vs Newcastle 9 am, Manchester City vs Tottenham 11:30 am. All ET.",
        "refs": [
-        8
+        22,
+        23,
+        6
        ],
        "new": true
       }
@@ -4285,10 +4340,10 @@
        "lead": "Joshua heavyweight champion again; Dubois vs Parker Jan 30",
        "text": "Anthony Joshua beat Tyson Fury by split decision in Cardiff in December to become a three-time heavyweight champion at 37, in a fight widely judged poor. Next up, Daniel Dubois defends against Joseph Parker in Manchester on Jan 30 and must win to set up a planned unification with Agit Kabayel.",
        "refs": [
-        14,
-        15
+        12,
+        13
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -4299,7 +4354,7 @@
        "lead": "DeChambeau released from LIV ahead of liquidation hearing",
        "text": "In New Jersey bankruptcy court, Bryson DeChambeau subordinated a claim of nearly $15 million against LIV Golf and Talor Gooch a $25 million claim, and both were released from league obligations. LIV, in bankruptcy since Sept 8 after Saudi Arabia's Public Investment Fund stopped funding it, faces a Jan 7 hearing to begin liquidation; DeChambeau plans to play the DP World Tour's Dubai Desert Classic in January.",
        "refs": [
-        13
+        11
        ],
        "new": false
       }
@@ -4310,19 +4365,20 @@
      "items": [
       {
        "lead": "Saturday bowls",
-       "text": "Sat Jan 2: Citrus (Oklahoma vs Wisconsin, noon ET), then the Arizona and First Responder bowls, and the Liberty Bowl (Iowa State vs LSU, 7:30 pm ET).",
+       "text": "Sat Jan 2: Citrus (Oklahoma vs Wisconsin, noon ET), the rescheduled Rose Bowl quarterfinal (Texas vs Wake Forest, 4 pm ET), then the Arizona and First Responder bowls, and the Liberty Bowl (Iowa State vs LSU, 7:30 pm ET).",
        "refs": [
-        7
+        5,
+        20
        ],
-       "new": false
+       "new": true
       },
       {
        "lead": "Next week",
        "text": "Mon Jan 4: college sports bill signing. Thu Jan 7: LIV Golf liquidation hearing. Jan 8-10: rugby's Champions Cup round 3, including Leinster vs Pau and Connacht vs Toulouse on Jan 9.",
        "refs": [
-        6,
-        13,
-        16
+        4,
+        11,
+        14
        ],
        "new": false
       },
@@ -4330,12 +4386,12 @@
        "lead": "Further out",
        "text": "CFP semifinals Jan 14 (Orange) and Jan 15 (Sugar). UFC Dallas, Yair Rodriguez vs Steve Garcia, Sat Jan 16. The PGA Tour season opens at the American Express Jan 21-24 with Patrick Reed's first Tour start since 2022; the Sentry moves to Torrey Pines Jan 27-30. CFP title game Jan 25, Las Vegas. Dubois vs Parker Jan 30. Manchester City vs Arsenal Sun Jan 31, 11:30 am ET. The Daytona 500 is Feb 21.",
        "refs": [
-        7,
+        5,
+        15,
+        16,
         17,
-        18,
-        19,
-        12,
-        20
+        10,
+        18
        ],
        "new": false
       }
@@ -4366,122 +4422,143 @@
     },
     {
      "n": 4,
-     "outlet": "Atlanta News First",
-     "title": "Sold-out Peach Bowl brings Georgia, BYU fans to Atlanta (Dec 29)",
-     "url": "https://www.atlantanewsfirst.com/2026/12/29/sold-out-peach-bowl-brings-georgia-byu-fans-atlanta/",
-     "kind": "news"
-    },
-    {
-     "n": 5,
-     "outlet": "Saturday Down South",
-     "title": "Georgia's initial availability report released ahead of Peach Bowl playoff quarterfinal vs BYU (Dec 29)",
-     "url": "https://saturdaydownsouth.com/news/college-football/georgias-initial-availability-report-released-ahead-of-peach-bowl-playoff-quarterfinal-vs-byu",
-     "kind": "news"
-    },
-    {
-     "n": 6,
      "outlet": "AP via ABC News",
      "title": "Trump will sign the college sports bill into law at the White House on Monday (Dec 29)",
      "url": "https://abcnews.com/US/wireStory/trump-sign-college-sports-bill-law-white-house-139243838",
      "kind": "wire"
     },
     {
-     "n": 7,
+     "n": 5,
      "outlet": "AP via News Tribune",
      "title": "Bowl season: every CFP and non-playoff bowl matchup, date, time",
      "url": "https://www.newstribune.com/news/2026/dec/07/bowl-season-every-cfp-and-non-playoff-bowl-matchup-date-time/",
      "kind": "wire"
     },
     {
-     "n": 8,
+     "n": 6,
      "outlet": "Premier League",
      "title": "SEVEN Boxing Day matches confirmed as festive fixtures are released",
      "url": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/",
      "kind": "primary"
     },
     {
-     "n": 9,
+     "n": 7,
      "outlet": "Football Web Pages",
      "title": "Premier League results and table, Wednesday 30 December 2026",
      "url": "https://www.footballwebpages.co.uk/premier-league/20261230",
      "kind": "news"
     },
     {
-     "n": 10,
+     "n": 8,
      "outlet": "The Standard (Hong Kong, AFP)",
      "title": "Arsenal survive Fulham scare to move six points clear at the top (Dec 30)",
      "url": "https://www.thestandard.com.hk/football/article/352749/Arsenal-survive-Fulham-scare-to-move-six-points-clear-at-the-top",
      "kind": "wire"
     },
     {
-     "n": 11,
+     "n": 9,
      "outlet": "Sky Sports",
      "title": "Aston Villa 2-5 Liverpool: Tyrone Mings' red card turns the game as Reds come from two down to score five in big win (Dec 30)",
      "url": "https://www.skysports.com/football/news/13626759/aston-villa-2-5-liverpool-tyrone-mings-red-card-turns-the-game-as-reds-come-from-two-down-to-score-five-in-big-win",
      "kind": "news"
     },
     {
-     "n": 12,
+     "n": 10,
      "outlet": "Sky Sports",
      "title": "Premier League fixtures on Sky Sports: Man City vs Arsenal and Man Utd vs Liverpool live in January",
      "url": "https://www.skysports.com/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january",
      "kind": "news"
     },
     {
-     "n": 13,
+     "n": 11,
      "outlet": "AP via Al Jazeera",
      "title": "Bryson DeChambeau forfeits bankruptcy claims against troubled LIV Golf (Dec 30)",
      "url": "https://aljazeera.com/sports/2026/12/30/bryson-dechambeau-forfeiting-bankruptcy-claims-liv-golf-saudi-arabia",
      "kind": "wire"
     },
     {
-     "n": 14,
+     "n": 12,
      "outlet": "The National",
      "title": "Boxing in 2026: Fury v Joshua flops as Benavidez rises and Zuffa shakes up sport (Dec 27)",
      "url": "https://thenationalnews.com/sport/combat-sports/2026/12/27/boxing-in-2026-fury-v-joshua-flops-as-benavidez-rises-and-zuffa-shakes-up-sport",
      "kind": "news"
     },
     {
-     "n": 15,
+     "n": 13,
      "outlet": "BoxingScene",
      "title": "Daniel Dubois, Joseph Parker set for Manchester on January 30 (Nov 25)",
      "url": "https://boxingscene.com/articles/daniel-dubois-joseph-parker-set-for-manchester-on-january-30",
      "kind": "news"
     },
     {
-     "n": 16,
+     "n": 14,
      "outlet": "RugbyPass",
      "title": "Fixtures, Saturday 9 January 2027 (Champions Cup round 3)",
      "url": "https://www.rugbypass.com/fixtures/2027-01-09/",
      "kind": "news"
     },
     {
-     "n": 17,
+     "n": 15,
      "outlet": "UFC",
      "title": "Action-packed main event: Yair Rodriguez vs Steve Garcia headlines UFC return to Dallas, Texas",
      "url": "https://www.ufc.com/news/action-packed-main-event-yair-rodriguez-vs-steve-garcia-headlines-ufc-return-to-dallas-texas",
      "kind": "primary"
     },
     {
-     "n": 18,
+     "n": 16,
      "outlet": "Golf Channel",
      "title": "PGA Tour 2027 schedule: 36 events, two at Pebble, more signature spacing",
      "url": "https://www.golfchannel.com/pga-tour/news/pga-tour-2027-schedule-36-events-two-at-pebble-more-signature-spacing",
      "kind": "news"
     },
     {
-     "n": 19,
+     "n": 17,
      "outlet": "Irish Golfer",
      "title": "'Feels like fate': Patrick Reed announces official PGA Tour return date (Dec 18)",
      "url": "https://irishgolfer.ie/latest-golf-news/2026/12/18/feels-like-fate-patrick-reed-announces-official-pga-tour-return-date/",
      "kind": "news"
     },
     {
-     "n": 20,
+     "n": 18,
      "outlet": "NASCAR.com",
      "title": "NASCAR reveals initial on-track schedule for 2027 Daytona Speedweeks",
      "url": "https://www.nascar.com/news-media/2026/12/10/nascar-reveals-initial-on-track-schedule-for-2027-daytona-speedweeks/",
      "kind": "primary"
+    },
+    {
+     "n": 19,
+     "outlet": "College Football Playoff",
+     "title": "CFP Quarterfinal Recap: Goodyear Cotton Bowl Classic (Jan 1)",
+     "url": "https://collegefootballplayoff.com/sports/2027/1/1/QF-cotton-recap",
+     "kind": "primary"
+    },
+    {
+     "n": 20,
+     "outlet": "ESPN",
+     "title": "Rose Bowl moves to Saturday due to storms, safety concerns (Jan 1)",
+     "url": "https://www.espn.com/college-football/story/_/id/50939406/persistent-storm-forces-rose-bowl-move-saturday",
+     "kind": "news"
+    },
+    {
+     "n": 21,
+     "outlet": "Georgia Athletics",
+     "title": "Georgia leads BYU 17-0 at halftime of Chick-fil-A Peach Bowl (Jan 1)",
+     "url": "https://georgiadogs.com/news/2027/1/1/football-georgia-leads-byu-17-0-at-halftime-of-chick-fil-a-peach-bowl",
+     "kind": "team"
+    },
+    {
+     "n": 22,
+     "outlet": "Leeds United",
+     "title": "Full-time report as Leeds United blow Everton away in stellar first half (Jan 1)",
+     "url": "https://www.leedsunited.com/en/news/full-time-report-as-leeds-united-blow-everton-away-in-stellar-first-half",
+     "kind": "team"
+    },
+    {
+     "n": 23,
+     "outlet": "Goal",
+     "title": "Calvert-Lewin haunts former club as Leeds sweep Everton aside to climb into the Premier League top four (Jan 1)",
+     "url": "https://www.goal.com/en-gb/news/dominic-calvert-lewin-haunts-former-club-leeds-everton-premier-league-top-four/blta3cf4fc5fd562493",
+     "kind": "news"
     }
    ]
   },
@@ -4524,15 +4601,9 @@
    ],
    "whats_new": [
     {
-     "text": "Probable lineups for Fiorentina vs Lazio (Sat 9 am ET): Lazio with Mandas in goal and Provstgaard and Diogo Leite at center back; Fiorentina with De Gea and Pellegrino up front.",
+     "text": "No Atlanta United, FIGC or Ukrainian football news since the last update; Serie A resumes Saturday with Fiorentina vs Lazio at 9 am ET.",
      "refs": [
       4
-     ]
-    },
-    {
-     "text": "No Atlanta United signing, FIGC decision or Ukraine national team or league news since the last run.",
-     "refs": [
-      7
      ]
     }
    ],
@@ -4592,7 +4663,7 @@
         4,
         3
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -4805,28 +4876,10 @@
    ],
    "whats_new": [
     {
-     "text": "Winter Classic final: Utah 2, Colorado 1 before 50,034 at Rice-Eccles Stadium; MacKenzie Weegar tied it with 5:05 left and Trocheck won it with 44 seconds left.",
-     "refs": [
-      11
-     ]
-    },
-    {
-     "text": "Gladiators beat Greenville 3-2 in a shootout on New Year's Eve, Brody Crane scoring the winner; the ECHL table now has them 13-17-1-1.",
+     "text": "No Gladiators, Rock Lobsters or NHL Atlanta news since the last update; both local teams are at home Saturday.",
      "refs": [
       2,
-      1
-     ]
-    },
-    {
-     "text": "Rock Lobsters lost 5-1 at home to Fayetteville on New Year's Eve.",
-     "refs": [
-      5
-     ]
-    },
-    {
-     "text": "No NHL announcement on Atlanta expansion since the last run.",
-     "refs": [
-      7
+      6
      ]
     }
    ],
@@ -4849,7 +4902,7 @@
         2,
         3
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Fifth in the South, three back of Savannah",
@@ -4857,7 +4910,7 @@
        "refs": [
         1
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -4872,7 +4925,7 @@
         6,
         4
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -4908,7 +4961,7 @@
        "refs": [
         11
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Carolina stretch lead to three",
@@ -4917,7 +4970,7 @@
         12,
         13
        ],
-       "new": true
+       "new": false
       }
      ]
     },
@@ -4930,7 +4983,7 @@
        "refs": [
         2
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Rock Lobsters host Roanoke Saturday",
@@ -4939,7 +4992,7 @@
         6,
         5
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Winter Classic teams back Saturday",
@@ -4947,7 +5000,7 @@
        "refs": [
         11
        ],
-       "new": true
+       "new": false
       }
      ]
     }
@@ -5047,7 +5100,7 @@
    ]
   },
   "dolphins": {
-   "headline": "Miami (1-14) closes its home schedule Sunday at 1 pm ET against 13-2 Buffalo with rookie Kyle McCord at quarterback and its safety group thinned by injuries: a Dolphins loss clinches the No. 1 pick in the 2027 draft, and a Bills win clinches the AFC's top seed.",
+   "headline": "Miami (1-14) hosts 13-2 Buffalo Sunday at 1 pm ET with rookie Kyle McCord at quarterback, guard Jarrett Kingston out and safety Michael Taaffe doubtful; a Dolphins loss clinches the No. 1 pick, and the Bills, without DJ Moore and Dawson Knox, clinch the AFC's top seed with a win.",
    "read_min": 2,
    "figures": [
     {
@@ -5077,23 +5130,23 @@
     {
      "label": "Next game",
      "value": "vs Buffalo (13-2)",
-     "change": "Sun Jan 3, 1:00 pm ET, Hard Rock Stadium; McCord starts",
-     "ref": 4,
+     "change": "Sun Jan 3, 1:00 pm ET, Hard Rock Stadium; Kingston out, Taaffe doubtful",
+     "ref": 19,
      "icon": "calendar",
      "accent": "neutral"
     }
    ],
    "whats_new": [
     {
-     "text": "CBS Sports, in an opinion column, argues Miami should use the No. 1 pick on receiver Jeremiah Smith ahead of a quarterback or a trade down; its projection gives Miami a 97.8% chance at the pick.",
+     "text": "Final injury report: Kingston out, Taaffe doubtful, everyone else full; Trader and Anderson expected to start at safety.",
      "refs": [
-      21
+      19
      ]
     },
     {
-     "text": "Miami's Friday injury report, with game designations for Sunday, was not yet out at this update.",
+     "text": "Bills rule out DJ Moore, Dawson Knox and Keleki Latu; Dalton Kincaid questionable.",
      "refs": [
-      6
+      20
      ]
     }
    ],
@@ -5101,8 +5154,8 @@
     "text": "The week turned a 1-14 season into a wait for the No. 1 pick: Miami lost the Dec 27 head-to-head with the Chargers 22-20 on a late tipped-pass interception, its ninth straight defeat, leaving it two games clear with two to play. Malik Willis went to injured reserve Dec 29 for core muscle surgery, handing the last two games to Kyle McCord, and Mario Cristobal publicly backed coach Jeff Hafley the same day. By Thursday four safeties were hurt and guard Jarrett Kingston was still sitting out.",
     "refs": [
      1,
-     7,
-     6
+     6,
+     5
     ]
    },
    "sections": [
@@ -5127,24 +5180,23 @@
        "text": "Hafley confirmed rookie Kyle McCord starts Sunday, his sixth start; his best was his last, 315 yards and a touchdown in a loss to Chicago, and his worst was the first Buffalo game, 12 of 33 for 102 yards in a 26-9 loss. 'I have five starts under my belt already and I'm looking to continue,' he said Thursday.",
        "refs": [
         4,
-        8
+        7
        ],
        "new": false
       },
       {
-       "lead": "Safeties thin: four hurt",
-       "text": "Michael Taaffe (elbow) missed practice again Thursday and his status for Sunday is unclear; Dante Trader Jr. (groin, quad) and Zayne Anderson (neck) were limited and Major Burns is in the concussion protocol, leaving Julius Wood and hybrid Kyle Louis as the healthy safeties, with cornerback Tyrique Stevenson learning the position. Guard Jarrett Kingston (knee) sat again, Jonah Savaiinaea (ankle) practiced some, and Hafley called rookie linebacker Jacob Rodriguez 'good' for Sunday.",
+       "lead": "Final report: Kingston out, Taaffe doubtful",
+       "text": "Guard Jarrett Kingston (knee) is out, with Christian Haynes the top backup guard, and safety Michael Taaffe (elbow) is doubtful. Everyone else on the report practiced fully Friday, including safeties Dante Trader Jr. and Zayne Anderson, who are expected to start, linebacker Jacob Rodriguez, guard Jonah Savaiinaea and cornerback Juju Brents. No one is listed questionable.",
        "refs": [
-        6,
-        9
+        19
        ],
-       "new": false
+       "new": true
       },
       {
        "lead": "Robinson's Pro Bowl miss lowers his option price",
        "text": "Edge rusher Chop Robinson, with seven sacks, was not named to the Pro Bowl, which the Miami Herald says costs him about 8 million dollars: his 2028 fifth-year option is now expected at 16.4 to 17.9 million dollars instead of about 25 million, and Miami must decide on it by May 1. Tight end Tre Watson was promoted from the practice squad after Justin Joly was cut and signed by Tennessee.",
        "refs": [
-        6
+        5
        ],
        "new": false
       },
@@ -5152,7 +5204,7 @@
        "lead": "Stevenson on the 53, cornerbacks thin",
        "text": "Cornerback Tyrique Stevenson, released by Chicago in December, was signed from the practice squad to the 53-man roster Wednesday on a deal through the season and can be a free agent in March. With Chris Johnson and Jaylin Simpson out for the year, Miami's corners are Brents, Jason Marshall Jr., Darrell Baker Jr., Marcellas Dial Jr., Stevenson and Jayden Price, claimed off New Orleans' practice squad this week.",
        "refs": [
-        8
+        7
        ],
        "new": false
       },
@@ -5174,35 +5226,33 @@
        "lead": "No. 1 pick one loss away",
        "text": "A single Miami loss finishes it. Only if Miami wins both games and the Titans or Chargers lose both would tiebreakers decide it; CBS's projection puts Miami's odds at 97.8%. The Chargers host Kansas City Jan 2, a day before Miami plays. In an opinion column, CBS Sports ranks Miami's options as drafting Heisman-winning Ohio State receiver Jeremiah Smith, who grew up in Miami Gardens, then a quarterback, then trading down, with a Lamar Jackson trade a distant fourth.",
        "refs": [
-        10,
-        21
+        9,
+        18
        ],
-       "new": true
+       "new": false
       },
       {
        "lead": "Buffalo playing for the top seed",
-       "text": "The Bills clinch the AFC's No. 1 seed and home field, which they have not had since 1993, by winning in Miami, or before kickoff if Jacksonville loses to or ties Washington on Saturday. DJ Moore (knee) and Dalton Kincaid (hip) got encouraging tests but are not guaranteed to play.",
+       "text": "The Bills clinch the AFC's No. 1 seed and home field, which they have not had since 1993, by winning in Miami, or before kickoff if Jacksonville loses to or ties Washington on Saturday. Coach Joe Brady ruled out receiver DJ Moore (knee) and tight ends Dawson Knox (ankle) and Keleki Latu; tight end Dalton Kincaid, back at practice Friday, is questionable.",
        "refs": [
-        11,
-        12,
-        5
+        10,
+        20
        ],
-       "new": false
+       "new": true
       },
       {
        "lead": "McCord's last audition",
        "text": "In five starts McCord has about 1,000 passing yards, three touchdowns, three interceptions and a 70.2 passer rating, and quarterback remains open for 2027. His only previous game against Buffalo, in Week 11 in Orchard Park, went 12 of 33 for 102 yards with an interception.",
        "refs": [
-        13
+        12
        ],
        "new": false
       },
       {
        "lead": "Hafley's footing",
-       "text": "Hafley called his communication with ownership 'outstanding' earlier this week, and Mario Cristobal publicly backed him Tuesday; no Dolphins coaching or front-office change has been reported. The offseason with the No. 1 pick is the first big test of his tenure.",
+       "text": "Mario Cristobal publicly backed Hafley on Dec 29, and no Dolphins coaching or front-office change has been reported. The offseason with the No. 1 pick is the first big test of his tenure.",
        "refs": [
-        14,
-        15
+        13
        ],
        "new": false
       }
@@ -5215,8 +5265,8 @@
        "lead": "Rodriguez 11 tackles from Zach Thomas",
        "text": "Jacob Rodriguez has 143 tackles, 2 sacks and 3 interceptions in 15 games; the Dolphins rookie record is Zach Thomas's 154 from 1996, with two games left to chase it.",
        "refs": [
-        16,
-        17
+        14,
+        15
        ],
        "new": false
       },
@@ -5224,7 +5274,7 @@
        "lead": "Winless at home?",
        "text": "Miami and the Chargers are both 0-7 at home; a loss to Buffalo would make this the first Dolphins season without a home win. The franchise won only one home game in 1968, 2007 and 2010.",
        "refs": [
-        6
+        5
        ],
        "new": false
       },
@@ -5232,7 +5282,7 @@
        "lead": "A road crowd at home",
        "text": "The Sun-Sentinel expects Buffalo fans to make up 35 percent or more of the Hard Rock Stadium crowd Sunday; Josh Allen is 15-3 in his career against Miami.",
        "refs": [
-        12
+        11
        ],
        "new": false
       }
@@ -5241,13 +5291,12 @@
    ],
    "roster": {
     "title": "Who's who: starters and key backups",
-    "as_of": "Dec 27 game vs the Chargers; Hafley comments Dec 28-31; roster moves Dec 29-31; Week 17 practice reports Dec 30-31 (no changes reported Jan 1)",
+    "as_of": "Dec 27 game vs the Chargers; Hafley comments Dec 28-31; roster moves Dec 29-31; final Week 17 injury report Jan 1",
     "refs": [
      1,
-     8,
-     18,
-     14,
-     6
+     7,
+     19,
+     5
     ],
     "note": "Starters on each side of the ball plus the quarterbacks. Kyle McCord starts the last two games with Malik Willis on injured reserve.",
     "groups": [
@@ -5259,7 +5308,7 @@
         "name": "Kyle McCord",
         "note": "Rookie; starts vs Buffalo, his sixth start; about 1,000 yards, 3 TD, 3 INT; best was 315 yards vs Chicago",
         "refs": [
-         8,
+         7,
          4
         ]
        },
@@ -5268,7 +5317,7 @@
         "name": "Brady Cook",
         "note": "Rookie; expected backup for the final two games",
         "refs": [
-         19
+         16
         ]
        },
        {
@@ -5276,8 +5325,8 @@
         "name": "Malik Willis",
         "note": "On injured reserve since Dec 29; core muscle surgery next week, expected back before 2027 season",
         "refs": [
-         7,
-         9
+         6,
+         8
         ],
         "status": "ir"
        }
@@ -5289,12 +5338,11 @@
        {
         "pos": "RB",
         "name": "Ollie Gordon II",
-        "note": "Lead back; ankle, limited in practice Dec 30",
+        "note": "Lead back; ankle, full practice Friday, no game designation",
         "refs": [
          3,
-         18
-        ],
-        "status": "q"
+         19
+        ]
        },
        {
         "pos": "RB2",
@@ -5343,22 +5391,19 @@
        {
         "pos": "RG",
         "name": "Jonah Savaiinaea",
-        "note": "Missed the Chargers game; ankle, practiced some Dec 31",
+        "note": "Missed the Chargers game; knee, full practice Friday, no game designation",
         "refs": [
-         8,
-         6
-        ],
-        "status": "q"
+         19
+        ]
        },
        {
         "pos": "RG",
         "name": "Jarrett Kingston",
-        "note": "Started vs Chargers, left with a knee injury; sat out practice Dec 30-31",
+        "note": "Knee; ruled out vs Buffalo, Christian Haynes top backup guard",
         "refs": [
-         8,
-         6
+         19
         ],
-        "status": "q"
+        "status": "out"
        },
        {
         "pos": "RT",
@@ -5374,7 +5419,7 @@
         "name": "Chop Robinson",
         "note": "Top pass rusher; seven sacks; not named to the Pro Bowl",
         "refs": [
-         6
+         5
         ]
        },
        {
@@ -5404,20 +5449,16 @@
        {
         "pos": "LB",
         "name": "Jordyn Brooks",
-        "note": "Veteran weakside linebacker; rest day Dec 30",
-        "refs": [
-         18
-        ]
+        "note": "Veteran weakside linebacker"
        },
        {
         "pos": "LB",
         "name": "Jacob Rodriguez",
-        "note": "Rookie; 143 tackles; quad and hand, limited Dec 30, 'good' for Sunday per Hafley",
+        "note": "Rookie; 143 tackles; hand and quad, full practice Friday, no game designation",
         "refs": [
-         16,
-         8
-        ],
-        "status": "q"
+         14,
+         19
+        ]
        },
        {
         "pos": "LB",
@@ -5434,19 +5475,18 @@
        {
         "pos": "CB",
         "name": "JuJu Brents",
-        "note": "Knee; limited in practice Dec 30",
+        "note": "Knee; full practice Friday, no game designation",
         "refs": [
-         18
-        ],
-        "status": "q"
+         19
+        ]
        },
        {
         "pos": "CB",
         "name": "Tyrique Stevenson",
         "note": "Signed to the 53 Dec 30 through the season; ex-Bear; also learning safety",
         "refs": [
-         8,
-         6
+         7,
+         5
         ]
        },
        {
@@ -5458,7 +5498,7 @@
         "name": "Marcellas Dial Jr.",
         "note": "Depth corner",
         "refs": [
-         8
+         7
         ]
        },
        {
@@ -5466,7 +5506,7 @@
         "name": "Jayden Price",
         "note": "Claimed off the Saints practice squad Dec 29",
         "refs": [
-         8
+         7
         ]
        },
        {
@@ -5475,7 +5515,7 @@
         "note": "Rookie first-round pick; season-ending shoulder surgery",
         "status": "ir",
         "refs": [
-         20
+         17
         ]
        },
        {
@@ -5484,26 +5524,33 @@
         "note": "Knee; placed on injured reserve Dec 29",
         "status": "ir",
         "refs": [
-         7
+         6
         ]
        },
        {
         "pos": "S",
         "name": "Dante Trader Jr.",
-        "note": "Quad and groin; limited Dec 30",
+        "note": "Quad and groin; full practice Friday, expected to start",
         "refs": [
-         18
+         19
+        ]
+       },
+       {
+        "pos": "S",
+        "name": "Michael Taaffe",
+        "note": "Elbow; doubtful vs Buffalo",
+        "refs": [
+         19
         ],
         "status": "q"
        },
        {
         "pos": "S",
-        "name": "Michael Taaffe",
-        "note": "Elbow; missed practice Dec 30-31, status for Sunday unclear",
+        "name": "Zayne Anderson",
+        "note": "Neck; full practice Friday, expected to start",
         "refs": [
-         6
-        ],
-        "status": "q"
+         19
+        ]
        }
       ]
      },
@@ -5557,122 +5604,115 @@
     },
     {
      "n": 5,
-     "outlet": "Heavy",
-     "title": "Bills announce concerning DJ Moore injury news ahead of Dolphins game (Dec 30)",
-     "url": "https://heavy.com/sports/nfl/buffalo-bills/bills-dj-moore-injury-update-dolphins/",
-     "kind": "news"
-    },
-    {
-     "n": 6,
      "outlet": "Miami Herald (via Yahoo Sports)",
      "title": "Dolphins try to avoid rare feat. Chop financial fallout and four safeties hurt (Dec 31)",
      "url": "https://sports.yahoo.com/nfl/articles/dolphins-try-avoid-rare-feat-175253789.html",
      "kind": "news"
     },
     {
-     "n": 7,
+     "n": 6,
      "outlet": "NBC Sports (ProFootballTalk)",
      "title": "Dolphins place QB Malik Willis, CB Jaylin Simpson on IR (Dec 29)",
      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-place-qb-malik-willis-cb-jaylin-simpson-on-ir",
      "kind": "news"
     },
     {
-     "n": 8,
+     "n": 7,
      "outlet": "Miami Herald (via Yahoo Sports)",
      "title": "Hafley updates injuries, discusses Willis move. And Stevenson joins Dolphins' 53 (Dec 30)",
      "url": "https://sports.yahoo.com/nfl/articles/hafley-updates-injuries-discusses-willis-164244429.html",
      "kind": "news"
     },
     {
-     "n": 9,
+     "n": 8,
      "outlet": "Palm Beach Post (via Yahoo Sports)",
      "title": "Jacob Rodriguez seems likely to be good for Buffalo Bills game (Dec 30)",
      "url": "https://sports.yahoo.com/nfl/articles/jacob-rodriguez-seems-likely-good-164641274.html",
      "kind": "news"
     },
     {
-     "n": 10,
+     "n": 9,
      "outlet": "theScore",
      "title": "Dolphins in driver's seat for No. 1 pick after falling to 1-14 (Dec 27)",
      "url": "https://www.thescore.com/news/3694071",
      "kind": "news"
     },
     {
-     "n": 11,
+     "n": 10,
      "outlet": "Heavy",
      "title": "Bills' Week 17 playoff picture: what it takes to secure top seed (Dec 29)",
      "url": "https://heavy.com/sports/nfl/buffalo-bills/bills-week-17-playoff-top-seed/",
      "kind": "news"
     },
     {
-     "n": 12,
+     "n": 11,
      "outlet": "South Florida Sun-Sentinel (via Yahoo Sports)",
      "title": "Things to watch for in Miami Dolphins vs. Buffalo Bills on Sunday (Dec 30)",
      "url": "https://sports.yahoo.com/nfl/articles/things-watch-miami-dolphins-vs-204000500.html",
      "kind": "news"
     },
     {
-     "n": 13,
+     "n": 12,
      "outlet": "SB Nation (via Yahoo Sports)",
      "title": "Bills to again face Dolphins backup quarterback (Dec 28)",
      "url": "https://sports.yahoo.com/nfl/articles/bills-again-face-dolphins-backup-222542889.html",
      "kind": "news"
     },
     {
-     "n": 14,
-     "outlet": "Dolphins Talk",
-     "title": "Jeff Hafley opens up about Dolphins' struggles as Malik Willis' season ends (Dec 29)",
-     "url": "https://dolphinstalk.com/2026/12/jeff-hafley-malik-willis-surgery-dolphins-press-conference/",
-     "kind": "news"
-    },
-    {
-     "n": 15,
+     "n": 13,
      "outlet": "ClutchPoints (via Yahoo Sports)",
      "title": "Dolphins' Jeff Hafley gets spirited endorsement from Mario Cristobal during tough first season (Dec 29)",
      "url": "https://sports.yahoo.com/nfl/articles/dolphins-jeff-hafley-gets-spirited-235421771.html",
      "kind": "news"
     },
     {
-     "n": 16,
+     "n": 14,
      "outlet": "CBS Sports (RotoWire, citing Miami Herald)",
      "title": "Dolphins' Jacob Rodriguez: Set for limited practice (Dec 30)",
      "url": "https://www.cbssports.com/fantasy/football/news/dolphins-jacob-rodriguez-set-for-limited-practice/",
      "kind": "news"
     },
     {
-     "n": 17,
+     "n": 15,
      "outlet": "Fox Sports Las Vegas",
      "title": "Chargers, Dolphins meet with No. 1 pick implications (Dec 23)",
      "url": "https://www.lvfoxsports.com/2026/12/23/chargers-dolphins-meet-with-no-1-pick-implications/",
      "kind": "news"
     },
     {
-     "n": 18,
-     "outlet": "Dolphins Wire (USA Today, via Yahoo Sports)",
-     "title": "Dolphins list 11 players on first injury report of Week 17 (Dec 30)",
-     "url": "https://sports.yahoo.com/nfl/articles/dolphins-list-11-players-first-212503200.html",
-     "kind": "news"
-    },
-    {
-     "n": 19,
+     "n": 16,
      "outlet": "CBS Sports (RotoWire, citing Miami Herald's Barry Jackson)",
      "title": "Dolphins' Kyle McCord: Expected to start final two games of 2026 (Dec 28)",
      "url": "https://www.cbssports.com/fantasy/football/news/dolphins-kyle-mccord-expected-to-start-final-two-games-of-2026/",
      "kind": "news"
     },
     {
-     "n": 20,
+     "n": 17,
      "outlet": "AP (via Fox Sports)",
      "title": "Dolphins QB Willis returns to practice after 4-week stint on IR",
      "url": "https://www.foxsports.com/articles/nfl/dolphins-qb-willis-returns-to-practice-after-4week-stint-on-ir",
      "kind": "wire"
     },
     {
-     "n": 21,
+     "n": 18,
      "outlet": "CBS Sports (opinion)",
      "title": "Ranking Dolphins' options with No. 1 pick in 2027 NFL Draft: Why Miami should take Jeremiah Smith (Jan 1)",
      "url": "https://www.cbssports.com/nfl/news/2027-nfl-draft-ranking-dolphins-options-no-1-pick-jeremiah-smith/",
      "kind": "opinion"
+    },
+    {
+     "n": 19,
+     "outlet": "Dolphins Wire (USA Today, via Yahoo Sports)",
+     "title": "Dolphins final injury report: Who won't or may not play vs. Bills? (Jan 1)",
+     "url": "https://sports.yahoo.com/nfl/articles/dolphins-final-injury-report-wont-195917980.html",
+     "kind": "news"
+    },
+    {
+     "n": 20,
+     "outlet": "Bills On SI",
+     "title": "Bills injury update: Joe Brady makes DJ Moore, Dawson Knox decisions for Week 17 (Jan 1)",
+     "url": "https://si.com/nfl/bills/onsi/injuries-week-17-bills-update-joe-brady-makes-dj-moore-dawson-knox-decisions",
+     "kind": "news"
     }
    ]
   },
@@ -5715,7 +5755,7 @@
    ],
    "whats_new": [
     {
-     "text": "No change: Day 31 of the lockout, no bargaining session scheduled and no Mets moves; MLBTR's bargaining log has nothing newer than Dec 23.",
+     "text": "No change since the last update: no bargaining session scheduled and no Mets moves; MLBTR's bargaining log has nothing newer than Dec 23.",
      "refs": [
       3
      ]
@@ -6147,9 +6187,8 @@
    ],
    "whats_new": [
     {
-     "text": "No Hawks news since the morning. Detroit (20-13) hosts Orlando tonight at 7:30 pm ET; a Pistons win would put them a half game ahead of Atlanta for third in the East.",
+     "text": "No Hawks news since the last update. Detroit hosts Orlando at 7:30 pm ET tonight; a Pistons win would put them a half game ahead of Atlanta for third.",
      "refs": [
-      6,
       5,
       1
      ]
@@ -6158,9 +6197,9 @@
    "context": {
     "text": "Atlanta routed Detroit 129-102 on Dec 23, lost at home to Charlotte and 132-96 at San Antonio, then beat Chicago 112-111 on Tuesday and Milwaukee 128-111 on Thursday. With Miami's loss on New Year's Eve, that lifts the Hawks from fifth to third in the East and first in the Southeast. Jalen Johnson is still out after the team pushed his return back 7 to 10 days on Dec 28.",
     "refs": [
-     8,
+     7,
      2,
-     9
+     8
     ]
    },
    "sections": [
@@ -6173,7 +6212,7 @@
        "refs": [
         1,
         2,
-        10
+        9
        ],
        "new": false
       }
@@ -6187,7 +6226,7 @@
        "text": "Milwaukee opened on a 10-0 run, but Atlanta led 56-46 at halftime and scored 72 after the break; Nickeil Alexander-Walker had 32 points and 9 assists on 6-of-7 3-point shooting, and Dyson Daniels 10 points, 11 rebounds and 7 steals. Eight Hawks scored in double figures, and the Bucks fell to 5-30.",
        "refs": [
         3,
-        11
+        10
        ],
        "new": false
       },
@@ -6195,9 +6234,9 @@
        "lead": "Johnson out 7 to 10 more days",
        "text": "Johnson, who sprained his left ankle Dec 12 at Portland, has missed nine straight games; the team said Dec 28 he has progressed to on-court work but will miss another 7 to 10 days, and he is listed out for Dallas. Aaron Wiggins (Achilles tendinitis) is on a similar timeline, Jock Landale sat Dec 31 with left knee inflammation, and Henri Veesaar is out for the season with a torn ACL.",
        "refs": [
-        9,
-        11,
-        7
+        8,
+        10,
+        6
        ],
        "new": false
       }
@@ -6210,8 +6249,8 @@
        "lead": "Johnson's ankle",
        "text": "Johnson, a first-time All-Star and All-NBA pick last season, is on his third injury to the ankle this season. The team's timeline runs to Jan 4 to Jan 7, covering the Jan 4-5 back-to-back at Philadelphia and Charlotte.",
        "refs": [
-        9,
-        12
+        8,
+        11
        ],
        "new": false
       },
@@ -6219,8 +6258,8 @@
        "lead": "Dallas Saturday, then a back-to-back",
        "text": "Dallas (20-11) had won five straight entering New Year's Eve and lists Kyrie Irving, Dereck Lively II and P.J. Washington out, with Cooper Flagg day-to-day. After Saturday's 7:30 pm ET game, Atlanta plays at Philadelphia and Charlotte on Jan 4-5.",
        "refs": [
-        7,
-        12
+        6,
+        11
        ],
        "new": false
       }
@@ -6233,7 +6272,7 @@
        "lead": "A passing team",
        "text": "Atlanta is second in the NBA at 28.7 assists per game and 16-6 against Eastern Conference opponents; Dyson Daniels averages 3 steals a game.",
        "refs": [
-        13
+        12
        ],
        "new": false
       }
@@ -6244,10 +6283,10 @@
     "title": "Who's who: starters and rotation",
     "as_of": "ESPN depth chart; injuries per the Dec 28 team update, the Dec 31 game vs Milwaukee and the Jan 2 Dallas injury list",
     "refs": [
-     14,
-     9,
-     11,
-     7
+     13,
+     8,
+     10,
+     6
     ],
     "note": "The usual starting five, then the bench players who get minutes. Coach: Quin Snyder.",
     "groups": [
@@ -6259,7 +6298,7 @@
         "name": "Kingston Flemings",
         "note": "19-year-old rookie lottery pick out of Houston; 16 points, 5 assists, 4 steals vs Chicago",
         "refs": [
-         15
+         14
         ]
        },
        {
@@ -6267,7 +6306,7 @@
         "name": "Nickeil Alexander-Walker",
         "note": "Veteran guard and shooter; 32 points with 6-of-7 from 3 vs Milwaukee",
         "refs": [
-         11
+         10
         ]
        },
        {
@@ -6275,8 +6314,8 @@
         "name": "Dyson Daniels",
         "note": "Elite perimeter defender; averages 3 steals; 7 steals and 11 rebounds vs Milwaukee",
         "refs": [
-         13,
-         11
+         12,
+         10
         ]
        },
        {
@@ -6285,8 +6324,8 @@
         "note": "The best player: All-Star and All-NBA last season; left ankle sprain Dec 12; 7 to 10 more days per Dec 28 team update; listed out vs Dallas",
         "status": "out",
         "refs": [
-         9,
-         7
+         8,
+         6
         ]
        },
        {
@@ -6294,7 +6333,7 @@
         "name": "Onyeka Okongwu",
         "note": "Starting big man; 15 points, 8 rebounds vs Chicago",
         "refs": [
-         16
+         15
         ]
        }
       ]
@@ -6307,7 +6346,7 @@
         "name": "CJ McCollum",
         "note": "Veteran scorer; returned Dec 29 from a 17-game calf absence, 2 points in about 18 minutes",
         "refs": [
-         17
+         16
         ]
        },
        {
@@ -6315,8 +6354,8 @@
         "name": "Lu Dort",
         "note": "Offseason addition; physical wing defender; season-high 27 points and 9 rebounds vs Detroit",
         "refs": [
-         18,
-         8
+         17,
+         7
         ]
        },
        {
@@ -6324,7 +6363,7 @@
         "name": "Corey Kispert",
         "note": "Floor-spacing wing; played vs Chicago",
         "refs": [
-         15
+         14
         ]
        },
        {
@@ -6332,7 +6371,7 @@
         "name": "Jock Landale",
         "note": "Backup center; sat Dec 31 with left knee inflammation",
         "refs": [
-         11
+         10
         ],
         "status": "q"
        },
@@ -6341,7 +6380,7 @@
         "name": "Zuby Ejiofor",
         "note": "Rookie big out of St. John's",
         "refs": [
-         18
+         17
         ]
        },
        {
@@ -6365,7 +6404,7 @@
         "note": "Bench scorer; left Achilles tendinitis, reevaluation in 7 to 10 days (Dec 28)",
         "status": "out",
         "refs": [
-         9
+         8
         ]
        },
        {
@@ -6373,8 +6412,8 @@
         "name": "Mouhamed Gueye",
         "status": "out",
         "refs": [
-         13,
-         7
+         12,
+         6
         ],
         "note": "Foot; listed out vs Dallas"
        },
@@ -6384,7 +6423,7 @@
         "note": "Second-year big, former Georgia Bulldog; left big toe surgery, reevaluation in about four months",
         "status": "out",
         "refs": [
-         19
+         18
         ]
        },
        {
@@ -6393,7 +6432,7 @@
         "note": "Rookie center; torn ACL, out for the season",
         "status": "out",
         "refs": [
-         19
+         18
         ]
        }
       ]
@@ -6431,104 +6470,97 @@
     },
     {
      "n": 5,
-     "outlet": "NBA.com",
-     "title": "Starting 5: Ending 2026 with a bang (Dec 31; Dec 30 results)",
-     "url": "https://www.nba.com/news/starting-5-december-31-2026",
-     "kind": "primary"
-    },
-    {
-     "n": 6,
      "outlet": "Bleacher Report",
      "title": "Orlando Magic vs Detroit Pistons, Jan 1, 2027, 7:30 pm: game page",
      "url": "https://bleacherreport.com/game/orlando-magic-vs-detroit-pistons-2027-1-1-19-30",
      "kind": "news"
     },
     {
-     "n": 7,
+     "n": 6,
      "outlet": "SportBusy",
      "title": "Dallas Mavericks at Atlanta Hawks, Jan 2, 2027: game page and injury list",
      "url": "https://www.sportbusy.com/games/nba/14330515-dallas-mavericks-at-atlanta-hawks-2027-01-02/",
      "kind": "news"
     },
     {
-     "n": 8,
+     "n": 7,
      "outlet": "Yahoo Sports",
      "title": "Hawks torch Pistons 129-102 behind season-best shooting and Lu Dort's 27 points (Dec 23)",
      "url": "https://sports.yahoo.com/nba/articles/hawks-torch-pistons-129-102-071931463.html",
      "kind": "news"
     },
     {
-     "n": 9,
+     "n": 8,
      "outlet": "Basketnews (citing Hawks update)",
      "title": "Hawks reveal injury news on Jalen Johnson (Dec 28)",
      "url": "https://basketnews.com/news-262040-hawks-reveal-awful-injury-news-on-jalen-johnson.html",
      "kind": "news"
     },
     {
-     "n": 10,
+     "n": 9,
      "outlet": "Yahoo Sports",
      "title": "Instant Takeaways From Atlanta's Big 129-102 Home Win Over the Detroit Pistons (Dec 23)",
      "url": "https://sports.yahoo.com/nba/articles/instant-takeaways-atlantas-big-129-024215436.html",
      "kind": "news"
     },
     {
-     "n": 11,
+     "n": 10,
      "outlet": "Basketball Australia",
      "title": "Aussies in the NBA: results, January 1, 2027 (Dyson Daniels)",
      "url": "https://www.basketball.com.au/news/aussies-in-nba-results-january-1-2027-dyson-daniels",
      "kind": "news"
     },
     {
-     "n": 12,
+     "n": 11,
      "outlet": "Wikipedia",
      "title": "2026-27 Atlanta Hawks season: schedule and results",
      "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Atlanta_Hawks_season",
      "kind": "news"
     },
     {
-     "n": 13,
+     "n": 12,
      "outlet": "AP (via ABC News)",
      "title": "Milwaukee faces Atlanta, looks to end road losing streak (Dec 30)",
      "url": "https://abcnews.com/Sports/wireStory/milwaukee-faces-atlanta-end-road-losing-streak-139254897",
      "kind": "wire"
     },
     {
-     "n": 14,
+     "n": 13,
      "outlet": "ESPN",
      "title": "Atlanta Hawks depth chart and roster",
      "url": "https://www.espn.com/nba/team/depth/_/name/atl",
      "kind": "news"
     },
     {
-     "n": 15,
+     "n": 14,
      "outlet": "Yahoo Sports",
      "title": "Hawks snap two-game skid with thrilling 112-111 victory over Bulls (Dec 29)",
      "url": "https://sports.yahoo.com/nba/articles/hawks-snap-two-game-skid-033117560.html",
      "kind": "news"
     },
     {
-     "n": 16,
+     "n": 15,
      "outlet": "ClutchPoints",
      "title": "Hawks news: Quin Snyder reveals how uptick in assists helped Atlanta beat Bulls (Dec 29)",
      "url": "https://clutchpoints.com/nba/atlanta-hawks/hawks-news-quin-snyder-reveals-uptick-assists-helped-atlanta-beat-bulls",
      "kind": "news"
     },
     {
-     "n": 17,
+     "n": 16,
      "outlet": "Yahoo Sports",
      "title": "3 Hawks takeaways from 112-111 win vs. Bulls in CJ McCollum's return (Dec 29)",
      "url": "https://sports.yahoo.com/nba/articles/3-hawks-takeaways-112-111-054251265.html",
      "kind": "news"
     },
     {
-     "n": 18,
+     "n": 17,
      "outlet": "NBA.com",
      "title": "2026-27 season preview: Atlanta Hawks",
      "url": "https://www.nba.com/news/2026-27-season-preview-atl",
      "kind": "primary"
     },
     {
-     "n": 19,
+     "n": 18,
      "outlet": "ESPN",
      "title": "Atlanta Hawks injury status",
      "url": "https://www.espn.com/nba/team/injuries/_/name/atl/atlanta-hawks",
